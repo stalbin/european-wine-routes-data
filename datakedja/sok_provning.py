@@ -11,7 +11,8 @@ provning:
   troligen  webbplatsen nämner provning
   okand     webbplatsen nämner inte provning (eller går inte att läsa)
   nej       OSM säger uttryckligen nej
-Sidorna sparas i cache/sidor/ och återanvänds, så analysen kan göras om utan ny hämtning; --om hämtar sidorna på nytt.
+Resultaten sparas i cache/provning_<land>.json och återanvänds: bara nya webbplatser och sådana som
+inte gick att läsa söks. Sidorna sparas i cache/sidor/; --om söker och hämtar allt på nytt.
 """
 import json
 import re
@@ -249,7 +250,9 @@ def main():
         fil_v = UT / f"vingardar_{land}.json"
         fil_c = CACHE / f"provning_{land}.json"
         vingardar = json.loads(fil_v.read_text())
-        cache = {}
+        # Tidigare sökningar återanvänds; bara nya webbplatser och sådana som inte gick att läsa söks (--om söker alla).
+        cache = {} if om or not fil_c.exists() else {
+            u: s for u, s in json.loads(fil_c.read_text()).items() if s.get("status") != "fel"}
         att_soka = sorted({v["webb"] for v in vingardar if v["webb"] and v["webb"] not in cache})
         print(f"{land.upper()}: söker {len(att_soka)} webbplatser", flush=True)
         with ThreadPoolExecutor(TRADAR) as ex:
