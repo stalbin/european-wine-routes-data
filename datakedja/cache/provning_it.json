@@ -35,10 +35,6 @@
   "provningssida": "https://web.agricolaildosso.info/degustazioni/",
   "bokning": "prenota"
  },
- "http://podereprospero.it": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://pandolfa.it/": {
   "status": "ok",
   "ord": 160
@@ -64,10 +60,6 @@
  "http://castelatsch.it": {
   "status": "ok",
   "ord": 239
- },
- "http://TenutaFertuna": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://lubeddu.it": {
   "status": "ok",
@@ -121,14 +113,6 @@
   "bokning": "prenota",
   "pris": "degustazione base passeggiata, cantina, 4 vini, pane e olio 25 € a persona degustazi"
  },
- "http://FattoriaLaMaliosa": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://sutto.it/it/sutto-cantine/polje/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://laquila.tavernacolo.it/": {
   "status": "ok",
   "ord": 93,
@@ -153,25 +137,13 @@
   "status": "ok",
   "ord": 450
  },
- "http://seppi@wine": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://lacastellada.it": {
   "status": "ok",
   "ord": 230
  },
- "http://WWWCANTINEMILESI.IT": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://labarrabistrot.it": {
   "status": "ok",
   "ord": 255
- },
- "http://cantinabulzaga.com/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://borgodelleoche.it/": {
   "status": "ok",
@@ -202,10 +174,6 @@
   "status": "ok",
   "ord": 187
  },
- "http://FattoriaVarramistainToscana": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://cantinadestefanis.com": {
   "status": "ok",
   "ord": 543,
@@ -223,10 +191,6 @@
   "ord": 1812,
   "provning": "tastings",
   "utdrag": "le.com a candialle does not offer winery visits, tastings or direct sales"
- },
- "http://PodereMarcampo": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://lafioca.com": {
   "status": "ok",
@@ -246,10 +210,6 @@
   "provningssida": "https://www.cantinafratellinovara.it/visite-e-degustazioni/",
   "bokning": "prenota",
   "pris": "la visita in azienda dura circa 1h 30 min ed ha un costo di 15€/persona. per info"
- },
- "http://quadrafranciacorta.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://giorgiomeletticavallari.com": {
   "status": "ok",
@@ -293,10 +253,6 @@
   "provning": "visite in cantina",
   "utdrag": "tina metodo riccafana filosofia premi brand visite in cantina crea il tuo evento ordina contatti newsletter"
  },
- "http://podernuovopalazzone.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://vininicolucci.com/": {
   "status": "ok",
   "ord": 200
@@ -309,10 +265,6 @@
   "provningssida": "https://rusel.it/visita-cantina/",
   "bokning": "prenota",
   "pris": "to d’asti. quanto costa la visita? la visita ha un costo di 25 euro a persona, che incl"
- },
- "http://weingut-gruber.com/start.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://sanin.bio": {
   "status": "ok",
@@ -348,10 +300,6 @@
   "utdrag": "riorganizzazione punto vendita il punto vendita e le visite in cantina sono momentaneamente chiusi/e per riorganizzazione interna.",
   "provningssida": "https://tenimenticiva.com/blog/degustazione-tecnica-e-strumenti/"
  },
- "http://ww.tenutepiccini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://poggioalleforche.it": {
   "status": "ok",
   "ord": 5
@@ -367,14 +315,6 @@
  "http://www.120montebianco.it": {
   "status": "ok",
   "ord": 451
- },
- "http://www. montariolo.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://ww.cesariverona.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.abbadiardengapoggio.it": {
   "status": "ok",
@@ -415,10 +355,6 @@
  "http://www.agricolabagnara.it": {
   "status": "ok",
   "ord": 323
- },
- "http://wine-gallery.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.agerpatris.com": {
   "status": "ok",
@@ -466,10 +402,6 @@
   "status": "ok",
   "ord": 2
  },
- "http://www.agricolalefornaci.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.agrisanbenedetto.com": {
   "status": "ok",
   "ord": 352,
@@ -492,14 +424,6 @@
   "provning": "tasting",
   "utdrag": "hotel | borgo san felice en it close results: e-shop book a tasting san felice estate tasting campogiovanni estate tasting borg",
   "provningssida": "https://www.sanfelice.com/en/san-felice-estate-tasting"
- },
- "http://www.agricolapugliano.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.agriturismocolombaia.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.agriavignolo.it/": {
   "status": "ok",
@@ -555,10 +479,6 @@
   "utdrag": "degustazioni e visite in cantina a montalcino | la fornace",
   "bokning": "prenota"
  },
- "http://www.agriturismoiovino.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.agriturismocognanello.it": {
   "status": "ok",
   "ord": 471
@@ -573,10 +493,6 @@
   "provningssida": "https://www.agricolacolledelmagghio.it/degusteve.php",
   "provning": "degustazione",
   "utdrag": "vigneti e vini oliveti e oli d'oliva prodotti tipici degustazione ed eventi il nostro territorio contatti"
- },
- "http://www.agrivar.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.aitalavini.it": {
   "status": "ok",
@@ -602,10 +518,6 @@
   "bokning": "prenota",
   "pris": "i accompagnata da un tagliere di salumi e formaggi locali – € 25,00 a persona -light lu"
  },
- "http://www.alcanevon.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.albertoburzi.it": {
   "status": "ok",
   "ord": 613
@@ -613,14 +525,6 @@
  "http://www.agriturismoilbricco.it": {
   "status": "ok",
   "ord": 261
- },
- "http://www.aietta.eu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.alebenini.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.aldrovandibolgheri.it": {
   "status": "ok",
@@ -661,10 +565,6 @@
   "provningssida": "https://www.albertoballarin.it/cantina-la-morra/visite-cantina-langhe-acquisto-barolo/",
   "bokning": "prenota"
  },
- "http://www.amadiovini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.allegrini.it": {
   "status": "ok",
   "ord": 759,
@@ -685,10 +585,6 @@
   "status": "ok",
   "ord": 642
  },
- "http://www.alfieroboffa.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.agriturismosangallo.com": {
   "status": "ok",
   "ord": 764,
@@ -704,10 +600,6 @@
  "http://www.andreagiorgetti.it": {
   "status": "ok",
   "ord": 341
- },
- "http://www.angelidivarano.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.andisoelva.com": {
   "status": "ok",
@@ -910,10 +802,6 @@
   "provningssida": "https://www.matteoascheri.it/visite-in-cantina/",
   "bokning": "prenota"
  },
- "http://www.ausoniawines.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.aziendaagricolalarifra.it": {
   "status": "ok",
   "ord": 663,
@@ -947,10 +835,6 @@
  "http://www.aziendaagricolasbarato.com/": {
   "status": "ok",
   "ord": 180
- },
- "http://www.aziendagricolagemmefausto.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.assoviuno.com/": {
   "status": "ok",
@@ -1022,10 +906,6 @@
   "status": "ok",
   "ord": 12
  },
- "http://www.aziendasanquirico.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.aziendapeccicelestino.com": {
   "status": "ok",
   "ord": 683,
@@ -1050,14 +930,6 @@
  "http://www.aziendaverbena.it": {
   "status": "ok",
   "ord": 256
- },
- "http://www.badialiecandelaresi.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bachguetl.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.aziendalandi.it": {
   "status": "ok",
@@ -1144,10 +1016,6 @@
   "provning": "degustare",
   "utdrag": "durante il soggiorno sara possibile visitare la cantina e degustare i vini prodotti dell’azienda agricola."
  },
- "http://www.baravallevini.com": {
-  "status": "fel",
-  "fel": "HTTP 444"
- },
  "http://www.aziendagrariabrunozzi.it": {
   "status": "ok",
   "ord": 1204,
@@ -1228,10 +1096,6 @@
  "http://www.bellinicantine.it": {
   "status": "ok",
   "ord": 359
- },
- "http://www.bartoligiusti.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.benazzoli.com/": {
   "status": "ok",
@@ -1345,14 +1209,6 @@
   "status": "ok",
   "ord": 688
  },
- "http://www.bianchin-montello.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.benottovini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bera.it": {
   "status": "ok",
   "ord": 406
@@ -1381,10 +1237,6 @@
   "status": "ok",
   "ord": 40
  },
- "http://www.bibitalbrianza.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bine.wine": {
   "status": "ok",
   "ord": 227
@@ -1404,10 +1256,6 @@
   "utdrag": "usa il codice promo bergamini10 per prenotare la nostra degustazione vini!",
   "provningssida": "https://bergaminivini.it/it/content/9-tour-e-degustazione-vini-bergamini-lazise",
   "bokning": "prenota"
- },
- "http://www.bianchibeverage.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bergmannhof.it": {
   "status": "ok",
@@ -1449,14 +1297,6 @@
  "http://www.boccadigabbia.com": {
   "status": "ok",
   "ord": 1118
- },
- "http://www.boffacarlo.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.bisciwines.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.blasicantina.it": {
   "status": "ok",
@@ -1514,10 +1354,6 @@
   "provningssida": "https://www.bessererhof.it/de/besichtigen-und-verkosten",
   "provning": "verkostung",
   "utdrag": "360 virtual tour bilder herzlich willkommen verkostung besichtigen und verkosten im herbst"
- },
- "http://www.borgomolino.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.borgognorivata.com": {
   "status": "ok",
@@ -1741,10 +1577,6 @@
   "status": "ok",
   "ord": 261
  },
- "http://www.brunellocarillonvis.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.buschenschank.it": {
   "status": "ok",
   "ord": 329,
@@ -1806,10 +1638,6 @@
   "utdrag": "bollicine olio evo bio e-commerce punti vendita e contatti degustazione ed eventi 0 cart no products in the cart. fac",
   "provningssida": "https://buzzarone.it/eventi/",
   "bokning": "prenota"
- },
- "http://www.cabruciata.it/sito/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.buccicatino.it": {
   "status": "ok",
@@ -1902,20 +1730,12 @@
   "bokning": "prenota",
   "pris": "i 2 vini a scelta tra quelli proposti. durata: 30 minuti € 10 a persona segui"
  },
- "http://www.cadelionghione.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.cadirajo.it": {
   "status": "ok",
   "ord": 432,
   "provningssida": "https://www.cadirajo.it/esperienze/tour-degustazioni/",
   "provning": "degustazioni in cantina",
   "utdrag": "tour e degustazioni in cantina a treviso | ca' di rajo"
- },
- "http://www.cambrago.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.camoranda.it/": {
   "status": "ok",
@@ -2245,19 +2065,11 @@
   "status": "ok",
   "ord": 368
  },
- "http://www.cantinahorus.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.cantinafassati.it": {
   "status": "ok",
   "ord": 73,
   "provning": "visite in cantina",
   "utdrag": "i prima linea vini seconda linea per informazioni e visite in cantina siamo a vostra disposizione. contatti +39 0578"
- },
- "http://www.cantinalovera.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cantinabertagna.it": {
   "status": "ok",
@@ -2395,10 +2207,6 @@
   "provning": "tasting",
   "utdrag": "fo@cantinarte.com home wine and oil hospitality tasting awards & news contacts home wine and oil hosp"
  },
- "http://www.cantinaseiterre.com/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
  "http://www.cantinaronconi.it": {
   "status": "ok",
   "ord": 291
@@ -2415,10 +2223,6 @@
   "status": "ok",
   "ord": 235
  },
- "http://www.cantinaogliastra.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cantinasuasa.it/": {
   "status": "ok",
   "ord": 34
@@ -2433,17 +2237,9 @@
   "status": "ok",
   "ord": 143
  },
- "http://www.cantinasantori.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cantinasangiorgio.it": {
   "status": "ok",
   "ord": 8
- },
- "http://www.cantinastroppiana.com": {
-  "status": "fel",
-  "fel": "HTTP 409"
  },
  "http://www.cantinatramin.it": {
   "status": "ok",
@@ -2467,10 +2263,6 @@
   "provningssida": "https://www.cantinasantisidoro.it/en/tasting.html",
   "bokning": "prenota"
  },
- "http://www.cantindelisio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cantinasocialecastagnolemonferrato.it": {
   "status": "ok",
   "ord": 34
@@ -2482,10 +2274,6 @@
  "http://www.cantinavignasone.it": {
   "status": "ok",
   "ord": 10
- },
- "http://www.cantinavaleriolucarelli.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cantinavegliolorenzo.eu": {
   "status": "ok",
@@ -2561,10 +2349,6 @@
   "provningssida": "https://cantinefranzosi.it/visite-degustazioni/",
   "bokning": "prenota",
   "pris": "clusi nell’esperienza scelta, pagando una maggiorazione di 5 € al prodotto. i"
- },
- "http://www.cantinavalpantena.it/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.cantinemucci.com": {
   "status": "ok",
@@ -2712,10 +2496,6 @@
   "provningssida": "https://cantinepovero.com/visita-in-cantina/",
   "bokning": "prenota"
  },
- "http://www.casadellerose.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.casaledaviddi.it": {
   "status": "ok",
   "ord": 847,
@@ -2822,10 +2602,6 @@
   "bokning": "prenota",
   "pris": "oduzione [ ...scopri di piu ] durata: 30 min. circa prezzo: 10,00€/persona preno"
  },
- "http://www.cascinabruni.it; www.sot-monopole.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cascina-maddalena.com": {
   "status": "ok",
   "ord": 200,
@@ -2834,10 +2610,6 @@
   "provningssida": "https://cascina-maddalena.com/enoturismo/",
   "bokning": "prenota",
   "pris": "ici serviti in un artistico grande tagliere. il costo e di € 25,00 a persona, minimo"
- },
- "http://www.casanovadineri.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.cascinabrichetto.it": {
   "status": "ok",
@@ -2851,17 +2623,9 @@
   "provningssida": "https://www.cascinacarossa.com/azienda/visita-cantina-degustazione-roero/",
   "bokning": "prenota"
  },
- "http://www.cascinacucco.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.casaterriera.it": {
   "status": "ok",
   "ord": 503
- },
- "http://www.cascinacomina.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cascinadelmonastero.it": {
   "status": "ok",
@@ -2923,10 +2687,6 @@
   "utdrag": "ttenere il franciacorta. al termine della visita, una buona degustazione di vini e taglieri di salumi e formaggi di loro produzione. anche l",
   "provningssida": "https://www.cascinacarretto.it/i-menu/degustazione/",
   "bokning": "prenota"
- },
- "http://www.cascinaminella.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.caseificiagricoli.it/portfolio-item/la-redola-verde/": {
   "status": "ok",
@@ -2997,10 +2757,6 @@
  "http://www.castellodibarbialla.com": {
   "status": "ok",
   "ord": 670
- },
- "http://www.castelannenberg.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.castellodeirampolla.it": {
   "status": "ok",
@@ -3079,10 +2835,6 @@
   "utdrag": "niccolo grappa di sangioveto l’olionovo aceto di castellare visite e degustazioni la storia le vigne la cantina ritratti di castellare info g",
   "provningssida": "https://www.castellare.it/it/castellare-di-castellina/#top-c-full-width",
   "bokning": "prenota"
- },
- "http://www.castelloditagliolo.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.castellomontegiove.com/it": {
   "status": "ok",
@@ -3191,10 +2943,6 @@
   "status": "ok",
   "ord": 167
  },
- "http://www.caviro.com/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.castelloromitorio.com": {
   "status": "ok",
   "ord": 287
@@ -3218,10 +2966,6 @@
  "http://www.cazen.it": {
   "status": "ok",
   "ord": 686
- },
- "http://www.centorame.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.castelpietraio.it/": {
   "status": "ok",
@@ -3611,10 +3355,6 @@
   "status": "ok",
   "ord": 7
  },
- "http://www.contadigasparotti.it/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.collinadellefate.com": {
   "status": "ok",
   "ord": 165,
@@ -3622,10 +3362,6 @@
   "utdrag": "vacy collina delle fate identita shop degustazioni ristorante dimora eventi racconti rimani ag",
   "provningssida": "https://www.collinadellefate.com/degustazioni/",
   "bokning": "prenota"
- },
- "http://www.colombina.it/default.asp": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.colmello.it/": {
   "status": "ok",
@@ -3693,10 +3429,6 @@
   "provningssida": "https://conteleopardi.com/en/pages/degustazione",
   "bokning": "book now",
   "pris": "discover our soul, one sip at a time. 1 hour | €22 per person | via ma"
- },
- "http://www.conteleopardi.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.conternofantino.it": {
   "status": "ok",
@@ -3812,10 +3544,6 @@
   "pris": "ruppo 2–15 puo subire variazioni in caso di maltempo prezzo 25€ a persona come si s",
   "bokning": "prenota"
  },
- "http://www.corteﬁgaretto.it/": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
  "http://www.cortebianca.it": {
   "status": "ok",
   "ord": 5
@@ -3851,10 +3579,6 @@
  "http://www.cortonesimontalcino.it": {
   "status": "ok",
   "ord": 54
- },
- "http://www.costadellevigne.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.costarente.it/": {
   "status": "ok",
@@ -4025,10 +3749,6 @@
   "status": "ok",
   "ord": 302
  },
- "http://www.dearivalta.it": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.crocedimezzo.com": {
   "status": "ok",
   "ord": 379,
@@ -4049,10 +3769,6 @@
  "http://www.danterivetti.com": {
   "status": "ok",
   "ord": 403
- },
- "http://www.danconavini.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.dalbellovini.it": {
   "status": "ok",
@@ -4268,10 +3984,6 @@
   "status": "ok",
   "ord": 5
  },
- "http://www.ducadidolle.it": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.drauhof.it": {
   "status": "ok",
   "ord": 316
@@ -4310,10 +4022,6 @@
  "http://www.eggerhoefe.it": {
   "status": "ok",
   "ord": 546
- },
- "http://www.elvegro.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domodimonti.com": {
   "status": "ok",
@@ -4403,10 +4111,6 @@
   "utdrag": "tina vigneti uliveto sostenibilita' tasting room enoturismo contatti shop vino v",
   "provningssida": "https://www.faraonevini.it/contents.asp?id=455&pagina=tasting+room"
  },
- "http://www.fattoriadelpiccione.it/site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.fattoriaforano.it": {
   "status": "ok",
   "ord": 718
@@ -4429,10 +4133,6 @@
   "status": "ok",
   "ord": 141
  },
- "http://www.fattoriacolmone.it": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.farinawines.com": {
   "status": "ok",
   "ord": 3599,
@@ -4446,10 +4146,6 @@
   "status": "ok",
   "ord": 99
  },
- "http://www.fattorialaila.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.falkenstein.bz": {
   "status": "ok",
   "ord": 290,
@@ -4457,10 +4153,6 @@
   "utdrag": "nden gruppen- und privatfa1⁄4hrungen durchs weingut inkl. verkostung nationale und internationale vertriebspartner",
   "provningssida": "https://www.falkenstein.bz/vinothek/",
   "bokning": "auf anfrage"
- },
- "http://www.fattorialacollina.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.fattoriamonticinorosso.it/": {
   "status": "ok",
@@ -4592,10 +4284,6 @@
   "status": "ok",
   "ord": 23
  },
- "http://www.finkhof.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.flli-casetta.it": {
   "status": "ok",
   "ord": 259
@@ -4687,10 +4375,6 @@
   "utdrag": "the company the vineyards wines winery tours the wine shop contact us en it",
   "provningssida": "https://fazibattaglia.com/en/contact-details-and-tours"
  },
- "http://www.fornarovini.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.fossacolle.it": {
   "status": "ok",
   "ord": 345
@@ -4731,10 +4415,6 @@
   "status": "ok",
   "ord": 353
  },
- "http://www.fornacelle.it": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.fratellipontevini.it": {
   "status": "ok",
   "ord": 259
@@ -4762,10 +4442,6 @@
   "utdrag": "valdobbiadene tv italy book your wine tasting",
   "provningssida": "https://www.fratelligattocavalier.it/en/visit-us/",
   "bokning": "prenota"
- },
- "http://www.fratellivagnoni.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.fraccarolivini.it/": {
   "status": "ok",
@@ -4905,10 +4581,6 @@
   "status": "ok",
   "ord": 302
  },
- "http://www.fratellitormena.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.furlanvini.com": {
   "status": "ok",
   "ord": 416,
@@ -4964,10 +4636,6 @@
   "status": "ok",
   "ord": 2198
  },
- "http://www.gigibianco.it": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.giovannichiappini.it": {
   "status": "ok",
   "ord": 58
@@ -4997,10 +4665,6 @@
  "http://www.ginivini.com": {
   "status": "ok",
   "ord": 115
- },
- "http://www.giovannialmondo.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.francofrancescovini.com": {
   "status": "ok",
@@ -5066,10 +4730,6 @@
   "provningssida": "https://giribaldina.it/degustazioni.php",
   "bokning": "prenota",
   "pris": "degustazioni guidate. il prezzo delle degustazioni e di 17,50 euro a persona, verranno"
- },
- "http://www.gattiagri.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.giacomovico.it": {
   "status": "ok",
@@ -5180,10 +4840,6 @@
   "status": "ok",
   "ord": 273
  },
- "http://www.gruppoitalinovini.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.haennsl-am-ort.net": {
   "status": "ok",
   "ord": 134
@@ -5195,10 +4851,6 @@
   "utdrag": "badarina vigneti visite e degustazioni azienda agricola bruna grimaldi s.s.a",
   "provningssida": "https://www.grimaldibruna.it/contatti/",
   "bokning": "prenota"
- },
- "http://www.grappaltavilla.com/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.haderburg.it": {
   "status": "ok",
@@ -5319,10 +4971,6 @@
   "provning": "weinverkostung",
   "utdrag": "ember 2020 palestina 2017: (90/100) oktober 2020 interne weinverkostung der neuen weine alle neuigkeiten jetzt fur unseren news",
   "provningssida": "https://www.h-lentsch.com/neuigkeiten/interne-weinverkostung-der-neuen-weine"
- },
- "http://www.haidnernof.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.ignazniedrist.com": {
   "status": "ok",
@@ -5491,10 +5139,6 @@
   "status": "ok",
   "ord": 1
  },
- "http://www.imoncalvi.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.inclavesana.it": {
   "status": "ok",
   "ord": 489,
@@ -5527,10 +5171,6 @@
   "provningssida": "https://www.ilmolinaccio.com/prodotto/degustazione-vini-montepulciano/",
   "bokning": "prenota",
   "pris": "0€. 210,00 € il prezzo"
- },
- "http://www.ilsettolo.it/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.ilrocchin.it": {
   "status": "ok",
@@ -5580,10 +5220,6 @@
   "ord": 504,
   "provning": "degustazione",
   "utdrag": "tri prodotti che possono essere assaggiati a richiesta con degustazione guidata. orario di apertura punto vendita: mercoldi: 10"
- },
- "http://www.kellerei-kollerhof.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.kiemberger.com": {
   "status": "ok",
@@ -5694,10 +5330,6 @@
   "status": "ok",
   "ord": 107
  },
- "http://www.la-lomellina.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.labellanotte.it": {
   "status": "ok",
   "ord": 15
@@ -5749,10 +5381,6 @@
  "http://www.la-bruciata.com": {
   "status": "ok",
   "ord": 35
- },
- "http://www.lacaplana.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.labadiavini.it": {
   "status": "ok",
@@ -5860,10 +5488,6 @@
   "status": "ok",
   "ord": 120
  },
- "http://www.lagerla.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.lachiara.it": {
   "status": "ok",
   "ord": 1200
@@ -5877,10 +5501,6 @@
   "ord": 658,
   "provning": "visite in cantina",
   "utdrag": "biologico e zafferano. entra vivi la fonte degustazioni, visite in cantina, pranzi, cene, aperitivi in vigna e tante altre esperienz"
- },
- "http://www.lagrilla.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.lacedraia.it": {
   "status": "ok",
@@ -6016,10 +5636,6 @@
   "status": "ok",
   "ord": 7
  },
- "http://www.lasmilla.it": {
-  "status": "fel",
-  "fel": "inte html"
- },
  "http://www.lapieve.de": {
   "status": "ok",
   "ord": 199
@@ -6088,10 +5704,6 @@
   "ord": 754,
   "provning": "visite in cantina",
   "utdrag": "ne di valdobbiadene al calice scopri la tordera con visite in cantina e degustazioni guidate tra spumanti, racconti d'autore in e"
- },
- "http://www.lavinarte.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.lamontecchia.it/": {
   "status": "ok",
@@ -6244,10 +5856,6 @@
   "provningssida": "https://lecaniette.it/territorio/#Degustazione",
   "bokning": "prenota"
  },
- "http://www.lemacioche.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.lepignole.com/": {
   "status": "ok",
   "ord": 1
@@ -6309,10 +5917,6 @@
   "status": "ok",
   "ord": 51
  },
- "http://www.lesenate.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.lepotazzine.com": {
   "status": "ok",
   "ord": 632,
@@ -6331,10 +5935,6 @@
   "provning": "enoturismo",
   "utdrag": "home i vini-wineshop enoturismo storia contatti prenota una visita",
   "bokning": "prenota"
- },
- "http://www.leporatiwine.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.lidiaeamato.com": {
   "status": "ok",
@@ -6429,10 +6029,6 @@
   "status": "ok",
   "ord": 798
  },
- "http://www.lorenz-martini.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.luganacodefer.it/": {
   "status": "ok",
   "ord": 867
@@ -6460,10 +6056,6 @@
   "ord": 367,
   "provning": "degustare",
   "utdrag": "intera comunita. a casa ferraris puoi vivere questa storia: degustare i vini, visitare la cantina storica, camminare tra le vigne"
- },
- "http://www.luisin.altervista.org/home.php": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.luis.wine": {
   "status": "ok",
@@ -6549,10 +6141,6 @@
  "http://www.lumespento.it": {
   "status": "ok",
   "ord": 196
- },
- "http://www.maerovini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.maccarivini.it": {
   "status": "ok",
@@ -6863,20 +6451,12 @@
   "provningssida": "https://www.masseriadelfeudo.it/enoturismo/",
   "bokning": "prenota"
  },
- "http://www.meinardi.net": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.masorunch.it": {
   "status": "ok",
   "ord": 339,
   "provningssida": "https://www.masorunch.it/en/typical-cuisine/tasting-menu",
   "provning": "tasting",
   "utdrag": "tasting menu of the runch farm restaurant"
- },
- "http://www.melinichianti.com/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.mazzarosa.com": {
   "status": "ok",
@@ -6924,10 +6504,6 @@
  "http://www.mionetto.com": {
   "status": "ok",
   "ord": 63
- },
- "http://www.millevigne.it www.vignaioli.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.matteocorreggia.com": {
   "status": "ok",
@@ -7018,17 +6594,9 @@
   "utdrag": "scheda tecnica scheda tecnica scheda tecnica scheda tecnica visite e degustazioni visita e degustazione disponibili solo su prenotazione anti",
   "bokning": "prenota"
  },
- "http://www.montagner.com/home.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.moncaro.com": {
   "status": "ok",
   "ord": 27
- },
- "http://www.montecarbello.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.mauromolino.com": {
   "status": "ok",
@@ -7092,10 +6660,6 @@
   "provningssida": "https://www.monchierocarbone.com/visite/",
   "bokning": "su appuntamento"
  },
- "http://www.montedelfra.it/old/index.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.moncalisse.com": {
   "status": "ok",
   "ord": 518,
@@ -7151,10 +6715,6 @@
  "http://www.montelvini.it": {
   "status": "ok",
   "ord": 725
- },
- "http://www.mugguanu.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.musico.pro": {
   "status": "ok",
@@ -7346,10 +6906,6 @@
   "bokning": "prenota",
   "pris": "programma: visita in cantina degustazione di 4 vini costo: 35€ a persona con l'acq"
  },
- "http://www.onepio.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.ottosoldi.it": {
   "status": "ok",
   "ord": 105
@@ -7357,10 +6913,6 @@
  "http://www.oselara.it": {
   "status": "ok",
   "ord": 176
- },
- "http://www.pagliariaziendaagricola.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.panizzi.it": {
   "status": "ok",
@@ -7370,10 +6922,6 @@
   "provningssida": "https://www.panizzi.it/degustazioni/",
   "bokning": "prenota",
   "pris": "zione sulle bucce prezzo e durata 35€ a persona, durata d"
- },
- "http://www.paradisone.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.paitin.it": {
   "status": "ok",
@@ -7552,10 +7100,6 @@
   "bokning": "prenota",
   "pris": "olio extravergine di oliva. durata: 40 minuti. prezzo: 45 € a persona."
  },
- "http://www.piccolobaccodeiquaroni.it/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.piandellevigne.it": {
   "status": "ok",
   "ord": 5
@@ -7598,10 +7142,6 @@
   "utdrag": "lcome visitors to our small, fine house wine shop and offer tastings by appointment – directly and very personally. take the opp",
   "bokning": "by appointment"
  },
- "http://www.piandiros.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.piandimacina.it": {
   "status": "ok",
   "ord": 83
@@ -7609,10 +7149,6 @@
  "http://www.pieriagostina.it": {
   "status": "ok",
   "ord": 92
- },
- "http://www.piccolobrunelli.it": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.picomaccario.com": {
   "status": "ok",
@@ -7644,10 +7180,6 @@
   "provning": "visita in cantina",
   "utdrag": "tour e degustazioni prenota la tua visita in cantina esperienze di vino e visite guida",
   "bokning": "prenota"
- },
- "http://www.picolloernesto.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.piandellequerci.it": {
   "status": "ok",
@@ -7752,14 +7284,6 @@
   "provningssida": "https://www.pietro17.com/pages/wine-tasting",
   "bokning": "reservation"
  },
- "http://www.plattenhof.it/de/index.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.poderebucine.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.poderecunial.it": {
   "status": "ok",
   "ord": 1060,
@@ -7815,18 +7339,6 @@
   "provning": "degustazione",
   "utdrag": "enti di relax. gli appartamenti sono dotati di bicchieri da degustazione per permettere di apprezzare al meglio i vini tipici del te"
  },
- "http://www.poderecascina.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.podereilbalzo.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.poderedelluliveto.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.poderepaganico.it": {
   "status": "ok",
   "ord": 159
@@ -7874,14 +7386,6 @@
   "status": "ok",
   "ord": 744
  },
- "http://www.poderepalazzo.it/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.poderetanagatta.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.poderebaratta.com": {
   "status": "ok",
   "ord": 647,
@@ -7910,10 +7414,6 @@
  "http://www.poderidellerocche.it/": {
   "status": "ok",
   "ord": 340
- },
- "http://www.poderilangaeroero.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.poderedellabruciatawines.it": {
   "status": "ok",
@@ -8042,10 +7542,6 @@
   "utdrag": "che rimangono nel cuore di chi visita la toscana. degustazioni alla tenuta poggio il castellare organizziamo degustazion",
   "bokning": "prenota"
  },
- "http://www.poggio.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.portarossa.it": {
   "status": "ok",
   "ord": 232
@@ -8094,10 +7590,6 @@
   "provning": "wine tasting",
   "utdrag": "leggi presentation of lorem ipsum dolor 2 maggio 2021 leggi wine tasting weekend 2 maggio 2021 leggi polencic isidoro di po",
   "provningssida": "https://polencic.com/post006/"
- },
- "http://www.principidibutera.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.pratello.com/": {
   "status": "ok",
@@ -8276,10 +7768,6 @@
   "pris": "no durata 1,5 ore costo 30 € a persona",
   "bokning": "prenota"
  },
- "http://www.proseccoriccardo.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.prioriegaldelli.it": {
   "status": "ok",
   "ord": 294,
@@ -8314,10 +7802,6 @@
   "provning": "visite e degustazioni",
   "utdrag": "oni le uova di pasqua tutti i prodotti azienda vitivinicola visite e degustazioni vernaccia di serrapetrona docg vini vini bianchi vini rossi",
   "provningssida": "https://www.quacquarini.it/categoria-prodotto/esperienze/"
- },
- "http://www.ramazzotti1815.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.rabosopiave.com": {
   "status": "ok",
@@ -8399,14 +7883,6 @@
   "ord": 1344,
   "provning": "tasting",
   "utdrag": "the wines wine catalogue book your tasting the marvelous discovery of the ancient langa wi"
- },
- "http://www.rebmannhof.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.rf-profil.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.renatoratti.com": {
   "status": "ok",
@@ -8525,10 +8001,6 @@
   "status": "ok",
   "ord": 22
  },
- "http://www.roccalecaminate.it/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.roncodeitassi.it": {
   "status": "ok",
   "ord": 552
@@ -8574,10 +8046,6 @@
   "ord": 201,
   "vinstuga": "buschenschank"
  },
- "http://www.rontana.it/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.rovero.it": {
   "status": "ok",
   "ord": 205,
@@ -8587,10 +8055,6 @@
  "http://www.rootwinery.it": {
   "status": "ok",
   "ord": 1655
- },
- "http://www.roxan.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.ruinello.it": {
   "status": "ok",
@@ -8613,10 +8077,6 @@
   "utdrag": "niccolo grappa di sangioveto l’olionovo aceto di castellare visite e degustazioni la storia le vigne la cantina ritratti di castellare info g",
   "provningssida": "https://www.castellare.it/it/castellare-di-castellina/#top-c-full-width",
   "bokning": "prenota"
- },
- "http://www.salatinvini.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.sabbionare.it": {
   "status": "ok",
@@ -8777,10 +8237,6 @@
   "status": "ok",
   "ord": 287
  },
- "http://www.santaseraffa.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.sansimone.it": {
   "status": "ok",
   "ord": 477,
@@ -8927,10 +8383,6 @@
   "provning": "wine tastings",
   "utdrag": "rt hosts vineyard seeperle excellent vineyard & wine tastings winery house wine wellness new heated outdoor"
  },
- "http://www.sanzovo.it": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
  "http://www.schloss-hotel-korb.com": {
   "status": "ok",
   "ord": 482
@@ -8966,10 +8418,6 @@
   "status": "ok",
   "ord": 1636
  },
- "http://www.segnidilanga.it": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.scarpawine.com": {
   "status": "ok",
   "ord": 457,
@@ -8989,10 +8437,6 @@
  "http://www.selectvini.it": {
   "status": "ok",
   "ord": 359
- },
- "http://www.simoncelli.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.selvapiana.it": {
   "status": "ok",
@@ -9141,10 +8585,6 @@
   "status": "ok",
   "ord": 323
  },
- "http://www.spaziosanpa.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.st-quirinus.it": {
   "status": "ok",
   "ord": 34
@@ -9235,19 +8675,11 @@
   "status": "ok",
   "ord": 361
  },
- "http://www.stellavini.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.suedtirols-sueden.info": {
   "status": "ok",
   "ord": 1240,
   "provning": "wine tasting",
   "utdrag": "uisine go hand in hand. whether you prefer hiking, cycling, wine tasting, swimming in a lake or simply enjoying traditional south ty"
- },
- "http://www.tabussovinum.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.taschlerhof.com": {
   "status": "ok",
@@ -9359,10 +8791,6 @@
  "http://www.tenutadelgelso.it": {
   "status": "ok",
   "ord": 353
- },
- "http://www.tenutacarretta.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.tenutacollidiserrapetrona.it/": {
   "status": "ok",
@@ -9605,10 +9033,6 @@
   "status": "ok",
   "ord": 78
  },
- "http://www.tenutamorrealeagnello.eu/IT": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.tenutambrosini.it": {
   "status": "ok",
   "ord": 962,
@@ -9703,10 +9127,6 @@
   "status": "ok",
   "ord": 145
  },
- "http://www.tenutatosi.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.tenutasecoloix.it": {
   "status": "ok",
   "ord": 760
@@ -9721,10 +9141,6 @@
   "status": "ok",
   "ord": 139
  },
- "http://www.tenutedelcerro.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.tenutapoggiodegliulivi.it": {
   "status": "ok",
   "ord": 605
@@ -9737,10 +9153,6 @@
   "provningssida": "https://www.tenutasantamaria.wine/tours-and-tastings/",
   "bokning": "booking",
   "pris": "etano bertani, we offer several tasting experiences: one at €31 per person, another"
- },
- "http://www.tenutatregemme.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.tenutaugolino.it": {
   "status": "ok",
@@ -9889,10 +9301,6 @@
  "http://www.terrapremiata.com": {
   "status": "ok",
   "ord": 650
- },
- "http://www.terredeirutuli.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.terrargillosa.com/": {
   "status": "ok",
@@ -10080,10 +9488,6 @@
   "utdrag": "home storia terroir cantina prodotti visite e degustazioni agriturismo eventi & news contatti it en",
   "provningssida": "https://tiezzivini.it/visite-e-degustazioni/"
  },
- "http://www.torrezecchei.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.torreraone.com": {
   "status": "ok",
   "ord": 736
@@ -10117,10 +9521,6 @@
  "http://www.traversara.it": {
   "status": "ok",
   "ord": 6
- },
- "http://www.tudernum.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.toso.it": {
   "status": "ok",
@@ -10172,10 +9572,6 @@
  "http://www.troglerhof.it": {
   "status": "ok",
   "ord": 84
- },
- "http://www.vadavini.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.tschiedererhof.it": {
   "status": "ok",
@@ -10399,10 +9795,6 @@
   "status": "ok",
   "ord": 798
  },
- "http://www.vignaricardo.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vignesavie.it/": {
   "status": "ok",
   "ord": 562
@@ -10438,10 +9830,6 @@
   "utdrag": "home azienda vigneti prodotti visite in cantina contatti whatsapp home azienda vigneti pr",
   "provningssida": "https://www.vignetimazzarolo.it/web/visite-in-cantina/",
   "bokning": "prenota"
- },
- "http://www.vignetofernandoalberto.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.villabucci.com": {
   "status": "ok",
@@ -10508,10 +9896,6 @@
   "bokning": "prenota",
   "pris": "d'autore\" + visita in autonomia: 25,00 € p.p."
  },
- "http://www.villamattielli.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.vignetibrichet.it": {
   "status": "ok",
   "ord": 1036,
@@ -10553,14 +9937,6 @@
   "utdrag": "azienda prodotti vino olio grappa miele degustazioni contatti home azienda prodotti vino oli",
   "provningssida": "https://villacipressi.it/degustazioni/",
   "bokning": "prenota"
- },
- "http://www.villasparina.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.villasparinaresort.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.villasesta.com": {
   "status": "ok",
@@ -10632,10 +10008,6 @@
   "provning": "visite in cantina",
   "utdrag": "ucchi riconoscimenti poesie prossimi eventi visite in cantina contatti separa e ricicla l'altro punto di vista",
   "provningssida": "https://www.villapersani.com/v/visite-in-cantina"
- },
- "http://www.vinibergonzi.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.viniberta.com": {
   "status": "ok",
@@ -10716,10 +10088,6 @@
   "status": "ok",
   "ord": 192
  },
- "http://www.vinicasalbordino.com/index.php/en/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vinicasasola.it/": {
   "status": "ok",
   "ord": 818
@@ -10789,10 +10157,6 @@
   "status": "ok",
   "ord": 672
  },
- "http://www.vinicolasangiovanni.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinifay.it/": {
   "status": "ok",
   "ord": 314
@@ -10828,10 +10192,6 @@
  "http://www.vinidifranciacortalatorre.it": {
   "status": "ok",
   "ord": 771
- },
- "http://www.vinigatti.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinilastaffa.it": {
   "status": "ok",
@@ -10950,10 +10310,6 @@
   "utdrag": "agnia abbiamo creato un apposito locale, l'accogliente sala degustazione. qui invitiamo i visitatori ad accomodarsi dopo la visita",
   "bokning": "prenota"
  },
- "http://www.vinipagani.it/cantina": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.viniolivetta.it": {
   "status": "ok",
   "ord": 501,
@@ -10982,10 +10338,6 @@
   "status": "ok",
   "ord": 217
  },
- "http://www.vinisantabarbara.it": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vinimilanbordignon.it/": {
   "status": "ok",
   "ord": 579,
@@ -10998,10 +10350,6 @@
  "http://www.vinitonon.it": {
   "status": "ok",
   "ord": 255
- },
- "http://www.viniprospero.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinitenutasanmartino.com": {
   "status": "ok",
@@ -11026,10 +10374,6 @@
  "http://www.vinitoros.com": {
   "status": "ok",
   "ord": 574
- },
- "http://www.vinivillavasi.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinisartor.it": {
   "status": "ok",
@@ -11062,14 +10406,6 @@
  "http://www.vinofrezza.com/vini.php": {
   "status": "ok",
   "ord": 19
- },
- "http://www.vinodivinoagriturismo.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinizambon.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.viottivini.it": {
   "status": "ok",
@@ -11174,10 +10510,6 @@
   "status": "ok",
   "ord": 395
  },
- "http://www.weinberg-hof.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinventum.it": {
   "status": "ok",
   "ord": 640,
@@ -11262,10 +10594,6 @@
   "provning": "weinverkostungen",
   "utdrag": "page home weingut weine unsere weine verkauf eventlocation weinverkostungen news kontakt more use tab to navigate through the menu item",
   "bokning": "anmeldung"
- },
- "http://www.wine.borgolacaccia.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingutebner.it": {
   "status": "ok",
@@ -11364,10 +10692,6 @@
   "status": "ok",
   "ord": 352
  },
- "https://2castelli.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.zenegaglia.it/": {
   "status": "ok",
   "ord": 1389,
@@ -11386,25 +10710,13 @@
   "provningssida": "https://zorzon.it/degustazioni/",
   "bokning": "prenota"
  },
- "https://WWWW.COLDELBALT.COM": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://agricasagrande.it/": {
   "status": "ok",
   "ord": 597
  },
- "https://Http://www.ilpoggiolino.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://agriccolo.it": {
   "status": "ok",
   "ord": 775
- },
- "http://zorzuttimoris.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://3zero.it/": {
   "status": "ok",
@@ -11456,10 +10768,6 @@
  "https://ampeleia.it/": {
   "status": "ok",
   "ord": 1165
- },
- "https://ansitz-mairhof.com/de.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://annesanti.it/it/": {
   "status": "ok",
@@ -11558,10 +10866,6 @@
  "https://aziendaagricolasandripaolo.it/": {
   "status": "ok",
   "ord": 616
- },
- "https://aziendaagricolaskabarmilos.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://aziendabonomopantelleria.it/": {
   "status": "ok",
@@ -11839,10 +11143,6 @@
   "utdrag": "campocorto experience organizziamo degustazioni solo su appuntamento contattaci degus",
   "bokning": "su appuntamento"
  },
- "https://cantinacauda.it": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://canoso.it/": {
   "status": "ok",
   "ord": 595,
@@ -11859,10 +11159,6 @@
  "https://cantinabreganze.it/": {
   "status": "ok",
   "ord": 322
- },
- "https://cantinadiprisco.it/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://campodelmonte.it/": {
   "status": "ok",
@@ -12066,10 +11362,6 @@
   "utdrag": "er wineshop in the historic centre of neumarkt/egna. guided winery tours: we are also happy to offer individual tastings with guided",
   "bokning": "by appointment"
  },
- "https://castellodicoiano.it/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://cantinemonchieri.it/": {
   "status": "ok",
   "ord": 484,
@@ -12153,10 +11445,6 @@
  "https://chiarieri.com/": {
   "status": "ok",
   "ord": 661
- },
- "https://cavemonaja.company.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://centopassisicilia.it": {
   "status": "ok",
@@ -12287,10 +11575,6 @@
  "https://costalungavini.com/": {
   "status": "ok",
   "ord": 1790
- },
- "https://collidipoianis.it/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://cortecorbo.it/": {
   "status": "ok",
@@ -12438,10 +11722,6 @@
   "status": "ok",
   "ord": 1369
  },
- "https://enotriavineria.it/heelchair Access": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://fattoriapoggiosanmartino.com/": {
   "status": "ok",
   "ord": 278,
@@ -12520,10 +11800,6 @@
   "utdrag": "rosato brut esperienze degustazioni e visite guidate la sala degustazione della cantina rappr",
   "bokning": "prenota"
  },
- "https://fornaivini.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://feudodisisa.com": {
   "status": "ok",
   "ord": 590
@@ -12533,10 +11809,6 @@
   "ord": 1518,
   "provning": "degustazioni guidate",
   "utdrag": "a che meglio rappresentano il nostro territorio, attraverso degustazioni guidate e percorsi sensoriali curati da esperti. scopri"
- },
- "https://gagliovignaioli.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://fratelliscantamburlo.it/": {
   "status": "ok",
@@ -12645,10 +11917,6 @@
  "https://it-it.facebook.com/OsmicaBranoviRepen/": {
   "status": "andras"
  },
- "https://gbbennicelli.it/vino-umbria-macerato-artigianale/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://info-pizzutivino-it.webnode.it/": {
   "status": "ok",
   "ord": 326
@@ -12660,10 +11928,6 @@
   "utdrag": "home chi siamo prodotti cascina cabonaldo enoturismo blog eventi news dicono di noi contatti",
   "provningssida": "https://gallovinimontabone.it/proposte-enoturismo/",
   "bokning": "prenota"
- },
- "https://gruppomart.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://ghiga.it/": {
   "status": "ok",
@@ -12794,10 +12058,6 @@
   "provningssida": "https://latorrefattoria.it/wine-art-boutique/",
   "bokning": "prenota"
  },
- "https://laleccetella.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://lagenisia.com/": {
   "status": "ok",
   "ord": 822,
@@ -12824,16 +12084,8 @@
   "bokning": "prenota",
   "pris": "migliori vini rossi d’italia (fonte: gentleman). prezzo: €100,00 prenotazione su r"
  },
- "https://le-grain-di-berthod-claudio.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vinicadore.it/": {
   "status": "sparrad"
- },
- "https://leduetorrivini.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://latorricella.eu/it/": {
   "status": "ok",
@@ -12846,10 +12098,6 @@
  "https://levii.it/": {
   "status": "ok",
   "ord": 45
- },
- "https://lemorebianche.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://lepoggette.it/": {
   "status": "ok",
@@ -12905,10 +12153,6 @@
   "provning": "visite e degustazioni",
   "utdrag": "menu home azienda vini visite e degustazioni contatti it | en instagram facebook dal 1700 una pass",
   "provningssida": "https://lisini.com/visite-e-degustazioni/"
- },
- "https://maisonvagneur.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://maionlorella.it/": {
   "status": "ok",
@@ -13068,10 +12312,6 @@
   "status": "ok",
   "ord": 60
  },
- "https://nibbiaie.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://morrawines.com/": {
   "status": "ok",
   "ord": 132,
@@ -13105,10 +12345,6 @@
  "https://pellissierwine.it/": {
   "status": "ok",
   "ord": 1507
- },
- "https://nelpaesedelvino.com/": {
-  "status": "fel",
-  "fel": "HTTP 429"
  },
  "https://mustilli.com": {
   "status": "ok",
@@ -13162,10 +12398,6 @@
   "provningssida": "https://piandaccoliwine.com/degustazioni/",
   "bokning": "prenota",
   "pris": "duzione. durata : 2 h circa. costo : fino a 10 persone: 30,00 euro a testa. previsto u"
- },
- "https://pezzavini.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://olianas.it": {
   "status": "ok",
@@ -13396,19 +12628,11 @@
   "status": "ok",
   "ord": 456
  },
- "https://quotavini.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://rynnhof.com": {
   "status": "ok",
   "ord": 616,
   "provning": "weinproben",
   "utdrag": "esen kosten & kaufen hofladen und weinproben der beste ort, um uns, unsere weine und unsere hofprodukt"
- },
- "https://serenevinibio.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://settesoli.it/": {
   "status": "ok",
@@ -13425,10 +12649,6 @@
   "status": "ok",
   "ord": 487
  },
- "https://santantoniovini.it/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://ronchisantegidio.it/": {
   "status": "ok",
   "ord": 122,
@@ -13439,10 +12659,6 @@
  "https://sartoridiverona.it/": {
   "status": "ok",
   "ord": 1650
- },
- "https://shop.bagliooro.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://poggiodelladogana.com/": {
   "status": "ok",
@@ -13552,10 +12768,6 @@
   "status": "ok",
   "ord": 295
  },
- "https://tenutasanmarcello.net/la-cantina/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://sullali.com/": {
   "status": "ok",
   "ord": 1029
@@ -13610,10 +12822,6 @@
   "status": "ok",
   "ord": 379
  },
- "https://valdo-art-book-wine.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://terredelpoeta.com/": {
   "status": "ok",
   "ord": 131
@@ -13661,10 +12869,6 @@
   "bokning": "prenota",
   "pris": "ecco tutte le info utili: il costo della degustazione e di €10 a persona e compren"
  },
- "https://terrediperseto.it/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://tenutefalezza.com/": {
   "status": "ok",
   "ord": 445
@@ -13684,10 +12888,6 @@
  "https://vezzolifranciacorta.it/": {
   "status": "ok",
   "ord": 551
- },
- "https://villa-giuliana.it/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://valleerro.it/it/home": {
   "status": "ok",
@@ -13794,10 +12994,6 @@
   "utdrag": "ut ever overpowering the varietal's identity. the tasting room next to the cellar, surrounded by greenery, is our",
   "provningssida": "https://valleris.it/en/#La-sala-degustazioni"
  },
- "https://vinicolombidiolo.myadj.it/v/vinicolombidiolo": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://viniterredeinappi.com/home/": {
   "status": "ok",
   "ord": 571,
@@ -13824,10 +13020,6 @@
   "provning": "degustazione vini",
   "utdrag": "degustazione vini nel monferrato | vinicola arno",
   "bokning": "prenota"
- },
- "https://www.-": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://vitisinvulture.com": {
   "status": "ok",
@@ -13973,10 +13165,6 @@
   "utdrag": "profumi e sapori - degustazione prezzo € 22,00 il vino si scopre prima co",
   "pris": "profumi e sapori - degustazione prezzo € 22,00 il vino si"
  },
- "https://www.agricolafabbriche.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.agricolabittarelli.it/": {
   "status": "ok",
   "ord": 1534,
@@ -14000,10 +13188,6 @@
   "utdrag": "enda agraria casanuova di ama | gaiole in chianti tuscany | wine tasting tour in the chianti",
   "provningssida": "https://www.agrariacasanuovadiama.it/degustazione.html",
   "bokning": "prenota"
- },
- "https://www.agricolasaros.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.agriturismo-larocca.it": {
   "status": "ok",
@@ -14403,10 +13587,6 @@
   "provningssida": "https://annamariabbona.it/eventi-e-degustazioni/",
   "bokning": "prenota"
  },
- "https://www.aziendaagricolabaldessari.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.araldicavini.com": {
   "status": "ok",
   "ord": 496
@@ -14545,10 +13725,6 @@
   "provning": "degustare",
   "utdrag": "iamo dalle 15:00 alle 19:30 per poter visitare la cantina e degustare i ... continua a leggere 19 gen news"
  },
- "https://www.aziendeborgese.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.aziendadelpoggio.it/": {
   "status": "ok",
   "ord": 310,
@@ -14679,10 +13855,6 @@
   "status": "ok",
   "ord": 671
  },
- "https://www.aziendamonterotondo.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.baroloferrero.com/": {
   "status": "ok",
   "ord": 1533,
@@ -14707,14 +13879,6 @@
   "provning": "visite in cantina",
   "utdrag": "contatti visite in cantina consegne scrivici",
   "provningssida": "https://www.benottoprosecco.it/contattaci#visite-in-cantina"
- },
- "https://www.batzella.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.bartolinibaldelli.it/vino-e-olio_fattoria-bagnolo_page_it.html": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.befehlhof.it/": {
   "status": "ok",
@@ -14745,17 +13909,9 @@
   "provning": "degustare",
   "utdrag": "bolla - gruppo italiano vini l'arte di degustare la vita cantina territorio i nostri vini contatti it shop o"
  },
- "https://www.bonacchi.it/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.bioweinhof.it": {
   "status": "ok",
   "ord": 78
- },
- "https://www.bleggi.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bertoefiorellabaccichetto.it": {
   "status": "ok",
@@ -14833,10 +13989,6 @@
   "provningssida": "https://www.bonottodelletezze.it/visit/",
   "bokning": "prenota",
   "pris": "neto accompagnati da salumi e formaggi del territorio. € 18,00 a persona. durata:"
- },
- "https://www.borgodeiposseri.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bonomonte.com": {
   "status": "ok",
@@ -14920,10 +14072,6 @@
   "provningssida": "https://www.borghettigiampiero.it/degustazioni-vini/",
   "bokning": "prenota"
  },
- "https://www.bornengovini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.borgolastella.com": {
   "status": "ok",
   "ord": 736
@@ -14975,14 +14123,6 @@
   "status": "ok",
   "ord": 422
  },
- "https://www.bottovini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.brusa1888.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bottenago.it/": {
   "status": "ok",
   "ord": 1262
@@ -15020,10 +14160,6 @@
  "https://www.brigaldara.it/it/": {
   "status": "ok",
   "ord": 262
- },
- "https://www.bulfon.it/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.borgopaglianetto.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6536627774083750553": {
   "status": "ok",
@@ -15088,10 +14224,6 @@
  "https://www.buttafuocostorico.com": {
   "status": "ok",
   "ord": 1402
- },
- "https://www.cadibon.it/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.caloriovincenzo.com": {
   "status": "ok",
@@ -15264,10 +14396,6 @@
   "bokning": "prenota",
   "pris": "a bruschetta con olio extravergine di oliva. 1h30 circa · 18 € a persona prenota"
  },
- "https://www.cantinabambinuto.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://www.cantinabergamasca.it/": {
   "status": "ok",
   "ord": 1232,
@@ -15320,10 +14448,6 @@
   "utdrag": "– 2019 visite e degustazioni in cantina experiences",
   "bokning": "prenota"
  },
- "https://www.cantinacaorsa.com/caorsaweb/home.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.cantinacorradini.it/it/": {
   "status": "ok",
   "ord": 594
@@ -15362,10 +14486,6 @@
  "https://www.cantinadibarile.it": {
   "status": "ok",
   "ord": 199
- },
- "https://www.cantinadiortona.it/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.cantinacareglio.it": {
   "status": "ok",
@@ -15476,10 +14596,6 @@
   "utdrag": "to al tuo carrello. shop home degustazione in cantina la cantina staff shop blog vini vini",
   "provningssida": "https://www.cantinadellaserra.com/degustazione-in-cantina/",
   "bokning": "prenota"
- },
- "https://www.cantinalacura.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cantinalagiara.it/": {
   "status": "ok",
@@ -15606,10 +14722,6 @@
   "utdrag": "un’accogliente sala con camino e dedicata alla degustazione dei nostri vini. durante tutto il periodo dell’anno organiz",
   "bokning": "prenota"
  },
- "https://www.cantinamiglianico.it/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://www.cantinamartinelli.com": {
   "status": "ok",
   "ord": 909
@@ -15641,10 +14753,6 @@
   "provning": "degustazioni",
   "utdrag": "nda sostenibilita vini eventi degustazioni contatti woocommerce cart 0",
   "bokning": "prenota"
- },
- "https://www.cantinamoscone.com/index.php/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.cantinamasonecampogalliano.com/": {
   "status": "ok",
@@ -15765,14 +14873,6 @@
   "status": "ok",
   "ord": 264
  },
- "https://www.cantinasanmichele.it/index.php/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.cantinasocialechianti.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cantinasesi.it/": {
   "status": "ok",
   "ord": 585
@@ -15794,10 +14894,6 @@
   "bokning": "prenota",
   "pris": "a costo: 20€ a persona * la nos"
  },
- "https://www.cantinatozzi.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.cantinatuscania.it": {
   "status": "ok",
   "ord": 88
@@ -15813,10 +14909,6 @@
   "utdrag": "degustazioni esperienze in cantina su misura, degustazioni guidate e tour della cantina storica.",
   "provningssida": "https://www.cantinaraspanti.it/it/content.php?page=254",
   "bokning": "prenota"
- },
- "https://www.cantinatiefenthaler.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.cantinavecchiatorre.it/": {
   "status": "ok",
@@ -15888,10 +14980,6 @@
   "bokning": "prenota",
   "pris": "medici, via campagnol 9, sommacampagna (verona) costo: 45 € a persona preno"
  },
- "https://www.cantinatamburinosardo.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cantineadanti.com/": {
   "status": "ok",
   "ord": 605
@@ -15952,10 +15040,6 @@
   "bokning": "prenota",
   "pris": "e in omaggio durata: 100 minuti circa costo a persona: € 20 passeggiata di ci"
  },
- "https://www.cantinedercoli.it/contatto.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.cantinedicastignano.com/": {
   "status": "ok",
   "ord": 259
@@ -15989,10 +15073,6 @@
   "bokning": "prenota",
   "pris": "possibilita di vista in inglese, francese, russo. costo: 20 € a persona"
  },
- "https://www.cantinelapergola.it/it": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.cantinedebiase.it": {
   "status": "ok",
   "ord": 472,
@@ -16016,10 +15096,6 @@
   "status": "ok",
   "ord": 742
  },
- "https://www.cantinemanessi.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cantinedidolianova.it": {
   "status": "ok",
   "ord": 295,
@@ -16028,10 +15104,6 @@
   "provningssida": "https://www.cantinedidolianova.it/la-cantina/visite-in-cantina/",
   "bokning": "prenota",
   "pris": "uali pane, olive, salumi e formaggi di qualita. prezzo: 30,00 euro – prenota"
- },
- "https://www.cantinecasabella.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.cantineilgheppio.it": {
   "status": "ok",
@@ -16114,10 +15186,6 @@
  "https://www.cantinepoggi.com": {
   "status": "ok",
   "ord": 312
- },
- "https://www.cantinerombola.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cantinesettesoli.it/": {
   "status": "ok",
@@ -16257,10 +15325,6 @@
   "provningssida": "https://www.carovere.it/pages/visite-e-degustazioni-in-cantina",
   "bokning": "prenota"
  },
- "https://www.casafavot.it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.casabenna.it": {
   "status": "ok",
   "ord": 1330,
@@ -16356,10 +15420,6 @@
   "status": "ok",
   "ord": 694
  },
- "https://www.cascinapellerino.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cascinadelpozzo.com": {
   "status": "ok",
   "ord": 860,
@@ -16416,10 +15476,6 @@
   "utdrag": "ecosostenibilita negozio servizi area camper area degustazione visite guidate contatti eventi 🇬🇧english 🇩🇪",
   "provningssida": "https://casatobertoia.it/area-degustazione/",
   "bokning": "prenota"
- },
- "https://www.cascinapiano.it/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.cascinabauci.com/": {
   "status": "ok",
@@ -16554,10 +15610,6 @@
   "pris": "y to saturday, 10:00 am to 7:00 pm . the imprint of terroir €129 per person – shared",
   "bokning": "book now"
  },
- "https://www.castellodilucignano.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.castellinuzzaepiuca.it/": {
   "status": "ok",
   "ord": 1502,
@@ -16641,10 +15693,6 @@
   "bokning": "prenota",
   "pris": "travergine della fattoria. degustazione \"i chianti\" € 30,00 a persona"
  },
- "https://www.castellodiper.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.castelsanmauro.it/": {
   "status": "ok",
   "ord": 895,
@@ -16695,10 +15743,6 @@
   "provningssida": "https://www.caveonzecommunes.it/degusta-i-vini-cave-des-onze/",
   "bokning": "prenota",
   "pris": "cantina in abbinamento con le specialita del territorio. €20 a persona."
- },
- "https://www.ceottovni.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cavit.it/": {
   "status": "ok",
@@ -16795,10 +15839,6 @@
  "https://www.collebereto.it": {
   "status": "ok",
   "ord": 144
- },
- "https://www.chiantigeografico.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://www.classica.it/masseria-setteporte": {
   "status": "ok",
@@ -16936,10 +15976,6 @@
   "provningssida": "https://www.colleuncinano.com/en/degustazioni/",
   "bokning": "booking",
   "pris": "tion and a platter of cheeses and cold cuts. tasting cost € 20 per person."
- },
- "https://www.conteguicciardini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.comairivadelgarda.com": {
   "status": "ok",
@@ -17117,10 +16153,6 @@
   "status": "ok",
   "ord": 1417
  },
- "https://www.criolin.it/homeI.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.cortefornaledo.it": {
   "status": "ok",
   "ord": 804,
@@ -17230,10 +16262,6 @@
  "https://www.delorenzivini.com": {
   "status": "ok",
   "ord": 409
- },
- "https://www.delperovini.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.devescoviulzbach.it": {
   "status": "ok",
@@ -17413,10 +16441,6 @@
  "https://www.donnardea.it/": {
   "status": "ok",
   "ord": 45
- },
- "https://www.duca.it/florio/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.dreidona.it/?v=cd32106bcb6d": {
   "status": "ok",
@@ -17698,10 +16722,6 @@
   "status": "ok",
   "ord": 724
  },
- "https://www.ermannocosta.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.ertadiradda.it": {
   "status": "ok",
   "ord": 680,
@@ -17717,10 +16737,6 @@
   "provningssida": "https://famigliamazzarrini.it/esperienze-degustazione-vini/",
   "provning": "degustazione vini",
   "utdrag": "7 esperienze indimenticabili di degustazione vini"
- },
- "https://www.experience.buglioni.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.fattoriacasalbosco.it/": {
   "status": "ok",
@@ -17780,10 +16796,6 @@
   "bokning": "prenota",
   "pris": "a noi per il massimo comfort prezzo a persona: € 40,00 prenota ora 🍇 p"
  },
- "https://www.fattoriamontecchio.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.fattorialepupille.it/": {
   "status": "ok",
   "ord": 690
@@ -17815,10 +16827,6 @@
  "https://www.fattoriamancini.com/": {
   "status": "ok",
   "ord": 260
- },
- "https://www.fattoriadilamole.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.enricoserafino.it/": {
   "status": "ok",
@@ -17857,25 +16865,9 @@
   "status": "ok",
   "ord": 9
  },
- "https://www.fattoriamontereggi.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://www.fattoriapagnana.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.fattoriasocialelacosta.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.feavini.com/": {
   "status": "ok",
   "ord": 2
- },
- "https://www.fattoriavallacchio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.ferrari-iris.com": {
   "status": "ok",
@@ -18041,10 +17033,6 @@
   "provning": "visite in cantina",
   "utdrag": "delle langhe baroloweeks visite in cantina riconoscimenti news careers contatti fontanafredda fontan"
  },
- "https://www.fmach.it/Azienda-Agricola/Cantina": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
  "https://www.fontodi.com": {
   "status": "ok",
   "ord": 252
@@ -18091,10 +17079,6 @@
  "https://www.fraghe.it": {
   "status": "ok",
   "ord": 19
- },
- "https://www.francocostavini.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.franclizer.it/": {
   "status": "ok",
@@ -18299,23 +17283,11 @@
   "status": "ok",
   "ord": 300
  },
- "https://www.giovannipolisantamassenza.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.giovanniederle.it/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.ginopedrotti.it": {
   "status": "ok",
   "ord": 333,
   "provning": "degustare",
   "utdrag": "attenzione ed il nostro tempo nel visitare la cantina, nel degustare, nel commentare ... e per noi un continuo stimolo. continu"
- },
- "https://www.geremiadavide.it": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.gildovini.com/": {
   "status": "ok",
@@ -18344,10 +17316,6 @@
  "https://www.glassier.it/": {
   "status": "ok",
   "ord": 83
- },
- "https://www.gorghitondi.it/visita-gorghi-tondi": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.giacomogrimaldi.com": {
   "status": "ok",
@@ -18395,10 +17363,6 @@
   "provningssida": "https://www.giacomovico.com/visite-in-cantina",
   "bokning": "prenota"
  },
- "https://www.giuseppesedilesu.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.giovannatantini.it": {
   "status": "ok",
   "ord": 455,
@@ -18410,10 +17374,6 @@
  "https://www.gruppoitalianovini.it/it/brand/bigi": {
   "status": "ok",
   "ord": 224
- },
- "https://www.grosjeanvins.it/": {
-  "status": "fel",
-  "fel": "HTTP 429"
  },
  "https://www.gravner.it": {
   "status": "ok",
@@ -18466,10 +17426,6 @@
   "utdrag": "home – en winery & vineyards wines visits & tastings contact us it en de faedo · tre",
   "provningssida": "https://www.grazianofontana.it/visite-e-degustazioni/",
   "bokning": "prenota"
- },
- "https://www.hofstaetter.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.ifabbrichianticlassico.it": {
   "status": "ok",
@@ -18596,10 +17552,6 @@
   "bokning": "anmeldung",
   "pris": "kosten weinberg - kellerfuhrung mit verkostung: 18,00 € pro person mi"
  },
- "https://www.himmelreich-hof.info/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.ilmolinodigrace.it": {
   "status": "ok",
   "ord": 383,
@@ -18613,10 +17565,6 @@
   "ord": 325,
   "provning": "degustazione di vini",
   "utdrag": "e colline di modigliana. contattateci per organizzare una degustazione di vini, una cena o una visita agli incredibili paesaggi."
- },
- "https://www.jacuss.it": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://www.isnardiernesto.com/": {
   "status": "ok",
@@ -18744,14 +17692,6 @@
   "provning": "degustazioni guidate",
   "utdrag": "le camere esperienze degustazioni guidate in cantina presso la nostra cantina organizziamo delle"
  },
- "https://www.jermann.it/azienda/ruttars/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.klanjscek.it/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.komjancalessio.com/": {
   "status": "ok",
   "ord": 381
@@ -18855,10 +17795,6 @@
   "provning": "prova",
   "utdrag": "rve questa guida cosa serve prima di iniziare i passi della prova pomeridiana cosa segniamo sulla scheda tecnica errori comun"
  },
- "https://www.lagertal.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.lamandria.de": {
   "status": "ok",
   "ord": 571
@@ -18882,10 +17818,6 @@
  "https://www.lamincana.it/": {
   "status": "ok",
   "ord": 14
- },
- "https://www.lagrisa.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.lagigliola.it": {
   "status": "ok",
@@ -19015,10 +17947,6 @@
   "status": "ok",
   "ord": 248
  },
- "https://www.lapizzutadelprincipe.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.laripe.com/": {
   "status": "ok",
   "ord": 982
@@ -19123,10 +18051,6 @@
   "utdrag": "la guida vini 2024 acquista ora degustazioni in cantina e in vigna regalati un’esperienza firmata la vrille",
   "provningssida": "https://www.lavrille.it/degustazioni/",
   "bokning": "prenota"
- },
- "https://www.lefiligare.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.lefiole.com/": {
   "status": "ok",
@@ -19243,10 +18167,6 @@
   "provning": "tastings",
   "utdrag": "tours & tastings",
   "pris": "of the estate's own extra virgin olive oil. approx. 1h30 · €40 per person tasting"
- },
- "https://www.lelame.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.letende.it": {
   "status": "ok",
@@ -19395,10 +18315,6 @@
   "status": "ok",
   "ord": 637
  },
- "https://www.malenchini.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.loacker.bio/de/tenuta-corte-pavone/": {
   "status": "ok",
   "ord": 261,
@@ -19526,10 +18442,6 @@
   "utdrag": "descrizione delle esperienze di degustazioni le degustazioni si effettuano solo il sabato tram",
   "bokning": "prenota"
  },
- "https://www.marchisa.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.marchesiincisawines.it/": {
   "status": "ok",
   "ord": 1123,
@@ -19637,10 +18549,6 @@
   "utdrag": "tems. territorio, passione e tradizione visite guidate, degustazioni e acquisti possibili su prenotazione. novembre 2026 mostr",
   "bokning": "prenota"
  },
- "https://www.masoroveri.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.masseto.com/": {
   "status": "ok",
   "ord": 77
@@ -19697,10 +18605,6 @@
   "status": "ok",
   "ord": 831
  },
- "https://www.menegotticantina.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.mastroberardinoexperience.it": {
   "status": "ok",
   "ord": 598,
@@ -19734,10 +18638,6 @@
   "utdrag": "sostenibilita filosofia riconoscimenti visite & degustazioni shop contatti seleziona una pagina",
   "provningssida": "https://www.masutdarive.com/visite-degustazioni/",
   "pris": "ici del territorio (salumi e formaggi). costo a persona: € 35,00. durata: 1,5h/2h"
- },
- "https://www.michele-bettili.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.medolagoalbani.it/": {
   "status": "ok",
@@ -19779,10 +18679,6 @@
  "https://www.moccagatta.eu/": {
   "status": "ok",
   "ord": 540
- },
- "https://www.miscianello.net": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.mongarda.it/": {
   "status": "ok",
@@ -19837,10 +18733,6 @@
   "utdrag": "veniteci a trovare! le nostre degustazioni si svolgono solo su appuntamento , nella nuova sala di la",
   "provningssida": "https://www.monsdriadalis.it/en/pagina/3",
   "bokning": "su appuntamento"
- },
- "https://www.montauto.org/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.merlotta.com/": {
   "status": "ok",
@@ -19973,10 +18865,6 @@
   "utdrag": "za regala una visita in cantina con degustazione un viaggio che dal vigneto porta",
   "bokning": "prenota"
  },
- "https://www.monteraponi.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.monziocompagnoni.com/": {
   "status": "ok",
   "ord": 630
@@ -20034,14 +18922,6 @@
   "provning": "degustazione vini",
   "utdrag": "monvino • enoteca e degustazione vini delle langhe",
   "pris": "ssini e nocciole igp. costo: €22,00 per persona. scri"
- },
- "https://www.mosertrento.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.muramura.it/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.mustocarmelitano.it": {
   "status": "ok",
@@ -20234,10 +19114,6 @@
   "status": "ok",
   "ord": 386
  },
- "https://www.oberstein.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.novaia.it/?lang=it": {
   "status": "ok",
   "ord": 128,
@@ -20257,10 +19133,6 @@
  "https://www.ostrouska.it": {
   "status": "ok",
   "ord": 352
- },
- "https://www.orzanwines.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.ornellaia.com/": {
   "status": "ok",
@@ -20303,10 +19175,6 @@
   "status": "ok",
   "ord": 274
  },
- "https://www.orsumella.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.orodidiamanti.it/": {
   "status": "ok",
   "ord": 1179
@@ -20314,10 +19182,6 @@
  "https://www.niculin.it": {
   "status": "ok",
   "ord": 107
- },
- "https://www.palagiopanzano.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.palmentocostanzo.com": {
   "status": "ok",
@@ -20504,10 +19368,6 @@
   "status": "ok",
   "ord": 0
  },
- "https://www.perantoniwine.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.picchivini.it/": {
   "status": "ok",
   "ord": 475,
@@ -20560,10 +19420,6 @@
   "utdrag": "ent. salute! plan your visit experience our estate through tastings and tours, guided by our winemakers and tailored to your pr",
   "bokning": "reservation"
  },
- "https://www.poderebucine.wine": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.pievedicampoli.it": {
   "status": "ok",
   "ord": 973
@@ -20591,10 +19447,6 @@
  "https://www.poderecasanova.com": {
   "status": "ok",
   "ord": 1538
- },
- "https://www.poderecianfanelli.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.pintarvini.com": {
   "status": "ok",
@@ -20680,14 +19532,6 @@
  "https://www.poderecapaccia.com": {
   "status": "ok",
   "ord": 296
- },
- "https://www.poderelarosa.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.poderelaja.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.poderevecciano.it": {
   "status": "ok",
@@ -20782,17 +19626,9 @@
   "status": "ok",
   "ord": 1082
  },
- "https://www.poggiomolina.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.poggiodellegrazie.it": {
   "status": "ok",
   "ord": 866
- },
- "https://www.poggerino.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.poggidelchianti.com": {
   "status": "ok",
@@ -20810,14 +19646,6 @@
   "utdrag": "o colombaia appartamento glicine monolocale ramerino prezzi degustazioni storia foto contatti agriturism",
   "provningssida": "https://www.poggioalchiuso.com/it/degustazioni/",
   "bokning": "prenota"
- },
- "https://www.poggettoinchianticlassico.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.poggiosantamaria.it": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.poggiobonelli.it": {
   "status": "ok",
@@ -20847,10 +19675,6 @@
  "https://www.porcia.com": {
   "status": "ok",
   "ord": 159
- },
- "https://www.pomario.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.poggioaltesoro.it": {
   "status": "ok",
@@ -20939,10 +19763,6 @@
   "provningssida": "https://principecorsini.com/visite-e-degustazioni/",
   "bokning": "prenota",
   "pris": "del nostro olio extra vergine di oliva le corti. prezzo: € 38,00 a persona. ragazzi"
- },
- "https://www.proseccozinto.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.pontoni.it": {
   "status": "ok",
@@ -21040,10 +19860,6 @@
   "provningssida": "https://www.rebhof-vinschgau.com/de/wein-verkostung-vinschgau.html",
   "pris": "montags & mittwochs ab 15.30 uhr preis pro teilnehmer: € 17.00 mindestteilnehmer"
  },
- "https://www.renatobuganza.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.rauten.it": {
   "status": "ok",
   "ord": 596,
@@ -21094,10 +19910,6 @@
   "status": "ok",
   "ord": 379
  },
- "https://www.rechof.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.ridarocawine.it": {
   "status": "ok",
   "ord": 23
@@ -21120,10 +19932,6 @@
   "provning": "degustazioni guidate",
   "utdrag": "are i nostri vini, offriamo la possibilita di partecipare a degustazioni guidate, nonche pernottare presso le nostre ville. wine tasting",
   "bokning": "prenota"
- },
- "https://www.regione.toscana.it/documents/10180/12409367/TENUTA+LE+FARNETE.pdf/da99aaaa-603a-4e01-a992-b238c188e016": {
-  "status": "fel",
-  "fel": "inte html"
  },
  "https://www.quercetodicastellina.com": {
   "status": "ok",
@@ -21154,10 +19962,6 @@
   "status": "ok",
   "ord": 487
  },
- "https://www.rignana.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.redondel.it": {
   "status": "ok",
   "ord": 201
@@ -21187,10 +19991,6 @@
   "provning": "degustare",
   "utdrag": "ai visitare la nostra cantina, un locale moderno dove poter degustare e acquistare i vini roccolo del lago.",
   "provningssida": "https://roccolodellago.it/degustazioni/"
- },
- "https://www.roccapesta.store/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.romanticafranciacorta.com/": {
   "status": "ok",
@@ -21237,10 +20037,6 @@
  "https://www.ritterdezahony.it": {
   "status": "ok",
   "ord": 172
- },
- "https://www.roncopenasa.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.roiclar.com": {
   "status": "ok",
@@ -21324,10 +20120,6 @@
  "https://www.roncodellebetulle.it/": {
   "status": "ok",
   "ord": 289
- },
- "https://www.salizzoni.info/it/vini.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.runchmontevecchia.it/": {
   "status": "ok",
@@ -21469,10 +20261,6 @@
   "provning": "visite e degustazioni",
   "utdrag": "lari grappa akenta grappa di cannonau riserva visite e degustazioni visite e degustazioni faq territorio territorio",
   "provningssida": "https://www.santamarialapalma.it/visite-degustazioni-vino-cantina-alghero/"
- },
- "https://www.sanzin.eu": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.russianagricola.it/home-vini/": {
   "status": "ok",
@@ -21832,10 +20620,6 @@
   "status": "ok",
   "ord": 1002
  },
- "https://www.sportoletti.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.sukula.com": {
   "status": "ok",
   "ord": 482,
@@ -21877,10 +20661,6 @@
  "https://www.tallarini.com/": {
   "status": "ok",
   "ord": 568
- },
- "https://www.tenutaabbadiavecchia.it/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.tenimentigrieco.it/": {
   "status": "ok",
@@ -21942,14 +20722,6 @@
  "https://www.tenutacanneta.com/": {
   "status": "ok",
   "ord": 429
- },
- "https://www.tenutaborgolano.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.taburnidomus.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.tenutaarabona.it": {
   "status": "ok",
@@ -22045,10 +20817,6 @@
   "status": "ok",
   "ord": 667
  },
- "https://www.tenutailcorvo.it/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.tenutadisaragano.it/": {
   "status": "ok",
   "ord": 716,
@@ -22103,10 +20871,6 @@
  "https://www.tenutaninemore.com": {
   "status": "ok",
   "ord": 645
- },
- "https://www.tenutamontecatone.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.tenutaprimapietra.com": {
   "status": "ok",
@@ -22180,10 +20944,6 @@
   "provningssida": "https://www.tenutasantome.com/en/tours-and-tastings/",
   "bokning": "reservation",
   "pris": "al grape varieties and exclusive blends . €22.00 per person guided"
- },
- "https://www.tenutapribus.it": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.tenutaspinelli.com/": {
   "status": "ok",
@@ -22266,10 +21026,6 @@
   "provning": "degustation",
   "utdrag": "visites & degustation vin, huile d'olive - tenuta la novella"
  },
- "https://www.tenutedinuna.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.tenutateodoro.it": {
   "status": "ok",
   "ord": 600,
@@ -22287,10 +21043,6 @@
  "https://www.tenutefosca.com/": {
   "status": "ok",
   "ord": 610
- },
- "https://www.tenuteorestiadi.it/etna-la-gelsomina": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.tenutaterrenere.com": {
   "status": "ok",
@@ -22478,10 +21230,6 @@
   "status": "ok",
   "ord": 567
  },
- "https://www.terredisangorgone.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.toblino.it": {
   "status": "ok",
   "ord": 888,
@@ -22502,10 +21250,6 @@
   "provning": "degustazioni",
   "utdrag": "a campagna, 2 31049 valdobbiadene (tv) ​ casel teruz - degustazioni e wine shop aperto tutti i venerdi dalle 10 alle 14 per",
   "bokning": "prenota"
- },
- "https://www.tommasocei.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.todarowinery.com": {
   "status": "ok",
@@ -22546,14 +21290,6 @@
   "utdrag": "le nostre degustazioni le nostre degustazioni nella bottega altri tempi , uno spazio e un rifugio che gu",
   "provningssida": "https://www.terredipietra.it/degustazioni/",
   "bokning": "prenota"
- },
- "https://www.torrealberghieri.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.torracciadipresura.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.torrebianca.it": {
   "status": "ok",
@@ -22633,10 +21369,6 @@
   "status": "ok",
   "ord": 24
  },
- "https://www.triaccavini.eu/it/la-madonnina/": {
-  "status": "fel",
-  "fel": "inte html"
- },
  "https://www.travaglino.com/it/": {
   "status": "ok",
   "ord": 711,
@@ -22669,10 +21401,6 @@
  "https://www.turinavini.it/": {
   "status": "ok",
   "ord": 957
- },
- "https://www.ufficiocamerale.it/7307/vini-del-golfo-srl": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.trecollinebardolino.it": {
   "status": "ok",
@@ -22791,10 +21519,6 @@
   "provning": "degustazione",
   "utdrag": "ni fase produttiva, dalla vigna alla cantina. la rassegna-degustazione nazionale dei vini biologici e biodinamici di festambiente"
  },
- "https://www.ugobing.it": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.valdinera.it": {
   "status": "ok",
   "ord": 108
@@ -22842,10 +21566,6 @@
   "status": "ok",
   "ord": 895
  },
- "https://www.vezzolivini.it/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.valdobbiadenedocg.it": {
   "status": "ok",
   "ord": 374,
@@ -22862,10 +21582,6 @@
  "https://www.verdimonti.com": {
   "status": "ok",
   "ord": 553
- },
- "https://www.vermentinomonti.it/it": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.vignasancol.it/": {
   "status": "ok",
@@ -22988,14 +21704,6 @@
   "bokning": "prenota",
   "pris": "degustazione 35,00 € - 45,00 € fascia di prezzo: da 35,00 € a 45,00 € acquist"
  },
- "https://www.villacerna.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.villadibagnolo.it/it/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.villadicorlo.com/": {
   "status": "ok",
   "ord": 568,
@@ -23023,10 +21731,6 @@
  "https://www.villafiorita.net/": {
   "status": "ok",
   "ord": 516
- },
- "https://www.villamontepaldi.it": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.vignalenuzza.it/": {
   "status": "ok",
@@ -23058,17 +21762,9 @@
   "status": "ok",
   "ord": 650
  },
- "https://www.villairaggi.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.villasantacaterina.net": {
   "status": "ok",
   "ord": 3670
- },
- "https://www.villasandrea.com/nuovo/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.villacalicantus.it": {
   "status": "ok",
@@ -23077,10 +21773,6 @@
   "utdrag": "wine tasting in bardolino, lake garda | villa calicantus - villa calican",
   "provningssida": "https://www.villacalicantus.it/en/wine-tasting-in-bardolino-lake-garda/",
   "bokning": "reservation"
- },
- "https://www.villapiccola.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.vinibalgera.it/": {
   "status": "ok",
@@ -23135,10 +21827,6 @@
   "status": "ok",
   "ord": 322
  },
- "https://www.vinicolis.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinicantinamasofurli.it": {
   "status": "ok",
   "ord": 477
@@ -23166,10 +21854,6 @@
   "utdrag": "scopri di piu le degustazioni la nostra azienda organizza degustazioni private solo su pr",
   "provningssida": "https://www.viniassisi.bio/le-degustazioni/",
   "bokning": "prenota"
- },
- "https://www.vinicrastin.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.vinibiobula.it/": {
   "status": "ok",
@@ -23212,10 +21896,6 @@
   "provningssida": "https://www.viniconti.eu/chi-siamo_prova/",
   "provning": "degustazioni",
   "utdrag": "la nostra storia chi siamo tenuta ripalta i vini degustazioni e tour contatti il tempo"
- },
- "https://www.vinievino.com/cantina/chieti/ari/cantina-sociale-ari-soc-coop-agr--3466.html": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.vinigrillo.it/": {
   "status": "ok",
@@ -23329,14 +22009,6 @@
   "status": "ok",
   "ord": 363
  },
- "https://www.vinipascolo.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.vinipetrucco.it": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.vinilaquercia.it/": {
   "status": "ok",
   "ord": 546,
@@ -23362,25 +22034,9 @@
   "utdrag": "i gatti, il cane marco e la capra bambi. servizi offerti: degustazione vini, visite guidate in vigna e in cantina, picnic in vigna... c",
   "bokning": "prenota"
  },
- "https://www.vinisincarpa.it": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.vinipoletti.com/it/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.vinitesta.it/": {
   "status": "ok",
   "ord": 1160
- },
- "https://www.vinisincarpa.it/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.vinispagnolli.it": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.vinovernaccia.com/": {
   "status": "ok",
@@ -23475,10 +22131,6 @@
   "utdrag": "nazione. puoi anche richiedere informazioni o prenotare una visita in cantina. nessun pagamento online: l’invio del modulo e una rich",
   "provningssida": "https://www.viniventuri.it/index.php/it/component/k2/item/8-visite-in-cantina",
   "bokning": "prenota"
- },
- "https://www.vivino.com/it/san-panfilo-scerni-planasi-montepulciano-d-abruzzo/w/2946766": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.vinory.com": {
   "status": "ok",
@@ -23589,10 +22241,6 @@
   "utdrag": "ta. a lato del punto vendita, una splendida e luminosa sala degustazione potra ospitare e soddisfare le esigenze dei gruppi che vorr",
   "bokning": "prenota"
  },
- "https://www.zenigiorgio.it": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.zerbina.com/": {
   "status": "ok",
   "ord": 434
@@ -23621,10 +22269,6 @@
   "provning": "weinverkostungen",
   "utdrag": "weinverkostungen & kellerfuhrung weingut wein & grappa pinot noir p",
   "bokning": "anmeldung"
- },
- "https://www.zonin1821.it/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.zehnhof.it": {
   "status": "ok",
@@ -23661,12 +22305,1424 @@
  "https://www.tenutaguida.com/": {
   "status": "sparrad"
  },
- "https://www.dievole.it": {
+ "http://www. montariolo.it": {
   "status": "fel",
-  "fel": "ValueError: Invalid IPv6 URL"
+  "fel": "InvalidURL"
+ },
+ "http://FattoriaVarramistainToscana": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://FattoriaLaMaliosa": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://PodereMarcampo": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://seppi@wine": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://TenutaFertuna": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.aietta.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://podernuovopalazzone.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://WWWCANTINEMILESI.IT": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://wine-gallery.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.agricolapugliano.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.agricolalefornaci.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.agriturismoiovino.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.alebenini.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.amadiovini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ausoniawines.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.aziendagricolagemmefausto.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ww.tenutepiccini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.badialiecandelaresi.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://cantinabulzaga.com/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.benottovini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bianchibeverage.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bartoligiusti.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bibitalbrianza.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://podereprospero.it": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bisciwines.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.baravallevini.com": {
+  "status": "fel",
+  "fel": "HTTP 444"
+ },
+ "http://www.brunellocarillonvis.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://sutto.it/it/sutto-cantine/polje/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.cadelionghione.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bachguetl.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.cambrago.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinaogliastra.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bianchin-montello.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.alcanevon.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.cantinastroppiana.com": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "http://www.aziendasanquirico.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.cantinavaleriolucarelli.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantindelisio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.angelidivarano.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.boffacarlo.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.cantinasantori.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cascinabruni.it; www.sot-monopole.com": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://www.cascinacomina.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cascinacucco.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.borgomolino.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.casadellerose.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.castelannenberg.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cascinaminella.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.achilleviglione.com/it/": {
+  "status": "ok",
+  "ord": 335
+ },
+ "http://www.cappellano1870.it/": {
+  "status": "ok",
+  "ord": 242
+ },
+ "http://weingut-gruber.com/start.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.conteleopardi.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.corteﬁgaretto.it/": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://www.costadellevigne.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinavalpantena.it/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.cabruciata.it/sito/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.ducadidolle.it": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://quadrafranciacorta.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.elvegro.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.colombina.it/default.asp": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.caviro.com/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.fattorialacollina.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.centorame.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.fattorialaila.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.finkhof.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.fornarovini.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fornacelle.it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.fattoriacolmone.it": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.fratellitormena.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.gattiagri.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.famigliaolivini.com/": {
+  "status": "ok",
+  "ord": 1075
+ },
+ "http://www.giovannialmondo.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.gruppoitalinovini.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.haidnernof.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fattoriadelpiccione.it/site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.cantinahorus.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.agrivar.com": {
+  "status": "ok",
+  "ord": 397,
+  "provningssida": "https://www.agrivar.com/la-cantina/#degustazioni",
+  "provning": "enoturismo",
+  "utdrag": "one che ha gia ospitato diversi eventi legati al mondo dell’enoturismo, come concerti e cinema open air con degustazione. fino a"
+ },
+ "http://www.ilsettolo.it/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.la-lomellina.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.lacaplana.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinaseiterre.com/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "http://www.imoncalvi.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.lasmilla.it": {
+  "status": "fel",
+  "fel": "inte html"
+ },
+ "http://www.kellerei-kollerhof.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lemacioche.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.leporatiwine.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.lesenate.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.lorenz-martini.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.luisin.altervista.org/home.php": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.maerovini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.meinardi.net": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.melinichianti.com/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.millevigne.it www.vignaioli.it": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://www.castelloditagliolo.com": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.montecarbello.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.labioca.it/": {
+  "status": "ok",
+  "ord": 543,
+  "provning": "degustazioni guidate",
+  "utdrag": "le camere esperienze degustazioni guidate in cantina presso la nostra cantina organizziamo delle"
+ },
+ "http://www.mugguanu.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.montedelfra.it/old/index.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.pagliariaziendaagricola.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.montagner.com/home.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.paradisone.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.onepio.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.piandiros.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.picolloernesto.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.grappaltavilla.com/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.poderebucine.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.poderecascina.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.poderedelluliveto.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.plattenhof.it/de/index.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.piccolobaccodeiquaroni.it/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.poderetanagatta.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.poderilangaeroero.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.contadigasparotti.it/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.alfieroboffa.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinalovera.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.danconavini.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ramazzotti1815.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.agriturismocolombaia.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.podereilbalzo.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.proseccoriccardo.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rebmannhof.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.rf-profil.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.roccalecaminate.it/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.roxan.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.lavinarte.it": {
+  "status": "ok",
+  "ord": 498,
+  "provning": "wine tasting",
+  "utdrag": "account about us shop booking events wine tasting gift card location contact italiano",
+  "provningssida": "https://www.lavinarte.it/wine-experience/wine-tasting/",
+  "bokning": "booking"
+ },
+ "http://www.gigibianco.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.spaziosanpa.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.stellavini.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.tabussovinum.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.segnidilanga.it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.santaseraffa.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.tenutatosi.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rontana.it/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.tenutatregemme.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.terredeirutuli.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.salatinvini.com": {
+  "status": "ok",
+  "ord": 638
+ },
+ "http://www.tenutacarretta.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.tenutamorrealeagnello.eu/IT": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vadavini.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vignaricardo.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.casanovadineri.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.tenutedelcerro.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.torrezecchei.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vignetofernandoalberto.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.simoncelli.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vinibergonzi.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dearivalta.it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinigatti.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinipagani.it/cantina": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.viniprospero.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.villasparinaresort.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinivillavasi.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinizambon.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tudernum.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinodivinoagriturismo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinberg-hof.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wine.borgolacaccia.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.villamattielli.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://2castelli.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://Http://www.ilpoggiolino.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://WWWW.COLDELBALT.COM": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.villasparina.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://aziendaagricolaskabarmilos.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cantinacauda.it": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinisantabarbara.it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cavemonaja.company.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://castellodicoiano.it/": {
+  "status": "ok",
+  "ord": 834,
+  "provning": "degustazione vini",
+  "utdrag": "’oliva e vino rosso toscano doc, docg, igt e igp. degustazione vini e tour scegli tra le diverse proposte pensate per soddisf",
+  "provningssida": "https://castellodicoiano.it/degustazioni/",
+  "bokning": "prenota"
+ },
+ "https://collidipoianis.it/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://fornaivini.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinicolasangiovanni.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fratellivagnoni.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://gagliovignaioli.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://laleccetella.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://le-grain-di-berthod-claudio.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://gruppomart.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://leduetorrivini.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://maisonvagneur.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://lemorebianche.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://nibbiaie.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://pezzavini.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://nelpaesedelvino.com/": {
+  "status": "fel",
+  "fel": "HTTP 429"
+ },
+ "http://www.lagerla.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://quotavini.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://shop.bagliooro.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://enotriavineria.it/heelchair Access": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.lagrilla.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://serenevinibio.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://gbbennicelli.it/vino-umbria-macerato-artigianale/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://valdo-art-book-wine.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vinicolombidiolo.myadj.it/v/vinicolombidiolo": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.-": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://terrediperseto.it/": {
+  "status": "ok",
+  "ord": 38,
+  "provning": "wine tasting",
+  "utdrag": "terre di perseto wine tasting, sales & production of chianti classico, extra virgin olive"
+ },
+ "https://santantoniovini.it/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://zorzuttimoris.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinicasalbordino.com/index.php/en/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.agricolafabbriche.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.aziendeborgese.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.aziendaagricolabaldessari.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.aziendamonterotondo.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bartolinibaldelli.it/vino-e-olio_fattoria-bagnolo_page_it.html": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bleggi.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://villa-giuliana.it/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.borgodeiposseri.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bottovini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://ansitz-mairhof.com/de.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.agricolasaros.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://tenuteblasi.it/": {
+  "status": "ok",
+  "ord": 1184
+ },
+ "https://www.bornengovini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bulfon.it/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.cadibon.it/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.cantinacaorsa.com/caorsaweb/home.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://tenutasanmarcello.net/la-cantina/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.cantinabambinuto.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.cantinadiortona.it/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cantinalacura.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cantinasocialechianti.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cantinamiglianico.it/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.bonacchi.it/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.batzella.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.cantinamoscone.com/index.php/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.cantinasanmichele.it/index.php/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.cantinatiefenthaler.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cantinerombola.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cantinemanessi.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cascinapellerino.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cantinatozzi.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.tremonti.it/": {
+  "status": "ok",
+  "ord": 465
+ },
+ "https://www.castellodiper.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cascinapiano.it/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cantinedercoli.it/contatto.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.ceottovni.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.criolin.it/homeI.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.castellodilucignano.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ansaldivini.it": {
+  "status": "ok",
+  "ord": 1271
+ },
+ "https://www.conteguicciardini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.delperovini.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.chiantigeografico.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://cantinadiprisco.it/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
  },
  "https://www.campoalnoce.it": {
   "status": "fel",
   "fel": "ValueError: 'telefono1link' does not appear to be an IPv4 or IPv6 address"
+ },
+ "https://www.fattoriadilamole.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.experience.buglioni.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ermannocosta.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.fattoriamontecchio.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.fattoriavallacchio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fattoriapagnana.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.poderepalazzo.it/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.poggio.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.principidibutera.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.dievole.it": {
+  "status": "fel",
+  "fel": "ValueError: Invalid IPv6 URL"
+ },
+ "https://www.cantinelapergola.it/it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.casafavot.it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.giuseppesedilesu.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.francocostavini.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.grosjeanvins.it/": {
+  "status": "fel",
+  "fel": "HTTP 429"
+ },
+ "https://www.fattoriamontereggi.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.himmelreich-hof.info/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.duca.it/florio/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.geremiadavide.it": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.duca.it": {
+  "status": "ok",
+  "ord": 980
+ },
+ "https://www.giovanniederle.it/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.lapizzutadelprincipe.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fmach.it/Azienda-Agricola/Cantina": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "https://www.lagertal.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lagrisa.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.masoroveri.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.jermann.it/azienda/ruttars/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.lefiligare.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.menegotticantina.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.lelame.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.michele-bettili.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.marchisa.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.mosertrento.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.monteraponi.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.muramura.it/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.gorghitondi.it/visita-gorghi-tondi": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.palagiopanzano.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.perantoniwine.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.montauto.org/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.oberstein.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.orzanwines.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.poderecianfanelli.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.jacuss.it": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.poderelarosa.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.orsumella.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.poderebucine.wine": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cantinecasabella.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.poderelaja.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.sanzovo.it": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://www.proseccozinto.it/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.poggerino.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.poggettoinchianticlassico.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.renatobuganza.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.klanjscek.it/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.roccapesta.store/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.rechof.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.regione.toscana.it/documents/10180/12409367/TENUTA+LE+FARNETE.pdf/da99aaaa-603a-4e01-a992-b238c188e016": {
+  "status": "fel",
+  "fel": "inte html"
+ },
+ "https://www.taburnidomus.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.roncopenasa.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.tenutaborgolano.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.piccolobrunelli.it": {
+  "status": "ok",
+  "ord": 274
+ },
+ "https://www.salizzoni.info/it/vini.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.tenutailcorvo.it/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.tenutamontecatone.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.poggiomolina.it": {
+  "status": "ok",
+  "ord": 1035,
+  "provning": "wine tasting",
+  "utdrag": "di noi (chris & kate, usa) \"thank you for the wonderful wine tasting. we enjoyed it so much! you made the experience very specia",
+  "provningssida": "https://www.poggiomolina.it/le-degustazioni/",
+  "bokning": "prenota"
+ },
+ "https://www.tenutedinuna.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.terredisangorgone.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.torracciadipresura.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.torrealberghieri.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fattoriasocialelacosta.com/": {
+  "status": "ok",
+  "ord": 11041
+ },
+ "https://www.triaccavini.eu/it/la-madonnina/": {
+  "status": "fel",
+  "fel": "inte html"
+ },
+ "https://www.tommasocei.com": {
+  "status": "ok",
+  "ord": 128
+ },
+ "https://www.ufficiocamerale.it/7307/vini-del-golfo-srl": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.ugobing.it": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.pomario.it": {
+  "status": "ok",
+  "ord": 1021,
+  "provning": "degustazione",
+  "utdrag": "assaggia i nostri vini prenota la tua degustazione vieni a trovarci",
+  "provningssida": "https://pomario.it/visite",
+  "bokning": "prenota",
+  "pris": "i e dell’olio dell’azienda: prenotazione consigliata costo: 15.00 € a persona, assaggio"
+ },
+ "https://www.villacerna.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.villairaggi.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.villadibagnolo.it/it/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.brusa1888.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.villapiccola.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinicolis.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.villamontepaldi.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinievino.com/cantina/chieti/ari/cantina-sociale-ari-soc-coop-agr--3466.html": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tenuteorestiadi.it/etna-la-gelsomina": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinicrastin.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinipascolo.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vermentinomonti.it/it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.tenutaabbadiavecchia.it/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinipetrucco.it": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vivino.com/it/san-panfilo-scerni-planasi-montepulciano-d-abruzzo/w/2946766": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.zenigiorgio.it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tenutapribus.it": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.zonin1821.it/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.villasandrea.com/nuovo/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.poggiosantamaria.it": {
+  "status": "ok",
+  "ord": 959,
+  "provning": "visita in cantina",
+  "utdrag": "esperienze scopri le degustazioni, prenota la tua visita in cantina. entra in una cantina moderna, ma al tempo stesso figlia de",
+  "provningssida": "https://poggiosantamaria.it/degustazioni/",
+  "bokning": "prenota"
+ },
+ "https://www.vinipoletti.com/it/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.sportoletti.com": {
+  "status": "ok",
+  "ord": 688,
+  "provning": "degustazioni",
+  "utdrag": "sisi, distante solo pochi chilometri. leggi degustazioni la famiglia sportoletti offre, su prenotazione, la possib",
+  "provningssida": "https://sportoletti.com/degustazioni/",
+  "bokning": "prenota"
+ },
+ "https://www.hofstaetter.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.giovannipolisantamassenza.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.malenchini.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinisincarpa.it/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.miscianello.net": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.rignana.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.sanzin.eu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinisincarpa.it": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vezzolivini.it/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinispagnolli.it": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

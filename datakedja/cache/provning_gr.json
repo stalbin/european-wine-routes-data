@@ -9,10 +9,6 @@
   "status": "ok",
   "ord": 144
  },
- "http://www.meteorowinery.gr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.mercouri.gr/": {
   "status": "ok",
   "ord": 58
@@ -20,10 +16,6 @@
  "http://www.mediterrawines.gr/": {
   "status": "ok",
   "ord": 768
- },
- "http://www.clauss.gr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domaine-lazaridi.gr/": {
   "status": "ok",
@@ -55,10 +47,6 @@
   "provning": "γευσιγνωσια",
   "utdrag": "τορια οινοποιηση αμπελοτοπια οινοι ξεναγηση γευσιγνωσια εικονικη περιηγηση ο τοπος μας τα νεα μας αντιπ"
  },
- "http://www.ktimamilea.gr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://nemeawines.gr": {
   "status": "ok",
   "ord": 704
@@ -79,10 +67,6 @@
   "status": "ok",
   "ord": 749
  },
- "http://www.zeyki.gr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://anoskeli.gr/": {
   "status": "ok",
   "ord": 764,
@@ -91,10 +75,6 @@
   "provningssida": "https://anoskeli.gr/tasting-packages",
   "bokning": "reservation",
   "pris": "the signature tasting duration: 90 minutes | price: €18.00/ person embark on"
- },
- "http://www.portocarraswines.gr/": {
-  "status": "fel",
-  "fel": "HTTP 401"
  },
  "https://afytaiongaia.weebly.com/": {
   "status": "ok",
@@ -170,10 +150,6 @@
   "bokning": "by appointment",
   "pris": "16,00 € per person"
  },
- "https://douroswinery.gr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://dougos.gr/": {
   "status": "ok",
   "ord": 11
@@ -219,10 +195,6 @@
   "status": "ok",
   "ord": 579
  },
- "https://etaireia.aua.gr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.wineart.gr/": {
   "status": "ok",
   "ord": 510
@@ -242,10 +214,6 @@
   "ord": 446,
   "provning": "wine tasting",
   "utdrag": "reation a journey of fine wine tasting, explore our labels view our wines"
- },
- "https://kiryianni.gr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://ampeloeis.gr/": {
   "status": "ok",
@@ -345,10 +313,6 @@
   "bokning": "κρατησ",
   "pris": "ξεναγηση & γευσιγνωσια 3 κρασιων κοστος: 20€ ανα ατομο διαρκεια"
  },
- "https://lacovino.gr/?lang=en": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://lafazanis.gr/": {
   "status": "ok",
   "ord": 435
@@ -368,10 +332,6 @@
  "https://lykoswines.gr/": {
   "status": "ok",
   "ord": 81
- },
- "https://maggel.gr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://ktimapapathanasiou.gr/": {
   "status": "ok",
@@ -433,10 +393,6 @@
  "https://panagiotopouloswines.com": {
   "status": "ok",
   "ord": 508
- },
- "https://oenop.gr/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://oinosgrigoriadi.gr/": {
   "status": "ok",
@@ -637,10 +593,6 @@
  "https://www.chrisohoou.com/": {
   "status": "sparrad"
  },
- "https://www.domainedereskos.gr": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.domaineflorian.com": {
   "status": "ok",
   "ord": 978,
@@ -687,10 +639,6 @@
  "https://www.bosinakis.gr/": {
   "status": "ok",
   "ord": 26
- },
- "https://www.allagiannis.gr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.ikarianwine.gr/": {
   "status": "ok",
@@ -890,10 +838,6 @@
   "status": "ok",
   "ord": 816
  },
- "https://www.sabanis.gr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.samoswine.gr/": {
   "status": "ok",
   "ord": 1878
@@ -944,10 +888,6 @@
   "status": "ok",
   "ord": 233
  },
- "https://www.tetramythoswines.com/en/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.patistis-wines.gr/": {
   "status": "ok",
   "ord": 8
@@ -955,10 +895,6 @@
  "https://www.oinopoieio-melidou.gr/": {
   "status": "ok",
   "ord": 508
- },
- "https://www.t-oinos.gr/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.moraitis-winery.gr": {
   "status": "ok",
@@ -1060,10 +996,6 @@
   "status": "ok",
   "ord": 23
  },
- "https://www.tsantali.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.kostantakiswinery.com/": {
   "status": "ok",
   "ord": 444
@@ -1087,5 +1019,73 @@
  "https://www.louridis.gr/": {
   "status": "ok",
   "ord": 415
+ },
+ "http://www.zeyki.gr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ktimamilea.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://maggel.gr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://douroswinery.gr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tsantali.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.portocarraswines.gr/": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "https://kiryianni.gr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.clauss.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://oenop.gr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.t-oinos.gr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://etaireia.aua.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.sabanis.gr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.meteorowinery.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tetramythoswines.com/en/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.allagiannis.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://lacovino.gr/?lang=en": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domainedereskos.gr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

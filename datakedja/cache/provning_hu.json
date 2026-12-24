@@ -3,37 +3,9 @@
   "status": "ok",
   "ord": 819
  },
- "http://bortars.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://egkep.com/?wdea": {
   "status": "ok",
   "ord": 118
- },
- "http://csiszarpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://borkuria.simonfay.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://fenyespince.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://europa-centruma.internettudakozo.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://barthpince.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://borfarago.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://bezerics.com/": {
   "status": "ok",
@@ -50,10 +22,6 @@
  "http://gergelyborhaz.hu/": {
   "status": "ok",
   "ord": 297
- },
- "http://bajnoczypince.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://csanadiszolobirtok.hu/": {
   "status": "ok",
@@ -112,20 +80,12 @@
   "status": "ok",
   "ord": 824
  },
- "http://kovacs-borhaz.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://korokapinceszet.blogspot.com/": {
   "status": "sparrad"
  },
  "http://kovacspince.hu": {
   "status": "ok",
   "ord": 824
- },
- "http://kanyavaryborbirtok.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://kovacsborhaz.hu": {
   "status": "ok",
@@ -152,10 +112,6 @@
   "status": "ok",
   "ord": 338
  },
- "http://kunvin.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://mandulasvendeghaz.hu": {
   "status": "ok",
   "ord": 330
@@ -170,10 +126,6 @@
  "http://csepanyibor.hu": {
   "status": "ok",
   "ord": 105
- },
- "http://odonpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://ottopince.hu/": {
   "status": "ok",
@@ -196,10 +148,6 @@
   "status": "ok",
   "ord": 484
  },
- "http://pantlikapinceszet.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://kecskespince.villany.hu": {
   "status": "ok",
   "ord": 670,
@@ -208,10 +156,6 @@
  },
  "http://mezeipinceszet.eu/": {
   "status": "sparrad"
- },
- "http://palinkaspinceszet.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://harsanyipinceszet.hu": {
   "status": "ok",
@@ -248,10 +192,6 @@
  "http://podmaniczkypince.hu": {
   "status": "ok",
   "ord": 472
- },
- "http://soospinceszet.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://mad-wine.com": {
   "status": "ok",
@@ -305,10 +245,6 @@
  "http://tajhazetyek.hu": {
   "status": "ok",
   "ord": 135
- },
- "http://tokajhetszolo.com/en/rakoczi_cellar_events/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://tokaj-classic.com/wp/": {
   "status": "sparrad"
@@ -390,10 +326,6 @@
  "http://turistautak.hu/poi.php?id=94041": {
   "status": "andras"
  },
- "http://trombitas.net/borhaz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://planina-borhaz.hu/": {
   "status": "ok",
   "ord": 138,
@@ -440,10 +372,6 @@
   "status": "ok",
   "ord": 57
  },
- "http://www.angyalpince.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://takacs-pinceszet.hu/": {
   "status": "ok",
   "ord": 634,
@@ -451,10 +379,6 @@
   "utdrag": "takacs pinceszet mad · tokaji borok es borkostolo 500 eves pinceben t",
   "provningssida": "https://www.takacs-pinceszet.hu/borkostolo",
   "bokning": "foglal"
- },
- "http://tokajhetszolo.com/rakoczi_pince_rendezvenyek/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.am-tokaj.wine": {
   "status": "ok",
@@ -468,10 +392,6 @@
   "provningssida": "https://tiffans.hu/borkostolas/",
   "bokning": "foglal",
   "pris": "kezdoknek & kivancsiaknak klasszikus borkostolo 4 500 ft / fo 5 exkluziv"
- },
- "http://pazmand.hu/tajhaz/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://taschner.hu": {
   "status": "ok",
@@ -506,10 +426,6 @@
   "status": "ok",
   "ord": 277
  },
- "http://www.atskaroly.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.androsicsbirtok.hu": {
   "status": "ok",
   "ord": 215
@@ -518,29 +434,9 @@
   "status": "ok",
   "ord": 275
  },
- "http://www.bacchusetterem.hu/balaton_vonyarcvashegy_etterem_bor_borospince.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.aranysorte.hu": {
   "status": "ok",
   "ord": 340
- },
- "http://www.angyalpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bardosbor.hu": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.barklandpinceszet.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bacchusinfo.hu/borbarlang": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.bazaltbor.hu/": {
   "status": "ok",
@@ -595,31 +491,15 @@
   "utdrag": "hajos pincefalu programok latnivalok borturizmus borkostolo rendezvenyekre friss hirek kapcsolat",
   "provningssida": "https://www.bergervin.hu/borkostolo.html"
  },
- "http://www.bocskaipince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodnarpinceszet.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bogipince.hu/": {
   "status": "ok",
   "ord": 128,
   "provning": "borkostolo",
   "utdrag": "bogi-pince - pihenes, szabadido, borkostolo! osfas porta sajat horgaszto grillezesi"
  },
- "http://www.boksaypinceszet.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.apatsagipinceszet.hu": {
   "status": "ok",
   "ord": 652
- },
- "http://www.bodorborhaz.uw.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://simigh.hu": {
   "status": "ok",
@@ -632,10 +512,6 @@
   "utdrag": "vendeghaz stilusos videki szallas elmenyek borkostolas, dulotura, biciklitura konyha megnyero receptek",
   "provningssida": "https://bartapince.com/elmenyek/",
   "bokning": "foglal"
- },
- "http://www.boszadrian.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.borbora.hu": {
   "status": "ok",
@@ -660,10 +536,6 @@
  "http://www.borvaros.hu/zaborszky-pinceszet": {
   "status": "ok",
   "ord": 304
- },
- "http://www.budahazypince.hu": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.bottpince.hu": {
   "status": "ok",
@@ -701,10 +573,6 @@
   "provning": "borkostolasra",
   "utdrag": "tolcsvai pince a boraszat tolcsvai pincejet borkostolasra alakitottak ki. a pince kozel ezer eves multra tekint vissz"
  },
- "http://www.csillag-volgy.hu": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.csuzipince.hu/": {
   "status": "ok",
   "ord": 364
@@ -724,10 +592,6 @@
  "http://www.carpinuswinery.com": {
   "status": "ok",
   "ord": 300
- },
- "http://www.curruspince.hu": {
-  "status": "fel",
-  "fel": "HTTP 530"
  },
  "http://www.daruszogivendeghaz.fw.hu/pince.html": {
   "status": "ok",
@@ -769,10 +633,6 @@
  "http://www.dubicz.hu/": {
   "status": "ok",
   "ord": 46
- },
- "http://www.dobosistierpinceszet.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cseripinceszet.hu": {
   "status": "ok",
@@ -864,10 +724,6 @@
   "provningssida": "https://figula.hu/szolgaltatasok/borkostolo",
   "pris": "koves 2022, koves 2023) kostolasa frissen sult pogacsaval) 15.000 ft / fo welcome na"
  },
- "http://elitbor.hu/boraszat/daroczi-nagy-boraszat/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.gallaypince.com": {
   "status": "ok",
   "ord": 0
@@ -888,10 +744,6 @@
   "provning": "winery tour",
   "utdrag": "tokaj - from sparkling to sweet wine winery tour – wine tasting – personally",
   "provningssida": "https://www.demeterzoltan.hu/borkostolo/"
- },
- "http://www.gervaijanos.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.galambospinceszet.hu": {
   "status": "ok",
@@ -949,22 +801,6 @@
   "status": "ok",
   "ord": 589
  },
- "http://www.gregorianpince.hu": {
-  "status": "fel",
-  "fel": "HTTP 530"
- },
- "http://www.harsagyipince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.heinemannpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.heroldpince.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.frittmann.hu": {
   "status": "ok",
   "ord": 991,
@@ -1012,10 +848,6 @@
   "status": "ok",
   "ord": 82
  },
- "http://www.hujberpince.hu": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.hernyak.hu": {
   "status": "ok",
   "ord": 451,
@@ -1053,10 +885,6 @@
   "status": "ok",
   "ord": 134
  },
- "http://www.janusbor.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.jagodicspince.hu": {
   "status": "ok",
   "ord": 613
@@ -1083,17 +911,9 @@
   "status": "ok",
   "ord": 166
  },
- "http://www.kapolcsi.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.kardospince.hupont.hu": {
   "status": "ok",
   "ord": 70
- },
- "http://www.kataborhaz.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.katonaborhaz.hu/": {
   "status": "ok",
@@ -1107,10 +927,6 @@
   "ord": 349,
   "provning": "borkostolo",
   "utdrag": "szolgaltatasaink – ket hangulatos borkostolo helyisegunkbe varjuk azokat a vendegeinket akik meg akarjak"
- },
- "http://www.etyekiborbarlang.hu": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.kellerpince.hu": {
   "status": "ok",
@@ -1181,10 +997,6 @@
   "status": "ok",
   "ord": 95
  },
- "http://www.biovitis.axelero.hu": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.konyari.hu": {
   "status": "ok",
   "ord": 277,
@@ -1206,10 +1018,6 @@
  "http://www.kristinus.hu": {
   "status": "ok",
   "ord": 250
- },
- "http://www.krajcsipince.hu": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.kovagopince.hu": {
   "status": "ok",
@@ -1237,10 +1045,6 @@
   "ord": 803,
   "provning": "borkostolo",
   "utdrag": "li borvacsora tematikus borkostolo csapatepites programok"
- },
- "http://www.levendulapince.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.langpinceszet.hu": {
   "status": "ok",
@@ -1305,10 +1109,6 @@
   "status": "ok",
   "ord": 182
  },
- "http://www.modosboraszat.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.kernwines.com": {
   "status": "ok",
   "ord": 254
@@ -1316,10 +1116,6 @@
  "http://www.madmoser.com": {
   "status": "ok",
   "ord": 1459
- },
- "http://www.merfelszpince.hu": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.koczorpince.hu": {
   "status": "ok",
@@ -1346,10 +1142,6 @@
   "provningssida": "https://kvaszinger.hu/kostolo-a-bodrog-partjan/#borkostolas-dulotura-bejelenkezes",
   "bokning": "foglal"
  },
- "http://www.nemethboraszat.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.mikloscsabi.com": {
   "status": "ok",
   "ord": 808,
@@ -1362,10 +1154,6 @@
  "http://www.leglibirtok.hu": {
   "status": "ok",
   "ord": 533
- },
- "http://www.neuperger.hu": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.nadasbormuhely.hu": {
   "status": "ok",
@@ -1381,10 +1169,6 @@
   "provning": "borkostolok",
   "utdrag": "bb borkostolok egyeni borkostolok megszervezesere is van leh",
   "provningssida": "https://lenkeypinceszet.hu/borkostolok/"
- },
- "http://www.espak.hu": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.lantosbor.hu": {
   "status": "ok",
@@ -1420,19 +1204,11 @@
   "provning": "borkostolas",
   "utdrag": "oszton pince borkostolas boraim kapcsolat rolam partnereim fotog"
  },
- "http://www.pallpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.paangold.hu": {
   "status": "ok",
   "ord": 76,
   "provning": "borkostolo",
   "utdrag": "paangold - tolcsva, boraszat, borkostolo"
- },
- "http://www.falusiturizmus.org/hu_HU/services/551/alexandra-kispinceszet.html": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.pastor.hu/": {
   "status": "ok",
@@ -1462,10 +1238,6 @@
   "status": "ok",
   "ord": 161
  },
- "http://www.pecseli.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.mandliborhaz.hu": {
   "status": "ok",
   "ord": 673,
@@ -1487,10 +1259,6 @@
  "http://www.pontica.hu/": {
   "status": "ok",
   "ord": 2
- },
- "http://www.raposabor.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.pfneiszl.hu": {
   "status": "ok",
@@ -1531,10 +1299,6 @@
   "ord": 622,
   "provning": "wine tasting",
   "utdrag": "m the mother of 3 boys. visit to the estate and wine tasting are you curious of where our wines are made? join a wine"
- },
- "http://www.reisner.hu": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.rozsapinceszet.hu/": {
   "status": "ok",
@@ -1578,25 +1342,9 @@
   "provning": "borkostolok",
   "utdrag": "arja. hangulatos borvacsorak es vezetett borkostolok kenyelmes vendeghaz csaladoknak es barati tarsasagokna"
  },
- "http://www.sajgopince-tolcsvabor.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.simeczpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ruppert.hu": {
   "status": "ok",
   "ord": 399
- },
- "http://www.schieberpinceszet.hu": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.somlaibor.eu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.solteszborhaz.hu": {
   "status": "ok",
@@ -1621,14 +1369,6 @@
  "http://www.somogyipince.hu": {
   "status": "ok",
   "ord": 12
- },
- "http://www.szechenyipince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.szecskopince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.lelovits.hu": {
   "status": "ok",
@@ -1683,14 +1423,6 @@
   "bokning": "reservation",
   "pris": "nday-saturday 10.00 a.m – 6.00 p.m time : 1,5 hours price : 8 000 huf/person details and"
  },
- "http://www.schunkpince.hu/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.royal-tokaji.com/hu/index.php": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
  "http://www.szabopinceszet.hu/": {
   "status": "ok",
   "ord": 540,
@@ -1707,17 +1439,9 @@
   "status": "ok",
   "ord": 187
  },
- "http://www.tatraipinceszet.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.pauleczki-vin.hu": {
   "status": "ok",
   "ord": 188
- },
- "http://www.tata-horvathpince.hu/cimlap": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.szollosipinceszet.hu": {
   "status": "ok",
@@ -1760,10 +1484,6 @@
   "provningssida": "https://rubinpince.hu/borkostolok-esemenyek/",
   "bokning": "foglal"
  },
- "http://www.trwines.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.szarkapince.hu/": {
   "status": "ok",
   "ord": 899,
@@ -1776,14 +1496,6 @@
   "ord": 185,
   "provning": "borkostoloink",
   "utdrag": "ulturaban. tovabb vendeglatas borkostoloink helyszine lehet a preshazunk, de a borterasz es a kulturker"
- },
- "http://www.szeleshat.hu": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
- "http://www.tukeborhaz.hu/hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.tothbor.hu": {
   "status": "ok",
@@ -1800,10 +1512,6 @@
  "http://www.sarkirokaborhaz.hu": {
   "status": "ok",
   "ord": 754
- },
- "http://www.vitiskuria.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.szentpeteriborpince.hu/": {
   "status": "ok",
@@ -1858,10 +1566,6 @@
   "status": "ok",
   "ord": 403
  },
- "http://www.wernerpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-wassmann.com": {
   "status": "ok",
   "ord": 359,
@@ -1886,10 +1590,6 @@
   "utdrag": "magunkrol borvidek csalad dulok latogatas borkostolo dulotura rendezvenyeink hireink fiok",
   "provningssida": "https://vidaborbirtok.hu/pages/borkostolo",
   "pris": "bikaver 2022, hidaspetre kekfrankos 2022, losz 2022 -ara: 7.000ft /fo la vida tunder"
- },
- "http://zanka-pinceszov.internettudakozo.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.wandabor.hu": {
   "status": "ok",
@@ -1917,10 +1617,6 @@
  "http://www.winecellarinn.hu": {
   "status": "ok",
   "ord": 109
- },
- "https://acapellabirtok.hu": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://altingerbadacsony.hu/": {
   "status": "ok",
@@ -1953,10 +1649,6 @@
  "https://baloghpinceszet.hu/": {
   "status": "ok",
   "ord": 4321
- },
- "https://barczabor.wineshop.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.varsanyipinceszet.hu": {
   "status": "ok",
@@ -2012,14 +1704,6 @@
   "utdrag": "× foglalas asztalfoglalas → vezetett borkostolo foglalas → ← vissza a foglalas tipusahoz idopontok be",
   "bokning": "foglal"
  },
- "http://www.zsigmondpince.hu/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
- "https://berta-pince.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://borbenyiboraszat.hu/": {
   "status": "ok",
   "ord": 182
@@ -2037,10 +1721,6 @@
  "https://borpinceszet.hu/": {
   "status": "ok",
   "ord": 632
- },
- "https://bothpinceszet.webnode.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://antmannpince.hu": {
   "status": "ok",
@@ -2073,10 +1753,6 @@
   "ord": 409,
   "provning": "borkostolasra",
   "utdrag": "seg. (bejelentkezes: feher csabane kati +36-20/246-0180) borkostolasra a mandli borhazban es a stefanich pinceszetben van lehetose"
- },
- "http://zolduloterasz.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://csaladipinceszet.hu/": {
   "status": "ok",
@@ -2202,10 +1878,6 @@
   "utdrag": "eszet szolgaltatasok termekek borok borcsomagok borkostolo egyeb termekek borkostolo esemenyek blog kapc",
   "provningssida": "https://fischer-badacsony.hu/product-category/borkostolo/"
  },
- "https://en.gilvesy.hu/b-%C3%BCzem": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://csanyipinceszet.hu/": {
   "status": "ok",
   "ord": 29
@@ -2258,10 +1930,6 @@
   "status": "ok",
   "ord": 8
  },
- "https://greg-vin.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://dezsmapince.hu": {
   "status": "ok",
   "ord": 381,
@@ -2283,10 +1951,6 @@
  "https://hauzer-bormanufaktura.hu/": {
   "status": "ok",
   "ord": 16
- },
- "https://gyuszubirtok.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://gilvesy.hu/": {
   "status": "ok",
@@ -2326,10 +1990,6 @@
  "https://heumannwines.com/index.php/hu/": {
   "status": "ok",
   "ord": 114
- },
- "https://hugoeshilda.hu": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://flamingopanzioesborhaz.hu/": {
   "status": "ok",
@@ -2392,10 +2052,6 @@
   "provning": "borkostolo",
   "utdrag": "5–6. generacio a csalad tortenete borkostolo a kali-medenceben, borbolt aszofon tihany mellett, a bala"
  },
- "https://kaloimrepinceszet.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.weinhaus.hu": {
   "status": "ok",
   "ord": 285
@@ -2407,10 +2063,6 @@
  "https://hetenyipince.hu": {
   "status": "ok",
   "ord": 496
- },
- "https://kofejtopince.hu/kofejto-pince-en/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://garamvariszolobirtok.hu/": {
   "status": "ok",
@@ -2428,14 +2080,6 @@
   "provningssida": "https://dominiumwine.com/borkostolo/",
   "bokning": "foglal",
   "pris": ", 6 500 ft/fo ismerd meg"
- },
- "https://kostolomborbar.hu/kostolom-balaton-borhaz-gyenesdias/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://koharipinceszet.hu": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://korozs.hu": {
   "status": "ok",
@@ -2467,22 +2111,6 @@
   "utdrag": "ludanyi pince | matrai borok es borkostolas mat",
   "provningssida": "https://ludanyipince.hu/wine-tasting;jsessionid=11625786E1189952ED2AACC89F5DC4C2",
   "bokning": "foglal"
- },
- "http://www.telekiszakkepzo.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://markoticsbirtok.webnode.hu/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://malatinszky.hu": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://martonbirtok.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://mikloscsabi.com/": {
   "status": "ok",
@@ -2560,19 +2188,11 @@
   "status": "ok",
   "ord": 403
  },
- "https://patzaybadacsony.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://julietvictor.hu/": {
   "status": "ok",
   "ord": 382,
   "provning": "borkostolas",
   "utdrag": "k 18 eves, elhagyom az oldalt! nyitolap borkostolas ceges es magan rendezvenyeken madon kivul exkluziv bork"
- },
- "https://ozorawine.wineshop.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://petocz.hu/": {
   "status": "ok",
@@ -2588,10 +2208,6 @@
   "ord": 603,
   "provning": "borkostolas",
   "utdrag": "terem reven lesz teljes a villanyi-gasztronomiai elmeny. borkostolas itallap letoltese boraink vorosborok 228 bor 20 evj"
- },
- "https://paulusetterem.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://pocca.hu/": {
   "status": "ok",
@@ -2695,10 +2311,6 @@
   "utdrag": "g . smaller groups are also welcome to enjoy our 3- or 5-wine tasting flights in our wine shop during opening hours, without pri",
   "bokning": "reservation"
  },
- "http://www.taklerkuria.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://meszarospince.info": {
   "status": "ok",
   "ord": 70
@@ -2722,14 +2334,6 @@
   "utdrag": "kezdolap rolunk borok unnepi csomagok borkostolo disznovagas kapcsolat paunoch birtok",
   "provningssida": "https://paunochbirtok.hu/borkostolo/",
   "bokning": "foglal"
- },
- "https://stroblpince.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://siposborhaz.hu": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://szabaduljki.wordpress.com": {
   "status": "ok",
@@ -2931,20 +2535,12 @@
   "utdrag": "wine tasting - villatolnay.hu",
   "bokning": "reservation"
  },
- "https://szekretarwines.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://soovarywines.hu": {
   "status": "ok",
   "ord": 190,
   "provning": "borkostolo",
   "utdrag": "y pinceszet tortenetunk ultetvenyeink pincelatogatas, borkostolo hirek, aktualitasok kapcsolat",
   "provningssida": "https://soovarywines.hu/pincelatogatas/"
- },
- "https://vojtekpince.hu/kezdolap/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://kalibalazs.hu": {
   "status": "ok",
@@ -2975,10 +2571,6 @@
  "https://www.auberginepince.hu": {
   "status": "ok",
   "ord": 197
- },
- "https://www.baldavari.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.barathbormuhely.hu": {
   "status": "ok",
@@ -3032,19 +2624,11 @@
   "bokning": "foglal",
   "pris": "csonytomaj, 8261, bogyay lajos ut.6 reszveteli dij: 13.500 ft helyett 9000 ft /"
  },
- "https://www.borbaratok.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.borbelypince.hu/": {
   "status": "ok",
   "ord": 1564,
   "provning": "borkostoloinkra",
   "utdrag": "ssel szivesen latunk csoportokat a ritkasagokat is bemutato borkostoloinkra, ahol bepillanthatnak csaladi hagyomanyainkba es elmelyulhe"
- },
- "https://www.borhalo.hu/budakeszi": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.borhalo.com/budaors": {
   "status": "ok",
@@ -3066,14 +2650,6 @@
  "https://www.danielpince.hu/": {
   "status": "ok",
   "ord": 445
- },
- "https://www.delbalatonibor.hu/del-balatoni-borut/szolosgyorok/trunko-pinceszet/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.blumpince.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.cselling.hu": {
   "status": "ok",
@@ -3477,21 +3053,9 @@
   "status": "ok",
   "ord": 548
  },
- "https://www.hajosipincefalu-balintborhaz.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.gilberriesandwine.com/": {
   "status": "ok",
   "ord": 534
- },
- "https://www.eredetpince.hu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.heimann.hu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.hegymente.hu/": {
   "status": "ok",
@@ -3512,10 +3076,6 @@
   "utdrag": "tion hu | en bistro- wine bar winery tour menu contact us +36 20 316 01 63",
   "bokning": "reservation"
  },
- "https://www.gallajos.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.fuloppince.hu": {
   "status": "ok",
   "ord": 729
@@ -3523,10 +3083,6 @@
  "https://www.homokypinceszet.hu/": {
   "status": "ok",
   "ord": 218
- },
- "https://www.hetenyipinceszet.hu": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.ikonboraszat.hu/": {
   "status": "ok",
@@ -3567,31 +3123,15 @@
   "status": "ok",
   "ord": 286
  },
- "https://www.istvandy-pinceszet.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.duliczboraszat.hu/": {
   "status": "ok",
   "ord": 1169,
   "provning": "borkostolo",
   "utdrag": "tatas, privat esemenyek borellatasa borkostolo a szolotokek mellett? a hordobol frissen fejtett nedu izlel"
  },
- "https://www.kampitspince.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.juhfark.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.egriborvidek.hu/boraszatok": {
   "status": "ok",
   "ord": 416
- },
- "https://www.kalakapince.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.kochboraszat.hu": {
   "status": "ok",
@@ -3624,10 +3164,6 @@
   "status": "ok",
   "ord": 49
  },
- "https://www.kofejtopince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.havasestimar.hu": {
   "status": "ok",
   "ord": 1082,
@@ -3650,10 +3186,6 @@
   "status": "ok",
   "ord": 30
  },
- "https://www.lerantpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.kochborhazkecskemet.hu/": {
   "status": "ok",
   "ord": 899,
@@ -3665,10 +3197,6 @@
  "https://www.istvandy.hu/": {
   "status": "ok",
   "ord": 586
- },
- "https://www.lsimon.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.majorosbirtok.hu": {
   "status": "ok",
@@ -3705,10 +3233,6 @@
  "https://www.kokenyesfia.com/": {
   "status": "ok",
   "ord": 127
- },
- "https://www.loverpince.hu": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.nadasy-pince.com": {
   "status": "ok",
@@ -3747,10 +3271,6 @@
   "status": "ok",
   "ord": 83
  },
- "https://www.nyilaspinceszet.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.megyerifiverek.hu": {
   "status": "ok",
   "ord": 432,
@@ -3783,10 +3303,6 @@
   "status": "ok",
   "ord": 657
  },
- "https://www.papwines.com/magyar/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.meszarosborhaz.com": {
   "status": "ok",
   "ord": 129
@@ -3813,25 +3329,9 @@
   "bokning": "foglal",
   "pris": "sajtokkal es olivabogyoval tesszuk teljesse. kostolo ara: 9 990 ft/fo borkostolora jel"
  },
- "https://www.puklusvin.hu/hu": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.pannonborbolt.hu/boraink/tovabbi_borvidekek_219/villanyi-borok?manufacturer_id=19": {
   "status": "ok",
   "ord": 2304
- },
- "https://palotapince.hu": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.regebirtok.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.rollpinceszet.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.patzayborbirtok.hu/": {
   "status": "ok",
@@ -3848,10 +3348,6 @@
   "provning": "borkostolo",
   "utdrag": "utca 39. seybold - garab pince bemutatkozas rendezvenyek borkostolo tortenetunk galeria aktualitasok elerhetoseg more... use ta",
   "provningssida": "https://www.seybold-garab.com/borkostolo"
- },
- "https://www.schonpince.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.rejijiwines.com/": {
   "status": "ok",
@@ -3888,14 +3384,6 @@
   "provningssida": "https://www.sazubalaton.com/wine-tasting.html",
   "bokning": "booking"
  },
- "https://www.soptei.hu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.somlowine.hu": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.somloijuhfark.hu": {
   "status": "ok",
   "ord": 65,
@@ -3911,10 +3399,6 @@
   "utdrag": "es szolofajtaink szolofajtak szolomuveles borkostolok szallas hirek kapcsolat boraruhaz kezdola",
   "provningssida": "https://www.somlokincse.hu/borkostolok",
   "bokning": "foglal"
- },
- "https://szbki.naik.hu/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.sterlik.com": {
   "status": "ok",
@@ -3965,10 +3449,6 @@
   "provning": "borkostoltatas",
   "utdrag": "segeink: szolotermesztes boraszat borkereskedelem borkostoltatas a pince: riolittufa kozetbe vajt, kozel 1 000 m2"
  },
- "https://www.tarjanyipince.hu/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.szerencsesborhaz.hu": {
   "status": "ok",
   "ord": 615,
@@ -3996,10 +3476,6 @@
   "utdrag": "rolunk boraink ultetvenyek receptek borkostolas partnerek rolunk a vallalkozas a feleseg",
   "provningssida": "https://tuskepince.hu/borkostolas"
  },
- "https://www.tokaj-turizmus.hu/Benko-Borhaz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.tomcsanyibirtok.hu": {
   "status": "ok",
   "ord": 654
@@ -4018,10 +3494,6 @@
   "provning": "borkostolo",
   "utdrag": "acebook instagram trip advisor kezdolap pince boraink borkostolo programok galeria blog kapcsolat menu toggle menu",
   "provningssida": "https://tormapince.com/borkostolo-programok/"
- },
- "https://www.varkapitanypinceszet.hu": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.szentdonat.hu": {
   "status": "ok",
@@ -4145,10 +3617,6 @@
   "utdrag": "x uj evjaratok, legfrissebb versenyeredmenyek, borkostolok, borvacsorak, kiallitasmegnyitok, es akar divatbemutatok va",
   "provningssida": "https://villagyetvai.hu/borkostolo/"
  },
- "https://www.koronczai-pince.hu/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.vassbor.hu": {
   "status": "ok",
   "ord": 546,
@@ -4163,5 +3631,579 @@
   "provning": "borkostolo",
   "utdrag": "borkostolo kostold meg borainkat,",
   "provningssida": "https://klementborhaz.hu/services/wine-tasting/"
+ },
+ "http://barthpince.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://europa-centruma.internettudakozo.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://borfarago.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://csiszarpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://kovacs-borhaz.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://odonpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://trombitas.net/borhaz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://soospinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bortars.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://pantlikapinceszet.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://bajnoczypince.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://fenyespince.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bardosbor.hu": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.bacchusetterem.hu/balaton_vonyarcvashegy_etterem_bor_borospince.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://kunvin.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.barklandpinceszet.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://kanyavaryborbirtok.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://pazmand.hu/tajhaz/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bocskaipince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.boksaypinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodnarpinceszet.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.curruspince.hu": {
+  "status": "fel",
+  "fel": "HTTP 530"
+ },
+ "http://www.atskaroly.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://tokajhetszolo.com/en/rakoczi_cellar_events/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bacchusinfo.hu/borbarlang": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://tokajhetszolo.com/rakoczi_pince_rendezvenyek/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.budahazypince.hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.erzsebetpince.hu": {
+  "status": "ok",
+  "ord": 17
+ },
+ "http://www.dobosistierpinceszet.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.boszadrian.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.gregorianpince.hu": {
+  "status": "fel",
+  "fel": "HTTP 530"
+ },
+ "http://www.csillag-volgy.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.gervaijanos.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.harsagyipince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heinemannpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heroldpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.janusbor.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.angyalpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.angyalpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kataborhaz.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.kapolcsi.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodorborhaz.uw.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.levendulapince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.nemethboraszat.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.modosboraszat.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://borkuria.simonfay.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hujberpince.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.neuperger.hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.dobogo.hu": {
+  "status": "ok",
+  "ord": 277,
+  "provning": "borkostolo",
+  "utdrag": "es kesziti a borokat 2003 ota. borkostolo a borkostolok es pincelatogatasok hetkoznap es hetveg",
+  "bokning": "foglal"
+ },
+ "http://www.pallpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.raposabor.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.krajcsipince.hu": {
+  "status": "ok",
+  "ord": 706,
+  "provning": "borkostolo",
+  "utdrag": "kitolto sav boraink voros boraink voros araink kitolto sav borkostolo galeria elerhetosegunk elerhetosegunk szeretettel varjuk bo",
+  "pris": "ohar (1dl) 700 ft bor kostoltatas 2 szelet zsiros kenyerrel 2000 ft / fo sajt talas bor"
+ },
+ "http://www.simeczpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.merfelszpince.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.somlaibor.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schieberpinceszet.hu": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.szechenyipince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.szecskopince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sajgopince-tolcsvabor.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.tatraipinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pecseli.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.tata-horvathpince.hu/cimlap": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.reisner.hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vitiskuria.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.royal-tokaji.com/hu/index.php": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.trwines.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://zanka-pinceszov.internettudakozo.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wernerpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://zolduloterasz.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://berta-pince.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://acapellabirtok.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://barczabor.wineshop.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.maczkorobert.hu": {
+  "status": "ok",
+  "ord": 479,
+  "provning": "borkostolok",
+  "utdrag": "fooldal boraink vendeglatas borkostolok villanyban borozonk helyi termekek boltja programok a",
+  "provningssida": "https://maczkorobert.hu/borkostolo/"
+ },
+ "http://www.schunkpince.hu/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://bothpinceszet.webnode.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://gyuszubirtok.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://greg-vin.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://en.gilvesy.hu/b-%C3%BCzem": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://kofejtopince.hu/kofejto-pince-en/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://kaloimrepinceszet.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://malatinszky.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://kostolomborbar.hu/kostolom-balaton-borhaz-gyenesdias/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://markoticsbirtok.webnode.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://martonbirtok.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://ozorawine.wineshop.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://koharipinceszet.hu": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://patzaybadacsony.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tukeborhaz.hu/hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://paulusetterem.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://hugoeshilda.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://stroblpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.zsigmondpince.hu/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://www.blumpince.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.baldavari.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.borbaratok.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vojtekpince.hu/kezdolap/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.szeleshat.hu": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://www.facebook.com/BarnabasPince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/hintabadacsony/": {
+  "status": "andras"
+ },
+ "https://www.delbalatonibor.hu/del-balatoni-borut/szolosgyorok/trunko-pinceszet/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.borhalo.hu/budakeszi": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.hajosipincefalu-balintborhaz.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.heimann.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.etyekiborbarlang.hu": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://palotapince.hu": {
+  "status": "ok",
+  "ord": 194,
+  "provning": "borkostolo",
+  "utdrag": "line egly webbolt borkostolo programjaink rendezvenyek anemptytextlline palota p",
+  "provningssida": "https://palotapince.hu/vendeglatas/",
+  "bokning": "foglal"
+ },
+ "https://www.juhfark.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://siposborhaz.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://szekretarwines.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.gallajos.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.kofejtopince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.hetenyipinceszet.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.istvandy-pinceszet.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lerantpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.kalakapince.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kampitspince.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.papwines.com/magyar/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.loverpince.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.laposaborterasz.hu/": {
+  "status": "ok",
+  "ord": 669,
+  "provning": "borkostolo",
+  "utdrag": "before christmas menu wines sights contact us borkostolo hu | en",
+  "bokning": "reservation"
+ },
+ "https://www.eredetpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.nyilaspinceszet.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lsimon.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.hehl.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.rollpinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.puklusvin.hu/hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.schonpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.regebirtok.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.varkapitanypinceszet.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tarjanyipince.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.somlowine.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://elitbor.hu/boraszat/daroczi-nagy-boraszat/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://palinkaspinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.biovitis.axelero.hu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.falusiturizmus.org/hu_HU/services/551/alexandra-kispinceszet.html": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.telekiszakkepzo.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.espak.hu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.tokaj-turizmus.hu/Benko-Borhaz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.taklerkuria.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.koronczai-pince.hu/": {
+  "status": "ok",
+  "ord": 1085
+ },
+ "https://szbki.naik.hu/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.soptei.hu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

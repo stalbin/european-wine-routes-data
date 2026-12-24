@@ -1,22 +1,10 @@
 {
- "http://cave-hubert-germanier.ch/espace-degustation/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://ortellimauro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://laprintaniere.ch/": {
   "status": "ok",
   "ord": 2710,
   "provning": "caveau",
   "utdrag": "le domaine actualites le caveau la roulotte evenements acces instagram commande",
   "bokning": "sur rendez-vous"
- },
- "http://cavedebretton.ch/index.php?lang=fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://marx-weine.ch/": {
   "status": "ok",
@@ -25,10 +13,6 @@
  "http://tourdemarsens.ch/": {
   "status": "ok",
   "ord": 99
- },
- "http://premenconne.ch/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://saudan-vins.ch/": {
   "status": "ok",
@@ -55,10 +39,6 @@
   "provningssida": "https://gilliard.ch/fr/#",
   "pris": "s activites chf 15.-/pers. visit"
  },
- "http://www.abc-vinsguillard.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.abbet-vins.ch/": {
   "status": "ok",
   "ord": 1682,
@@ -72,10 +52,6 @@
  "http://www.8113.ch": {
   "status": "ok",
   "ord": 281
- },
- "http://www.albaino.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://lengen-weine.ch/": {
   "status": "ok",
@@ -91,10 +67,6 @@
   "provning": "degustation",
   "utdrag": "de cave suisse bio de l’annee degustation nous vous accueillons avec plaisir sur rendez-vou",
   "bokning": "sur rendez-vous"
- },
- "http://www.antoineroduitvins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.adrians-weingut.ch": {
   "status": "ok",
@@ -130,10 +102,6 @@
   "status": "ok",
   "ord": 89
  },
- "http://www.aus-der-au-weine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://cavelesfollaterres.ch/": {
   "status": "ok",
   "ord": 580,
@@ -142,10 +110,6 @@
   "provningssida": "https://www.cavelesfollaterres.ch/le-caveau",
   "bokning": "reservation",
   "pris": "nne 5 vins a choix, assiette valaisanne ​ chf 30.-/pers."
- },
- "http://www.aucret.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.atlingen.ch": {
   "status": "ok",
@@ -163,10 +127,6 @@
  "http://www.bachmannshof.ch": {
   "status": "ok",
   "ord": 240
- },
- "http://www.Bernardcavevins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.avollon.ch": {
   "status": "ok",
@@ -200,10 +160,6 @@
  "http://artisan-vigneron.ch": {
   "status": "ok",
   "ord": 107
- },
- "http://www.bazzocco-weine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.baselbieterweine.ch": {
   "status": "ok",
@@ -262,10 +218,6 @@
   "status": "ok",
   "ord": 1338
  },
- "http://www.blanchard-bougy.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bielerhaus.ch/index.htm": {
   "status": "ok",
   "ord": 210
@@ -279,10 +231,6 @@
   "ord": 412,
   "provning": "degustation",
   "utdrag": "likon telefon +41 52 315 10 20 weine@berghoefler.ch degustation & verkauf: samstag 9.00 - 16.00 uhr oder nach telefonisch"
- },
- "http://www.bovard-vin.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://cavedegoubing.ch/": {
   "status": "ok",
@@ -316,10 +264,6 @@
   "status": "ok",
   "ord": 263
  },
- "http://www.brocardvins.ch": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.bischofsteiner.ch": {
   "status": "ok",
   "ord": 94
@@ -351,36 +295,12 @@
   "status": "ok",
   "ord": 1003
  },
- "http://www.cantina-manidifata.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cantinacarra.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.butticaz.wordpress.com": {
   "status": "sparrad"
- },
- "http://www.cantinadelportico.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cantinamazzola.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.caprara-rodoni.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.braendli.ch": {
   "status": "ok",
   "ord": 582
- },
- "http://www.carlevaro.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.buessvins.ch": {
   "status": "ok",
@@ -396,10 +316,6 @@
  "http://www.castelen.ch": {
   "status": "ok",
   "ord": 33
- },
- "http://www.cave-bbn.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bovyvins.ch": {
   "status": "ok",
@@ -421,17 +337,9 @@
   "status": "ok",
   "ord": 1
  },
- "http://www.cave-la-bachole.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cave-constantin.ch/": {
   "status": "ok",
   "ord": 101
- },
- "http://www.cave-perle-des-vins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.badouxtheque.ch": {
   "status": "ok",
@@ -447,25 +355,9 @@
   "provning": "degustation",
   "utdrag": "gestions a la semaine. degustation la badouxtheque est le bar a vin ou degus"
  },
- "http://www.cave-torrent.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cantunada.ch": {
   "status": "ok",
   "ord": 831
- },
- "http://www.cave.pully.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.caveberthodvogel.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.caveburgat.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.braziere.ch/": {
   "status": "ok",
@@ -474,10 +366,6 @@
  "http://www.cantinasangiorgio.ch": {
   "status": "ok",
   "ord": 356
- },
- "http://www.cavedanielnanchen.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.arenenberg.ch": {
   "status": "ok",
@@ -497,14 +385,6 @@
   "utdrag": "imple, vrai... et quelques belles bouteilles. planifier une degustation decouvrez nos vins chez nos partenaires made by",
   "provningssida": "https://www.cave-richard.ch/nous-contacter"
  },
- "http://www.cavedelacapite.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavedesbains.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cave-st-germain.ch": {
   "status": "ok",
   "ord": 275
@@ -515,23 +395,11 @@
   "provning": "vente et degustation",
   "utdrag": "bernunes notre terroir, a sierre en direct vente et degustation a la cave la maison le vigneron-enc"
  },
- "http://www.cavedevalencon.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cave-st-michel.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.caveducholek.ch/": {
   "status": "ok",
   "ord": 1220,
   "provning": "degustations",
   "utdrag": "otzet qui permet d’accueillir jusqu’a 20 personnes pour les degustations. notre cave est presente aux fetes de l’alpage de rouaz a s"
- },
- "http://www.caveducourset.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cavedesmurailles.ch": {
   "status": "ok",
@@ -549,14 +417,6 @@
   "ord": 861,
   "provning": "caveau",
   "utdrag": "jean-philippe, annette & adeline la famille au 13, le caveau mayor adeline & jean-philippe la vocati"
- },
- "http://www.cavedupoteu.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.caveduvieuxchene.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.birmenstorfer.ch": {
   "status": "ok",
@@ -583,53 +443,13 @@
   "pris": "planchette apero composee de fromage et de pain. prix : chf 160.- par personne (gro",
   "bokning": "reservation"
  },
- "http://www.cavelamarive.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavelapetitechapelle.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavelagrotte.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavelescala.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavelescolantzes.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavemontparnasse.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.caveduparadou.ch": {
   "status": "ok",
   "ord": 33
  },
- "http://www.caves-du-chateau-sa.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cavelachapelle.ch": {
   "status": "ok",
   "ord": 15
- },
- "http://www.cavestantoine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.chaellerboge.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cantina-ghidossi.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cavegammaldi.com": {
   "status": "ok",
@@ -638,10 +458,6 @@
   "utdrag": "comment se deroulent les degustations? nos degustations sont organisees sur rendez-vous d",
   "bokning": "sur rendez-vous"
  },
- "http://www.chappuis-fils-vins.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cavechezviolaine.ch": {
   "status": "ok",
   "ord": 424,
@@ -649,10 +465,6 @@
   "utdrag": "immer wieder frisch verlieben... buchen sie eine degustation bei uns uber uns c",
   "provningssida": "http://www.caveadamare.ch/contact-us/",
   "bokning": "buchen"
- },
- "http://www.c-d-c.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.charlyblanc.ch": {
   "status": "ok",
@@ -679,10 +491,6 @@
   "status": "ok",
   "ord": 66
  },
- "http://www.christinat-vin.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cavedesbouquetins.ch": {
   "status": "ok",
   "ord": 416,
@@ -706,10 +514,6 @@
   "status": "ok",
   "ord": 0
  },
- "http://www.chezsimon.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.chretzerwy.ch": {
   "status": "ok",
   "ord": 561
@@ -718,17 +522,9 @@
   "status": "ok",
   "ord": 421
  },
- "http://www.closdeschachtela.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ciprian.ch": {
   "status": "ok",
   "ord": 138
- },
- "http://www.colledavra.ch": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.chalmberger.ch": {
   "status": "ok",
@@ -768,10 +564,6 @@
   "status": "ok",
   "ord": 672
  },
- "http://www.cridumerle.ch/index.html": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cavedulac.ch": {
   "status": "ok",
   "ord": 277,
@@ -780,10 +572,6 @@
   "utdrag": "ux vivez avec nous une aventure unique! degustation de nos vins accompagnes des mets typiquement valaisans.",
   "pris": "charcuteries et de fromages savoureux a partir de 25 chf/personne*",
   "bokning": "reservation"
- },
- "http://www.culturaz.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.crettenand-vins.ch/shop/index.php": {
   "status": "ok",
@@ -803,10 +591,6 @@
   "provning": "degustations",
   "utdrag": "ir tous nos vins et commander en ligne cave & degustations la famille derron se fait une j",
   "provningssida": "https://domainederron.ch/cave-degustation/"
- },
- "http://www.deluze-vins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.closdescantons.ch": {
   "status": "ok",
@@ -831,10 +615,6 @@
  "http://www.didierjoris.ch": {
   "status": "ok",
   "ord": 220
- },
- "http://www.crettenand.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.dizerensvins.ch": {
   "status": "ok",
@@ -878,10 +658,6 @@
   "status": "ok",
   "ord": 19
  },
- "http://www.domainedebeauregard.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domaine-les-revents.ch": {
   "status": "ok",
   "ord": 361,
@@ -896,10 +672,6 @@
   "status": "ok",
   "ord": 14
  },
- "http://www.domainedelatour.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domaine-de-la-maison-rose.ch": {
   "status": "ok",
   "ord": 986,
@@ -908,21 +680,9 @@
   "provningssida": "https://www.domaine-de-la-maison-rose.ch/contact/",
   "bokning": "reservation"
  },
- "http://www.daescher-wein.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.domainedecorbiere.ch/": {
   "status": "ok",
   "ord": 358
- },
- "http://www.domaineduperrec.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.domainegirardet.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domainemorax.ch": {
   "status": "ok",
@@ -954,10 +714,6 @@
   "provning": "visite et degustation",
   "utdrag": "heures d’ouverture lundi a vendredi 09h00 a 18h00 visite et degustation sur demande contact tel. +41 21 825 12 20 info@so",
   "bokning": "reserver"
- },
- "http://www.dorfwy.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domainerosset.ch": {
   "status": "ok",
@@ -1008,10 +764,6 @@
   "status": "ok",
   "ord": 405
  },
- "http://www.domainechappuis.ch/fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.dreistand.ch": {
   "status": "ok",
   "ord": 690
@@ -1025,10 +777,6 @@
  "http://www.eglisau-weine.ch": {
   "status": "ok",
   "ord": 164
- },
- "http://www.ehrensberger-weine.ch": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.domainedefischer.ch": {
   "status": "ok",
@@ -1049,10 +797,6 @@
   "status": "ok",
   "ord": 95
  },
- "http://www.escalierdeladame.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.famille-chevalley.ch/": {
   "status": "ok",
   "ord": 60
@@ -1061,10 +805,6 @@
   "status": "ok",
   "ord": 104
  },
- "http://www.ferme-des-grands-bois.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domainedelacroix.ch": {
   "status": "ok",
   "ord": 753,
@@ -1072,21 +812,9 @@
   "utdrag": "eil boutique certificats bio et biodynamie vignoble degustations livraisons distinctions nos evenements contact ac",
   "provningssida": "https://domainedelacroix.ch/degustations/"
  },
- "http://www.favez-vins.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.floresie.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.fallaesch.ch": {
   "status": "ok",
   "ord": 185
- },
- "http://www.alainchollet.ch": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.erlireben.ch": {
   "status": "ok",
@@ -1106,10 +834,6 @@
  "http://www.erlenhof-wittnau.ch": {
   "status": "ok",
   "ord": 125
- },
- "http://www.getraenkelussi.cah/produktion/rebberg": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.flaeschehals.ch": {
   "status": "ok",
@@ -1174,10 +898,6 @@
   "status": "ok",
   "ord": 1175
  },
- "http://www.gutsbetrieb-sunnerhof.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.engelweine.ch": {
   "status": "ok",
   "ord": 288
@@ -1190,14 +910,6 @@
   "status": "ok",
   "ord": 253
  },
- "http://www.haefliger-weine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.grafeguet.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.dein-wein.ch": {
   "status": "ok",
   "ord": 810,
@@ -1205,10 +917,6 @@
   "utdrag": "vor weihnachten ist unsere vinothek wie folgt geoffnet! weihnachten steht vor der tur und was g",
   "provningssida": "https://www.dein-wein.ch/vinothek/",
   "bokning": "anmeldung"
- },
- "http://www.güttis.ch": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.gschwindweinbau.ch": {
   "status": "ok",
@@ -1291,28 +999,12 @@
   "status": "ok",
   "ord": 5831
  },
- "http://www.hostettlervini.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.hilterfinger.ch": {
   "status": "ok",
   "ord": 142,
   "provningssida": "https://www.hilterfinger.ch/degustation-führungen",
   "provning": "degustation",
   "utdrag": "n uns auf sie! degustationen & fuhrungen fragen sie uns an! degustation & fuhrung im rebberg. unser vorstandsmitglied rudolf reust"
- },
- "http://www.hofgut-birseck.ch": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.huberberlger.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.hubertuskeller.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.hirschi-weinbau.ch": {
   "status": "ok",
@@ -1387,14 +1079,6 @@
   "pris": "classic 2024 chf 9.50 – chf 14.00 preisspanne: chf 9.50 bis chf 14.00",
   "bokning": "buchen"
  },
- "http://www.juilland-vins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.kaempfer-weine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.jcj-vins.ch/": {
   "status": "ok",
   "ord": 45
@@ -1412,10 +1096,6 @@
   "provningssida": "http://www.kapfgut.ch/www.kapfgut.ch/apero-degustation.html",
   "provning": "degustation",
   "utdrag": "der rebberge oberhalb twann apero & degustation es ist schon eine jahrzehntelange tradition bei uns, klei"
- },
- "http://www.kellereikramberger.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.hausdesweins-sg.ch": {
   "status": "ok",
@@ -1485,10 +1165,6 @@
   "status": "ok",
   "ord": 1432
  },
- "http://www.dielenberger.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.jf-rossier-vins.ch": {
   "status": "ok",
   "ord": 779,
@@ -1496,21 +1172,9 @@
   "utdrag": "decouverte de domaines viticoles d’exception ainsi qu’a la degustation de crus de tous horizons.",
   "provningssida": "https://jf-rossier-vins.ch/accueil/notre-domaine/vaud-oenotourisme/"
  },
- "http://www.lacave-vm.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.lachataigneraie.ch": {
   "status": "ok",
   "ord": 1514
- },
- "http://www.la-costa.ch": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.laconnex-beach.ch/pecher": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.krucker-weine.ch": {
   "status": "ok",
@@ -1536,10 +1200,6 @@
   "status": "ok",
   "ord": 39
  },
- "http://www.landsknechtweine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.kuhstall-maisprach.ch": {
   "status": "ok",
   "ord": 1058
@@ -1552,10 +1212,6 @@
   "status": "ok",
   "ord": 106
  },
- "http://www.lecellierdesrives.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.lavillageoise.ch": {
   "status": "ok",
   "ord": 3
@@ -1563,10 +1219,6 @@
  "http://www.lampert-wein.ch": {
   "status": "ok",
   "ord": 294
- },
- "http://www.lechenevier.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.lamaisondesresistants.ch": {
   "status": "ok",
@@ -1577,10 +1229,6 @@
  "http://www.lesfosses.ch": {
   "status": "ok",
   "ord": 219
- },
- "http://www.lesmarchandes.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.lebosset.ch": {
   "status": "ok",
@@ -1613,10 +1261,6 @@
  "http://www.lienhardundvoegeli.ch": {
   "status": "ok",
   "ord": 385
- },
- "http://www.lmcvins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.litwanwein.ch": {
   "status": "ok",
@@ -1671,10 +1315,6 @@
   "status": "ok",
   "ord": 348
  },
- "http://www.hofaengelberg.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.maurer-hofprodukte.ch": {
   "status": "ok",
   "ord": 156
@@ -1692,10 +1332,6 @@
   "utdrag": "de cave suisse bio de l’annee degustation nous vous accueillons avec plaisir sur rendez-vou",
   "bokning": "sur rendez-vous"
  },
- "http://www.mezzana.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.maienhalde.ch": {
   "status": "ok",
   "ord": 130,
@@ -1704,10 +1340,6 @@
   "provningssida": "https://maienhalde.ch/ihr-event/",
   "bokning": "reservation",
   "pris": "gesamtdauer: ca. 1 bis 1,5 stunden preis: chf 20 pro person"
- },
- "http://www.mhduboux.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.meier-weinbau.ch": {
   "status": "ok",
@@ -1720,10 +1352,6 @@
  "http://www.meier-wein.ch": {
   "status": "ok",
   "ord": 256
- },
- "http://www.monodvins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.menzi-weine.ch": {
   "status": "ok",
@@ -1759,10 +1387,6 @@
   "status": "ok",
   "ord": 1
  },
- "http://www.mcculloch-wines.ch": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.mw-weinbau.ch": {
   "status": "ok",
   "ord": 233
@@ -1791,10 +1415,6 @@
   "utdrag": "utres jours sur rendez-vous. vous souhaitez organiser une degustation ? c’est avec plaisir que vous serez recus a un moment qui v",
   "bokning": "sur rendez-vous"
  },
- "http://www.ni-ro.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.nachtwaechter-wein.ch": {
   "status": "ok",
   "ord": 148
@@ -1817,20 +1437,12 @@
   "status": "ok",
   "ord": 42
  },
- "http://www.nigg-weine.ch": {
-  "status": "fel",
-  "fel": "HTTP 502"
- },
  "http://www.nauer-weine.ch": {
   "status": "ok",
   "ord": 2243,
   "provning": "vinothek",
   "utdrag": "nauer lounge weinbar wine & dine vergangene events vinothek nauer's vinothek beschrieb offnungszeiten geschenkideen",
   "provningssida": "https://www.nauer-weine.ch/de/#"
- },
- "http://www.oensigerwy.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.montorge.ch": {
   "status": "ok",
@@ -1860,10 +1472,6 @@
   "utdrag": "e parisod accueil vignoble et terroir vins gateaux du vully degustations et evenements presentation plus use tab to navigate through",
   "provningssida": "https://antoineparisod.wixsite.com/caveparisod/dégustations-et-évènements"
  },
- "http://www.freiweine.ch": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.ochsentorkel.ch": {
   "status": "ok",
   "ord": 106,
@@ -1878,14 +1486,6 @@
  "http://www.neukom-weingut.ch": {
   "status": "ok",
   "ord": 298
- },
- "http://www.petittruet.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.fischbacher-weine.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.oenoaf.ch": {
   "status": "ok",
@@ -1907,10 +1507,6 @@
   "provning": "degustation",
   "utdrag": "gneron-encaveur accueil le domaine les vins degustation contact © alexandre meyla"
  },
- "http://www.minare.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.obrist.ch": {
   "status": "ok",
   "ord": 1158,
@@ -1919,10 +1515,6 @@
   "provningssida": "https://thewinefamily.ch/collections/billets-degustations-experiences-oenologiques",
   "pris": "prix habituel chf 15.00 (mercredi",
   "bokning": "reserver"
- },
- "http://www.pmgvins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.pfister-boezen.ch": {
   "status": "ok",
@@ -1956,14 +1548,6 @@
   "provning": "degustation",
   "utdrag": "00 uhr, konnen sie weine aus unserem sortiment degustieren. degustation und verkauf bei voranmeldung, ab hof. sta"
  },
- "http://www.post-volken.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.raeblus-weine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.philippebovet.ch": {
   "status": "ok",
   "ord": 612,
@@ -1971,10 +1555,6 @@
   "utdrag": "janvier 2027 , du lundi au vendredi, sur rendez-vous . le caveau restera ferme, comme d’habitude, les samedis matin du mois",
   "provningssida": "https://philippebovet.ch/uploads/images/photos/caveau.jpg",
   "bokning": "sur rendez-vous"
- },
- "http://www.rebbau-gurnter.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.oberliundoechsle.ch": {
   "status": "ok",
@@ -2013,10 +1593,6 @@
   "utdrag": "partisseurs commande les caveaux le k’vo le caveau de montagny actualites contact",
   "provningssida": "https://www.cavelabbatiale.ch/le-caveau-de-montagny/"
  },
- "http://www.reservedesamis.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.rebbauverein-muttenz.ch": {
   "status": "ok",
   "ord": 352,
@@ -2052,10 +1628,6 @@
   "utdrag": "livraison commander du vin services visite & degustation consignation mariage etiquettes personnalisees ex",
   "provningssida": "http://rapazfreres.ch/WP/services/visite-degustation/"
  },
- "http://www.riondaz.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.rebgut-jaeger.ch": {
   "status": "ok",
   "ord": 354
@@ -2066,10 +1638,6 @@
   "provning": "degustations",
   "utdrag": "nos cuvees. nous serons ravis de vous accueillir pour des degustations et partager avec vous notre savoir-faire , transmis par tro",
   "bokning": "reserva"
- },
- "http://www.roman-weine.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.rossier-vins.ch": {
   "status": "ok",
@@ -2089,10 +1657,6 @@
   "status": "ok",
   "ord": 342
  },
- "http://www.sainte-anne.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.rebbau-reichenbach.ch": {
   "status": "ok",
   "ord": 262
@@ -2100,14 +1664,6 @@
  "http://www.ricerca.dallacampagna.ch/de/farm/weinstation-mettau-11046": {
   "status": "ok",
   "ord": 2
- },
- "http://www.perrotwein.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.sans-terre.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.schafiser-weine.ch": {
   "status": "ok",
@@ -2139,10 +1695,6 @@
   "provning": "degustation",
   "utdrag": "uptstrasse 75 ch-5234 villigen 056 284 11 40 sch b sch b ch degustation & verkauf samstags von 9.00 bis 11.30 uhr oder nach telefon"
  },
- "http://www.schenkwein.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.saintgeorges.ch": {
   "status": "ok",
   "ord": 854
@@ -2165,10 +1717,6 @@
  "http://www.salamin-vins.ch": {
   "status": "ok",
   "ord": 199
- },
- "http://www.schlipfer.ch": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.schloss-goldenberg.ch": {
   "status": "ok",
@@ -2220,10 +1768,6 @@
   "status": "ok",
   "ord": 267
  },
- "http://www.soerenhof-amsler.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.schmid-hof.ch": {
   "status": "ok",
   "ord": 241
@@ -2240,10 +1784,6 @@
   "status": "ok",
   "ord": 271
  },
- "http://www.stampbacher.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.soeinkaese.ch/D/wein.php": {
   "status": "ok",
   "ord": 187
@@ -2252,10 +1792,6 @@
   "status": "ok",
   "ord": 63
  },
- "http://www.staatskellerei.ch": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.steig1707.ch": {
   "status": "ok",
   "ord": 461
@@ -2263,10 +1799,6 @@
  "http://www.sous-les-jardins.ch": {
   "status": "ok",
   "ord": 204
- },
- "http://www.stoffelwein.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.siebe-dupf.ch": {
   "status": "ok",
@@ -2310,10 +1842,6 @@
   "status": "ok",
   "ord": 24
  },
- "http://www.schlossbiberstein.ch": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
  "http://www.tenud-weine.ch": {
   "status": "ok",
   "ord": 565
@@ -2345,41 +1873,17 @@
   "status": "ok",
   "ord": 156
  },
- "http://www.tobiasmathier.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.thurberg.ch": {
   "status": "ok",
   "ord": 210
- },
- "http://www.tonilenggenhager.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.thunerseewein.ch": {
   "status": "ok",
   "ord": 108
  },
- "http://www.tourcarree.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.trauben-weinspezialitaeten.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.tourmente-cave.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.puenter-weinbau.ch": {
   "status": "ok",
   "ord": 216
- },
- "http://www.urbanthuering.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.tschanzweine.ch/index.php/de/": {
   "status": "ok",
@@ -2388,10 +1892,6 @@
  "http://www.thetaz-vin.ch": {
   "status": "ok",
   "ord": 664
- },
- "http://www.vassaux.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.tobias-weingut.ch": {
   "status": "ok",
@@ -2403,24 +1903,12 @@
   "status": "ok",
   "ord": 140
  },
- "http://www.valloton.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ustermer.ch": {
   "status": "sparrad"
- },
- "http://www.vignes-du-potier.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.thiebaud.ch": {
   "status": "ok",
   "ord": 90
- },
- "http://www.trotten-hof.ch": {
-  "status": "fel",
-  "fel": "HTTP 400"
  },
  "http://www.thierryconstantin.ch": {
   "status": "ok",
@@ -2430,25 +1918,9 @@
   "provningssida": "https://thierryconstantin.ch/en/pages/contact",
   "bokning": "by appointment"
  },
- "http://www.vinothek-aarau.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vins-amiguet.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vins-burdet.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.testuz.ch": {
   "status": "ok",
   "ord": 503
- },
- "http://www.vins-dupuis.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vins-de-lavaux.ch": {
   "status": "ok",
@@ -2461,10 +1933,6 @@
  "http://www.tschaepperliweine.ch": {
   "status": "ok",
   "ord": 269
- },
- "http://www.vins-vacher.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.rs-weine.ch": {
   "status": "ok",
@@ -2485,10 +1953,6 @@
   "utdrag": "es vaud oenotourisme maelys",
   "provningssida": "https://www.lavaux-unesco.ch/decouvrir/visiter-lavaux/partenaires-vaud-oenotourisme"
  },
- "http://www.sangbarbare.ch/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.vinsblondel.ch/": {
   "status": "ok",
   "ord": 143
@@ -2496,10 +1960,6 @@
  "http://www.vocatvins.ch": {
   "status": "ok",
   "ord": 673
- },
- "http://www.vuignier-vins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vins-neyroud.ch": {
   "status": "ok",
@@ -2574,14 +2034,6 @@
   "status": "ok",
   "ord": 13
  },
- "http://www.weinbau-bachmann.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weinbau-barmet.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.teutsch.ch/wein": {
   "status": "ok",
   "ord": 535,
@@ -2637,10 +2089,6 @@
   "status": "ok",
   "ord": 352
  },
- "http://www.weinbau-schnorf.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinbau-risch.ch": {
   "status": "ok",
   "ord": 132
@@ -2664,10 +2112,6 @@
  "http://www.weinbau-tobler.ch": {
   "status": "ok",
   "ord": 33
- },
- "http://www.weinbaujoerg.ch": {
-  "status": "fel",
-  "fel": "HTTP 409"
  },
  "http://www.weinbau-sonnenrain.ch": {
   "status": "ok",
@@ -2750,10 +2194,6 @@
   "status": "ok",
   "ord": 368
  },
- "http://www.weingut-sennhof.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-letten.ch": {
   "status": "ok",
   "ord": 292,
@@ -2803,10 +2243,6 @@
   "status": "ok",
   "ord": 336
  },
- "http://www.weingut.fibl.org": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinamsee.ch": {
   "status": "ok",
   "ord": 116,
@@ -2828,10 +2264,6 @@
  "http://www.weingutjauslin.ch": {
   "status": "ok",
   "ord": 148
- },
- "http://www.weiningerweine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingärtli.ch": {
   "status": "ok",
@@ -2857,18 +2289,6 @@
   "status": "ok",
   "ord": 522
  },
- "http://www.ville-fribourg.ch": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.weinut-lattenberg.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.riegger.ch": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.weinrebenkapelle.ch": {
   "status": "ok",
   "ord": 833
@@ -2876,10 +2296,6 @@
  "http://www.weinmanufaktur.ch": {
   "status": "ok",
   "ord": 2976
- },
- "http://www.welti-weine.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weinstern-wettingen.ch": {
   "status": "ok",
@@ -3010,10 +2426,6 @@
   "status": "ok",
   "ord": 206
  },
- "http://www.weinundwort.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://adrienstevens.ch": {
   "status": "ok",
   "ord": 17
@@ -3021,10 +2433,6 @@
  "http://www.zelgli.ch": {
   "status": "ok",
   "ord": 226
- },
- "https://albertluisier.ch/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://bachmannsessa.ch/": {
   "status": "ok",
@@ -3096,10 +2504,6 @@
   "utdrag": "sorprenditi con un’esperienza enogastronomica unica: degustazioni, specialita locali e paesaggi mozzafiato. prenota or",
   "bokning": "prenota"
  },
- "https://bolle.ch/collections/domaines-chateaux-domaine-du-plessis": {
-  "status": "fel",
-  "fel": "HTTP 429"
- },
  "https://blaiseduboux.ch/": {
   "status": "ok",
   "ord": 1092,
@@ -3139,10 +2543,6 @@
   "provning": "degustation",
   "utdrag": "sind fruchtig und herrlich aromatisch. kommen sie zu einer degustation vorbei und nehmen sie ihre lieblingsweine aus unserem vielf"
  },
- "https://buthet-vins.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://cagivini.ch/": {
   "status": "ok",
   "ord": 379,
@@ -3164,10 +2564,6 @@
  "https://cantinablass.ch/": {
   "status": "ok",
   "ord": 803
- },
- "https://cantinaallamaggia.ch": {
-  "status": "fel",
-  "fel": "HTTP 526"
  },
  "https://berthet-vins.ch/fr/": {
   "status": "ok",
@@ -3201,10 +2597,6 @@
   "ord": 647,
   "provning": "caveau",
   "utdrag": "expedition directement chez vous ou retrait disponible au caveau d’arnex-sur-orbe. adresse c"
- },
- "https://cantinestuckyhuegin.ch": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://cantinamonti.ch/": {
   "status": "ok",
@@ -3257,10 +2649,6 @@
   "provningssida": "https://cave-bernard-gauthey.ch/caveau/",
   "bokning": "sur rendez-vous"
  },
- "https://cave-de-moncevron.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://castellodimorcote.ch/": {
   "status": "ok",
   "ord": 453,
@@ -3272,10 +2660,6 @@
  "https://cave-du-rouge-gorge.ch/": {
   "status": "ok",
   "ord": 97
- },
- "https://cave.kal&#233;idoscope.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://cantine-latini.ch/": {
   "status": "ok",
@@ -3424,10 +2808,6 @@
   "utdrag": "ay rose gamay garamour pinot noir « loulou » ou deguster nos vins? commander agenda 2026 actualites contact",
   "provningssida": "https://cave-du-fort.ch/deguster-nos-vins"
  },
- "https://cavedemarterey.ch/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://cavedebonvillars.ch/fr/": {
   "status": "ok",
   "ord": 374,
@@ -3480,10 +2860,6 @@
   "ord": 488,
   "provning": "degustation",
   "utdrag": "avoir-faire et sourire. elle saura vous conseiller pour une degustation personnalisee. ainsi, elle vous revelera toutes les subtili"
- },
- "https://cavelavignolle.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://cavebetrisey.ch/index.php/fr/": {
   "status": "ok",
@@ -3586,10 +2962,6 @@
   "bokning": "reservation",
   "pris": ". informations pratiques } 90 minutes  25 chf / personne v des 4"
  },
- "https://castellodicantone.ch/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://chateaudelaconnex.ch/": {
   "status": "ok",
   "ord": 380,
@@ -3674,10 +3046,6 @@
   "utdrag": "evenements prives mariages seminaires d'entreprises visites et degustation salon prive oenoteque © 2",
   "provningssida": "https://chateauconstellation.ch/visites/",
   "pris": "(bulles & surmatures), visite de la cave, verrines sucrees chf 36.-/pers."
- },
- "https://clostsampehro.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://caveausoleillevant.ch/": {
   "status": "ok",
@@ -3780,10 +3148,6 @@
  "https://decanali.ch/": {
   "status": "ok",
   "ord": 329
- },
- "https://domaine-julien-guillon.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://closduchateau.ch": {
   "status": "ok",
@@ -4012,10 +3376,6 @@
   "utdrag": "ephone +4178 715 62 35 email lionelgasservins@gmail.com degustations sur rendez-vous, par telephone ou par email 0",
   "bokning": "sur rendez-vous"
  },
- "http://www.weinkalchrain.tg.ch": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://domainedesroses.ch/": {
   "status": "ok",
   "ord": 344,
@@ -4086,10 +3446,6 @@
   "provningssida": "https://francey-vins.ch/en/pages/oenotourisme",
   "bokning": "reservation"
  },
- "https://hirt-weine.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://henrietromainbourgeois.ch/": {
   "status": "ok",
   "ord": 803,
@@ -4107,10 +3463,6 @@
   "provning": "weinverkostung",
   "utdrag": "rebhusli miete 3 stunden (buchbar mai bis sep) › gefuhrte weinverkostung – dauer ca. 1 std. › funf weinen, mineralwasser und winze",
   "pris": "einen, mineralwasser und winzerplatte › ab 10 personen / chf 85 pro person"
- },
- "https://https://www.instagram.com/cantinacristini/?hl=it": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://fawino.ch/": {
   "status": "ok",
@@ -4187,10 +3539,6 @@
   "utdrag": "vuoi prenotare una degustazione in cantina?",
   "bokning": "prenota"
  },
- "http://www.zanini.ch": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://jrgermanier.ch": {
   "status": "ok",
   "ord": 1735,
@@ -4217,10 +3565,6 @@
   "utdrag": "r est dans nos racines... presentation vins caveau hebergement news contact presentation vins caveau hebergeme",
   "provningssida": "https://heymozvins.ch/caveau/",
   "bokning": "reservation"
- },
- "https://larix.shop": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://lapertille.ch/": {
   "status": "ok",
@@ -4270,10 +3614,6 @@
   "utdrag": "ience de maniere optimale. tous nos conseils reserver une degustation se mettre en bonnes conditions avant de commencer votre deg",
   "provningssida": "https://germanier.com/conseils-de-degustation/",
   "bokning": "reserver"
- },
- "https://les-portes-rouges-isoz-fils-sarl.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://lepaniergourmand.ch/acheter/": {
   "status": "ok",
@@ -4378,10 +3718,6 @@
   "status": "ok",
   "ord": 80
  },
- "https://mm-bioweine.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://leimera-weine.ch/": {
   "status": "ok",
   "ord": 242
@@ -4418,10 +3754,6 @@
   "provning": "degustation & vente",
   "utdrag": "en savoir + degustation & vente venez decouvrir les vins du domaine dans notre c",
   "provningssida": "https://neyroud.ch/produit/coffret-degustation-en-abonnement/"
- },
- "https://orcyre.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://lucini-vini.ch/": {
   "status": "ok",
@@ -4754,10 +4086,6 @@
   "status": "ok",
   "ord": 285
  },
- "https://vecchiamasseria.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://sewer-weine.jimdofree.com/": {
   "status": "ok",
   "ord": 203
@@ -4784,10 +4112,6 @@
  "https://staempfli-wy.ch/": {
   "status": "ok",
   "ord": 446
- },
- "https://varonier.ch/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://vins-bernasconi.ch/": {
   "status": "ok",
@@ -4980,10 +4304,6 @@
   "provningssida": "https://www.abbaye-de-salaz.ch/events-1",
   "bokning": "reservation"
  },
- "https://vins-duruz.ch/wp/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.adret.ch/": {
   "status": "ok",
   "ord": 1
@@ -5037,14 +4357,6 @@
  "https://www.aziendamondo.ch/": {
   "status": "ok",
   "ord": 82
- },
- "https://www.badenerstadtwein.ch/spitaltrotte/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.angelrath.ch": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://vougavins.ch": {
   "status": "ok",
@@ -5107,10 +4419,6 @@
   "provning": "caveau",
   "utdrag": "agenda 24 decembre des 18h noel \"ensemble\" caveau communal et 118 2 janvier 14h et 19h30 lotos ai",
   "provningssida": "https://www.aigle.ch/N20440/noel-ensemble.html"
- },
- "https://www.avc-vins.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.baron-noir.ch": {
   "status": "ok",
@@ -5294,10 +4602,6 @@
   "status": "ok",
   "ord": 480
  },
- "https://www.cave-des-oulaines.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://www.cave-du-clos-aimond.ch/": {
   "status": "ok",
   "ord": 304,
@@ -5354,14 +4658,6 @@
   "provning": "degustation",
   "utdrag": "0 sa. 8:30 - 11:30, 13:30 - 16:00 degustation bei ihnen zu hause ihre pe",
   "provningssida": "https://www.cave-st-philippe.ch/weinshop/#/?filters%5Bcategory%5D%5B0%5D=1"
- },
- "https://www.caveau-villette.ch": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cavebeltrami.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cave-des-coteaux.ch": {
   "status": "ok",
@@ -5482,10 +4778,6 @@
   "status": "ok",
   "ord": 355
  },
- "https://www.cavedesjumeaux.ch/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.cavedeletatduvalais.ch": {
   "status": "ok",
   "ord": 536,
@@ -5509,10 +4801,6 @@
   "provningssida": "https://cavebernunes.ch/degustation/",
   "bokning": "reserver",
   "pris": "votre venue visite de la cave + 5 chf / personne"
- },
- "https://www.caveduvieuxpressoir-reuse-riddes.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cavedupuis.ch/": {
   "status": "ok",
@@ -5565,10 +4853,6 @@
  "https://www.cavedupasquier.ch/": {
   "status": "ok",
   "ord": 480
- },
- "https://www.cavelescombes.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cavechampdeclos.ch/": {
   "status": "ok",
@@ -5736,10 +5020,6 @@
   "ord": 563,
   "provning": "caveau",
   "utdrag": "rez un bon cadeau pour du vin ou une degustation dans notre caveau. nicolas repondra volontiers a vos appels et vous dispenser"
- },
- "https://www.changins.ch/changins/domaine/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.chateaudecolombier.ch/": {
   "status": "ok",
@@ -6126,10 +5406,6 @@
   "utdrag": "inen gemutlichen tag mit dir zu verbringen. 🤗 #degustation #weinprobe #weinliebe #neuerjahrgang #domaineboesch #blauburgunder #ge",
   "provningssida": "https://www.domaine-boesch.ch/tours/"
  },
- "https://www.domainedebeauvent.ch": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.domaineagassis.ch/": {
   "status": "ok",
   "ord": 322
@@ -6301,10 +5577,6 @@
  "https://www.domainedelabbaye.ch": {
   "status": "ok",
   "ord": 304
- },
- "https://www.domainestoky.ch/la-goutte-de-lamiti": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.domaineym.com/": {
   "status": "ok",
@@ -6932,10 +6204,6 @@
   "status": "ok",
   "ord": 127
  },
- "https://www.lampert-weine.ch/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.kursner.ch/": {
   "status": "ok",
   "ord": 1447,
@@ -7119,10 +6387,6 @@
   "utdrag": "in am rhein degustation und weinverkauf wein-atelier stein am rhe",
   "provningssida": "https://leibacher-wein.ch/degustation/"
  },
- "https://www.lesignolet.ch/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.lescretets.ch": {
   "status": "ok",
   "ord": 168
@@ -7227,10 +6491,6 @@
  "https://www.liberto-weine.ch": {
   "status": "ok",
   "ord": 426
- },
- "https://www.lutry.ch/vivre-a-lutry/espaces-publics-et-infrastructures/vignes-et-forets/domaine-viticole-de-la-commune/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.markus-held-weinbau.ch/": {
   "status": "ok",
@@ -7403,10 +6663,6 @@
   "utdrag": "t vinifies separement autour d’un verre deguster nos vins et partager un moment de plaisir etre proche de no",
   "provningssida": "https://www.mbgillioz.ch/contact-degustations/",
   "bokning": "sur rendez-vous"
- },
- "https://www.ne.ch/themes/economie-et-emploi/agriculture-et-viticulture/encavage-de-letat": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.neuweiler-weine.ch": {
   "status": "ok",
@@ -7592,10 +6848,6 @@
   "utdrag": "22 a chamoson en valais, en plein cœur des alpes suisses. degustation sur rendez-vous uniquement. guillaume bodin : +41 78 408 78",
   "bokning": "sur rendez-vous"
  },
- "https://www.pierre-latine.com/fr": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.reichenau.ch/": {
   "status": "ok",
   "ord": 833
@@ -7617,10 +6869,6 @@
  "https://www.robindesfermes.ch/farms/cave-simon-gillieron": {
   "status": "ok",
   "ord": 205
- },
- "https://www.provino.ch/mandry": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.rivaz.ch": {
   "status": "ok",
@@ -7773,14 +7021,6 @@
   "utdrag": "kontakt degustation gerne fuhren wir sie durch unsere kellerei. anschliessend",
   "pris": "in, wasser und kaffee hobelkase chf 35.- walliserteller chf 43.- raclette chf 50.-"
  },
- "https://www.stephane-gros.ch": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.sydupraz.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.schwarzenbach-weinbau.ch/": {
   "status": "ok",
   "ord": 601,
@@ -7830,10 +7070,6 @@
  },
  "https://www.terresdelavaux.ch/": {
   "status": "sparrad"
- },
- "https://www.tiersbierweine.ch/index.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.tuermliwy.ch/": {
   "status": "ok",
@@ -7891,10 +7127,6 @@
   "utdrag": "du terroir. decouvrir le caveau les ecuries de la ferme, datant du 18e siecle, ont ete ream",
   "provningssida": "https://www.vignolles.ch/contact"
  },
- "https://www.veillon-au-cloitre.ch/fr/fr-home/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.vindoeuvre.ch": {
   "status": "ok",
   "ord": 219
@@ -7927,10 +7159,6 @@
   "provningssida": "https://www.vinalpin-weingut.ch/degustation-chur-flaesch-weine",
   "provning": "degustation",
   "utdrag": "top of page vinalpin weingut manufaktur degustation events shop kontakt mehr use tab to navigate through the me"
- },
- "https://www.vd.ch/dfa/dgav/magaza-vin": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.vennerhus.ch/Eigener-Weinbau-703/": {
   "status": "ok",
@@ -8167,10 +7395,6 @@
   "pris": "kellerbesichtigung ist bei uns nicht moglich. 1.5 – 2 std. 45.00 chf pro person 8 bis 20",
   "bokning": "buchen"
  },
- "https://www.weingut-stoll.ch/": {
-  "status": "fel",
-  "fel": "HTTP 429"
- },
  "https://www.weinbau-hazeraj.ch/": {
   "status": "ok",
   "ord": 315
@@ -8214,10 +7438,6 @@
   "provning": "kellerfuhrungen",
   "utdrag": "mosphare erleben konnen. zudem bieten wir degustationen und kellerfuhrungen an. fur private anlasse besteht ausserdem die moglichkeit,",
   "bokning": "buchen"
- },
- "https://www.vinsverex.ch/fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.wildwines.ch/": {
   "status": "ok",
@@ -8265,10 +7485,6 @@
   "status": "ok",
   "ord": 309
  },
- "https://www.yvesportavin.ch/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.weingut-lindenhof.ch": {
   "status": "ok",
   "ord": 244
@@ -8286,10 +7502,6 @@
   "ord": 305,
   "provning": "degustation",
   "utdrag": "52 33 +41 79 226 52 33 degustation & verkauf, sa: 09:00-13:00 face"
- },
- "https://www.tsallin.ch/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.wunderstaa.ch": {
   "status": "ok",
@@ -8330,11 +7542,809 @@
   "status": "ok",
   "ord": 169
  },
- "https://www.stadt-zuerich.ch/juchhof": {
+ "http://ortellimauro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bovard-vin.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bazzocco-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.aus-der-au-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinadelportico.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.abc-vinsguillard.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.blanchard-bougy.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.albaino.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.antoineroduitvins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://cavedebretton.ch/index.php?lang=fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantina-manidifata.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinamazzola.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.caprara-rodoni.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.carlevaro.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.aucret.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinacarra.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-cina.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-perle-des-vins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavedelacapite.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-la-bachole.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-torrent.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-bbn.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavedanielnanchen.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.caveducourset.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://premenconne.ch/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.cavedupoteu.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.caveberthodvogel.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.caveburgat.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavedesbains.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavedevalencon.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavelagrotte.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavelescala.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.caveduvieuxchene.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chappuis-fils-vins.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavemontparnasse.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavelescolantzes.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavelapetitechapelle.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavelamarive.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chaellerboge.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cavestantoine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.christinat-vin.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.closdeschachtela.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.culturaz.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cridumerle.ch/index.html": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave.pully.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.deluze-vins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainedebeauregard.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domaineduperrec.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainedelatour.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainegirardet.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dorfwy.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-st-michel.ch": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.favez-vins.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ferme-des-grands-bois.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.escalierdeladame.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.brocardvins.ch": {
+  "status": "ok",
+  "ord": 236
+ },
+ "http://www.floresie.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.getraenkelussi.cah/produktion/rebberg": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ehrensberger-weine.ch": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.gutsbetrieb-sunnerhof.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chezsimon.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.crettenand.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.haefliger-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hofgut-birseck.ch": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.daescher-wein.ch": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.fischbacher-weine.ch": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.huberberlger.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hostettlervini.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kaempfer-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hubertuskeller.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.juilland-vins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kellereikramberger.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lacave-vm.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.laconnex-beach.ch/pecher": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.grafeguet.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.landsknechtweine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lecellierdesrives.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lesmarchandes.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lechenevier.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lmcvins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.caves-du-chateau-sa.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantina-ghidossi.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.mhduboux.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.mezzana.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.monodvins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ni-ro.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.güttis.ch": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.oensigerwy.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.la-costa.ch": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.petittruet.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pmgvins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainechappuis.ch/fr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.Bernardcavevins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rebbau-gurnter.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.reservedesamis.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.roman-weine.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.riondaz.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.post-volken.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.sainte-anne.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sangbarbare.ch/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.mcculloch-wines.ch": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.sans-terre.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.nigg-weine.ch": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "http://www.soerenhof-amsler.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.stampbacher.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schlipfer.ch": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.stoffelwein.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tobiasmathier.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tonilenggenhager.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.raeblus-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tourmente-cave.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.trauben-weinspezialitaeten.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tourcarree.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schenkwein.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.urbanthuering.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vassaux.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vignes-du-potier.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.staatskellerei.ch": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vinothek-aarau.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vins-amiguet.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.valloton.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vins-dupuis.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hofaengelberg.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vins-burdet.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vins-vacher.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-bachmann.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-barmet.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ville-fribourg.ch": {
+  "status": "ok",
+  "ord": 970
+ },
+ "http://www.trotten-hof.ch": {
+  "status": "fel",
+  "fel": "HTTP 400"
+ },
+ "http://www.weingut.fibl.org": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-sennhof.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbaujoerg.ch": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "http://www.weiningerweine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-schnorf.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinut-lattenberg.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vuignier-vins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.welti-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://buthet-vins.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://albertluisier.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://bolle.ch/collections/domaines-chateaux-domaine-du-plessis": {
+  "status": "ok",
+  "ord": 899
+ },
+ "https://cantinaallamaggia.ch": {
+  "status": "fel",
+  "fel": "HTTP 526"
+ },
+ "http://www.minare.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cave.kal&#233;idoscope.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cave-de-moncevron.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cantinestuckyhuegin.ch": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://clostsampehro.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cavelavignolle.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://domaine-julien-guillon.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://https://www.instagram.com/cantinacristini/?hl=it": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://hirt-weine.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://les-portes-rouges-isoz-fils-sarl.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cavedemarterey.ch/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://mm-bioweine.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://larix.shop": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://orcyre.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://varonier.ch/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.perrotwein.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vecchiamasseria.ch": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.badenerstadtwein.ch/spitaltrotte/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.angelrath.ch": {
+  "status": "ok",
+  "ord": 606
+ },
+ "http://www.schlossbiberstein.ch": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://www.cave-des-oulaines.ch": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.avc-vins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cavedesjumeaux.ch/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.caveau-villette.ch": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://vins-duruz.ch/wp/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.cavebeltrami.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.caveduvieuxpressoir-reuse-riddes.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cavelescombes.ch/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.lampert-weine.ch/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domainestoky.ch/la-goutte-de-lamiti": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.changins.ch/changins/domaine/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.domainedebeauvent.ch": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinundwort.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.lesignolet.ch/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lutry.ch/vivre-a-lutry/espaces-publics-et-infrastructures/vignes-et-forets/domaine-viticole-de-la-commune/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.provino.ch/mandry": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://cave-hubert-germanier.ch/espace-degustation/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.petite-arvine.com": {
+  "status": "ok",
+  "ord": 481,
+  "provning": "degustation",
+  "utdrag": "decouvrez le film de nos vendanges 2017 ! degustation un grand merci pour cette magnifique edition de"
+ },
+ "https://www.sydupraz.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.stephane-gros.ch": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.pierre-latine.com/fr": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://castellodicantone.ch/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.tiersbierweine.ch/index.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.veillon-au-cloitre.ch/fr/fr-home/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-stoll.ch/": {
+  "status": "fel",
+  "fel": "HTTP 429"
+ },
+ "https://www.vd.ch/dfa/dgav/magaza-vin": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.yvesportavin.ch/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.dielenberger.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.c-d-c.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tsallin.ch/": {
+  "status": "ok",
+  "ord": 110
+ },
+ "https://www.vinsverex.ch/fr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.alainchollet.ch": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.colledavra.ch": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.freiweine.ch": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.riegger.ch": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.weinkalchrain.tg.ch": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.zanini.ch": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
  "https://www.lafermeenchantee.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ne.ch/themes/economie-et-emploi/agriculture-et-viticulture/encavage-de-letat": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.stadt-zuerich.ch/juchhof": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },

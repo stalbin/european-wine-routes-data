@@ -1,20 +1,4 @@
 {
- "http://%20https://www.sarments.be/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://http//:www.terresduval.be": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://domainedelabouhouille.be": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://ww.cuveedesboscailles.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.boismarie.be": {
   "status": "ok",
   "ord": 582
@@ -59,17 +43,9 @@
   "status": "ok",
   "ord": 578
  },
- "http://www.covae.be": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://lapommeraie.be": {
   "status": "ok",
   "ord": 455
- },
- "http://www.closdupontois.be": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://memovino.com": {
   "status": "ok",
@@ -87,14 +63,6 @@
   "status": "ok",
   "ord": 363
  },
- "http://vivardent.be/vitioenotech/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.domainedelvie.be": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://septem-triones.com": {
   "status": "ok",
   "ord": 72,
@@ -107,10 +75,6 @@
  "http://www.closdetemme.be": {
   "status": "ok",
   "ord": 396
- },
- "http://www.fr.chateaubonbaron.be/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domainededoriemont.be/": {
   "status": "ok",
@@ -162,10 +126,6 @@
   "ord": 450,
   "provning": "oenotourisme",
   "utdrag": "ron c’est : une expertise unique en eco-oenotourisme la mise en valeur des domaines integres dans le"
- },
- "http://www.leclosdugermi.be": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.domaine-du-chenoy.com": {
   "status": "ok",
@@ -231,10 +191,6 @@
   "provning": "wine tasting",
   "utdrag": "we are a family who always had a love for wine making and wine tasting. instead of looking at others producing quality products,"
  },
- "http://www.vignobledumartinet.be": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.pietershofwijn.be": {
   "status": "ok",
   "ord": 177
@@ -261,10 +217,6 @@
  "http://www.vindegoffin.be": {
   "status": "ok",
   "ord": 17
- },
- "http://wwwvignobledesirault.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://coteauxdelince.be/": {
   "status": "ok",
@@ -354,10 +306,6 @@
   "provning": "degustations",
   "utdrag": "03 — decouverte visites & degustations decouvrez notre vignoble,"
  },
- "https://www.closdargenteuil.be": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vindeliege.be": {
   "status": "ok",
   "ord": 395
@@ -385,10 +333,6 @@
   "status": "ok",
   "ord": 72
  },
- "https://www.domainedebiamont.be/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.domainedublanccaillou.be/": {
   "status": "ok",
   "ord": 479
@@ -396,10 +340,6 @@
  "https://vinipeermontesi.be/": {
   "status": "ok",
   "ord": 224
- },
- "https://www.domainedemellemont.be": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.domeincuvelier.be/": {
   "status": "ok",
@@ -444,10 +384,6 @@
   "status": "ok",
   "ord": 615
  },
- "https://www.koudekot.be": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.lavigneestbelle.com/": {
   "status": "ok",
   "ord": 106,
@@ -470,10 +406,6 @@
   "provningssida": "https://www.diedrenoir.be/le-domaine/visiteguidee/",
   "bokning": "reservation",
   "pris": "environ 1 heure vignes, chai et degustation 18 € / personne trois cu"
- },
- "https://www.tourdetilice.be/en_GB": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.vignoble3rois.be/": {
   "status": "ok",
@@ -511,10 +443,6 @@
  "https://www.wijngoedthurholt.be": {
   "status": "ok",
   "ord": 386
- },
- "https://www.vignobledestempliers.be/vignobledestempliers.be": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.winetime.be": {
   "status": "ok",
@@ -588,5 +516,81 @@
  "http://www.wijngildeborgloon.be": {
   "status": "ok",
   "ord": 322
+ },
+ "http://http//:www.terresduval.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://%20https://www.sarments.be/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://wwwvignobledesirault.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.closdupontois.be": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.covae.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainedelvie.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.closdargenteuil.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://domainedelabouhouille.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fr.chateaubonbaron.be/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domainedebiamont.be/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://ww.cuveedesboscailles.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vignobledumartinet.be": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.domainedemellemont.be": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.koudekot.be": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vignobledestempliers.be/vignobledestempliers.be": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.leclosdugermi.be": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.schorpion.com": {
+  "status": "ok",
+  "ord": 116
+ },
+ "http://vivardent.be/vitioenotech/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.tourdetilice.be/en_GB": {
+  "status": "fel",
+  "fel": "HTTP 404"
  }
 }

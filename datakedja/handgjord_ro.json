@@ -1552,7 +1552,8 @@
   ],
   "lat": 45.178358,
   "lon": 28.804353,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n13171762485"
  },
  {
   "namn": "Crama Viisoara",
@@ -2759,7 +2760,8 @@
   "anmarkning": "Tel: +40 258 863 668",
   "lat": 46.310947,
   "lon": 23.718706,
-  "lage": "ort"
+  "lage": "ort",
+  "osm": "n11540015771"
  },
  {
   "namn": "Pivnita Sallai",

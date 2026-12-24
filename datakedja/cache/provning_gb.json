@@ -7,26 +7,6 @@
   "status": "ok",
   "ord": 48
  },
- "http://claylands.org.uk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://gourmetleaves.co.uk/vineyard/4580975663": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.fonthillglebewines.co.uk/pages/contact.html": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.chapelhousevineyard.co.uk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.exmoor-excellence.com/dunkery/home.htm": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://jonescoffeehouse.com/": {
   "status": "sparrad"
  },
@@ -54,10 +34,6 @@
   "ord": 164,
   "provning": "cellar door",
   "utdrag": "ished 1979 . email- harbournevineyard@gmail.com the cellar door shop at wittersham will close/has closed on 31st october 2"
- },
- "http://www.highdownvineyard.co.uk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.greatloxhill.co.uk": {
   "status": "ok",
@@ -101,10 +77,6 @@
   "utdrag": "tours & tastings | murmur y mor",
   "bokning": "reservation"
  },
- "http://www.priorsdeanvineyard.co.uk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ludlowvineyard.co.uk": {
   "status": "ok",
   "ord": 166
@@ -112,14 +84,6 @@
  "http://www.perchhillvineyard.com/": {
   "status": "ok",
   "ord": 3
- },
- "http://www.littleoakvineyard.co.uk": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.sealwoodcottage.co.uk": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://rodingtonvineyard.co.uk/": {
   "status": "ok",
@@ -157,10 +121,6 @@
   "status": "ok",
   "ord": 684
  },
- "http://www.wickhamvineyard.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.pebblebed.co.uk/": {
   "status": "ok",
   "ord": 1108,
@@ -172,17 +132,9 @@
   "status": "ok",
   "ord": 185
  },
- "http://yearlstone.co.uk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.squerryes.co.uk": {
   "status": "ok",
   "ord": 39
- },
- "https://Coming soon": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://thedellvineyard.co.uk": {
   "status": "ok",
@@ -273,10 +225,6 @@
   "utdrag": "visit high clandon twice winners of cellar door of the year experience our tour, talk, tasting fr",
   "bokning": "by appointment"
  },
- "https://breakybottom.co.uk": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://blackmountainvineyard.co.uk/": {
   "status": "ok",
   "ord": 5142
@@ -308,24 +256,12 @@
   "status": "ok",
   "ord": 204
  },
- "https://bhretreats.co.uk/vineyard-wine-tasting/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://carltontowers.co.uk/our-vineyard/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.itascawines.com": {
   "status": "ok",
   "ord": 483,
   "provning": "cellar door",
   "utdrag": "can transform your business. discover our cellar door in case you didn’t know, a ‘cellar door’ is the colloquia",
   "provningssida": "https://www.itascawines.com/our-winery/tasting-notes-reviews/"
- },
- "https://chateaumonty.com/chevelswarde/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://bridevalleyvineyard.com/": {
   "status": "ok",
@@ -419,10 +355,6 @@
   "provningssida": "https://www.cobblehillnorfolk.com/events/lunch-is-served",
   "bokning": "book now"
  },
- "https://eglantinevineyard.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://goosebeck.co.uk": {
   "status": "ok",
   "ord": 503,
@@ -449,10 +381,6 @@
  "https://healeyscyder.co.uk/tregoninny-vineyard/": {
   "status": "ok",
   "ord": 794
- },
- "https://cotswoldmanorestate.com/the-manor-vineyard/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://gwinllanconwy.co.uk": {
   "status": "ok",
@@ -486,10 +414,6 @@
  "https://londoncru.co.uk/": {
   "status": "ok",
   "ord": 221
- },
- "https://leckfordestate.co.uk/produce/grapes": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://hawkswoodvineyards.co.uk/": {
   "status": "ok",
@@ -719,10 +643,6 @@
   "status": "ok",
   "ord": 294
  },
- "https://wardenvineyard.org.uk": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://thebrownfarmer.com": {
   "status": "ok",
   "ord": 382,
@@ -764,10 +684,6 @@
   "provningssida": "https://crouchridge.com/cellar-door-menu/",
   "bokning": "book now"
  },
- "https://winnerhillvineyard.co.uk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://welland-valley-vineyard.com": {
   "status": "ok",
   "ord": 390
@@ -791,10 +707,6 @@
   "provningssida": "https://woodchurchwine.co.uk/pages/visit-us",
   "bokning": "booking",
   "pris": "kent wine. tours last about 1 hour and 30 minutes and cost £30 per person. book"
- },
- "https://woottonvineyard.com/#": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://tanhurstestate.co.uk/our-vineyard/": {
   "status": "ok",
@@ -823,10 +735,6 @@
   "ord": 449,
   "provning": "wine tasting",
   "utdrag": "e the vineyard vineyard tours, wine tasting classes, live music and a great menu that pair’s with our a"
- },
- "https://wroxetervineyard.co.uk/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://lympstonemanor.co.uk/vineyard-and-wine/the-vineyard/": {
   "status": "ok",
@@ -995,10 +903,6 @@
   "status": "ok",
   "ord": 414
  },
- "https://www.bothyvineyard.co.uk/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.albourneestate.co.uk": {
   "status": "ok",
   "ord": 570,
@@ -1071,10 +975,6 @@
   "ord": 588,
   "provning": "tasting",
   "utdrag": "tours book a guided tour or a grand tour and tasting here. book a tour discover our wi"
- },
- "https://www.buzzards-valley.co.uk/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.astleyvineyard.co.uk/": {
   "status": "ok",
@@ -1278,10 +1178,6 @@
   "pris": "d, the winemaking process, and the flavours in every glass. £16.95 per person find o",
   "bokning": "booking"
  },
- "https://www.elysianfieldsvineyard.co.uk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.domaineevremond.com": {
   "status": "ok",
   "ord": 511,
@@ -1374,10 +1270,6 @@
   "provningssida": "https://www.1276wines.co.uk/wine-tours",
   "bokning": "booking",
   "pris": "​ friday 2pm - 4pm saturday 2pm - 4pm ​ £40 per person bookin"
- },
- "http://www.hopevalleyvineyard.co.uk/Home.aspx": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.failand.farm": {
   "status": "ok",
@@ -1476,10 +1368,6 @@
   "utdrag": "ing & refunds store policy tours & afternoon tea vineyard & winery tour sparkling afternoon tea angels share contact us contact sub",
   "provningssida": "https://www.galleywood.wine/vineyard-winery-tour",
   "bokning": "booking"
- },
- "https://www.groombridgeplace.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.halfpennygreen.co.uk/": {
   "status": "ok",
@@ -1586,10 +1474,6 @@
   "provningssida": "https://hambledonvineyard.co.uk/pages/cellar-door-shop",
   "bokning": "booking"
  },
- "https://www.dawshillvineyard.co.uk": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.huxbear.co.uk/": {
   "status": "ok",
   "ord": 351
@@ -1608,10 +1492,6 @@
  "https://www.intheloopdrinks.co.uk": {
   "status": "ok",
   "ord": 766
- },
- "https://www.kentsgreenwine.co.uk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.housecoren.co.uk/": {
   "status": "ok",
@@ -1667,10 +1547,6 @@
   "utdrag": "renew your vows tour & taste book a tour & wine tasting celebration wine tasting private group tour and tasting",
   "provningssida": "https://www.hanwellwine.co.uk/product/tour/",
   "bokning": "booking"
- },
- "https://www.leventhorpevineyard.co.uk": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.leonardsleegardens.co.uk/": {
   "status": "ok",
@@ -1780,10 +1656,6 @@
   "status": "ok",
   "ord": 209
  },
- "https://www.oak-hill-wines.co.uk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.libavineyard.co.uk": {
   "status": "ok",
   "ord": 448
@@ -1880,14 +1752,6 @@
   "status": "ok",
   "ord": 404
  },
- "https://www.parvafarm.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.plumptonwine.co.uk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.offthelinevineyard.com/": {
   "status": "ok",
   "ord": 598,
@@ -1916,18 +1780,6 @@
   "provningssida": "https://rathfinnyestate.com/tour/wine-tasting/",
   "pris": "es across our still and sparkling portfolio. 45 minutes | £30 per person",
   "bokning": "booking"
- },
- "https://titchfieldvineyard.co.uk/home/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.plumpton.ac.uk/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.redhillestate.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.prettyfields.com/": {
   "status": "ok",
@@ -1992,10 +1844,6 @@
   "ord": 1052,
   "provning": "wine tasting",
   "utdrag": "head outdoors the simple pleasures vineyard and farm tours, wine tasting, woodland and countryside walks. then a friendly game or tw"
- },
- "https://www.sombornevalley.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.silverhandestate.com": {
   "status": "ok",
@@ -2073,10 +1921,6 @@
   "utdrag": "d toast the view \" countryfile magazine, 2022 ​ tours & tastings visit our beautiful wildflower-filled vineyard above",
   "provningssida": "https://www.stmartinsvineyard.co.uk/visit",
   "pris": "ard! ​ the self-guided tour and tasting combined costs £12 per person and und"
- },
- "https://www.suttonridgevineyard.co.uk (not currently live)": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.ridgeview.co.uk": {
   "status": "ok",
@@ -2231,10 +2075,6 @@
   "status": "ok",
   "ord": 471
  },
- "https://www.vinwinemerchants.com/": {
-  "status": "fel",
-  "fel": "HTTP 530"
- },
  "https://www.tyringhamwine.co.uk/": {
   "status": "ok",
   "ord": 115
@@ -2312,10 +2152,6 @@
   "provningssida": "https://www.westfisher.co.uk/bookings.html",
   "bokning": "booking",
   "pris": "with an additional carcuterie board for a light lunch for a£70, for four the price"
- },
- "https://www.whitternfarms.co.uk or www.whiteheronestate.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.tamarvalleyvineyard.co.uk/": {
   "status": "ok",
@@ -2465,13 +2301,181 @@
   "pris": "family and dog friendly vineyard tour price £12pp duration approx",
   "bokning": "book now"
  },
- "https://www.laverstokepark.co.uk/our-vineyard/": {
+ "https://Coming soon": {
   "status": "fel",
-  "fel": "ConnectTimeout"
+  "fel": "InvalidURL"
+ },
+ "http://www.sealwoodcottage.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fonthillglebewines.co.uk/pages/contact.html": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.highdownvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.exmoor-excellence.com/dunkery/home.htm": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://eglantinevineyard.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://leckfordestate.co.uk/produce/grapes": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://breakybottom.co.uk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://woottonvineyard.com/#": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://chateaumonty.com/chevelswarde/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://claylands.org.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chapelhousevineyard.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.priorsdeanvineyard.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://gourmetleaves.co.uk/vineyard/4580975663": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.groombridgeplace.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.littleoakvineyard.co.uk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bothyvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://carltontowers.co.uk/our-vineyard/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.buzzards-valley.co.uk/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://yearlstone.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://wroxetervineyard.co.uk/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.plumptonwine.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.kentsgreenwine.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.plumpton.ac.uk/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.leventhorpevineyard.co.uk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.suttonridgevineyard.co.uk (not currently live)": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "https://www.parvafarm.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.sombornevalley.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.whitternfarms.co.uk or www.whiteheronestate.com": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "https://www.oak-hill-wines.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinwinemerchants.com/": {
+  "status": "fel",
+  "fel": "HTTP 530"
+ },
+ "https://winnerhillvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.redhillestate.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://cotswoldmanorestate.com/the-manor-vineyard/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.dawshillvineyard.co.uk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bhretreats.co.uk/vineyard-wine-tasting/": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "https://www.polmassickvineyard.co.uk/": {
   "status": "fel",
   "fel": "ReadTimeout"
+ },
+ "https://wardenvineyard.org.uk": {
+  "status": "ok",
+  "ord": 1108,
+  "provning": "wine tastings",
+  "utdrag": "here from 11am to 4pm, where the team will be offering free wine tastings and a selection of our bedfordshire wines. you'll find us j",
+  "provningssida": "https://wardenvineyard.org.uk/talks-and-tastings/",
+  "bokning": "booking"
+ },
+ "http://www.wickhamvineyard.com/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.hopevalleyvineyard.co.uk/Home.aspx": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://titchfieldvineyard.co.uk/home/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.elysianfieldsvineyard.co.uk": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.laverstokepark.co.uk/our-vineyard/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  },
  "https://www.threechoirs.com": {
   "status": "fel",

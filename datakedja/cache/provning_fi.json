@@ -33,14 +33,6 @@
   "status": "ok",
   "ord": 207
  },
- "https://www.ciderberg.fi/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://viiniherman.valamo.fi/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://alahovi.com/": {
   "status": "ok",
   "ord": 139
@@ -69,10 +61,6 @@
   "status": "ok",
   "ord": 180
  },
- "https://www.heilan.fi/i/viinitila-ja-panimo/21/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.punaisentuvanviinitila.fi/": {
   "status": "ok",
   "ord": 377
@@ -100,5 +88,25 @@
  "https://tarkiainenwinery.com/": {
   "status": "ok",
   "ord": 886
+ },
+ "https://www.ciderberg.fi/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://viiniherman.valamo.fi/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://valamo.fi/myymalat/viinitila": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.heilan.fi/i/viinitila-ja-panimo/21/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.anolanranta.fi": {
+  "status": "ok",
+  "ord": 180
  }
 }

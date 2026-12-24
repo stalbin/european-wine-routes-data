@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-06-01T08:52:28Z",
-    "timestamp_areas_base": "2026-06-01T08:52:28Z",
+    "timestamp_osm_base": "2026-12-24T08:30:18Z",
+    "timestamp_areas_base": "2026-12-24T06:28:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -140,6 +140,23 @@
     "name": "Gastrovino",
     "source": "BAG",
     "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2753482331,
+  "lat": 51.7890957,
+  "lon": 4.7281559,
+  "tags": {
+    "addr:city": "Dordrecht",
+    "addr:housenumber": "302",
+    "addr:postcode": "3329LD",
+    "addr:street": "Zuidendijk",
+    "craft": "winery",
+    "name": "Bilderhof",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.smaakvanbilderhof.nl/"
   }
 },
 {
@@ -431,6 +448,18 @@
   }
 },
 {
+  "type": "node",
+  "id": 14066150864,
+  "lat": 52.0291853,
+  "lon": 6.6087804,
+  "tags": {
+    "check_date": "2026-08-01",
+    "craft": "winery",
+    "name": "Wijngaard Schepershof",
+    "website": "https://schepershof.nl/"
+  }
+},
+{
   "type": "way",
   "id": 141778906,
   "center": {
@@ -526,6 +555,20 @@
     "craft": "winery",
     "landuse": "vineyard",
     "name": "Wijnhoeve De Kleine Schorre"
+  }
+},
+{
+  "type": "way",
+  "id": 439386134,
+  "center": {
+    "lat": 52.1989764,
+    "lon": 5.1471416
+  },
+  "tags": {
+    "craft": "winery",
+    "email": "info@wijngaard-zonnestraal.nl",
+    "name": "Wijngaard Zonnestraal",
+    "website": "https://www.wijngaard-zonnestraal.nl/"
   }
 }
 

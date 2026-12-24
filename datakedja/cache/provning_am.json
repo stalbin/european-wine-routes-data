@@ -1,22 +1,10 @@
 {
- "https://araratbrandy.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.facebook.com/MomikWines": {
   "status": "andras"
- },
- "https://vanardi.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.alluria.wine/": {
   "status": "ok",
   "ord": 0
- },
- "https://www.armchampagne.am/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.facebook.com/ArAreniRestaurant": {
   "status": "andras"
@@ -69,6 +57,18 @@
  "https://zorahwines.com/": {
   "status": "ok",
   "ord": 858
+ },
+ "https://vanardi.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://araratbrandy.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.armchampagne.am/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.ijevangroup.am/": {
   "status": "fel",

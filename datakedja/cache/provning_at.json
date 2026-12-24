@@ -33,10 +33,6 @@
   "status": "ok",
   "ord": 235
  },
- "http://buschenschank-fleck.at": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://members.aon.at/moertingerol20/index.htm": {
   "status": "ok",
   "ord": 1381
@@ -72,10 +68,6 @@
  "http://angerhof-tschida.at": {
   "status": "ok",
   "ord": 560
- },
- "http://stockvogler.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://weinbau-gmeiner.at/": {
   "status": "ok",
@@ -143,10 +135,6 @@
   "status": "ok",
   "ord": 565
  },
- "http://weingutlenikus.at/": {
-  "status": "fel",
-  "fel": "HTTP 409"
- },
  "http://michaelariedmuellerwein.at/": {
   "status": "ok",
   "ord": 873,
@@ -173,22 +161,10 @@
   "bokning": "reservier",
   "vinstuga": "heurigen"
  },
- "http://winzerhof-eminger.at/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://winzerhof-sigl.at": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://tuerkenkeller.at": {
   "status": "ok",
   "ord": 14,
   "vinstuga": "heurigen"
- },
- "http://weinbau-rabold.at/wp/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://members.aon.at/schicha": {
   "status": "ok",
@@ -289,10 +265,6 @@
   "ord": 542,
   "vinstuga": "buschenschank"
  },
- "http://www.amon-wein.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.Weingut-Schwarzbauer.com": {
   "status": "ok",
   "ord": 176,
@@ -386,10 +358,6 @@
   "provningssida": "https://www.ausblick.wien/online-shop",
   "bokning": "reservier",
   "vinstuga": "buschenschank"
- },
- "http://www.autherith.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.artisanwines.at": {
   "status": "ok",
@@ -555,17 +523,9 @@
   "status": "ok",
   "ord": 151
  },
- "http://www.bruckner-wein.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bio-berger.at": {
   "status": "ok",
   "ord": 1023
- },
- "http://www.brunnenkeller.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bründlhof.at": {
   "status": "ok",
@@ -697,10 +657,6 @@
   "status": "ok",
   "ord": 14
  },
- "http://www.chateaukierling.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.buschenschank-hager.com": {
   "status": "ok",
   "ord": 150,
@@ -771,10 +727,6 @@
   "status": "ok",
   "ord": 297
  },
- "http://www.Winzerhof-Meyer.at": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.dasweingut.at": {
   "status": "ok",
   "ord": 234,
@@ -786,20 +738,12 @@
   "status": "ok",
   "ord": 327
  },
- "http://www.deutschkreutzerwein.at/": {
-  "status": "fel",
-  "fel": "HTTP 423"
- },
  "http://www.degn.at": {
   "status": "ok",
   "ord": 715,
   "provning": "verkostungen",
   "utdrag": "andweine traubensaft spirituosen betrieb weingarten keller verkostungen verkauf ab-hof & lieferung hinweise weinkarte / preisliste",
   "provningssida": "http://www.degn.at/betrieb/verkostungen"
- },
- "http://weingut-wind.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.derpieber.at/": {
   "status": "ok",
@@ -886,10 +830,6 @@
  },
  "http://www.dorf-meister.com": {
   "status": "sparrad"
- },
- "http://www.dreisiebner.biz": {
-  "status": "fel",
-  "fel": "HTTP 521"
  },
  "http://www.dolle.at": {
   "status": "ok",
@@ -1081,10 +1021,6 @@
  "http://www.facebook.com/regionenshop/": {
   "status": "andras"
  },
- "http://www.familienweingut-ackermann.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.etzwine.at": {
   "status": "ok",
   "ord": 1515,
@@ -1118,10 +1054,6 @@
   "status": "ok",
   "ord": 656,
   "vinstuga": "heuriger"
- },
- "http://www.fehlmann.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.felix-weinstock.at": {
   "status": "ok",
@@ -1204,10 +1136,6 @@
   "ord": 329,
   "vinstuga": "buschenschankguide"
  },
- "http://www.franz.bkf.at": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.flott-spitz.at": {
   "status": "ok",
   "ord": 50,
@@ -1263,10 +1191,6 @@
  "http://www.fischer-abhof.at": {
   "status": "ok",
   "ord": 303
- },
- "http://www.frauenhofer.at/unser-heuriger.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.dunkl-weine.com": {
   "status": "ok",
@@ -1352,10 +1276,6 @@
   "utdrag": "offnet mi - sa ab 16 uhr weingut: weinverkauf und verkostung mo-sa ab 9.00 - 12.00 & 14.00 - 18.00 uhr so 9.00 - 12.",
   "vinstuga": "buschenschank"
  },
- "http://www.gasthaus-monika.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.gamser.at/": {
   "status": "ok",
   "ord": 274
@@ -1363,10 +1283,6 @@
  "http://www.gaestehaus-klampfer.at": {
   "status": "ok",
   "ord": 335
- },
- "http://www.genussheuriger.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.frankweine.at": {
   "status": "ok",
@@ -1487,10 +1403,6 @@
   "ord": 226,
   "vinstuga": "buschenschank"
  },
- "http://www.graf-loiben.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.grebenz.at": {
   "status": "ok",
   "ord": 0
@@ -1507,10 +1419,6 @@
   "utdrag": "en fur den besuch unseres buschenschanks und unserer vinothek . außerdem mochten wir ihnen unsere leidenschaftlich erzeug",
   "provningssida": "http://www.gratzer-sandriester.at/pages/galerie.php?cat=/vinothek",
   "vinstuga": "buschenschank"
- },
- "http://www.grinzens.tirol.gv.at/system/web/zusatzseite.aspx?detailonr=220048855": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.gowerlhaus.at/": {
   "status": "ok",
@@ -1578,10 +1486,6 @@
   "status": "ok",
   "ord": 344,
   "vinstuga": "heuriger"
- },
- "http://www.guentherwendelin.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.gschweicher.at": {
   "status": "ok",
@@ -1653,10 +1557,6 @@
   "status": "ok",
   "ord": 2
  },
- "http://www.gugumuck.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.hagenbuechl.at": {
   "status": "ok",
   "ord": 376,
@@ -1709,10 +1609,6 @@
  },
  "http://www.hainzl-jauk.at": {
   "status": "sparrad"
- },
- "http://www.haslinger-weine.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.gut-moser.at": {
   "status": "ok",
@@ -1996,10 +1892,6 @@
   "status": "ok",
   "ord": 331
  },
- "http://www.holzer-wein.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.holzhammer.at": {
   "status": "ok",
   "ord": 474,
@@ -2012,14 +1904,6 @@
  "http://www.hauleitner.at": {
   "status": "ok",
   "ord": 25
- },
- "http://www.huber-wein.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.holzmichl.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.holzapfel.at": {
   "status": "ok",
@@ -2143,17 +2027,9 @@
   "status": "ok",
   "ord": 370
  },
- "http://www.kalmuck.at/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.igler-weingut.at": {
   "status": "ok",
   "ord": 1087
- },
- "http://www.kamptalweingut.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.kamptnerwein.at": {
   "status": "ok",
@@ -2174,10 +2050,6 @@
  "http://www.kapellenhof.at": {
   "status": "ok",
   "ord": 130
- },
- "http://www.keiblinger-wein.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.justrust.at": {
   "status": "ok",
@@ -2215,14 +2087,6 @@
   "provningssida": "https://www.kerschbaum.at/en/tasting.html",
   "provning": "tasting room",
   "utdrag": "mmerse yourself in the world of blaufrankisch. our shop and tasting room is located directly next to the entrance of horitschon. her"
- },
- "http://www.ja-schuckert.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.kellerviertel-heiligenbrunn.at/bauer.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.keringer.at": {
   "status": "ok",
@@ -2335,10 +2199,6 @@
   "status": "ok",
   "ord": 1252
  },
- "http://www.kolm.cc": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.konrad-loiben.at": {
   "status": "ok",
   "ord": 381,
@@ -2401,10 +2261,6 @@
   "provningssida": "https://www.kracher.at/verkostungen?email=lauren081194%40yahoo.com",
   "bokning": "anmeldung",
   "pris": "kleine verkostung 7 weine zur auswahl € 10,- pro person"
- },
- "http://www.kranixfeld-fischl.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.krell.at": {
   "status": "ok",
@@ -2503,10 +2359,6 @@
   "ord": 243,
   "vinstuga": "buschenschank"
  },
- "http://www.kuna.at": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.kremser-keller.at/": {
   "status": "ok",
   "ord": 458,
@@ -2567,10 +2419,6 @@
   "provning": "weinverkostung",
   "utdrag": "h erfolgter terminabsprache, fur eine fachlich kommentierte weinverkostung unseren betrieb zu besuchen. gerne versenden wir unse",
   "vinstuga": "heurigen"
- },
- "http://www.lang-schigan.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.kurt-angerer.at": {
   "status": "ok",
@@ -2738,18 +2586,10 @@
   "status": "ok",
   "ord": 281
  },
- "http://www.jo-platt.at": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.lackner-der-heurige.com": {
   "status": "ok",
   "ord": 155,
   "vinstuga": "heurige"
- },
- "http://www.malloth-weine.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.maitz.co.at": {
   "status": "ok",
@@ -2857,10 +2697,6 @@
   "status": "ok",
   "ord": 628
  },
- "http://www.markusaltenburger.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.lutschburger-stubn.at/": {
   "status": "ok",
   "ord": 1473,
@@ -2869,10 +2705,6 @@
  "http://www.mgsol.at": {
   "status": "ok",
   "ord": 411
- },
- "http://www.mittisvino.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.mantler31.at": {
   "status": "ok",
@@ -2883,10 +2715,6 @@
   "ord": 1051,
   "provning": "kellerfuhrung",
   "utdrag": "unsere weine bei einer kommentierten degustation inklusive kellerfuhrung. schenken"
- },
- "http://www.moesslinger.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.migsich.at": {
   "status": "ok",
@@ -2923,10 +2751,6 @@
  "http://www.musterstubn.at": {
   "status": "ok",
   "ord": 0
- },
- "http://www.muehlfeldhof.at": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.moerbischamsee.at": {
   "status": "ok",
@@ -3027,10 +2851,6 @@
   "status": "ok",
   "ord": 436
  },
- "http://www.gausterer69.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.nolzwein.at": {
   "status": "ok",
   "ord": 385,
@@ -3057,10 +2877,6 @@
   "provningssida": "https://www.manfred-weiss.at/verkostung/",
   "provning": "verkostung",
   "utdrag": "wein- verkostung wein lasst sich am besten dort entdecken, wo er entsteht. w"
- },
- "http://www.oleanderhof-kroyer.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.oberschil-rieger.at": {
   "status": "ok",
@@ -3276,10 +3092,6 @@
   "status": "ok",
   "ord": 2036
  },
- "http://www.pollak.co.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.pitnauer.com": {
   "status": "ok",
   "ord": 1131
@@ -3295,14 +3107,6 @@
   "status": "ok",
   "ord": 211
  },
- "http://www.pollerhof.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.presshausheuriger.jimdo.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.prechtl.at": {
   "status": "ok",
   "ord": 55
@@ -3311,10 +3115,6 @@
   "status": "ok",
   "ord": 281,
   "vinstuga": "buschenschenke"
- },
- "http://www.pwg-stierschneider.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.nothnagl.at": {
   "status": "ok",
@@ -3360,14 +3160,6 @@
   "provning": "verkostung",
   "utdrag": "+43 664 132 12 47 weingut@rainprecht.at wein­verkostung mit jause lust auf einen gemutlichen abend mit ihren freu",
   "vinstuga": "heuriger"
- },
- "http://www.pension-sommerhof.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.radetzky-weingut.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.raser-bayer.at": {
   "status": "ok",
@@ -3430,10 +3222,6 @@
   "ord": 300,
   "provning": "verkostung",
   "utdrag": "itzenklasse! gerne laden wir sie zu einer verkostung ein!"
- },
- "http://www.reischuetz.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.reblausexpress.at": {
   "status": "ok",
@@ -3504,10 +3292,6 @@
   "status": "ok",
   "ord": 51
  },
- "http://www.roland-one.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.riegelnegg-karl.at": {
   "status": "ok",
   "ord": 732,
@@ -3526,10 +3310,6 @@
  "http://www.ritterwein.at": {
   "status": "ok",
   "ord": 0
- },
- "http://www.rundkeller-duerr.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.polzwachau.at": {
   "status": "ok",
@@ -3554,10 +3334,6 @@
   "status": "ok",
   "ord": 300,
   "vinstuga": "heuriger"
- },
- "http://www.röstkork.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.sauerstingl.at": {
   "status": "ok",
@@ -3640,10 +3416,6 @@
   "ord": 758,
   "provning": "weinverkostungen",
   "utdrag": "m herzlich willkommen und aufgehoben zu sein. egal ob bei weinverkostungen, im weingarten und bei kellerfuhrungen oder im rahmen komme"
- },
- "http://www.schluesselhof-gausterer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.rebveredelung.at": {
   "status": "ok",
@@ -3728,10 +3500,6 @@
   "utdrag": "& fotos mehr weinstraße trifft kasestraße weinverkostung mit dem bregenzerwald mehr sommerwein pak",
   "provningssida": "https://www.schoefmann.at/de/pages/news-erste-schoefmann-online-weinverkostung-53-1-0-1.aspx"
  },
- "http://www.samenkoenig.at": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
  "http://www.rothschaedl.com": {
   "status": "ok",
   "ord": 1023,
@@ -3739,10 +3507,6 @@
   "utdrag": "navigation umschalten startseite weine weine uber uns weinverkostung winzer-zimmer picknick shop weine wichtige mitteilung! im",
   "provningssida": "https://www.rothschaedl.com/wp/weine/weinverkostungen/",
   "bokning": "anmeldung"
- },
- "http://www.schrauf.at/default.aspx?siid=4&laid=1": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.schlossweingut-malteser-ritterorden.at": {
   "status": "ok",
@@ -3773,10 +3537,6 @@
  "http://www.schoissengeyer.at": {
   "status": "ok",
   "ord": 4
- },
- "http://www.schwarzl-weine.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.schmidlhof.at": {
   "status": "ok",
@@ -3823,10 +3583,6 @@
   "status": "ok",
   "ord": 597,
   "vinstuga": "heuriger"
- },
- "http://www.schwayer.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.schneiderannerl.at": {
   "status": "ok",
@@ -4032,10 +3788,6 @@
   "provningssida": "https://www.staudenmayer.at/weinbau/vinohtek/",
   "vinstuga": "heurigen"
  },
- "http://www.stopfer-weine.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.stocker-wein.at/": {
   "status": "ok",
   "ord": 20
@@ -4154,10 +3906,6 @@
   "utdrag": "zuruck vinothek gelber muskateller 2025 trocken,",
   "vinstuga": "heuriger"
  },
- "http://www.trastaller.com/index.html": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.toifl-wein.at": {
   "status": "ok",
   "ord": 145
@@ -4255,10 +4003,6 @@
   "ord": 390,
   "vinstuga": "buschenschank"
  },
- "http://www.seegut-lentsch.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.trummerwein.at": {
   "status": "ok",
   "ord": 918,
@@ -4291,10 +4035,6 @@
   "status": "ok",
   "ord": 12
  },
- "http://www.vintage-neumayer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vino-hofer.at": {
   "status": "ok",
   "ord": 621,
@@ -4321,10 +4061,6 @@
  "http://www.voglerweine.at": {
   "status": "ok",
   "ord": 38
- },
- "http://www.vinothek-rechnitz.at/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.ungerwein.at": {
   "status": "ok",
@@ -4415,10 +4151,6 @@
   "status": "ok",
   "ord": 291,
   "vinstuga": "heuriger"
- },
- "http://www.wein-diem.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vomhof-nuster.at": {
   "status": "ok",
@@ -4513,18 +4245,10 @@
   "status": "ok",
   "ord": 426
  },
- "http://www.schoenberger.eu": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.weinbau-bauer.at/": {
   "status": "ok",
   "ord": 8,
   "vinstuga": "heuriger"
- },
- "http://www.wein-sommer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.wein-strahammer.at": {
   "status": "ok",
@@ -4608,10 +4332,6 @@
   "utdrag": "nen. besuchen sie unsere gastraume stobern sie durch unsere vinothek und lassen sie sich schon mal das wasser im mund zusammenla",
   "vinstuga": "heurigen"
  },
- "http://www.weinbau-friedlmayer.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.weinbau-frey.com": {
   "status": "ok",
   "ord": 24
@@ -4634,10 +4354,6 @@
   "utdrag": "ilosophie aktuelles pop-up by lisa & lucas jobs weinverkostung kontakt fur firmen anreise starts",
   "provningssida": "https://www.urbanihof.at/weinverkostung-wachau/",
   "bokning": "buchen"
- },
- "http://www.weinbau-eitler.at/index.php/ab-hof-verkauf": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weinbau-gorth.at": {
   "status": "ok",
@@ -4690,10 +4406,6 @@
   "status": "ok",
   "ord": 638
  },
- "http://www.weinbau-humpel.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinbau-herrmann.com": {
   "status": "ok",
   "ord": 151,
@@ -4733,10 +4445,6 @@
  "http://www.weinbau-griessbacher.at": {
   "status": "ok",
   "ord": 199
- },
- "http://www.sternenweine.at": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.weinbau-grill.at": {
   "status": "ok",
@@ -4796,10 +4504,6 @@
   "utdrag": "uhe verkosten mochtest, vereinbaren wir gerne einen termin. verkostungen sind fur einzelpersonen und gruppen moglich. ruf uns bitte",
   "vinstuga": "heuriger"
  },
- "http://www.weinbau-mayer.at/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weinbau-menhart.at": {
   "status": "ok",
   "ord": 339,
@@ -4810,10 +4514,6 @@
   "ord": 1024,
   "vinstuga": "heurigen"
  },
- "http://www.weinbau-reiter.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinbau-linder.at": {
   "status": "ok",
   "ord": 85,
@@ -4822,10 +4522,6 @@
  "http://www.weinbau-parisch.at": {
   "status": "ok",
   "ord": 76
- },
- "http://www.weinbau-poeschl.at": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.weinbau-sailer.at": {
   "status": "ok",
@@ -4891,10 +4587,6 @@
   "provning": "verkostung",
   "utdrag": "of niederosterreich unsere weine haben bei der verkostung best of niederosterreich sehr gut abgeschnitten - wir freue"
  },
- "http://www.weinbau-teufner.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinbau-haller.at": {
   "status": "ok",
   "ord": 405
@@ -4906,10 +4598,6 @@
  "http://www.weinbau-schiel.at": {
   "status": "ok",
   "ord": 1028
- },
- "http://www.weinbau-tuchny.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weinbau-strom.at": {
   "status": "ok",
@@ -4963,14 +4651,6 @@
   "provning": "verkostungen",
   "utdrag": "uelles im moment gibt es keine neuigkeiten service verkostungen mit buffet (gegen voranmeldung) fuhren wir mit unseren kund"
  },
- "http://www.weinbau-schrammel.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weinbaugerstl.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinbau-weber.at/": {
   "status": "ok",
   "ord": 199,
@@ -5018,10 +4698,6 @@
   "provningssida": "https://www.weinbaugraf.at/index.php%EF%B9%96id=8.html",
   "vinstuga": "heurigen"
  },
- "http://www.weinbauminnich.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinbau-nekowitsch.at": {
   "status": "ok",
   "ord": 169
@@ -5048,10 +4724,6 @@
   "provning": "weinverkostung",
   "utdrag": "15. okt. 1. bio-weinverkostung in schladming lesen sie mehr...",
   "provningssida": "https://www.weinbau-thuenauer.com/2020/10/1-bio-weinverkostung-in-schladming/"
- },
- "http://www.weinbaufitzka.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.weinbauzeck.at": {
   "status": "ok",
@@ -5212,18 +4884,10 @@
   "status": "ok",
   "ord": 143
  },
- "http://www.weingut-bischof.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weinbauheuriger-winter.at": {
   "status": "ok",
   "ord": 151,
   "vinstuga": "heurigen"
- },
- "http://www.weingut-angerhof.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.weinbauobermann.at": {
   "status": "ok",
@@ -5265,10 +4929,6 @@
   "provning": "weinverkostung",
   "utdrag": "cript eingeschaltet sein! besuche uns im weinkeller weinverkostung im eigenen weinkeller in unserem weingut. ideal fur gebu",
   "vinstuga": "heurigen"
- },
- "http://www.weinbaubauer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-blaha.at": {
   "status": "ok",
@@ -5502,10 +5162,6 @@
   "provning": "verkostung",
   "utdrag": "ung und in hoffentlich baldiger zukunft auf eine gemeinsame verkostung in meinem weingut. ihre theresia gabriel-berger",
   "vinstuga": "buschenschank"
- },
- "http://www.weingut-gold.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-fuernkranz.at": {
   "status": "ok",
@@ -5742,10 +5398,6 @@
   "status": "ok",
   "ord": 26
  },
- "http://www.weingut-kieslinger.at": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.weingut-im-himmelreich.at": {
   "status": "ok",
   "ord": 1796,
@@ -5944,14 +5596,6 @@
   "status": "ok",
   "ord": 918,
   "vinstuga": "buschenschank"
- },
- "http://www.weingut-duschanek.at/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.weingut-muellner.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-mayr.at": {
   "status": "ok",
@@ -6161,10 +5805,6 @@
   "status": "ok",
   "ord": 400
  },
- "http://www.weingut-reiterer.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.weingut-reinisch.at": {
   "status": "ok",
   "ord": 37
@@ -6211,10 +5851,6 @@
  "http://www.weingut-schabl.at": {
   "status": "ok",
   "ord": 454
- },
- "http://www.weingut-gutjahr.at": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.weingut-reischl.at": {
   "status": "ok",
@@ -6266,10 +5902,6 @@
   "status": "ok",
   "ord": 197,
   "vinstuga": "heuriger"
- },
- "http://www.weingut-schrammel.at/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-schulz.at": {
   "status": "ok",
@@ -6363,10 +5995,6 @@
   "provningssida": "https://www.weingut-salomon.at/unser-offener-keller/",
   "bokning": "anmeldung",
   "vinstuga": "heuriger"
- },
- "http://www.weingut-stelzl.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-sommer.at": {
   "status": "ok",
@@ -6790,10 +6418,6 @@
   "status": "ok",
   "ord": 311
  },
- "http://www.weingutleindl.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.weingutmuster.at": {
   "status": "ok",
   "ord": 45,
@@ -6866,10 +6490,6 @@
   "bokning": "nach vereinbarung",
   "pris": "ren sie viele interessante details uber unseren wein. preis 20 €/person i nkludier",
   "vinstuga": "heuriger"
- },
- "http://www.weingutschlossberg.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.weinguthess.at": {
   "status": "ok",
@@ -7117,10 +6737,6 @@
   "status": "ok",
   "ord": 351
  },
- "http://www.weinhofhirschmugl.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinhof-wachtler.at": {
   "status": "ok",
   "ord": 8
@@ -7250,14 +6866,6 @@
   "utdrag": "hier geht es zu den produkten die qual der wahl weinverkostung noch nicht sicher ob sie den richtigen gefunden haben? kein",
   "bokning": "buchen"
  },
- "http://www.weinwerk-burgenland.at": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.weissenkirchen-wachau.at/urlaub-in-weissenkirchen/wein/vinothek-thal-wachau.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.wenzina.at": {
   "status": "ok",
   "ord": 89
@@ -7331,10 +6939,6 @@
   "provning": "weinprobe",
   "utdrag": "anstaltungen oder mittels probierpake t . o derbei einer weinprobe im neuen verkostungsraum . >> online einen termin buchen",
   "bokning": "buchen"
- },
- "http://www.winelife.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.winzer-hellmer.at": {
   "status": "ok",
@@ -7411,10 +7015,6 @@
   "ord": 1074,
   "vinstuga": "heurigen"
  },
- "http://www.wellenspiel.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.winzerhof-geppel.at": {
   "status": "ok",
   "ord": 713,
@@ -7446,10 +7046,6 @@
   "provning": "verkostung",
   "utdrag": "der qualitat unserer weine und genießen sie eine gemutliche verkostung bei uns am hof. neben dem ab-hof-verkauf ( nach telefon"
  },
- "http://www.winzerhof-czipin.at": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.winzerhof-leidenfrost.at": {
   "status": "ok",
   "ord": 65
@@ -7459,10 +7055,6 @@
   "ord": 184,
   "provning": "weinverkostungen",
   "utdrag": "stung der weine vom winzerhof lang. verkauf und weinverkostungen nach telefonischer vereinbarung unter der tel. nr"
- },
- "http://www.winzerhof-fischer.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.winzerhof-duerauer.at": {
   "status": "ok",
@@ -7489,14 +7081,6 @@
   "utdrag": "r eine angenehme erfrischung. im anschluss wurden bei einer weinverkostung ausgewahlte weine gemeinsam mit einem italienisch inspirier",
   "provningssida": "https://www.winzerhof-mantler.at/erleben/",
   "bokning": "anmeldung"
- },
- "http://www.winzerhof-haiderer.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.winzerhof-rosenberger.at": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.winzerhof-em.at": {
   "status": "ok",
@@ -7543,10 +7127,6 @@
  "http://www.winzerhof-walzer.at/": {
   "status": "ok",
   "ord": 133
- },
- "http://www.winzerhof-scheit.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.winzerhof-rohrhofer.at": {
   "status": "ok",
@@ -7677,10 +7257,6 @@
   "status": "ok",
   "ord": 127
  },
- "http://www.zissler.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.woelk-weine.at": {
   "status": "ok",
   "ord": 1351
@@ -7744,10 +7320,6 @@
   "status": "ok",
   "ord": 105
  },
- "https://aschauerwein.at/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.winzerhof-mayr.at": {
   "status": "ok",
   "ord": 554,
@@ -7779,10 +7351,6 @@
   "utdrag": "overview kellerfuhrung explore hoch",
   "provningssida": "https://1196.at/cellar-tour",
   "bokning": "buchen"
- },
- "http://www.zwillingsstueberl.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://bioweingut-heideboden.at/": {
   "status": "ok",
@@ -7829,10 +7397,6 @@
   "status": "ok",
   "ord": 1400,
   "vinstuga": "heuriger"
- },
- "http://www.weinideen.at": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://cat-wine.at/": {
   "status": "ok",
@@ -7944,10 +7508,6 @@
   "utdrag": "kellerfuhrung",
   "provningssida": "https://elfenhof.at/pages/kellerfuhrung"
  },
- "https://erzherzog.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://buschenschank-taschler-wien.eatbu.com/": {
   "status": "ok",
   "ord": 511,
@@ -7993,10 +7553,6 @@
   "status": "ok",
   "ord": 242,
   "vinstuga": "buschenschank"
- },
- "https://goberwein.at/der-picknick-rucksack/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://goldenits.at/": {
   "status": "ok",
@@ -8095,10 +7651,6 @@
  "https://gasthaus-naehrer.com": {
   "status": "ok",
   "ord": 475
- },
- "https://heurigerpichler.net/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://habreswein.at/": {
   "status": "ok",
@@ -8233,10 +7785,6 @@
   "status": "ok",
   "ord": 34
  },
- "https://lippitz.biz": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://koch-weine.at/": {
   "status": "ok",
   "ord": 617,
@@ -8281,10 +7829,6 @@
  "https://pratsch.at": {
   "status": "ok",
   "ord": 1157
- },
- "https://proidl.at/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://lehensteiner-wachau.at/": {
   "status": "ok",
@@ -8366,14 +7910,6 @@
  "https://osternacherhof.at": {
   "status": "ok",
   "ord": 394
- },
- "https://shop.weinbau-wagner.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://seidlwein.at/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://neckenmarkt.at/": {
   "status": "ok",
@@ -8649,10 +8185,6 @@
   "utdrag": "rede ist dahin. offnungszeiten vinothek: montag – samstag von 10:00 – 18:00 uhr weingut mul",
   "provningssida": "https://weingut-mueller.at/weingut/#weingut-scroll"
  },
- "https://weingut-ottmann.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://weingut-latschka.com": {
   "status": "ok",
   "ord": 425
@@ -8661,10 +8193,6 @@
   "status": "ok",
   "ord": 762,
   "vinstuga": "buschenschank"
- },
- "https://weingut-pillersdorf.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://weingut-edl.at": {
   "status": "ok",
@@ -8690,10 +8218,6 @@
  "https://weingut-schierer.at/": {
   "status": "ok",
   "ord": 568
- },
- "https://weinerlebnis-wippel.at/de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://weingut-steininger.at/": {
   "status": "ok",
@@ -8857,10 +8381,6 @@
   "provning": "weinverkostungen",
   "utdrag": "lust auf mehr genuss? hier sind sie richtig! exlusive weinverkostungen, genussboxen fur zuhause, gefullte picknick-rucksacke und"
  },
- "https://winzerhof.lichtenberger.bkf.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://weingutchristen.at": {
   "status": "ok",
   "ord": 721,
@@ -8877,10 +8397,6 @@
   "provning": "verkostung",
   "utdrag": "rb weinverkauf und verkostung in karnten fur weinliebhaber in",
   "vinstuga": "buschenschank"
- },
- "https://www.": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://weinbau-poetsch.at/": {
   "status": "ok",
@@ -9243,10 +8759,6 @@
   "ord": 2300,
   "vinstuga": "buschenschank"
  },
- "https://www.buschenschank-spindler.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.buschenschank-leitinger.at/": {
   "status": "ok",
   "ord": 60,
@@ -9274,17 +8786,9 @@
   "ord": 473,
   "vinstuga": "buschenschank"
  },
- "https://www.butzundstingl.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.daschl.at/": {
   "status": "ok",
   "ord": 253
- },
- "https://www.charlyrol.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://wwurm.at": {
   "status": "ok",
@@ -9295,18 +8799,10 @@
   "ord": 536,
   "vinstuga": "buschenschank"
  },
- "https://www.der-bader.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://weingut-kamper.at/": {
   "status": "ok",
   "ord": 233,
   "vinstuga": "heurigen"
- },
- "https://www.ceidl.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.buschenschank-paierl.at/": {
   "status": "ok",
@@ -9682,10 +9178,6 @@
   "status": "ok",
   "ord": 85
  },
- "https://www.georgpreisinger.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.forster-weinbau.com": {
   "status": "ok",
   "ord": 115
@@ -9730,10 +9222,6 @@
   "ord": 702,
   "vinstuga": "heuriger"
  },
- "https://www.fritsch-wein.at/#buschenschank": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://www.eichlerwein.at": {
   "status": "ok",
   "ord": 303
@@ -9756,17 +9244,9 @@
   "ord": 420,
   "vinstuga": "buschenschank"
  },
- "https://www.familie-ettenauer.at/unser-heurigen/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.grasl-wein.at": {
   "status": "ok",
   "ord": 260
- },
- "https://www.gritsch.at/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.grassl.wine/": {
   "status": "ok",
@@ -9793,10 +9273,6 @@
  "https://www.gross.at/": {
   "status": "ok",
   "ord": 519
- },
- "https://www.gruber-roeschitz.bio/page/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.gruendl-labuttendorf.at/": {
   "status": "ok",
@@ -9867,10 +9343,6 @@
   "status": "ok",
   "ord": 561,
   "vinstuga": "heurigen"
- },
- "https://www.hauerhof.at/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.hausgnost-weingenuss.at": {
   "status": "ok",
@@ -10008,10 +9480,6 @@
   "ord": 75,
   "vinstuga": "heuriger"
  },
- "https://www.hof-leopolddick.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.hochleitnersheuriger.at/": {
   "status": "ok",
   "ord": 321,
@@ -10046,14 +9514,6 @@
  "https://www.hahnekamp-sailer.at/": {
   "status": "ok",
   "ord": 211
- },
- "https://www.hofbauer-weine.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.https://winzerhof-allacher.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.huberwein.at/": {
   "status": "ok",
@@ -10298,10 +9758,6 @@
   "status": "ok",
   "ord": 369
  },
- "https://www.kuruzzen.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.iby-lehrner.at": {
   "status": "ok",
   "ord": 807
@@ -10382,10 +9838,6 @@
   "utdrag": "egeistern. davon uberzeugen kann man sich bei individuellen verkostungen am weingut sowie am heurigen der familie lahrnsteig. ein be",
   "vinstuga": "heuriger"
  },
- "https://www.lakovits-weine.at/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.laczko.at/": {
   "status": "ok",
   "ord": 188
@@ -10447,10 +9899,6 @@
   "provning": "vinothek",
   "utdrag": "kt media bewertungen essen & trinken mittagsmenu a la carte vinothek events hochzeiten hochzeitsgarten events im kastell faq off",
   "provningssida": "https://www.kastellstegersbach.at/gasthaus/vinothek/"
- },
- "https://www.marcellos.at/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.loeffler-winklhofer.at/": {
   "status": "ok",
@@ -10533,14 +9981,6 @@
   "status": "ok",
   "ord": 1642,
   "vinstuga": "heuriger"
- },
- "https://www.mueller-weine.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.moni-sepp.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.kohl-weine.at/": {
   "status": "ok",
@@ -10721,10 +10161,6 @@
   "status": "ok",
   "ord": 855
  },
- "https://www.pferschy-seper.at/events/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.ploiner.at/": {
   "status": "ok",
   "ord": 69,
@@ -10810,10 +10246,6 @@
   "provning": "kellerfuhrung",
   "utdrag": "auf sb basis ab hof verkauf - aktuelle offnungszeiten kellerfuhrung und weinverkostungen nach telefonischer terminvereinbarung",
   "vinstuga": "buschenschankkalender"
- },
- "https://www.projekthoell.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.landrichter-pfeiffer.at": {
   "status": "ok",
@@ -11239,10 +10671,6 @@
   "ord": 682,
   "vinstuga": "heuriger"
  },
- "https://www.strohmeier.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.supperer.at/": {
   "status": "ok",
   "ord": 892,
@@ -11259,14 +10687,6 @@
  "https://www.steiner67er.at/": {
   "status": "ok",
   "ord": 256
- },
- "https://www.szigeti.at/de/kontakt": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.storchennest-event.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.sieme-weingueter.at/": {
   "status": "ok",
@@ -11307,10 +10727,6 @@
   "status": "ok",
   "ord": 883
  },
- "https://www.thomas-leithner.at/vvm/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.pluschkovits.at/": {
   "status": "ok",
   "ord": 1472,
@@ -11338,10 +10754,6 @@
   "utdrag": "6,70 € vinothek vinothek veranstaltungen ve",
   "provningssida": "https://www.weingut-stift-klosterneuburg.at/content/vinothek"
  },
- "https://www.toifl.at/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.tallian-wein.at/": {
   "status": "ok",
   "ord": 179
@@ -11360,10 +10772,6 @@
   "utdrag": "a & so 9-12 uhr wir bitten um telefonischer voranmeldung weinverkostung anfragen weinerlebnis am",
   "provningssida": "https://www.trabos.at/Weinverkostung_Kontakt",
   "vinstuga": "buschenschank"
- },
- "https://www.tourismus-badsauerbrunn.at/heurige.html": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.trattnachtaler-weinhaus.at": {
   "status": "ok",
@@ -11509,10 +10917,6 @@
   "pris": "erpreise preis fur 1 nacht ab 01.01.2027 doppelzimmer: 125,00 euro einzelzimmer: 80,0",
   "vinstuga": "heurigen"
  },
- "https://www.vinumcarinthija.at/Home": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.schneeberger-moerbisch.at/": {
   "status": "ok",
   "ord": 322
@@ -11547,10 +10951,6 @@
   "status": "ok",
   "ord": 49,
   "vinstuga": "buschenschank"
- },
- "https://www.weber-weine.at/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.wagentristl.com/": {
   "status": "ok",
@@ -11610,17 +11010,9 @@
   "ord": 401,
   "vinstuga": "buschenschank"
  },
- "https://www.wein-meierhof.at/home/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.wein-genussgut.com/": {
   "status": "ok",
   "ord": 506
- },
- "https://www.wein.varsits.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.wallnerwein.at/": {
   "status": "ok",
@@ -11642,10 +11034,6 @@
   "status": "ok",
   "ord": 835
  },
- "https://www.wein-taferner.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weinbau-fruehwirth.com/": {
   "status": "ok",
   "ord": 244,
@@ -11655,10 +11043,6 @@
  "https://www.taubenschuss.at": {
   "status": "ok",
   "ord": 1111
- },
- "https://www.weinausoberoesterreich.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.trippelgut.at": {
   "status": "ok",
@@ -11738,10 +11122,6 @@
   "status": "ok",
   "ord": 392
  },
- "https://www.weinbau-maier.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weinbau-kaiser.at": {
   "status": "ok",
   "ord": 276,
@@ -11806,10 +11186,6 @@
   "status": "ok",
   "ord": 267
  },
- "https://www.weinbau-scharf.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weinbau-neumann.at": {
   "status": "ok",
   "ord": 209,
@@ -11824,10 +11200,6 @@
   "status": "ok",
   "ord": 334,
   "vinstuga": "heuriger"
- },
- "https://www.weinbau-schenk.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weinbau-lendl.at/": {
   "status": "ok",
@@ -11860,10 +11232,6 @@
   "status": "ok",
   "ord": 370,
   "vinstuga": "heurigen"
- },
- "https://www.weinbau-scharl.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weinbau-schweifer.at/index.php": {
   "status": "ok",
@@ -11905,10 +11273,6 @@
   "utdrag": "lles kontakt +43 699 117 26 457 home zum betrieb weinverkostung & betriebsbesichtigung seminare standesamt wein",
   "provningssida": "https://www.weinbau-gmeiner.at/weinverkostung/"
  },
- "https://www.weinbau-zambach.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weinbau-wiedermann.at": {
   "status": "ok",
   "ord": 848
@@ -11938,10 +11302,6 @@
  "https://www.weinbau-wissmann.com/": {
   "status": "ok",
   "ord": 157
- },
- "https://www.weinbaukarl.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weinbausimonides.at/": {
   "status": "ok",
@@ -12043,10 +11403,6 @@
   "utdrag": "n top 10% rabatt fur all ihre ab hof einkaufe. online-weinverkostung und videothek zusatzlich zu individuellen terminen vor or",
   "pris": "0 gewinnt inkl. aufstrichbrote oder wurst- und kaseplatte: 33,00 € pro pax bei all"
  },
- "https://www.weingut-bohrn.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-brandl.at/": {
   "status": "ok",
   "ord": 163
@@ -12054,10 +11410,6 @@
  "https://www.weingartmann.at/": {
   "status": "ok",
   "ord": 399
- },
- "https://www.weinbau-wanger.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-bruch.at/": {
   "status": "ok",
@@ -12100,10 +11452,6 @@
  "https://www.weingut-ehm.at/": {
   "status": "ok",
   "ord": 989
- },
- "https://www.weingut-dillinger.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weinbau-viti.at/": {
   "status": "ok",
@@ -12149,10 +11497,6 @@
   "status": "ok",
   "ord": 204,
   "vinstuga": "buschenschank"
- },
- "https://www.weingut-fkk.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-granner.at/": {
   "status": "ok",
@@ -12243,10 +11587,6 @@
  "https://www.weingut-heger.at": {
   "status": "ok",
   "ord": 149
- },
- "https://www.weingut-herta-weber.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingaertnereistefanlang.at": {
   "status": "ok",
@@ -12357,10 +11697,6 @@
   "ord": 767,
   "vinstuga": "buschenschank"
  },
- "https://www.weingut-heidenreich.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-hudelist.at": {
   "status": "ok",
   "ord": 102
@@ -12372,10 +11708,6 @@
  "https://www.weingut-lunzer.at/": {
   "status": "ok",
   "ord": 117
- },
- "https://www.weingut-klaushuber.at": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.weingut-lazarus.at/": {
   "status": "ok",
@@ -12418,10 +11750,6 @@
   "provning": "vinothek",
   "utdrag": "× offnungszeiten vinothek weinverkauf montag bis freitag: 08:00–12:00 uhr & 13",
   "vinstuga": "buschenschank"
- },
- "https://www.weingut-ofer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-kummer.at/": {
   "status": "ok",
@@ -12554,17 +11882,9 @@
   "status": "ok",
   "ord": 347
  },
- "https://www.weingut-schwartz.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-kalser.com": {
   "status": "ok",
   "ord": 422
- },
- "https://www.weingut-schaefer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-ribisch.at": {
   "status": "ok",
@@ -12619,10 +11939,6 @@
   "status": "ok",
   "ord": 405
  },
- "https://www.weingut-miesbauer.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-weiss.at/": {
   "status": "ok",
   "ord": 1344
@@ -12650,10 +11966,6 @@
   "status": "ok",
   "ord": 308,
   "vinstuga": "heuriger"
- },
- "https://www.weingut-tinhof.at/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-strobl.at": {
   "status": "ok",
@@ -12725,10 +12037,6 @@
   "utdrag": "el geschichtliches erzahlt und einen gemutlichen rahmen fur weinverkostungen bildet. konigsbrunn am wagram , weinshop",
   "provningssida": "https://www.weingutfranzbayer.at/news/verkostungen/"
  },
- "https://www.weingutkerschbaumer.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingutkumhofer.at/": {
   "status": "ok",
   "ord": 215
@@ -12787,10 +12095,6 @@
   "utdrag": "kann. weiterlesen... tags: wagram weinverkostung newvino 06.06.2026 wagramer weincup",
   "vinstuga": "heurigen"
  },
- "https://www.weingutschoedinger.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingutgattinger.at": {
   "status": "ok",
   "ord": 665,
@@ -12812,17 +12116,9 @@
   "status": "ok",
   "ord": 125
  },
- "https://www.weingutstani.at/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingutbrachmann.at/": {
   "status": "ok",
   "ord": 422
- },
- "https://www.weingutstadler.at": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingutwaltner.at": {
   "status": "ok",
@@ -12831,10 +12127,6 @@
  "https://www.weingutwandl.at/": {
   "status": "ok",
   "ord": 29
- },
- "https://www.weingutwendelin.at/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingutgroiss.at": {
   "status": "ok",
@@ -12870,14 +12162,6 @@
   "ord": 567,
   "vinstuga": "heuriger"
  },
- "https://www.weinhof-gollenz.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingutwurst.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingutmattes.at": {
   "status": "ok",
   "ord": 80
@@ -12899,14 +12183,6 @@
   "status": "ok",
   "ord": 403,
   "vinstuga": "heurige"
- },
- "https://www.weinhof-holzer.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-berger.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weinhof-parzer.at/": {
   "status": "ok",
@@ -12992,10 +12268,6 @@
   "status": "ok",
   "ord": 343
  },
- "https://www.weinidylle-dreisiebner.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weinidylle.at/de/poi/weinbau_buschenschank_gansfuss_heinz": {
   "status": "ok",
   "ord": 311,
@@ -13031,10 +12303,6 @@
   "provningssida": "https://www.weinstimmig.at/pages/kellerfuehrungen",
   "bokning": "auf anfrage",
   "vinstuga": "heuriger"
- },
- "https://www.weintemer.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weinviertel.at/weinviertler-ausflugsziele/a-weberkeller-roeschitz": {
   "status": "ok",
@@ -13091,10 +12359,6 @@
  "https://www.wendelin-weine.at/": {
   "status": "ok",
   "ord": 196
- },
- "https://www.wendelin.at/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.wenzlwein.com/about/": {
   "status": "ok",
@@ -13188,10 +12452,6 @@
   "ord": 3418,
   "vinstuga": "heuriger"
  },
- "https://www.winzerhof-achs.at": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.winzerhof-fink.com/": {
   "status": "ok",
   "ord": 558,
@@ -13208,24 +12468,12 @@
   "provning": "verkostungen",
   "utdrag": "verkostungen | https://www.wimberger.cc"
  },
- "https://www.winzerhaus-koeckeis.at/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.winzerherzog-waldheuriger.at/": {
   "status": "ok",
   "ord": 321,
   "provning": "weinverkostungen",
   "utdrag": "jetzt bestellen unsere erfolge bei den weinverkostungen! auszeichnungen 2026 3x gold bei pramierungsw",
   "vinstuga": "heurigen"
- },
- "https://www.winzerhof-leonhartsberger.at": {
-  "status": "fel",
-  "fel": "ChunkedEncodingError"
- },
- "https://www.weingut-frohner.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weinschloss-thaller.at/": {
   "status": "ok",
@@ -13251,10 +12499,6 @@
  "https://www.winzerin.at/": {
   "status": "ok",
   "ord": 74
- },
- "https://www.winzerkeller-andau.at": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.winzerkrems.at/": {
   "status": "ok",
@@ -13440,5 +12684,866 @@
   "utdrag": "einfach versandkostenfrei per mausklick. online-weinshop weinverkostungen online buchung mit wenigen klicks zum urlaub mit viel erinn",
   "provningssida": "https://www.winzerhof-lentsch.at/weingut-winzerhof-lentsch/#weindegustation",
   "bokning": "buchung"
+ },
+ "http://www.amon-wein.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://stockvogler.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingutlenikus.at/": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "http://www.familienweingut-ackermann.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.brunnenkeller.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bruckner-wein.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://winzerhof-eminger.at/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.frauenhofer.at/unser-heuriger.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.autherith.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.chateaukierling.at": {
+  "status": "ok",
+  "ord": 348,
+  "vinstuga": "buschenschank"
+ },
+ "http://www.gasthaus-monika.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fehlmann.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.antonbauer.at": {
+  "status": "ok",
+  "ord": 845,
+  "provningssida": "https://antonbauer.at/vinothek-verkostungen/",
+  "provning": "weinverkostung",
+  "utdrag": "weinverkostung am wagram – vinothek | anton bauer",
+  "bokning": "buchen"
+ },
+ "http://weinbau-rabold.at/wp/": {
+  "status": "ok",
+  "ord": 475
+ },
+ "http://www.grinzens.tirol.gv.at/system/web/zusatzseite.aspx?detailonr=220048855": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.brustbauer.at": {
+  "status": "ok",
+  "ord": 1380,
+  "provning": "weinverkostung",
+  "utdrag": "> team cuvee: tbd und auf anfrage – cuvetierworkshop und weinverkostung mit sensorikschulung und einer flasche der selbst kreierten",
+  "bokning": "auf anfrage",
+  "pris": "auf anfrage – treffpunkt 14 uhr im stammhof, oberloiben 2 (€ 45,-/pax) – ( tickets",
+  "vinstuga": "heurige"
+ },
+ "http://www.deutschkreutzerwein.at/": {
+  "status": "fel",
+  "fel": "HTTP 423"
+ },
+ "http://www.haslinger-weine.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.huber-wein.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://buschenschank-fleck.at": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.holzer-wein.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.guentherwendelin.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.gsellmann.at": {
+  "status": "ok",
+  "ord": 445
+ },
+ "http://www.kalmuck.at/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.holzmichl.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.keiblinger-wein.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.graf-loiben.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.kolm.cc": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.kamptalweingut.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.lang-schigan.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kuna.at": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.mittisvino.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.markusaltenburger.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.malloth-weine.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.kranixfeld-fischl.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.oleanderhof-kroyer.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-wind.com/": {
+  "status": "ok",
+  "ord": 756
+ },
+ "http://www.berndstelzl.at": {
+  "status": "ok",
+  "ord": 546,
+  "vinstuga": "buschenschank"
+ },
+ "http://www.kellerviertel-heiligenbrunn.at/bauer.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.muehlfeldhof.at": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.presshausheuriger.jimdo.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.pension-sommerhof.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pwg-stierschneider.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.roland-one.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pollak.co.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.pollerhof.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.rundkeller-duerr.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.reischuetz.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.röstkork.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.schluesselhof-gausterer.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ja-schuckert.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.schrauf.at/default.aspx?siid=4&laid=1": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dreisiebner.biz": {
+  "status": "fel",
+  "fel": "HTTP 521"
+ },
+ "http://www.moser-hermann.at": {
+  "status": "ok",
+  "ord": 406,
+  "vinstuga": "heurigen"
+ },
+ "http://www.gugumuck.com": {
+  "status": "ok",
+  "ord": 1434,
+  "provning": "verkostungen",
+  "utdrag": "chneckenzucht und marktgartnerei entdecken – bei fuhrungen, verkostungen und auf unserem schneckenweg wird herkunft erlebbar. fuhr",
+  "provningssida": "https://gugumuck.com/de/veranstaltungen/",
+  "pris": "verpackung fur 2 glaschen 4,90 € original price was: 4,90 €. 3,90 € current pr"
+ },
+ "http://www.moesslinger.at": {
+  "status": "ok",
+  "ord": 863,
+  "vinstuga": "heuriger"
+ },
+ "http://www.stopfer-weine.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.trastaller.com/index.html": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.radetzky-weingut.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vintage-neumayer.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sommer-moerbisch.at": {
+  "status": "ok",
+  "ord": 56
+ },
+ "http://www.rudipichler.at": {
+  "status": "ok",
+  "ord": 263
+ },
+ "http://www.wein-diem.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schwayer.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinothek-rechnitz.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinbau-friedlmayer.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.schwarzl-weine.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weinbau-humpel.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-eitler.at/index.php/ab-hof-verkauf": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weinbau-reiter.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weidinger-wachau.at": {
+  "status": "ok",
+  "ord": 38,
+  "vinstuga": "heuriger"
+ },
+ "http://www.weinbau-teufner.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-tuchny.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wein-schmelzer.at/": {
+  "status": "ok",
+  "ord": 319
+ },
+ "http://www.wein-sommer.at": {
+  "status": "ok",
+  "ord": 417,
+  "provningssida": "https://wein-sommer.at/vinothek/",
+  "provning": "weinverkostung",
+  "utdrag": "weinverkostung im weingut rebhof sommer kommentierte verkostung werden i",
+  "vinstuga": "buschenschank"
+ },
+ "http://www.weinbau-poeschl.at": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.weinbaugerstl.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.seegut-lentsch.com": {
+  "status": "ok",
+  "ord": 194,
+  "provningssida": "https://www.seegut-lentsch.com/event/weinverkostung/",
+  "provning": "weinverkostung",
+  "utdrag": "weinverkostung - seegut lentsch",
+  "bokning": "anmeldung",
+  "pris": "dauer betragt ca. 1 bis 1,5 stunden. der preis liegt bei 25 € pro person. bei ein"
+ },
+ "http://www.weinbauminnich.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-mayer.at/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-bischof.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weinbaufitzka.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weingut-gold.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-kieslinger.at": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.samenkoenig.at": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.weinbaubauer.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-angerhof.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weingut-schuster.at": {
+  "status": "ok",
+  "ord": 347
+ },
+ "http://www.weingut-muellner.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-schrammel.at/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-stelzl.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutleindl.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weinhofhirschmugl.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-reiterer.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinguternst.at/": {
+  "status": "ok",
+  "ord": 1037,
+  "provningssida": "https://www.weinguternst.at/products/wein-degustation",
+  "provning": "kellerfuhrung",
+  "utdrag": "regionalen schmankerln. eine fassprobe wird im rahmen einer kellerfuhrung gezogen und verkostet. unter dem motto \"entspannt den we",
+  "pris": "weiter wein-degustation angebotspreis €50,00",
+  "bokning": "auf anfrage"
+ },
+ "http://www.weingutschlossberg.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinbau-schrammel.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weindonabaum.at": {
+  "status": "ok",
+  "ord": 2309,
+  "provning": "weinverkostung",
+  "utdrag": "auch sicher fur sie da sein konnen! sie haben lust auf eine weinverkostung? mit geschichten aus keller und weingarten? wir erzahlen ih",
+  "vinstuga": "heuriger"
+ },
+ "http://www.weinwerk-burgenland.at": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.winzerhof-fischer.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weissenkirchen-wachau.at/urlaub-in-weissenkirchen/wein/vinothek-thal-wachau.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.winzerhof-czipin.at": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.winzerhof-haiderer.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.zissler.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinideen.at": {
+  "status": "ok",
+  "ord": 1445
+ },
+ "http://www.winzerhof-scheit.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://erzherzog.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://goberwein.at/der-picknick-rucksack/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://heurigerpichler.net/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.genussheuriger.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://aschauerwein.at/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://lippitz.biz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://seidlwein.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://shop.weinbau-wagner.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://proidl.at/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://weingut-ottmann.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-gutjahr.at": {
+  "status": "ok",
+  "ord": 779,
+  "vinstuga": "buschenschank"
+ },
+ "https://www.": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://weingut-pillersdorf.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.butzundstingl.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.zwillingsstueberl.at": {
+  "status": "ok",
+  "ord": 193,
+  "vinstuga": "heuriger"
+ },
+ "https://winzerhof.lichtenberger.bkf.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.charlyrol.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.der-bader.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.buschenschank-spindler.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.wellenspiel.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.fritsch-wein.at/#buschenschank": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.gritsch.at/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.ceidl.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.golserwein.at": {
+  "status": "ok",
+  "ord": 702,
+  "vinstuga": "heuriger"
+ },
+ "https://www.hof-leopolddick.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-duschanek.at/": {
+  "status": "ok",
+  "ord": 619,
+  "provning": "weinverkostung",
+  "utdrag": "ihnen gerne im zuge einer feier eine weinkellerfuhrung samt weinverkostung an. lesen sie mehr ... feste feiern damit ihr f",
+  "vinstuga": "heurigen"
+ },
+ "https://www.georgpreisinger.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.https://winzerhof-allacher.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winzerhof-rosenberger.at": {
+  "status": "ok",
+  "ord": 687,
+  "vinstuga": "heuriger"
+ },
+ "http://www.Winzerhof-Meyer.at": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.hauerhof.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lakovits-weine.at/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.moni-sepp.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.hofbauer-weine.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kuruzzen.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.projekthoell.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://winzerhof-sigl.at": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://weinerlebnis-wippel.at/de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.storchennest-event.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.mueller-weine.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.franz.bkf.at": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.strohmeier.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.marcellos.at/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.szigeti.at/de/kontakt": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinumcarinthija.at/Home": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.tourismus-badsauerbrunn.at/heurige.html": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.wein.varsits.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinbau-johannwalzer.at": {
+  "status": "ok",
+  "ord": 165
+ },
+ "https://www.wein-taferner.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.rennerundsistas.at/": {
+  "status": "ok",
+  "ord": 491,
+  "provning": "verkostungen",
+  "utdrag": "keine voranmeldung notig. fur weingutsbesichtigungen, verkostungen sowie verkauf an anderen tagen bitten wir um vorherige term"
+ },
+ "https://www.weinbau-scharf.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.wein-meierhof.at/home/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.weinbau-maier.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinausoberoesterreich.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinbaukarl.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.jo-platt.at": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.weinbau-zambach.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.familie-ettenauer.at/unser-heurigen/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weinbau-scharl.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-bohrn.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinbau-schenk.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-herta-weber.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-klaushuber.at": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-dillinger.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-ofer.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-fkk.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinbau-wanger.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-schaefer.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-schwartz.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingutschoedinger.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.toifl.at/": {
+  "status": "ok",
+  "ord": 273
+ },
+ "https://www.weingut-tinhof.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingutstadler.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-heidenreich.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-frohner.com": {
+  "status": "ok",
+  "ord": 165,
+  "vinstuga": "heurigen"
+ },
+ "https://www.weingut-miesbauer.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingutkerschbaumer.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingutwurst.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinhof-holzer.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingutwendelin.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinhof-gollenz.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingutstani.at/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.wendelin.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weintemer.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerhaus-koeckeis.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinidylle-dreisiebner.at/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerkeller-andau.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerhof-achs.at": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.sternenweine.at": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.schoenberger.eu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.gruber-roeschitz.bio/page/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-berger.com": {
+  "status": "ok",
+  "ord": 276
+ },
+ "http://www.winelife.at": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.winzerhof-leonhartsberger.at": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.pferschy-seper.at/events/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.thomas-leithner.at/vvm/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.weber-weine.at/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.gausterer69.at/": {
+  "status": "fel",
+  "fel": "SSLError"
  }
 }

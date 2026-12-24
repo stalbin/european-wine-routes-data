@@ -20,10 +20,6 @@
   "status": "ok",
   "ord": 599
  },
- "http://www.wijndomeindeplanck.nl": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.apostelhoeve.nl": {
   "status": "ok",
   "ord": 526,
@@ -46,10 +42,6 @@
   "status": "ok",
   "ord": 413
  },
- "http://www.nederlandswijnbouwcentrum.nl": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.raarsaintremi.nl": {
   "status": "ok",
   "ord": 1131
@@ -69,10 +61,6 @@
  "http://wijngaardzeist.nl/": {
   "status": "ok",
   "ord": 218
- },
- "http://www.wijngaardhesselink.nl/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.dewijngaardsberg.nl": {
   "status": "ok",
@@ -112,10 +100,6 @@
  "http://www.wijngaardmartinus.nl": {
   "status": "ok",
   "ord": 846
- },
- "http://www.wijnhoevekunneman.nl/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.keulenhof.nl": {
   "status": "ok",
@@ -161,10 +145,6 @@
  "https://duyngaardwijnen.nl/": {
   "status": "ok",
   "ord": 556
- },
- "https://hofvanbaarle.nl/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.wijnhoevedecolonjes.nl": {
   "status": "ok",
@@ -274,10 +254,6 @@
  "https://wijngoedwolf.nl/": {
   "status": "ok",
   "ord": 630
- },
- "https://wijnhoevemiddeldorp.nl": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://wijngoedmariendaal.nl/": {
   "status": "ok",
@@ -507,5 +483,37 @@
   "utdrag": "home over ons activiteiten wijnproeverij rondleiding open dag arrangementen ons wijnasso",
   "provningssida": "https://wijngaardtelgt.nl/wijnproeverij/",
   "pris": "hun gevoel ook meedoen. duur: ongeveer 2,5 uur. prijs: € 14,00 per persoon vanaf 1"
+ },
+ "https://wijnhoevemiddeldorp.nl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wijngaardhesselink.nl/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.nederlandswijnbouwcentrum.nl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wijnhoevekunneman.nl/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://hofvanbaarle.nl/": {
+  "status": "ok",
+  "ord": 276,
+  "provning": "wijnproeverij",
+  "utdrag": "za. 21 november high wine za. 19 december wijnproeverij & winter wine bar meer in"
+ },
+ "https://www.wijngaard-zonnestraal.nl/": {
+  "status": "ok",
+  "ord": 1696,
+  "provning": "wijnproeverijen",
+  "utdrag": "agenda vanaf november: winter op de wijngaard wijnproeverijen kun je nog tot en met oktober boeken. in de winter organise"
+ },
+ "http://www.wijndomeindeplanck.nl": {
+  "status": "fel",
+  "fel": "ConnectionError"
  }
 }

@@ -1539,7 +1539,8 @@
   "anmarkning": "Aderente da Rota dos Vinhos do Algarve; experiência de prova listada em algarvewinetourism.pt",
   "lat": 37.122035,
   "lon": -8.279558,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n4674547513"
  },
  {
   "namn": "Al-Lagar by Casa Santos Lima",
@@ -5675,8 +5676,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.winesofportugal.com/descobrir/enoturismo/casal-sta-maria/"
-  ],
-  "osm": "n5041795491"
+  ]
  },
  {
   "namn": "Companhia Agrícola do Sanguinhal – Quinta das Cerejeiras",
@@ -5951,7 +5951,8 @@
   "anmarkning": "Listado em Visit Madeira (wine experiences, where to book)",
   "lat": 32.647158,
   "lon": -16.911958,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n3705842167"
  },
  {
   "namn": "Fajã dos Padres",
@@ -6847,8 +6848,7 @@
   "kallor": [
    "https://rotadosvinhosdotejo.pt/pt/produtor/quinta-casal-das-freiras-agrovalente"
   ],
-  "anmarkning": "Produtor aderente da Rota dos Vinhos do Tejo",
-  "osm": "n11476164934"
+  "anmarkning": "Produtor aderente da Rota dos Vinhos do Tejo"
  },
  {
   "namn": "Quinta Monteiro de Matos",

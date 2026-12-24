@@ -3,10 +3,6 @@
   "status": "ok",
   "ord": 277
  },
- "http://www.sinkovic.hr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://vinarija-august.com": {
   "status": "ok",
   "ord": 422
@@ -15,14 +11,6 @@
   "status": "ok",
   "ord": 124
  },
- "http://sibon.hr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://trost-vina.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.rizman.com.hr/": {
   "status": "ok",
   "ord": 417
@@ -30,18 +18,6 @@
  "https://cossetto.com.hr": {
   "status": "ok",
   "ord": 741
- },
- "http://tomekovbreg.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https:// www.vinapapak.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vina-alojznovak.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.erdutski-vinogradi.hr": {
   "status": "ok",
@@ -64,14 +40,6 @@
   "utdrag": "no vođenje kroz nasu proslost i sadasnjost obilazak podruma degustacija 4 razlicita vina istarski suhomesnati proizvodi i sirevi ma",
   "bokning": "rezerv"
  },
- "https://f-f-ravalico.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://coslovich.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://galic-vina.hr/": {
   "status": "ok",
   "ord": 543,
@@ -91,10 +59,6 @@
  "https://dravskipeski.hr/vinarija-topolovcan": {
   "status": "ok",
   "ord": 332
- },
- "https://enjingi.hr": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://adzic.hr": {
   "status": "ok",
@@ -251,25 +215,9 @@
   "status": "ok",
   "ord": 672
  },
- "https://opg-persuric.hr/vina": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://opg-pecaver.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://marceta.hr": {
   "status": "ok",
   "ord": 302
- },
- "https://opg-svitok.hr": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://pinorossi-vina.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://perak.hr": {
   "status": "ok",
@@ -327,10 +275,6 @@
   "utdrag": "a of over 500 m2. main house is equipped with a large hall, wine tasting facility, winery and a small ethnographic museum. in front",
   "bokning": "reservation"
  },
- "https://saintshills.com/hr": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://pz-ivanec.hr": {
   "status": "ok",
   "ord": 282
@@ -374,10 +318,6 @@
   "status": "ok",
   "ord": 131
  },
- "https://vina-anticevic.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://pincin-monticello.hr": {
   "status": "ok",
   "ord": 696
@@ -385,10 +325,6 @@
  "https://seletkovic.eu": {
   "status": "ok",
   "ord": 474
- },
- "https://vina-bodegrajac.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://soldo.hr": {
   "status": "ok",
@@ -470,10 +406,6 @@
   "utdrag": "o nama vina vinogradi podrum degustacije vina web-shop kontakt o nama vina vinogradi",
   "provningssida": "https://stjerome.hr/degustacije-vina/"
  },
- "https://vina-zdolc.hr": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://vinapuhelekpurek.hr": {
   "status": "ok",
   "ord": 258
@@ -506,14 +438,6 @@
   "status": "ok",
   "ord": 480
  },
- "https://vinarija-grasa.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://vino-gregoric.business.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://vinaindijan.eu": {
   "status": "ok",
   "ord": 757,
@@ -535,10 +459,6 @@
  "https://vinarija-marincic.com": {
   "status": "ok",
   "ord": 378
- },
- "https://vinarija-florijanovic.hr": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://badel1862.hr": {
   "status": "ok",
@@ -580,10 +500,6 @@
   "utdrag": "narezaka. prezentacija u vinskoj kleti (min. 2 osobe) : (degustaciju vode nasi vinski konobari) - 4 x bolfan vina: 14,00 € / o",
   "pris": "degustaciju vode nasi vinski konobari) - 4 x bolfan vina: 14,00 € / osobi // cijena n"
  },
- "https://voceipovrce.eu/opg-belosevic-zvonko/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.arman.hr": {
   "status": "ok",
   "ord": 681
@@ -619,10 +535,6 @@
   "bokning": "rezerv",
   "pris": "odlezani paski sir gligora 57,00 € po osobi - aktualna"
  },
- "https://www.castlebelaj.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://vina-zabic.hr": {
   "status": "ok",
   "ord": 809
@@ -642,25 +554,9 @@
   "status": "ok",
   "ord": 401
  },
- "https://www.agroturizam-konavle.hr/hr/agroturizam/4/miljas-d-o-o": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.degeorgiis.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.dalmacijavino.hr": {
   "status": "ok",
   "ord": 546
- },
- "https://www.degrassi.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.dingac-postir.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.brzica.com": {
   "status": "ok",
@@ -685,10 +581,6 @@
  "https://www.andjelini-vina.hr": {
   "status": "ok",
   "ord": 179
- },
- "https://www.dubrovacki-podrumi.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.eistra.info/opg-suran/": {
   "status": "ok",
@@ -778,14 +670,6 @@
   "utdrag": "rezervirajte termin turtian experience degustacija vina s polozaja podno srednjovjekovne utvrde turtian. otkri",
   "bokning": "rezerv"
  },
- "https://www.fiore-vino.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.ferenac.hr": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.dingac.hr": {
   "status": "ok",
   "ord": 705
@@ -839,10 +723,6 @@
  "https://www.instagram.com/vinaventus/": {
   "status": "andras"
  },
- "https://www.istriaoliveoil.eu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.djakovacka-vina.hr": {
   "status": "ok",
   "ord": 324,
@@ -864,10 +744,6 @@
   "status": "ok",
   "ord": 651
  },
- "https://www.celega.eu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.ivancic-winery.com": {
   "status": "ok",
   "ord": 864,
@@ -885,10 +761,6 @@
   "provningssida": "https://www.korakwinery.com/hr/korak-vinarija/ture-i-degustacije/",
   "bokning": "rezerv",
   "pris": "okruzenih vinogradima ili u prostorijama u sklopu vinarije. € 39 po osobi 10.09.2026"
- },
- "https://www.korcula-holidays.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.coronica.eu": {
   "status": "ok",
@@ -912,10 +784,6 @@
   "status": "ok",
   "ord": 0
  },
- "https://www.kurtalj.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.kadumwines.com": {
   "status": "ok",
   "ord": 244,
@@ -928,10 +796,6 @@
   "status": "ok",
   "ord": 385
  },
- "https://www.legovina.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cattunar.hr": {
   "status": "ok",
   "ord": 357,
@@ -939,10 +803,6 @@
   "provning": "tasting",
   "utdrag": "te nas telefonom na broj +385 99 4863 508 ili pisite nam na tasting@cattunar.hr",
   "bokning": "rezerv"
- },
- "https://www.leonardo-palcic.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.krk-agroturizam.com": {
   "status": "ok",
@@ -985,10 +845,6 @@
   "status": "ok",
   "ord": 360
  },
- "https://www.mladina.hr": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.kalazicwines.com": {
   "status": "ok",
   "ord": 387,
@@ -999,14 +855,6 @@
  "https://www.markotavina.com": {
   "status": "ok",
   "ord": 19
- },
- "https://www.nada-vrbnik.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.opg-brajkovic.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.grgic-vina.com": {
   "status": "ok",
@@ -1066,10 +914,6 @@
   "status": "ok",
   "ord": 58
  },
- "https://www.posip-milan.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.matusko-vina.hr": {
   "status": "ok",
   "ord": 601,
@@ -1104,17 +948,9 @@
   "status": "ok",
   "ord": 522
  },
- "https://www.pzpostup.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.prelac.hr": {
   "status": "ok",
   "ord": 145
- },
- "https://www.pz-svirce.hr": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.peljesac-vino.hr": {
   "status": "ok",
@@ -1147,10 +983,6 @@
  "https://www.sagulvina.net": {
   "status": "ok",
   "ord": 27
- },
- "https://www.rotawine.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.roxanich.hr": {
   "status": "ok",
@@ -1201,29 +1033,13 @@
   "status": "ok",
   "ord": 930
  },
- "https://www.rural-dubrovnik-neretva.hr/hr/subjekt/7/vinarija-putnikovici": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.suzavallis.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.podrumi-kresic.hr": {
   "status": "ok",
   "ord": 180
  },
- "https://www.sipun-wine.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.peljeski-vinogradar.hr": {
   "status": "ok",
   "ord": 32
- },
- "https://www.testament.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.suzabaranje.com": {
   "status": "ok",
@@ -1237,33 +1053,17 @@
   "status": "ok",
   "ord": 238
  },
- "https://www.toreta-winery.business.site": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.opg-zelenika.hr": {
   "status": "ok",
   "ord": 599
- },
- "https://www.utpo-matela.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.tomac.hr": {
   "status": "ok",
   "ord": 11
  },
- "https://www.vila-romana.info": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.villa-dobravac.com/": {
   "status": "ok",
   "ord": 87
- },
- "https://www.vina-antunovic.hr/.hr": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.rokis.hr": {
   "status": "ok",
@@ -1272,14 +1072,6 @@
  "https://www.stupnicki-dvori.hr": {
   "status": "ok",
   "ord": 265
- },
- "https://www.vina-buzic.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.vina-casic.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.radanovicwines.com": {
   "status": "ok",
@@ -1300,10 +1092,6 @@
   "utdrag": "e nam se za nasim stolom. u trapanu degustacija nije samo kusanje vina, vec dozivljaj koji spaja okuse, mirise i istinski duh istr",
   "bokning": "rezerv",
   "pris": "gustacija vina i hrane vinski dozivljaj premium degustacija 30,00 € 5 vina bazna (sidre"
- },
- "https://www.vina-devalentinis.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.vina-brcic.com": {
   "status": "ok",
@@ -1368,17 +1156,9 @@
   "status": "ok",
   "ord": 253
  },
- "https://www.vina-romeo.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vina-gortan.hr": {
   "status": "ok",
   "ord": 35
- },
- "https://www.vina-prodan.hr": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.vina-pilac.hr": {
   "status": "ok",
@@ -1413,10 +1193,6 @@
   "pris": "a odabranim zalogajima, te desert uz desertno vino. cijena: 30 €",
   "bokning": "rezerv"
  },
- "https://www.vinabazon.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.stina-vino.hr": {
   "status": "ok",
   "ord": 210
@@ -1424,10 +1200,6 @@
  "https://www.vina-deskovic.hr": {
   "status": "ok",
   "ord": 556
- },
- "https://www.vinabenazic.com/en/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.vina-poletti.hr": {
   "status": "ok",
@@ -1448,25 +1220,9 @@
   "status": "ok",
   "ord": 17
  },
- "https://www.vinademark.weebly.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.vinamusizza.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.vinalaguna.hr": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.vina-deak.com": {
   "status": "ok",
   "ord": 813
- },
- "https://www.vinanajman.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.svijetlidvori.hr": {
   "status": "ok",
@@ -1480,10 +1236,6 @@
   "status": "ok",
   "ord": 2382
  },
- "https://www.vinapulin.hr/#/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinaomo.com": {
   "status": "ok",
   "ord": 367
@@ -1492,20 +1244,12 @@
   "status": "ok",
   "ord": 390
  },
- "https://www.vinarija-dragun.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinaperisin.com": {
   "status": "ok",
   "ord": 187,
   "provning": "kusanje vina",
   "utdrag": "vinariji i s uzbuđenjem vas ocekujemo. kusanje vina je moguce iskljucivo prethodnom rezervacijom.",
   "bokning": "rezerv"
- },
- "https://www.vinarija-bartolovic.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.vina-kosutic.hr": {
   "status": "ok",
@@ -1522,10 +1266,6 @@
  "https://www.vina-vrbanek.com.hr": {
   "status": "ok",
   "ord": 370
- },
- "https://www.vinarija-safran.hr": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.vinarija-jagunic.com": {
   "status": "ok",
@@ -1545,10 +1285,6 @@
   "ord": 617,
   "provning": "tasting room",
   "utdrag": "rafts exceptional wines. visitors can indulge in a spacious tasting room that offers panoramic views of the family vineyards and the"
- },
- "https://www.vinarija-miklauzic.hr": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://www.veralda.hr": {
   "status": "ok",
@@ -1603,10 +1339,6 @@
   "status": "ok",
   "ord": 399
  },
- "https://www.prekraticvino.hr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vino-tomac-bajda.com": {
   "status": "ok",
   "ord": 233
@@ -1622,10 +1354,6 @@
  "https://www.vina-zigante.hr": {
   "status": "ok",
   "ord": 357
- },
- "https://www.vinosanmartino.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.vino-vuina.hr": {
   "status": "ok",
@@ -1650,10 +1378,6 @@
  "https://www.vupik.hr": {
   "status": "ok",
   "ord": 470
- },
- "https://www.vinohvar.hr": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.teraboto.com.hr": {
   "status": "ok",
@@ -1713,10 +1437,6 @@
   "status": "ok",
   "ord": 241
  },
- "https://www.vinarijagrabovac.hr/ff/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.vinarija-trs.com": {
   "status": "ok",
   "ord": 671,
@@ -1724,11 +1444,304 @@
   "utdrag": "posjetite trs vinariju organiziramo posjete u vinariju uz degustacije za grupe iskljucivo uz rezervaciju. obilazak podruma, kusan",
   "bokning": "rezerv"
  },
- "https://www.vino-buhac.hr": {
+ "https:// www.vinapapak.com": {
   "status": "fel",
-  "fel": "ConnectTimeout"
+  "fel": "InvalidURL"
+ },
+ "http://sibon.hr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://f-f-ravalico.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://tomekovbreg.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://coslovich.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://trost-vina.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://opg-persuric.hr/vina": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vina-alojznovak.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://opg-pecaver.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vina-zdolc.hr": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://vinarija-grasa.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vina-anticevic.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.castlebelaj.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.dingac-postir.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vino-gregoric.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.degeorgiis.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.degrassi.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dubrovacki-podrumi.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.korcula-holidays.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fiore-vino.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://enjingi.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.legovina.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.leonardo-palcic.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.kurtalj.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.istriaoliveoil.eu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://opg-svitok.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.opg-brajkovic.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.posip-milan.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.pzpostup.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vina-kuncic.hr": {
+  "status": "ok",
+  "ord": 551
+ },
+ "https://www.rotawine.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
  },
  "https://www.pz-vrbnik.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sinkovic.hr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.suzavallis.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.toreta-winery.business.site": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.testament.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.mladina.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://vina-bodegrajac.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.utpo-matela.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-buzic.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://saintshills.com/hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vila-romana.info": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-devalentinis.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinabazon.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-romeo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-casic.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ferenac.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinademark.weebly.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.nada-vrbnik.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinapulin.hr/#/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinamusizza.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinarija-florijanovic.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinarija-dragun.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://voceipovrce.eu/opg-belosevic-zvonko/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinanajman.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.prekraticvino.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.pz-svirce.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinarija-bartolovic.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinosanmartino.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinalaguna.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinabenazic.com/en/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.rural-dubrovnik-neretva.hr/hr/subjekt/7/vinarija-putnikovici": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.sipun-wine.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vina-prodan.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinohvar.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinarija-safran.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinarossi.com": {
+  "status": "ok",
+  "ord": 267,
+  "provning": "tasting",
+  "utdrag": "ja vinara obitelji rossi nasa prica rossi tasting experience traditional 37 € rezerviraj",
+  "provningssida": "https://www.vinarossi.com/tasting-rossi",
+  "pris": "dna plata privatna degustacija trajanje oko 1,5 h 37,00 € po osobi",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarija-miklauzic.hr": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://vino-lovrec.hr": {
+  "status": "ok",
+  "ord": 1173
+ },
+ "https://www.celega.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.agroturizam-konavle.hr/hr/agroturizam/4/miljas-d-o-o": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vina-antunovic.hr/.hr": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinarijagrabovac.hr/ff/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vino-buhac.hr": {
   "status": "fel",
   "fel": "ConnectTimeout"
  }

@@ -162,8 +162,7 @@
    "https://badacsony.com/services/gastronomy/9377-hinta-badacsony",
    "https://hellohungary.hu/gasztronomia/balaton/vendeglatas/boraszat/bor/hinta-badacsony"
   ],
-  "anmarkning": "Kategória: Borterasz, Borbár",
-  "osm": "n8780541753"
+  "anmarkning": "Kategória: Borterasz, Borbár"
  },
  {
   "namn": "Bencze Birtok",
@@ -801,8 +800,7 @@
    "https://bor.hu/boraszatok/laposa-birtok-812/",
    "https://hellohungary.hu/gasztronomia/balaton/vendeglatas/boraszat/bor/laposa-borbirtok"
   ],
-  "anmarkning": "Nyitvatartás (badacsony.com): hétfő zárva; kedd zárva; szerda zárva; csütörtök zárva; péntek 11:00 - 19:00; szombat 11:00 - 19:00; vasárnap 11:00 - 19:00; Bejelentkezés szükséges/ajánlott egyes programokhoz; Kategória: Borterasz | bor.hu nyitvatartás: Hétfő: 11:00 - 21:00; Kedd: 11:00 - 21:00; Szerda: 11:00 - 21:00; Csütörtök: 11:00 - 21:00; Péntek: 11:00 - 22:00; Szombat: 11:00 - 22:00; Vasárnap: 11:00 - 22:00",
-  "osm": "n3210483187"
+  "anmarkning": "Nyitvatartás (badacsony.com): hétfő zárva; kedd zárva; szerda zárva; csütörtök zárva; péntek 11:00 - 19:00; szombat 11:00 - 19:00; vasárnap 11:00 - 19:00; Bejelentkezés szükséges/ajánlott egyes programokhoz; Kategória: Borterasz | bor.hu nyitvatartás: Hétfő: 11:00 - 21:00; Kedd: 11:00 - 21:00; Szerda: 11:00 - 21:00; Csütörtök: 11:00 - 21:00; Péntek: 11:00 - 22:00; Szombat: 11:00 - 22:00; Vasárnap: 11:00 - 22:00"
  },
  {
   "namn": "Léránt Pince – Szépkilátó Borozó",
@@ -1260,7 +1258,8 @@
   "anmarkning": "Szent György-hegy Csobánc Hegyközség borászati listája",
   "lat": 46.833079,
   "lon": 17.437028,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n6590104995"
  },
  {
   "namn": "Szászi Birtok",
@@ -3805,8 +3804,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.programturizmus.hu/partner-szucsko-pince-tibolddaroc.html"
-  ],
-  "osm": "n4391431720"
+  ]
  },
  {
   "namn": "Sándor Zsolt Organikus Szőlőbirtok és Pincészet",
@@ -4119,8 +4117,7 @@
    "https://bor.hu/boraszatok/bolyki-szolobirtok-742/",
    "https://www.programturizmus.hu/partner-bolyki-pinceszet-es-szolobirtok-eger.html"
   ],
-  "anmarkning": "Nyitvatartás: Hétfő–Péntek: 7:00-16:00 Szombat: 11:00-22:00 Vasárnap: 10:00-15:00; Szolgáltatások: Borkóstoló, pincelátogatás, dűlőtúra, esküvői helyszín, rendezvényhelyszín | Nyitvatartás: H 08:00 - 16:00, K 08:00 - 16:00, Sze 08:00 - 16:00, Cs 08:00 - 16:00, P 08:00 - 22:00, Szo 11:00 - 22:00, V 10:00 - 15:00; Szolgáltatások (bor.hu): Vezetett borkóstoló, Étkezés, Pincetúra, Dűlőtúra, Rendezvényhelyszín, Bankkártyás fizetés, WiFi, Saját parkoló, Akadálymentes | bejelentkezés szükséges (programturizmus.hu)",
-  "osm": "w279491333"
+  "anmarkning": "Nyitvatartás: Hétfő–Péntek: 7:00-16:00 Szombat: 11:00-22:00 Vasárnap: 10:00-15:00; Szolgáltatások: Borkóstoló, pincelátogatás, dűlőtúra, esküvői helyszín, rendezvényhelyszín | Nyitvatartás: H 08:00 - 16:00, K 08:00 - 16:00, Sze 08:00 - 16:00, Cs 08:00 - 16:00, P 08:00 - 22:00, Szo 11:00 - 22:00, V 10:00 - 15:00; Szolgáltatások (bor.hu): Vezetett borkóstoló, Étkezés, Pincetúra, Dűlőtúra, Rendezvényhelyszín, Bankkártyás fizetés, WiFi, Saját parkoló, Akadálymentes | bejelentkezés szükséges (programturizmus.hu)"
  },
  {
   "namn": "Bukolyi Marcell Organic Wines",
@@ -4476,7 +4473,8 @@
   "anmarkning": "Nyitvatartás: előzetes telefonos bejelentkezés alapján.; Szolgáltatások: Palackos borértékesítés, b",
   "lat": 47.811826,
   "lon": 20.235232,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n8976419143"
  },
  {
   "namn": "Juhász Pince",
@@ -6400,7 +6398,8 @@
   "anmarkning": "Bolt nyitvatartás: H-P: 9-17 Sz: 8-17",
   "lat": 47.217482,
   "lon": 19.708188,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n8564492421"
  },
  {
   "namn": "Csúzi Pincészet",
@@ -8612,7 +8611,8 @@
   ],
   "lat": 47.579585,
   "lon": 17.675689,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n5224474901"
  },
  {
   "namn": "Szél Fiai Cellárium",
@@ -9009,8 +9009,7 @@
    "https://somloiborvidek.hu/somloi-boraszatok-es-pinceszetek/a-nagy-bajuszu-jasz-laci-pinceje/",
    "https://somloiborvidek.hu/somloi-boraszatok-es-pinceszetek/"
   ],
-  "anmarkning": "Nyitvatartás: előre egyezetett időpontban; Állandó nyitvatartás: nincs; Borkóstolás: min. 2 fő, max. 20 fő; Étkezés: nincs",
-  "osm": "n3466293410"
+  "anmarkning": "Nyitvatartás: előre egyezetett időpontban; Állandó nyitvatartás: nincs; Borkóstolás: min. 2 fő, max. 20 fő; Étkezés: nincs"
  },
  {
   "namn": "Abeles Présház",
@@ -9063,7 +9062,7 @@
    "https://somloiborvidek.hu/somloi-boraszatok-es-pinceszetek/"
   ],
   "anmarkning": "Nyitvatartás: előre egyezetett időpontban; Állandó nyitvatartás: nincs; Borkóstolás: max. 15 fő; Étkezés: nincs",
-  "osm": "n3466293427"
+  "osm": "n12565321006"
  },
  {
   "namn": "Bogdán Birtok Pincészete",
@@ -9169,7 +9168,8 @@
    "https://somloiborvidek.hu/somloi-boraszatok-es-pinceszetek/ede-bacsi-borozgatoja/",
    "https://somloiborvidek.hu/somloi-boraszatok-es-pinceszetek/"
   ],
-  "anmarkning": "Nyitvatartás: előre egyezetett időpontban; Állandó nyitvatartás: nincs; Borkóstolás: max. 15 fő; Étkezés: hozott étel fogyasztható (piknik)"
+  "anmarkning": "Nyitvatartás: előre egyezetett időpontban; Állandó nyitvatartás: nincs; Borkóstolás: max. 15 fő; Étkezés: hozott étel fogyasztható (piknik)",
+  "osm": "n3466293410"
  },
  {
   "namn": "Fazekas Pincészet",
@@ -10456,8 +10456,7 @@
   "vinstuga": true,
   "kallor": [
    "https://www.programturizmus.hu/partner-borfarago-pince-szekszard.html"
-  ],
-  "osm": "n4393628753"
+  ]
  },
  {
   "namn": "Bősz Adrián Pincészete Szekszárd",
@@ -10860,8 +10859,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.programturizmus.hu/partner-schieber-pinceszet-szekszard.html"
-  ],
-  "osm": "w832329601"
+  ]
  },
  {
   "namn": "Sebestyén Pince",
@@ -11540,8 +11538,7 @@
    "https://www.programturizmus.hu/partner-dobogo-pinceszet-tokaj.html",
    "https://old.tokaj.hu/boraszatok/dobogo-pinceszet/"
   ],
-  "anmarkning": "Nyitvatartás: H 09:00 - 16:00, K 09:00 - 16:00, Sze 09:00 - 16:00, Cs 09:00 - 16:00, P 09:00 - 16:00, Szo Zárva, V Zárva; Szolgáltatások (bor.hu): Vezetett borkóstoló, Pincetúra, Dűlőtúra, Bankkártyás fizetés | bejelentkezés szükséges (programturizmus.hu) | Más cím (old.tokaj.hu): Dózsa út 1, 3910 Tokaj",
-  "osm": "n3469930479"
+  "anmarkning": "Nyitvatartás: H 09:00 - 16:00, K 09:00 - 16:00, Sze 09:00 - 16:00, Cs 09:00 - 16:00, P 09:00 - 16:00, Szo Zárva, V Zárva; Szolgáltatások (bor.hu): Vezetett borkóstoló, Pincetúra, Dűlőtúra, Bankkártyás fizetés | bejelentkezés szükséges (programturizmus.hu) | Más cím (old.tokaj.hu): Dózsa út 1, 3910 Tokaj"
  },
  {
   "namn": "Domoszlai Pince",
@@ -11590,8 +11587,7 @@
    "https://bor.hu/boraszatok/erzsebet-pince-802/",
    "https://www.programturizmus.hu/partner-erzsebet-pince-tokaj.html"
   ],
-  "anmarkning": "Csak előzetes bejelentés alapján; borszaküzlet (tokaj-turizmus.hu) | Nyitvatartás: H 08:00 - 17:00, K 08:00 - 17:00, Sze 08:00 - 17:00, Cs 08:00 - 17:00, P 08:00 - 17:00, Szo 08:00 - 17:00, V 08:00 - 17:00; Szolgáltatások (bor.hu): Vezetett borkóstoló, Étkezés, Pincetúra, Dűlőtúra, Saját szállás, Bankkártyás fizetés, WiFi | Más cím (www.tokaj-turizmus.hu): Bem József u. 16, 3910 Tokaj",
-  "osm": "n5775242757"
+  "anmarkning": "Csak előzetes bejelentés alapján; borszaküzlet (tokaj-turizmus.hu) | Nyitvatartás: H 08:00 - 17:00, K 08:00 - 17:00, Sze 08:00 - 17:00, Cs 08:00 - 17:00, P 08:00 - 17:00, Szo 08:00 - 17:00, V 08:00 - 17:00; Szolgáltatások (bor.hu): Vezetett borkóstoló, Étkezés, Pincetúra, Dűlőtúra, Saját szállás, Bankkártyás fizetés, WiFi | Más cím (www.tokaj-turizmus.hu): Bem József u. 16, 3910 Tokaj"
  },
  {
   "namn": "Espák Pincészet",
@@ -11966,7 +11962,8 @@
    "https://www.programturizmus.hu/partner-himesudvar-pinceszet-tokaj.html",
    "https://old.tokaj.hu/boraszatok/himesudvar/"
   ],
-  "anmarkning": "Minden nap 10-18 (tokaj-turizmus.hu) | Nyitvatartás: H 10:00 - 18:00, K 10:00 - 18:00, Sze 10:00 - 18:00, Cs 10:00 - 18:00, P 10:00 - 18:00, Szo 10:00 - 18:00, V 10:00 - 18:00; Szolgáltatások (bor.hu): Vezetett borkóstoló, Étkezés, Pincetúra, Dűlőtúra, Bankkártyás fizetés, SZÉP kártyás fizetés, WiFi, Saját parkoló | Más cím (www.tokaj-turizmus.hu): Bem út 2., 3910 Tokaj"
+  "anmarkning": "Minden nap 10-18 (tokaj-turizmus.hu) | Nyitvatartás: H 10:00 - 18:00, K 10:00 - 18:00, Sze 10:00 - 18:00, Cs 10:00 - 18:00, P 10:00 - 18:00, Szo 10:00 - 18:00, V 10:00 - 18:00; Szolgáltatások (bor.hu): Vezetett borkóstoló, Étkezés, Pincetúra, Dűlőtúra, Bankkártyás fizetés, SZÉP kártyás fizetés, WiFi, Saját parkoló | Más cím (www.tokaj-turizmus.hu): Bem út 2., 3910 Tokaj",
+  "osm": "n3469930479"
  },
  {
   "namn": "Illés Pince",
@@ -12600,7 +12597,7 @@
    "https://old.tokaj.hu/boraszatok/royal-tokaji-boraszat/"
   ],
   "anmarkning": "Szolgáltatások (bor.hu): Bankkártyás fizetés, Saját parkoló",
-  "osm": "n14040252826"
+  "osm": "n14040252827"
  },
  {
   "namn": "Rákóczi Pince",
@@ -12931,7 +12928,7 @@
    "https://www.programturizmus.hu/partner-tokaj-classic-boraszat-mad.html"
   ],
   "anmarkning": "Szolgáltatások (bor.hu): Vezetett borkóstoló, Pincetúra, Bankkártyás fizetés, WiFi, Saját parkoló",
-  "osm": "n14040252827"
+  "osm": "w1543076006"
  },
  {
   "namn": "Tokaj Kikelet Pince",
@@ -13524,8 +13521,7 @@
   "kallor": [
    "https://www.programturizmus.hu/partner-dani-pince-es-vendeghaz-villany.html"
   ],
-  "anmarkning": "szállás",
-  "osm": "n3029759765"
+  "anmarkning": "szállás"
  },
  {
   "namn": "Dolium Pincészet",
@@ -13694,8 +13690,7 @@
   "kallor": [
    "https://www.programturizmus.hu/partner-hehl-pince-panzio-villany.html"
   ],
-  "anmarkning": "szállás",
-  "osm": "n3021419081"
+  "anmarkning": "szállás"
  },
  {
   "namn": "Heumann Pincészet",
@@ -13728,8 +13723,7 @@
   "kallor": [
    "https://bor.hu/boraszatok/harsagyi-pince-928/"
   ],
-  "anmarkning": "Nyitvatartás: Vendégfogadás csak eseti jelleggel, egyeztetés alapján; saját szállás",
-  "osm": "w427790766"
+  "anmarkning": "Nyitvatartás: Vendégfogadás csak eseti jelleggel, egyeztetés alapján; saját szállás"
  },
  {
   "namn": "Jackfall bormanufaktúra",
@@ -13903,8 +13897,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.programturizmus.hu/partner-maczko-robert-pinceszete-villany.html"
-  ],
-  "osm": "n3553652242"
+  ]
  },
  {
   "namn": "Malatinszky Kúria Organikus Szőlőbirtok",
@@ -14206,7 +14199,8 @@
   "kallor": [
    "https://bor.hu/boraszatok/tiffan-ede-pinceszet-606/"
   ],
-  "anmarkning": "Nyitvatartás: Hétfő 08:00 - 16:00 Kedd 08:00 - 16:00 Szerda 08:00 - 16:00 Csütörtök 08:00 - 18:00 Péntek 08:00 - 20:00 Szombat 12:00 - 20:00 Vasárnap Zárva; bor.hu szolgáltatás: étkezés; saját szállás"
+  "anmarkning": "Nyitvatartás: Hétfő 08:00 - 16:00 Kedd 08:00 - 16:00 Szerda 08:00 - 16:00 Csütörtök 08:00 - 18:00 Péntek 08:00 - 20:00 Szombat 12:00 - 20:00 Vasárnap Zárva; bor.hu szolgáltatás: étkezés; saját szállás",
+  "osm": "n3036913187"
  },
  {
   "namn": "Tiffán Imre és Fia Pincészete",
@@ -14252,7 +14246,8 @@
   "vinstuga": false,
   "kallor": [
    "https://www.programturizmus.hu/partner-vitenyi-pince-vendeghaz-villany.html"
-  ]
+  ],
+  "osm": "n3021419081"
  },
  {
   "namn": "Vojtek Pincészet és Vendégház",

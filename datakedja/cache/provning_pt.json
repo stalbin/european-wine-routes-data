@@ -3,18 +3,6 @@
   "status": "ok",
   "ord": 5
  },
- "http://portoaugustos.pt/site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://feelsouldouro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://adegapontedabarca.pt": {
-  "status": "fel",
-  "fel": "HTTP 409"
- },
  "http://palaciodabrejoeira.pt": {
   "status": "ok",
   "ord": 12
@@ -145,10 +133,6 @@
   "utdrag": "ctivities that draws the most interest is our introductory wine tasting workshop . it lasts around three hours and begins with an",
   "pris": "ion and take it home to share with friends and family. €80 per person include"
  },
- "http://solardasboucas.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://coopfelgueiras.pt": {
   "status": "ok",
   "ord": 430
@@ -167,10 +151,6 @@
   "status": "ok",
   "ord": 38
  },
- "http://www.solardemerufe.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://quintadosencados.com/": {
   "status": "ok",
   "ord": 317,
@@ -180,17 +160,9 @@
   "bokning": "reserva",
   "pris": "uma selecao de queijos regionais e tostas. ​ precos: 18 € p/pessoa eventos"
  },
- "http://www.quintadogradil.pt/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.quintadomontedoiro.com/": {
   "status": "ok",
   "ord": 32
- },
- "http://www.vinhosnorte.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://quintadaspereirinhas.com/": {
   "status": "ok",
@@ -212,10 +184,6 @@
   "status": "ok",
   "ord": 52
  },
- "https://Www.enoturismojcostavargas.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://quintadachouza.pt/": {
   "status": "ok",
   "ord": 652,
@@ -236,10 +204,6 @@
   "provningssida": "https://drinkchurchills.com/pages/lodge",
   "bokning": "book now",
   "pris": "discovery with cheese pairing from €75,00/person"
- },
- "https://adegadagaveta.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.santarvilajardim.pt": {
   "status": "ok",
@@ -276,10 +240,6 @@
  "http://www.solardeserrade.pt/": {
   "status": "ok",
   "ord": 238
- },
- "https://altodoscucos.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://adegacasalmartins.pt/": {
   "status": "ok",
@@ -378,10 +338,6 @@
   "utdrag": "quinta da roeda | port wine tasting in pinhao, douro",
   "provningssida": "https://croftport.com/pt/quinta-da-roeda-enoturismo/",
   "bokning": "marcacao"
- },
- "https://cooperativabeiraserra.pt/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://company.aveleda.com/pt": {
   "status": "ok",
@@ -484,10 +440,6 @@
   "bokning": "reserva",
   "pris": "doc sao luiz branco doc sao luiz tinto 20€/pax. criancas 6-"
  },
- "https://casadecello.pt/pt/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://laferraz.pt/": {
   "status": "ok",
   "ord": 936
@@ -540,10 +492,6 @@
  "https://pt-pt.facebook.com/monteseisreis/": {
   "status": "andras"
  },
- "https://ptwinehouse.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://durhamagrellos.com/": {
   "status": "ok",
   "ord": 698
@@ -564,10 +512,6 @@
  "https://quintaaltodaserra.pt/": {
   "status": "ok",
   "ord": 354
- },
- "https://quintadaaveleira.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://adega23.pt/": {
   "status": "ok",
@@ -686,10 +630,6 @@
   "status": "ok",
   "ord": 327
  },
- "http://adegapontelima.pt": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://quintadocume.pt": {
   "status": "ok",
   "ord": 17
@@ -716,10 +656,6 @@
   "utdrag": "pt en a quinta viticultura vinhos enoturismo alojamento reservar “a “quinta",
   "provningssida": "https://quinta-casa-amarela.com/wp/enoturismo/",
   "bokning": "reserva"
- },
- "http://www.acmang.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://quantaterradouro.com/": {
   "status": "ok",
@@ -781,10 +717,6 @@
   "provningssida": "https://quintadoportal.com/pt/visits",
   "bokning": "reserva"
  },
- "https://quintasjose.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://quintadoinfantado.com": {
   "status": "ok",
   "ord": 510,
@@ -845,10 +777,6 @@
  "https://soitowines.com/": {
   "status": "ok",
   "ord": 11
- },
- "https://ucbwines.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://quintadoavobernardo.com/": {
   "status": "ok",
@@ -929,10 +857,6 @@
   "utdrag": "wine tasting in pico solar terra brum",
   "bokning": "booking"
  },
- "https://www.acr.com.pt": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.abreucallado.pt": {
   "status": "ok",
   "ord": 638,
@@ -940,10 +864,6 @@
   "utdrag": "amacoes apoio social livro de reclamacoes cc agro-pecuaria enoturismo vinhos - loja online fundac",
   "provningssida": "https://www.abreucallado.pt/index.php/enoturismo",
   "bokning": "reserva"
- },
- "https://www.adegafundao.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://montesaosebastiao.com": {
   "status": "ok",
@@ -960,10 +880,6 @@
   "utdrag": "top of page adega & vinhas vinhos enoturismo contactos menu close",
   "provningssida": "https://www.adegamontebranco.com/enoturismo",
   "bokning": "reserva"
- },
- "https://www.adegacastelorodrigo.pt/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.adega.herdadedacomporta.pt": {
   "status": "ok",
@@ -1055,10 +971,6 @@
   "provningssida": "https://crvinhos.pt/enoturismo/",
   "bokning": "reserva"
  },
- "https://monteirinhos.pt/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.arcebispa.com": {
   "status": "ok",
   "ord": 31
@@ -1070,10 +982,6 @@
  "https://www.asltome.pt": {
   "status": "ok",
   "ord": 53
- },
- "https://www.arvad.pt": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.assislobowines.com": {
   "status": "ok",
@@ -1087,20 +995,12 @@
   "status": "ok",
   "ord": 34
  },
- "https://www.cade.com.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.al-lagar.com": {
   "status": "ok",
   "ord": 988,
   "provning": "provas de vinhos",
   "utdrag": "tinto, dedicado aos amantes do vinho. aqui podem ser feitas provas de vinhos comentadas, refeicoes ligeiras de winepairing, visitas as v",
   "bokning": "marcacao"
- },
- "https://www.brejinhodacosta.pt": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.cardeira.pt": {
   "status": "ok",
@@ -1238,10 +1138,6 @@
   "provningssida": "https://www.casaldoscapelinhos.pt/VisualizarEnoturismo.aspx?uuid_enoturismo=54b7ad6b-bea0-53b3-9897-2dd92af396e2&lang=1",
   "bokning": "book now"
  },
- "https://www.ceirawines.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.cavessaojoao.com": {
   "status": "ok",
   "ord": 40
@@ -1249,10 +1145,6 @@
  "https://www.casadosanto.com/": {
   "status": "ok",
   "ord": 388
- },
- "https://www.cavesaodomingos.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.adegamayor.pt": {
   "status": "ok",
@@ -1296,10 +1188,6 @@
   "provningssida": "https://www.quintadecovela.com/tasting-en",
   "pris": "a the perfect introduction to discover our terroir. 310,00 € per person"
  },
- "https://www.cvrdao.pt/solar.asp": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.czarwinery.com/": {
   "status": "ok",
   "ord": 189,
@@ -1313,10 +1201,6 @@
   "ord": 297,
   "provning": "tastings",
   "utdrag": "shop visit & tastings stay"
- },
- "https://www.diascardosovinhos.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cooppegoes.pt": {
   "status": "ok",
@@ -1336,10 +1220,6 @@
  "https://www.donadorinda.com": {
   "status": "ok",
   "ord": 58
- },
- "https://www.encostasdeestremoz.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.ermelindafreitas.pt/": {
   "status": "ok",
@@ -1388,19 +1268,11 @@
   "provningssida": "https://www.falesiawine.com/general-1",
   "bokning": "booking"
  },
- "https://www.filipalhoca.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.dupo.pt": {
   "status": "ok",
   "ord": 199,
   "provning": "enoturismo",
   "utdrag": "casa vinhos enoturismo contatos select page"
- },
- "https://www.fitapreta.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.esporao.com": {
   "status": "ok",
@@ -1427,10 +1299,6 @@
   "utdrag": "e varias atividades ao ar livre como passeios de bicicleta, visitas guiadas pela quinta e adega, piquenique ao ar livre e provas de v",
   "bokning": "reserva"
  },
- "https://www.gloriareynolds.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://quintadocardo.pt/pt": {
   "status": "ok",
   "ord": 281
@@ -1451,10 +1319,6 @@
  "https://www.gallius.pt/index.html": {
   "status": "ok",
   "ord": 61
- },
- "https://www.haldeias.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.fernaopo.pt": {
   "status": "ok",
@@ -1486,10 +1350,6 @@
   "provningssida": "https://www.grahams-port.com/visits-tastings",
   "bokning": "booking"
  },
- "https://www.herdadedasbarras.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.herdadecanalcaveira.com": {
   "status": "ok",
   "ord": 316,
@@ -1513,14 +1373,6 @@
   "provningssida": "https://enotecadouro.com/produto/visita-guiada-quinta-da-avessada/",
   "bokning": "reserva"
  },
- "https://www.herdadedoescrivao.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.herdadedopapaleite.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.chaodesaofrancisco.pt/": {
   "status": "ok",
   "ord": 248,
@@ -1533,19 +1385,11 @@
   "status": "ok",
   "ord": 179
  },
- "https://www.cavecentraldabairrada.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.herdadedarocha.pt": {
   "status": "ok",
   "ord": 1156,
   "provning": "wine tastings",
   "utdrag": "omy make this a well-rounded retreat. guests can also enjoy wine tastings, visits to the winery, and regional gastronomy with a moder"
- },
- "https://www.herdadefontesparedes.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.herdadedascorticadas.com": {
   "status": "ok",
@@ -1636,14 +1480,6 @@
   "ord": 693,
   "provning": "provas de vinhos",
   "utdrag": "descontracao, ateliers de artistas, passeios pela natureza, provas de vinhos, gastronomia local e uma taberna familiar com esplanada. ap"
- },
- "https://www.logowines.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.lavradoresdefeitoria.pt/pt/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.kopkegroup.com": {
   "status": "ok",
@@ -1760,10 +1596,6 @@
   "bokning": "reserva",
   "pris": "o terras d’uva rose mingorra colheita tinto 22€/pax minimo 2 pess"
  },
- "https://www.bacalhoa.pt/enoturismo": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.montedacasteleja.com": {
   "status": "ok",
   "ord": 436,
@@ -1789,10 +1621,6 @@
   "utdrag": "cellar book a tasting book a stay",
   "provningssida": "https://www.morgadodoquintao.pt/en/wine-experiences",
   "bokning": "booking"
- },
- "https://www.negreirostinto.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.niepoort.pt/": {
   "status": "ok",
@@ -1868,10 +1696,6 @@
   "status": "ok",
   "ord": 175
  },
- "https://www.priorlucas.pt": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.pereirademelowines.com/pt/inicio": {
   "status": "ok",
   "ord": 382
@@ -1898,10 +1722,6 @@
   "provningssida": "https://luispato.com/enoturismo-adega-luis-pato/",
   "bokning": "reserva",
   "pris": "a 3. a mesa com o produtor 450eur/pessoa (<6 pax) | 3"
- },
- "https://www.quinta-ermeiro.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.qds.pt": {
   "status": "ok",
@@ -1945,14 +1765,6 @@
  "https://www.quintadacaldeirinha.com": {
   "status": "ok",
   "ord": 371
- },
- "https://www.quintadapigarca.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.donamaria.pt": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.quintadaatela.pt/": {
   "status": "ok",
@@ -2003,10 +1815,6 @@
  "https://www.pegosclaros.pt": {
   "status": "ok",
   "ord": 38
- },
- "https://www.quintadator.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.morgadiodacalcada.com/": {
   "status": "ok",
@@ -2097,10 +1905,6 @@
   "status": "ok",
   "ord": 116
  },
- "https://www.quintadorol.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.quintadoquetzal.com": {
   "status": "ok",
   "ord": 1414,
@@ -2173,10 +1977,6 @@
   "provningssida": "https://www.quintadosobralsantar.pt/enoturismo",
   "bokning": "reserva"
  },
- "https://www.quintadecasaldronho.com/pt/Homepage.aspx": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.quintadotedo.com": {
   "status": "ok",
   "ord": 704,
@@ -2185,10 +1985,6 @@
   "provningssida": "https://www.quintadotedo.com/visitas-tastings",
   "pris": "awny €38,00/personne tous les j",
   "bokning": "reserva"
- },
- "https://www.quintasdemelgaco.pt/PT/welcome/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.quintadovalemeao.pt/": {
   "status": "ok",
@@ -2219,10 +2015,6 @@
   "utdrag": "ramos pinto house vineyards wines visits and tastings where to find us pt",
   "provningssida": "https://www.ramospinto.pt/en/visits/"
  },
- "https://www.quintavaledocruz.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.montenovoefigueirinha.pt": {
   "status": "ok",
   "ord": 714,
@@ -2236,10 +2028,6 @@
  },
  "https://www.quintavarzeadapedra.com": {
   "status": "sparrad"
- },
- "https://www.ribafreixo.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.quintadosvales.pt": {
   "status": "ok",
@@ -2318,14 +2106,6 @@
   "ord": 457,
   "provning": "wine tasting",
   "utdrag": "f cork wood. saber mais wine tasting after a visit to the vineyards and the wine cellar"
- },
- "https://www.santoseseixo.pt": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.tapadadochaves.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.sirlyn.com/": {
   "status": "ok",
@@ -2416,10 +2196,6 @@
   "provningssida": "https://torredofrade.pt/pages/enoturismo",
   "pris": "escolha o programa safari de campo 360 €55,00 duracao 3h · po"
  },
- "https://www.terrasdealter.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinhoscortem.com": {
   "status": "ok",
   "ord": 673,
@@ -2468,10 +2244,6 @@
   "provningssida": "https://quintadoscapinhas.com/experiences/wine-tasting/",
   "bokning": "reservation"
  },
- "https://www.quintadamares.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.venanciodacostalima.wine": {
   "status": "ok",
   "ord": 757,
@@ -2511,6 +2283,234 @@
  "https://www.quintadoperdigao.com/": {
   "status": "ok",
   "ord": 112
+ },
+ "http://www.solardemerufe.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://feelsouldouro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://adegadagaveta.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://altodoscucos.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://quintadaaveleira.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinhosnorte.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://Www.enoturismojcostavargas.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://adegapontedabarca.pt": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "https://www.adegafundao.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://quintasjose.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.cade.com.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://ptwinehouse.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://cooperativabeiraserra.pt/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.arvad.pt": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.acr.com.pt": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.diascardosovinhos.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://portoaugustos.pt/site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.brejinhodacosta.pt": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.cavesaodomingos.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.encostasdeestremoz.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.filipalhoca.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.quintadogradil.pt/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.haldeias.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cavecentraldabairrada.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.herdadedasbarras.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.herdadedopapaleite.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.herdadefontesparedes.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://ucbwines.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.gloriareynolds.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.negreirostinto.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://solardasboucas.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.logowines.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.priorlucas.pt": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.quintadapigarca.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.herdadedoescrivao.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ceirawines.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lavradoresdefeitoria.pt/pt/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.fitapreta.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bacalhoa.pt/enoturismo": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.cvrdao.pt/solar.asp": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.quinta-ermeiro.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.adegacastelorodrigo.pt/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.quintadorol.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tapadadochaves.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ribafreixo.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.quintadator.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.santoseseixo.pt": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.quintadamares.pt": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.quintavaledocruz.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://casadecello.pt/pt/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.quintasdemelgaco.pt/PT/welcome/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.terrasdealter.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.quintadecasaldronho.com/pt/Homepage.aspx": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://monteirinhos.pt/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://adegapontelima.pt": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.acmang.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.donamaria.pt": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  },
  "https://www.pga.wine": {
   "status": "fel",

@@ -42,10 +42,6 @@
   "provningssida": "https://akhmetawinehouse.com/collections/wine-tasting-tour",
   "pris": "with visitor’s desire or general availability: tour price €12/person; minimum num"
  },
- "https://mere.ge/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://georgianwines.com/": {
   "status": "ok",
   "ord": 121
@@ -138,5 +134,9 @@
  "https://kvarelicellar.ge/": {
   "status": "ok",
   "ord": 365
+ },
+ "https://mere.ge/": {
+  "status": "fel",
+  "fel": "SSLError"
  }
 }

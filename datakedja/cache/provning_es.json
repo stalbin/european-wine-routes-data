@@ -1,19 +1,7 @@
 {
- "http://aldealbar.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://badennumen.es/": {
   "status": "ok",
   "ord": 392
- },
- "http://Ramón Bigotes": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "http://Minius": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://blancaterra.com": {
   "status": "sparrad"
@@ -21,14 +9,6 @@
  "http://bodegaeduardogarrido.es/": {
   "status": "ok",
   "ord": 717
- },
- "http://7navasgarnacha.es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://aldeavino.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://alfredolezana.com/": {
   "status": "ok",
@@ -128,10 +108,6 @@
   "status": "ok",
   "ord": 217
  },
- "http://bodegaslleiroso.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://bodegasaavedra.com/": {
   "status": "ok",
   "ord": 1052,
@@ -158,10 +134,6 @@
  "http://WWW.ADEGACHAOS.GAL": {
   "status": "ok",
   "ord": 826
- },
- "http://bodegasnajerilla.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://bodegasluisperez.com/": {
   "status": "ok",
@@ -206,10 +178,6 @@
   "bokning": "reserva",
   "pris": "1 visitas@bodegabalcona.com precios tarifas: adultos: 19€ ninos: 6€ mas"
  },
- "http://bodegasviloria.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://bodegasthalion.com/": {
   "status": "ok",
   "ord": 472
@@ -226,10 +194,6 @@
  "http://bodegasruizgomez.com": {
   "status": "ok",
   "ord": 168
- },
- "http://bodegasladivisa.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://bodegasdesantiago.es": {
   "status": "ok",
@@ -272,10 +236,6 @@
   "provningssida": "https://bodegasvilaplana.com/enoturismo/",
   "pris": "3 vinos con 3 tapas con productos locales 30 € / persona",
   "bokning": "reserva"
- },
- "http://clementegarcia.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://bodegastajinaste.com": {
   "status": "ok",
@@ -339,10 +299,6 @@
   "utdrag": "adix geoparque de granada guadix, tierra de vinos visita bodega vinos aura tio cato juno galerias galer",
   "provningssida": "https://cerrodelascruces.com/visita-bodega/"
  },
- "http://devinssi.com/ca/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://bodegasmunana.com": {
   "status": "ok",
   "ord": 1075,
@@ -351,28 +307,12 @@
   "provningssida": "https://bodegasmunana.com/enoturismo/",
   "pris": "+ embutidos sabados y domingos precio 15 €/persona"
  },
- "http://ladeirasdoribeiro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://irving.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://laveredilla.com/": {
   "status": "ok",
   "ord": 1196,
   "provning": "enoturismo",
   "utdrag": "lmazara nuestros aceites la almazara olivares enoturismo cultura certamen cultural bases del concurso prem",
   "provningssida": "https://vinostomillar.es/enoturismo-2/"
- },
- "http://lasluceras.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://los-barrancos.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://gaintza.com/": {
   "status": "ok",
@@ -409,14 +349,6 @@
   "utdrag": "inicio bodega vinos tienda enoturismo noticias contacto",
   "provningssida": "https://pradodeolmedo.com/enoturismo/",
   "bokning": "reserva"
- },
- "http://poetaennuevayork.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://aceitespeset.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://fernandodecastilla.es/": {
   "status": "ok",
@@ -503,10 +435,6 @@
   "provning": "enoturismo",
   "utdrag": "sostenibilidad vinateria raices y familia enoturismo contacto"
  },
- "http://www. Lagardebendana.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://senoriodenevada.es": {
   "status": "ok",
   "ord": 1236,
@@ -514,10 +442,6 @@
   "utdrag": "sitar restaurante visita guiada a nuestra bodega con cata de vinos mas informacion organizacion de eventos ver ma",
   "provningssida": "https://www.senoriodenevada.es/bodega-y-cata-de-vino/",
   "bokning": "reserva"
- },
- "http://www.abadiadetortoreos.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.3elementos.es": {
   "status": "ok",
@@ -538,10 +462,6 @@
   "provningssida": "https://vinicolareal.com/en/pages/enoturismo",
   "bokning": "reserva",
   "pris": "o de iniciacion a la cata 60 € por persona"
- },
- "http://terete.es/bodega/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://hazadellino.com": {
   "status": "ok",
@@ -587,14 +507,6 @@
   "status": "ok",
   "ord": 1083
  },
- "http://www.adegasgalegas.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.adegasgandara.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://realrubio.es": {
   "status": "ok",
   "ord": 620,
@@ -609,14 +521,6 @@
   "utdrag": "las vinas sobre el rio sil premios catas y visitas enoturismo tienda contacto blog € 0,00 0 ver car",
   "provningssida": "https://adegacruceiro.es/web/visitas-guiadas-y-cata-de-vinos-ribeira-sacra/",
   "bokning": "reserva"
- },
- "http://www.adegadodemo.wine": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.adegatrasdovento.es": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.adegaslareu.com": {
   "status": "ok",
@@ -642,10 +546,6 @@
   "status": "ok",
   "ord": 387
  },
- "http://www.adegaadral.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://vinoselcarrascal.com/": {
   "status": "ok",
   "ord": 127
@@ -656,10 +556,6 @@
   "provning": "enoturismo",
   "utdrag": "vinos bodega enoturismo contacto val do salna©s a· ra­as baixas ðað es ð",
   "bokning": "reserva"
- },
- "http://www.adegapombal.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.adegavaldes.com": {
   "status": "ok",
@@ -679,10 +575,6 @@
   "provning": "enoturismo",
   "utdrag": "ultimas entradas disfruta del enoturismo en galicia desde el terroir de cunas emitido:",
   "provningssida": "https://adegasvaldavia.com/es/blog/enoturismo-galicia-cunas-davia-n36"
- },
- "http://www.agejasbodega.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.amunategi.com/": {
   "status": "sparrad"
@@ -775,10 +667,6 @@
   "status": "ok",
   "ord": 431
  },
- "http://www.beldui.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.adegaluisgarcia.com": {
   "status": "ok",
   "ord": 429
@@ -791,10 +679,6 @@
   "provningssida": "https://anadigna.com/visita-a-bodega-con-cata-de-vino/",
   "bokning": "reserva",
   "pris": "r duracion aproximada: 75 minutos precio: 15 € por persona idiom"
- },
- "http://www.artadi.com/seque-alicante": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.benitosantos.com": {
   "status": "ok",
@@ -874,17 +758,9 @@
   "status": "ok",
   "ord": 662
  },
- "http://www.bodegacamporedondo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.adegasameiras.com": {
   "status": "ok",
   "ord": 371
- },
- "http://www.bodegablecua.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.bodegacobertizo.com/": {
   "status": "ok",
@@ -938,10 +814,6 @@
   "utdrag": "de vida. ven a disfrutar de la bodega organizamos visitas y catas para que disfrutes de nuestros vinos. puedes visitar la bod",
   "bokning": "reserva"
  },
- "http://www.benetakoa.com/es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bodegacastrorei.com": {
   "status": "ok",
   "ord": 400,
@@ -985,10 +857,6 @@
  "http://www.bodegaeldrago.com": {
   "status": "ok",
   "ord": 637
- },
- "http://www.bodegafrontio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegaellomo.com": {
   "status": "ok",
@@ -1075,10 +943,6 @@
   "bokning": "reserva",
   "pris": "duracion 2 horas aprox. precio 2 personas. 45€ / persona 3 o + p"
  },
- "http://www.bodegairi.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.bodegalatarce.com/": {
   "status": "ok",
   "ord": 728,
@@ -1091,14 +955,6 @@
  "http://www.bodegamonastrell.com/": {
   "status": "ok",
   "ord": 318
- },
- "http://www.bodegapazodevaldeconde.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegapincelo.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegalacapuchina.es": {
   "status": "ok",
@@ -1148,10 +1004,6 @@
   "utdrag": "e vinaspre inicio nosotros vinedo vinos enoturismo contacto pasion por nue",
   "bokning": "reserva"
  },
- "http://www.bodegas-osborne.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegaramonramos.com": {
   "status": "ok",
   "ord": 927,
@@ -1184,10 +1036,6 @@
   "provning": "visita guiada",
   "utdrag": "pareja a celebrar nuestro aniversario a toro y cogimos esta visita guiada para complementar el fin de semana. lo recomiendo 100%, car",
   "provningssida": "https://www.bodegavelasco.com/blog-enoturismo-toro/"
- },
- "http://www.bodegasabinasa.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.bodegasalfonsogarciahernando.es/": {
   "status": "ok",
@@ -1258,14 +1106,6 @@
  "http://www.bodegasamosurtubia.es": {
   "status": "ok",
   "ord": 197
- },
- "http://www.bodegasarlanza.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegasaquitania.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.bodegasaugustabilbilis.com": {
   "status": "ok",
@@ -1340,10 +1180,6 @@
   "status": "ok",
   "ord": 193
  },
- "http://www.bodegascanasgomez.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bodegapiedrafluida.com": {
   "status": "ok",
   "ord": 5532,
@@ -1366,10 +1202,6 @@
   "provning": "visitas a la bodega",
   "utdrag": "s vinos elaboracion crianza en barrica nuestros vinos visitas a la bodega horario de visitas tarifas la visita ¿donde aparcar?",
   "provningssida": "https://www.bodegascarlossanpedro.com/es/visitas-a-la-bodega/la-visita/"
- },
- "http://www.bodegascasas.com": {
-  "status": "fel",
-  "fel": "HTTP 401"
  },
  "http://www.bodegasbargondia.com/": {
   "status": "ok",
@@ -1408,17 +1240,9 @@
   "status": "ok",
   "ord": 124
  },
- "http://www.bodegascesardelrio.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.bodegascenit.com": {
   "status": "ok",
   "ord": 236
- },
- "http://www.bodegaschaves.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.balbas.es": {
   "status": "ok",
@@ -1428,10 +1252,6 @@
   "provningssida": "https://balbas.es/experiencia-balbas/#cava-botero",
   "bokning": "reserva",
   "pris": "e - maridaje: seleccion de nuestro wine bar. - precio base: 250 €/persona | socios: 2"
- },
- "http://www.bodegascincoleguas.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegaschp.es": {
   "status": "ok",
@@ -1513,10 +1333,6 @@
   "status": "ok",
   "ord": 224
  },
- "http://www.bodegasdunviro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasdelmedievo.com": {
   "status": "ok",
   "ord": 556
@@ -1531,14 +1347,6 @@
  "http://www.bodegasdominguez.es": {
   "status": "ok",
   "ord": 64
- },
- "http://www.bodegaselcidacos.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegaselhoyo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegascasaprimicia.com/": {
   "status": "ok",
@@ -1662,10 +1470,6 @@
   "status": "ok",
   "ord": 7
  },
- "http://www.bodegasconcejodeollauri.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.bodegasdeluisr.com": {
   "status": "ok",
   "ord": 596
@@ -1718,10 +1522,6 @@
   "status": "ok",
   "ord": 98
  },
- "http://www.bodegashmartin.com/vinia-la-constancia/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.bodegasbentomiz.com": {
   "status": "ok",
   "ord": 1022,
@@ -1743,10 +1543,6 @@
   "status": "ok",
   "ord": 643
  },
- "http://www.bodegasimperiales.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasidiaquez.com": {
   "status": "ok",
   "ord": 6
@@ -1758,10 +1554,6 @@
  "http://www.bodegasjalon.com": {
   "status": "ok",
   "ord": 531
- },
- "http://www.bodegasjosemolina.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegasinsulares.es": {
   "status": "ok",
@@ -1778,17 +1570,9 @@
   "status": "ok",
   "ord": 375
  },
- "http://www.bodegasayagar.es": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.bodegasfos.com": {
   "status": "ok",
   "ord": 2253
- },
- "http://www.bodegaslabastida.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.bodegasgarridomedrano.com/": {
   "status": "ok",
@@ -1843,10 +1627,6 @@
   "bokning": "reserva",
   "pris": "a de dos vinos jovenes (blanco y tinto) + 1 vino barrica = 25 euros los precios in"
  },
- "http://www.bodegaslaserres.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.bodegasleza.com": {
   "status": "ok",
   "ord": 3
@@ -1857,14 +1637,6 @@
  "http://www.bodegaslaeralta.com": {
   "status": "ok",
   "ord": 733
- },
- "http://www.bodegaslicinia.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegasjuliocrespo.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.bodegasmalasgarras.com": {
   "status": "ok",
@@ -1877,10 +1649,6 @@
   "utdrag": "a regala una experiencia la gitana una visita y cata para dos, una cata y menu maridado en nuestro restaurante e",
   "provningssida": "https://bodegashidalgolagitana.com/visitas/experiencia/noches-en-rama-visita-cata-y-cena-degustacion/",
   "bokning": "reserva"
- },
- "http://www.bodegasmanero.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegashermosilla.com/": {
   "status": "ok",
@@ -1908,10 +1676,6 @@
   "provningssida": "https://bodegasmartinezalesanco.com/visita-guiada-con-degustacion/",
   "bokning": "reserva"
  },
- "http://www.bodegaslatente.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasmanilva.com": {
   "status": "ok",
   "ord": 108,
@@ -1934,10 +1698,6 @@
   "utdrag": "historia nuestros vinos enoturismo club de vinos contacto historia nuestro",
   "provningssida": "https://bodegaslarraz.com/enoturismo/"
  },
- "http://www.bodegasmontepio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegaslosfrailes.com/": {
   "status": "ok",
   "ord": 488
@@ -1953,10 +1713,6 @@
  "http://www.bodegasmalagavirgen.com": {
   "status": "ok",
   "ord": 622
- },
- "http://www.bodegasmuntra.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegasjfiradier.com": {
   "status": "ok",
@@ -1977,10 +1733,6 @@
  "http://www.bodegasmazas.com": {
   "status": "ok",
   "ord": 1024
- },
- "http://www.bodegasmurcal.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.bodegaslaukote.com/": {
   "status": "ok",
@@ -2006,10 +1758,6 @@
   "provningssida": "https://www.bodegasmurilloviteri.com/visitar-bodegas-rioja/",
   "bokning": "reserva"
  },
- "http://www.bodegasnaia.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.bodegasmoraza.com": {
   "status": "ok",
   "ord": 105
@@ -2023,17 +1771,9 @@
   "bokning": "reserva",
   "pris": "en “reservar” 25€ por persona impre"
  },
- "http://www.bodegasomalo.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasnairoa.com": {
   "status": "ok",
   "ord": 503
- },
- "http://www.bodegasoutelo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegasmuseum.com": {
   "status": "ok",
@@ -2065,10 +1805,6 @@
   "provningssida": "http://www.bodegasmorate.com/el-museo#entradas",
   "bokning": "reserva"
  },
- "http://www.bodegasmedranoirazu.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bodegasolabarri.com": {
   "status": "ok",
   "ord": 1506,
@@ -2087,10 +1823,6 @@
  "http://www.bodegasmurua.com/": {
   "status": "ok",
   "ord": 95
- },
- "http://www.bodegaspenos.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegaspavoni.com": {
   "status": "ok",
@@ -2146,10 +1878,6 @@
   "status": "ok",
   "ord": 1044
  },
- "http://www.bodegasrivero.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.bodegasriberadepelazas.com": {
   "status": "ok",
   "ord": 1
@@ -2167,10 +1895,6 @@
   "ord": 985,
   "provning": "enoturismo",
   "utdrag": "del ano en los ii premios aragon de ‘la razon’ enoturismo visitas y actividades restaurante sommos"
- },
- "http://www.bodegaspinoso.com/es/inicio/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.bodegaspastor.es": {
   "status": "ok",
@@ -2240,10 +1964,6 @@
   "provningssida": "https://bodegasmorosanto.com/visita-bodega-ronda-cortijo-morosanto/",
   "bokning": "reserva"
  },
- "http://www.bodegasinsularestenerife.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.bodegasvagal.es": {
   "status": "ok",
   "ord": 831
@@ -2298,10 +2018,6 @@
   "status": "ok",
   "ord": 107
  },
- "http://www.bodegatabu.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasverdeal.com": {
   "status": "ok",
   "ord": 171
@@ -2346,17 +2062,9 @@
   "status": "ok",
   "ord": 501
  },
- "http://www.bodegazacatin.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasubide.com": {
   "status": "ok",
   "ord": 805
- },
- "http://www.bogegamontesacro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegastobia.com": {
   "status": "ok",
@@ -2407,10 +2115,6 @@
   "bokning": "reserva",
   "pris": "e reserva previa). idioma espanol. tarifa 28€ / persona (meno"
  },
- "http://www.byva.mteralv.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.burdigala.es": {
   "status": "ok",
   "ord": 1
@@ -2434,10 +2138,6 @@
   "status": "ok",
   "ord": 396
  },
- "http://www.bodegastorreduero.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.carodorum.com/": {
   "status": "ok",
   "ord": 405
@@ -2450,10 +2150,6 @@
   "provningssida": "https://bodegasxalo.com/visitas-a-la-bodega/",
   "pris": "ctica de la visita 18 € por persona",
   "bokning": "reserva"
- },
- "http://www.bornosbodegas.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.byvpedrogarcia.com/": {
   "status": "ok",
@@ -2536,10 +2232,6 @@
   "status": "ok",
   "ord": 30
  },
- "http://www.cellerlagranada.com/cellercooperatiu_agrobotiga.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.cellermaspatiras.com": {
   "status": "ok",
   "ord": 135
@@ -2559,14 +2251,6 @@
  "http://www.casaruralpaisvasco.net/": {
   "status": "ok",
   "ord": 1042
- },
- "http://www.cialu.es / www.vitilia.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cividades.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.cellercapcanes.com": {
   "status": "ok",
@@ -2606,10 +2290,6 @@
   "provningssida": "https://www.cellerbartolome.com/enoturisme-priorat-degustacio-de-vins/",
   "bokning": "reserva",
   "pris": "ntenaries (1900) i tast de vins durada: 2 hores preu: 25 euros per persona en"
- },
- "http://www.codorniu.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.chandevide.gal": {
   "status": "ok",
@@ -2666,10 +2346,6 @@
   "status": "ok",
   "ord": 0
  },
- "http://www.costeira.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.cooperativamentrida.es/": {
   "status": "ok",
   "ord": 252,
@@ -2696,10 +2372,6 @@
   "utdrag": "nigualable. conozcanos visite la finca realizamos visitas y catas dirigidas por miembros del equipo. tanto en espanol como en",
   "bokning": "reserva"
  },
- "http://www.dominiodeloscerezos.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.dombardo.com": {
   "status": "ok",
   "ord": 2774,
@@ -2719,10 +2391,6 @@
   "provning": "enoturisme",
   "utdrag": "viticultura vinificacio els nostres vins el priorat enoturisme blog els pasanau viticultura vinificaci",
   "provningssida": "https://cellerpasanau.com/enoturisme/#formulari"
- },
- "http://www.dvt.biz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.dealberto.com": {
   "status": "ok",
@@ -2757,10 +2425,6 @@
   "provning": "enoturismo",
   "utdrag": "la historia el vinedo los vinos la tienda el enoturismo ¿hablamos? aviso legal politica d",
   "provningssida": "https://www.dominioberzal.com/enoturismo/"
- },
- "http://www.elhatoyelgarabato.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.dominiodelavega.com/": {
   "status": "ok",
@@ -2815,10 +2479,6 @@
   "status": "ok",
   "ord": 13
  },
- "http://www.espadaojeda.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.elcoto.com": {
   "status": "ok",
   "ord": 1254
@@ -2853,10 +2513,6 @@
   "utdrag": "info[@]elgrilloylaluna.com enoturismo aviso legal",
   "provningssida": "https://elgrilloylaluna.com/experiencias"
  },
- "http://www.fazendapradio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.covila.es": {
   "status": "ok",
   "ord": 220,
@@ -2883,10 +2539,6 @@
  },
  "http://www.fincacanestella.com": {
   "status": "sparrad"
- },
- "http://www.catavinum.net": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.familiachavarri.com": {
   "status": "ok",
@@ -2972,10 +2624,6 @@
  "http://www.francoislurton.es": {
   "status": "ok",
   "ord": 1
- },
- "http://www.gabardawines.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.fincavegas.com/": {
   "status": "ok",
@@ -3065,10 +2713,6 @@
   "status": "ok",
   "ord": 3453
  },
- "http://www.heredadmartinezcastillo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.fincaantigua.com/": {
   "status": "ok",
   "ord": 2851,
@@ -3086,10 +2730,6 @@
  "http://www.hermanosalonsopangua.com/": {
   "status": "ok",
   "ord": 167
- },
- "http://www.cazapitas.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.frontondeoro.com/": {
   "status": "ok",
@@ -3150,10 +2790,6 @@
  "http://www.granfeudo.com/": {
   "status": "ok",
   "ord": 192
- },
- "http://www.jfernandofamilywines.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.jilaba.es": {
   "status": "ok",
@@ -3216,10 +2852,6 @@
   "provning": "enoturismo",
   "utdrag": "mos mas de veinte diferentes. enoturismo en fuencaliente explora la geografia, la bodega y los vin",
   "bokning": "reserva"
- },
- "http://www.lacubaderueda.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.lacasmi.com": {
   "status": "ok",
@@ -3333,10 +2965,6 @@
   "bokning": "reserva",
   "pris": "cuando: miercoles a domingo · 11:30 y 17:00 precio: 14€ / adulto (ninos gra"
  },
- "http://www.liberalia.es": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.lardepaula.com/": {
   "status": "ok",
   "ord": 1245
@@ -3395,14 +3023,6 @@
   "status": "ok",
   "ord": 210
  },
- "http://www.luismarin.eu": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.lusco.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.lasmoradasdesanmartin.es/": {
   "status": "ok",
   "ord": 1400,
@@ -3419,17 +3039,9 @@
   "status": "ok",
   "ord": 1306
  },
- "http://www.marcoslojo.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.losvinosdemiguel.com": {
   "status": "ok",
   "ord": 190
- },
- "http://www.fontalbacapote.es/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.mariacasanovas.com": {
   "status": "ok",
@@ -3444,10 +3056,6 @@
  "http://www.macan-wine.com": {
   "status": "ok",
   "ord": 353
- },
- "http://www.marquesdelaconcordia.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.marquesdelpuerto.com": {
   "status": "ok",
@@ -3500,10 +3108,6 @@
   "provning": "enoturismo",
   "utdrag": "enoturismo | hotel mastinell - web oficial"
  },
- "http://www.matarredonda.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.laspamelas.es": {
   "status": "ok",
   "ord": 377,
@@ -3547,10 +3151,6 @@
   "provningssida": "https://gargalo.es/es-es/products/experiencia-gargalo",
   "bokning": "reserva"
  },
- "http://www.minusculawines.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.meoriga.com": {
   "status": "ok",
   "ord": 694,
@@ -3575,10 +3175,6 @@
   "utdrag": "roses packs de navidad tienda vinos rioja enoturismo vinedos en rioja alavesa distribuidores n",
   "provningssida": "https://bodegasmitarte.myshopify.com/pages/enoturismo",
   "pris": "s. grupo minimo: 4 personas. duracion: 1 h. precio: 18 € / persona iva inclu"
- },
- "http://www.morlanda.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.marquesdemontecierzo.com/": {
   "status": "ok",
@@ -3609,10 +3205,6 @@
   "provningssida": "https://martinezlacuesta.com/enoturismo/",
   "bokning": "reserva"
  },
- "http://www.lagardecandes.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.martivilli.com": {
   "status": "ok",
   "ord": 814
@@ -3626,10 +3218,6 @@
  "http://www.nanclaresyprieto.es": {
   "status": "ok",
   "ord": 114
- },
- "http://www.nondum.es": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.museodelvinojumilla.com/": {
   "status": "ok",
@@ -3656,20 +3244,12 @@
   "status": "ok",
   "ord": 25
  },
- "http://www.operello.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.masdengil.com/": {
   "status": "ok",
   "ord": 155,
   "provning": "enoturisme",
   "utdrag": "vi dolc oli de mas d'en gil agredolc solera 1958 enoturisme visites regala una visita bescanvia el teu regal",
   "provningssida": "https://masdengil.com/visites/"
- },
- "http://www.jorge-ordonez.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.obergo.es": {
   "status": "ok",
@@ -3682,10 +3262,6 @@
  "http://www.nilva.es/": {
   "status": "ok",
   "ord": 5
- },
- "http://www.pagocasabran.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.numanthia.com": {
   "status": "ok",
@@ -3704,10 +3280,6 @@
   "utdrag": "inicio el vinedo bodega vinos enoturismo noticias contacto seleccionar pagina",
   "provningssida": "https://www.marquesdereinosa.com/enoturismo/",
   "bokning": "reserva"
- },
- "http://www.ojuelwine.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.pagosdenegredo.com/": {
   "status": "ok",
@@ -3729,17 +3301,9 @@
   "bokning": "reserva",
   "pris": "ta de nuestros vinos mas exclusivos. duracion 90 min precio 25 € / pers. grupo 2 –"
  },
- "http://www.palaciodebornos.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.palmerisicilia.es": {
   "status": "ok",
   "ord": 811
- },
- "http://www.parentegarcia.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.paramoarroyo.com": {
   "status": "ok",
@@ -3812,10 +3376,6 @@
  "http://www.pazocasanova.com": {
   "status": "ok",
   "ord": 27
- },
- "http://www.pazosdelrey.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.nestareseguizabal.com": {
   "status": "ok",
@@ -4005,10 +3565,6 @@
   "status": "ok",
   "ord": 167
  },
- "http://www.remelluri.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.riconuevovinos.es/": {
   "status": "ok",
   "ord": 5394,
@@ -4049,10 +3605,6 @@
   "provning": "enoturismo",
   "utdrag": "d.o. rueda d.o. toro d.o. ribera d.o. ca. rioja enoturismo tienda contactar inicio historia",
   "provningssida": "https://rodriguezysanzo.com/enoturismo/"
- },
- "http://www.quintalasvelas.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.reymos.es/": {
   "status": "ok",
@@ -4153,10 +3705,6 @@
   "bokning": "reserva",
   "pris": "el restaurante de la bodega (*minimo grupo de 15 personas) 60 € reserva tu experien"
  },
- "http://www.senoriodeurarte.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.salvueros.com": {
   "status": "ok",
   "ord": 344,
@@ -4220,10 +3768,6 @@
   "status": "ok",
   "ord": 259
  },
- "http://www.suertesdelmarques.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.sondearrieiro.wordpress.com": {
   "status": "ok",
   "ord": 2896,
@@ -4231,10 +3775,6 @@
   "utdrag": "rdopenha.es 16 enero, 2017 0 cata solidaria ribeiro – la region vinos: nueva",
   "provningssida": "https://sondearrieiro.wordpress.com/2017/01/14/cata-solidaria-ribeiro-la-region/",
   "pris": "n han sido 240. el libro ya esta a la venta, a un precio de 20 euros, en las principale"
- },
- "http://www.teardosdodi.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.solardeayala.com/": {
   "status": "ok",
@@ -4299,10 +3839,6 @@
   "utdrag": "ega: vinedos enoturismo sostenibilidad",
   "provningssida": "https://sinforianobodegas.com/enoturismo/"
  },
- "http://www.tierradefrontos.com": {
-  "status": "fel",
-  "fel": "HTTP 409"
- },
  "http://www.terrasdelantano.com": {
   "status": "ok",
   "ord": 115
@@ -4338,10 +3874,6 @@
  "http://www.terraminei.com": {
   "status": "ok",
   "ord": 436
- },
- "http://www.txakolielkano.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.torres.es": {
   "status": "ok",
@@ -4386,10 +3918,6 @@
   "bokning": "reserva",
   "pris": ":00 (duracion: 2h30) idioma / language: es / en precio: 50€ / persona (grupos d"
  },
- "http://www.valdaya.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.torredeona.com/": {
   "status": "ok",
   "ord": 847
@@ -4426,10 +3954,6 @@
   "status": "ok",
   "ord": 175
  },
- "http://www.vega-sicilia.com": {
-  "status": "fel",
-  "fel": "HTTP 520"
- },
  "http://www.solarviejo.com/": {
   "status": "ok",
   "ord": 973,
@@ -4452,10 +3976,6 @@
   "utdrag": "historia vinedos enoturismo vinos comunicacion noticias prensa zona distrib",
   "provningssida": "https://www.urbinavinos.com/enoturismo-bodegas-urbina/",
   "bokning": "reserva"
- },
- "http://www.viaarxenta.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.valsotillo.com": {
   "status": "ok",
@@ -4503,10 +4023,6 @@
   "status": "ok",
   "ord": 648
  },
- "http://www.vinalaguardia.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.valdepablo.com": {
   "status": "ok",
   "ord": 273
@@ -4540,10 +4056,6 @@
   "provningssida": "https://suriol.com/experiencies",
   "bokning": "reserva"
  },
- "http://www.vinaromana.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.vinasdelvero.es": {
   "status": "ok",
   "ord": 400,
@@ -4566,10 +4078,6 @@
   "provning": "visitas guiadas",
   "utdrag": "duero a traves de sus vinos y de un paisaje unico. nuestras visitas guiadas, cuidadosamente disenadas, permiten recorrer los vinedos y"
  },
- "http://www.vinos-menchero.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinoribeiro4ferrados.com/": {
   "status": "ok",
   "ord": 200
@@ -4588,10 +4096,6 @@
   "utdrag": "hotel enoturismo enoturismo",
   "provningssida": "https://veradeestenas.es/enoturismo/",
   "bokning": "reserva"
- },
- "http://www.vinosdelbierzo.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.vinatigo.com": {
   "status": "ok",
@@ -4654,10 +4158,6 @@
   "status": "ok",
   "ord": 111
  },
- "http://www.viñaargomaniz.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vocarraje.es": {
   "status": "sparrad"
  },
@@ -4698,10 +4198,6 @@
   "utdrag": "vive nuestra esencia visitas y catas ¡ven a conocernos! dejate lle",
   "bokning": "reserva"
  },
- "http://wwwbodegasluismarin.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://15bodegas.com/raimat": {
   "status": "ok",
   "ord": 2659,
@@ -4734,10 +4230,6 @@
   "status": "ok",
   "ord": 171
  },
- "https://adega-o-cotarelo.negocio.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://adegaeidos.com/": {
   "status": "ok",
   "ord": 362,
@@ -4762,10 +4254,6 @@
  "http://www.vinedosruizjimenez.es": {
   "status": "ok",
   "ord": 416
- },
- "https://adegasdorexurdir.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.zuazogaston.com": {
   "status": "ok",
@@ -4803,10 +4291,6 @@
   "status": "ok",
   "ord": 378
  },
- "https://almacenesorense.es/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://alodia.es": {
   "status": "ok",
   "ord": 782,
@@ -4830,10 +4314,6 @@
   "utdrag": "albariza de la torre · bodega, vinos y enoturismo en cadiz saltar al contenido",
   "provningssida": "https://albarizadelatorre.es/experiencias/almuerzo-cena-visita-bodega-y-vinedos",
   "bokning": "reserva"
- },
- "https://altolandon.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://WWW.ADEGACACHIN.COM": {
   "status": "ok",
@@ -4924,10 +4404,6 @@
   "status": "ok",
   "ord": 510
  },
- "https://bernardoharapa.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://barahonda.com/": {
   "status": "ok",
   "ord": 888,
@@ -4986,10 +4462,6 @@
   "status": "ok",
   "ord": 177
  },
- "http://www.txakolitxabarri.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://bodegacayo.com/": {
   "status": "ok",
   "ord": 982
@@ -5006,10 +4478,6 @@
   "status": "ok",
   "ord": 1683
  },
- "https://bodegacooperativacigales.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://bodegacosecheros.com/": {
   "status": "ok",
   "ord": 2033,
@@ -5023,10 +4491,6 @@
   "status": "ok",
   "ord": 1018
  },
- "https://bodegabinibona.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://bodegabelloberganzo.com/": {
   "status": "ok",
   "ord": 450,
@@ -5037,14 +4501,6 @@
  "https://bodega-sanjuan.com/": {
   "status": "ok",
   "ord": 554
- },
- "https://bizkaikotxakolina.eus/bodegas/bodega-abio/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://bodegaelfabulista.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://bodegainiesta.es/": {
   "status": "ok",
@@ -5069,10 +4525,6 @@
  "https://bodegalostarantos.com/": {
   "status": "ok",
   "ord": 217
- },
- "https://bodegamatarromera.es/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://alutizvinos.com/": {
   "status": "ok",
@@ -5106,10 +4558,6 @@
  "https://bodegafincalapicaraza.com/": {
   "status": "ok",
   "ord": 455
- },
- "https://bodegasalanterra.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://agrovinicolamontserrat.com/": {
   "status": "ok",
@@ -5282,10 +4730,6 @@
   "status": "ok",
   "ord": 390
  },
- "https://bodegasbentayga.com/wp/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://bodegasdelosriosprieto.com/": {
   "status": "ok",
   "ord": 844
@@ -5306,10 +4750,6 @@
   "provning": "visitas bodega",
   "utdrag": "inicio la bodega tienda blog multimedia centro visitas bodega contacto inicio la bodega tienda blog multimedia centro",
   "provningssida": "https://bodegasdocampo.com/centro-visitas-bodega/"
- },
- "https://bodegasduraton.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://bodegasamadorgarcia.com/": {
   "status": "ok",
@@ -5519,10 +4959,6 @@
   "pris": "s a sabado: 10:00 precios: precio para 2 personas: 200€ por",
   "bokning": "reserva"
  },
- "https://bodegasmarcos.com/nuestra-bodega": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://bodegaslopezmorenas.com": {
   "status": "ok",
   "ord": 1094
@@ -5681,10 +5117,6 @@
   "status": "ok",
   "ord": 616
  },
- "https://bodegassierra.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://bodegasthesaurus.com/": {
   "status": "ok",
   "ord": 415,
@@ -5704,10 +5136,6 @@
  "https://bodegastradicion.es": {
   "status": "ok",
   "ord": 534
- },
- "https://bodegastrus.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://bodegaspincerna.com/": {
   "status": "ok",
@@ -5745,17 +5173,9 @@
   "status": "ok",
   "ord": 707
  },
- "https://bodegasvaloria.wpengine.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://bodegosa.es/": {
   "status": "ok",
   "ord": 248
- },
- "https://bohedal.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://bodegavaldeorite.com": {
   "status": "sparrad"
@@ -5791,10 +5211,6 @@
   "provningssida": "https://bosquedematasnos.es/enoturismo/",
   "bokning": "reserva",
   "pris": "a guiada con cata de 3 vinos en bodega bosque de matasnos - 45 euros por persona"
- },
- "https://canfeixes.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://bodegasmontalvowilmot.com/": {
   "status": "ok",
@@ -5905,20 +5321,12 @@
   "utdrag": "uestra bodega y vinedos descubre nuestros vinos enoturismo a tu alcance nuestra historia el maravilloso m",
   "provningssida": "https://bodegasrodeno.com/wp-content/uploads/2022/03/Enoturismo-y-compra-de-vino-Rodeno.jpg"
  },
- "https://canleandro.com/es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://cavasmarevia.com/": {
   "status": "ok",
   "ord": 797
  },
  "https://casapatau.com/ca/content/4-about-us": {
   "status": "sparrad"
- },
- "https://cavapererius.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://cellerelmoli.com/": {
   "status": "ok",
@@ -5953,10 +5361,6 @@
   "provning": "enoturisme",
   "utdrag": "5 botiga vi per casa vi per regalar qui som enoturisme activitats contacte blog mitjans"
  },
- "https://cellersanmarti.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://cellercornudella.cat/": {
   "status": "ok",
   "ord": 1229,
@@ -5967,10 +5371,6 @@
  "https://cerrogallina.com/": {
   "status": "ok",
   "ord": 414
- },
- "https://cellermasdesantiscle.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://bodegascorellanas.com/": {
   "status": "ok",
@@ -6022,10 +5422,6 @@
   "status": "ok",
   "ord": 45
  },
- "https://cohombrillo424.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://closcorvi.com/": {
   "status": "ok",
   "ord": 1058,
@@ -6038,10 +5434,6 @@
  "https://coopcabaces.coop": {
   "status": "ok",
   "ord": 2381
- },
- "https://cooperativadesotes.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://closalkio.com/": {
   "status": "ok",
@@ -6331,10 +5723,6 @@
   "status": "ok",
   "ord": 329
  },
- "https://fernandezdearcaya.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://ellagardelaspuntillas.com/": {
   "status": "ok",
   "ord": 420,
@@ -6382,14 +5770,6 @@
   "provningssida": "https://fabricadehojalata.es/reservar?x=tasting",
   "bokning": "reserva",
   "pris": "e de nuestros vinos naturales. los ninos no pagan. reservar 45 € por persona cata co"
- },
- "https://galeriadeljerez.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://cavabertha.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://godeval.com/": {
   "status": "ok",
@@ -6452,10 +5832,6 @@
   "provning": "degustacion",
   "utdrag": "actividad consta de paseo por el vinedo, visita a bodega y degustacion de algunos vinos de la bodega con pequeno aperitivo. silvia"
  },
- "https://https:wwwelmasferrer.com/": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
  "https://entrebosc.com": {
   "status": "ok",
   "ord": 989,
@@ -6471,10 +5847,6 @@
   "utdrag": "es autoctonas y ofrecemos experiencias enoturisticas , catas de vino y eventos culturales en un entorno natural unico. mucho",
   "provningssida": "https://elcellerdelaibola.com/visitas/",
   "bokning": "reserva"
- },
- "https://isla.wine": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://herrerobodega.com/": {
   "status": "sparrad"
@@ -6494,10 +5866,6 @@
   "provningssida": "https://huellasdeltietar.com/enoturismo-visitanos/",
   "bokning": "reserva",
   "pris": "a . precios de la experiencia visita a bodega : 9,5€ por persona v"
- },
- "https://jumilla.fm.wine/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://labodegadeltesoro.com/": {
   "status": "ok",
@@ -6526,10 +5894,6 @@
  "https://guilella.com/": {
   "status": "ok",
   "ord": 586
- },
- "https://laalcublana.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://javirevertviticultor.com/": {
   "status": "ok",
@@ -6767,10 +6131,6 @@
   "provning": "enoturismo",
   "utdrag": "pago de las encomiendas vinedos y bodegas enoturismo"
  },
- "https://pagosdequintana.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://montesquius.com/": {
   "status": "ok",
   "ord": 132
@@ -6829,10 +6189,6 @@
  "https://mamertodelavara.com/": {
   "status": "ok",
   "ord": 519
- },
- "https://presasocampo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://puentedelea.com": {
   "status": "ok",
@@ -6909,10 +6265,6 @@
   "utdrag": "nedes cuidando nuestra tierra desde 1790 visitas, catas y maridajes de lunes a domingo de 9:30h a 18:30h. res",
   "bokning": "reserva"
  },
- "https://rincondelguiniguada.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://pacolola.com/": {
   "status": "ok",
   "ord": 1522,
@@ -6958,10 +6310,6 @@
   "bokning": "reserva",
   "pris": "de los paisajes mas singulares de la rioja. 35 euros/persona"
  },
- "https://stratvs.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://masosguadalest.com/bodega": {
   "status": "ok",
   "ord": 960,
@@ -6990,10 +6338,6 @@
   "provningssida": "https://romale.es/es/enoturismo",
   "bokning": "reserva",
   "pris": "a visita nuestra bodega precio visita : 12€ / persona. incluye"
- },
- "https://terravinyada.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://tienda.pagodeloscapellanes.com/": {
   "status": "ok",
@@ -7062,10 +6406,6 @@
   "utdrag": "tours full white tasting full white experience tasting room art expression the winery that looks",
   "provningssida": "https://txakoliameztoi.com/en/experience/tasting-room",
   "bokning": "reserva"
- },
- "https://umesufantres.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://tierracalma.com/": {
   "status": "ok",
@@ -7167,10 +6507,6 @@
   "bokning": "reserva",
   "pris": "de gastronomia local con maridaje. visita premium 26,24 € por persona · ~2 h"
  },
- "https://vegaspinola.delanzarote.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://sabateicoca.com": {
   "status": "ok",
   "ord": 317
@@ -7198,10 +6534,6 @@
   "status": "ok",
   "ord": 98
  },
- "https://vilacorona.cat": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://vermouthpadro.com/visites": {
   "status": "ok",
   "ord": 1701,
@@ -7224,10 +6556,6 @@
   "status": "ok",
   "ord": 664
  },
- "https://vinicolatomelloso.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://vinazorzalwines.com/": {
   "status": "ok",
   "ord": 150
@@ -7235,10 +6563,6 @@
  "https://vinaredo.com/": {
   "status": "ok",
   "ord": 3
- },
- "https://vinosbelmontedetajo.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://torrecastillo.com/": {
   "status": "ok",
@@ -7298,10 +6622,6 @@
   "utdrag": "lquitara. ver todo el cata¡logo a contacto enoturismo/visitas da­as y horarios de visitas a visitas gu",
   "provningssida": "https://vinosylicorespicos.es/visitas-guiadas/index.html",
   "bokning": "reserva"
- },
- "https://vinosdelapoveda.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://vinoselmana.wordpress.com/": {
   "status": "ok",
@@ -7410,14 +6730,6 @@
   "utdrag": "adega algueira | bodega y enoturismo en ribeira sacra",
   "provningssida": "https://www.adegaalgueira.com/cata-de-vinos",
   "bokning": "reserva"
- },
- "https://www.adegalecrin.com/": {
-  "status": "fel",
-  "fel": "HTTP 502"
- },
- "https://web.melendres.net": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://visitas.ferrerwines.com/visitas-cavas-hill/": {
   "status": "ok",
@@ -7542,10 +6854,6 @@
   "utdrag": "ticas tipicas del albarino. saber mas visitas y enoturismo en rias baixas «si quiere venir a visitarnos solicite cita",
   "bokning": "cita previa"
  },
- "https://www.alvarodomecq.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://vinopedromartin.com/": {
   "status": "ok",
   "ord": 1006,
@@ -7563,10 +6871,6 @@
   "ord": 1657,
   "provning": "enoturismo",
   "utdrag": "n referente internacional en sostenibilidad, hospitalidad y enoturismo. su bodega, con mas de 900 anos de historia vitivinicola y"
- },
- "https://www.ametller.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.aranleon.com/": {
   "status": "ok",
@@ -7592,10 +6896,6 @@
   "ord": 529,
   "provning": "enoturismo",
   "utdrag": "wine sensations by son roig - experiencias en enoturismo mallorca"
- },
- "https://www.atavuspriorat.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.alvear.es/": {
   "status": "ok",
@@ -7694,20 +6994,12 @@
   "bokning": "reserva",
   "pris": "e vinedos, barricas y sabores autenticos. visita con cata 20 € / persona descubre"
  },
- "https://www.baronia-m.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.analec.net": {
   "status": "ok",
   "ord": 679
  },
  "https://www.biopaumera.com": {
   "status": "sparrad"
- },
- "https://www.bjn1963.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodega-santamaria.com/": {
   "status": "ok",
@@ -7717,10 +7009,6 @@
   "provningssida": "https://bodega-santamaria.com/enoturismo/",
   "bokning": "reserva",
   "pris": "hotel pago de trascasas: 1 noche alojamiento – 2 personas 71,00 € - 102,00 € rang"
- },
- "https://www.bodegabernal.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegaberroja.com": {
   "status": "ok",
@@ -7784,10 +7072,6 @@
   "ord": 1608,
   "provning": "winery tour",
   "utdrag": "wines about us history e-shop winery tour contact us discover the ess"
- },
- "https://www.bodegaelangosto.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegadesarria.com/": {
   "status": "ok",
@@ -7872,20 +7156,12 @@
   "status": "ok",
   "ord": 765
  },
- "https://valserrano.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.bodegamanuelaragon.com/": {
   "status": "ok",
   "ord": 1541,
   "provning": "visitas a la bodega",
   "utdrag": "pasto –––d.o. jerez-xerez-sherry ––tarjetas de regalo ––visitas a la bodega ––iv cata puesta de sol ––fiesta del mosto 2026 –vinagre",
   "provningssida": "https://www.bodegamanuelaragon.com/es/content/55-mision-enoturismo-loira-francia-2025"
- },
- "https://www.bodegamil300.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bodegamuelas.com/": {
   "status": "ok",
@@ -7901,10 +7177,6 @@
   "utdrag": "enoturismo | visitas a bodega en los infiernos | bodega madrid romero",
   "provningssida": "https://www.bodegamadridromero.com/enoturismo",
   "bokning": "reserva"
- },
- "https://www.bodegaignacioromero.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bodegaflors.es/": {
   "status": "ok",
@@ -7924,14 +7196,6 @@
   "provningssida": "https://www.bodegapiedrasblancas.com/visita-bodega-y-vinedo/",
   "bokning": "reserva"
  },
- "https://www.bodegamambrilla.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.bodegaobalo.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.bodegaorleansborbon.es": {
   "status": "sparrad"
  },
@@ -7941,10 +7205,6 @@
   "provning": "enoturismo",
   "utdrag": "inos vinos blancos vinos tintos vinos rosados enoturismo blog contacto seguir segu",
   "provningssida": "https://www.bodegalatercia.com/enoturismo/"
- },
- "https://www.bodegaribas.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegasacosta.com/": {
   "status": "ok",
@@ -7956,10 +7216,6 @@
   "provning": "enoturismo",
   "utdrag": "enoturismo bodega ribada bodega ribada nace en 2005, si bien la tr",
   "provningssida": "https://www.bodegaribada.com/catas-personalizadas-en-bodega-ribada/"
- },
- "https://www.bodegasalconde.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegalosfrutales.es/": {
   "status": "ok",
@@ -7996,10 +7252,6 @@
   "status": "ok",
   "ord": 837
  },
- "https://www.bodegasanmartin.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.bodegasanroman.com/": {
   "status": "ok",
   "ord": 507
@@ -8007,10 +7259,6 @@
  "https://www.avinyo.com": {
   "status": "ok",
   "ord": 286
- },
- "https://www.bodegasantacatarina.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegasarlese.com": {
   "status": "ok",
@@ -8063,10 +7311,6 @@
  },
  "https://www.bodegasbleda.com": {
   "status": "sparrad"
- },
- "https://www.bodegasbreton.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bodegasblare.com/": {
   "status": "ok",
@@ -8142,14 +7386,6 @@
   "status": "ok",
   "ord": 616
  },
- "https://www.bodegascrisve.com/base.html": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.bodegaselgato.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.bodegascanmaymo.com": {
   "status": "ok",
   "ord": 1728,
@@ -8198,10 +7434,6 @@
   "provningssida": "https://bodegasantacruz.com/enoturismo/",
   "bokning": "cita previa"
  },
- "https://www.bodegasfrontaura.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.bodegasfrutosvillar.com/": {
   "status": "ok",
   "ord": 838
@@ -8240,10 +7472,6 @@
   "provningssida": "https://www.bodegasdiezdelcorral.com/enoturismo/",
   "bokning": "reserva"
  },
- "https://www.bodegasgalmesiferrer.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bodegasflorido.com/": {
   "status": "sparrad"
  },
@@ -8276,10 +7504,6 @@
   "status": "ok",
   "ord": 43
  },
- "https://www.bodegashydria.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.bodegasguiguan.com": {
   "status": "ok",
   "ord": 137
@@ -8291,10 +7515,6 @@
  "https://www.bodegascanopy.com": {
   "status": "ok",
   "ord": 408
- },
- "https://www.bodegasjuanpinero.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegasjosevpardo.com/": {
   "status": "ok",
@@ -8389,10 +7609,6 @@
   "status": "ok",
   "ord": 267
  },
- "https://www.bodegasmedina.net/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bodegasmenorquinas.com/": {
   "status": "ok",
   "ord": 444,
@@ -8437,10 +7653,6 @@
   "bokning": "reserva",
   "pris": "l - s : 11.30h 90min 23€/persona"
  },
- "https://www.bodegasmiguelguerra.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bodegasnoc.com/": {
   "status": "ok",
   "ord": 400,
@@ -8450,20 +7662,12 @@
   "bokning": "reserva",
   "pris": "e. duracion: 90 minutos. minimo 2 personas. 27 € reservar 02 viaje a"
  },
- "https://www.bodegasnodus.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.bodegaslacigarrera.com": {
   "status": "ok",
   "ord": 737,
   "provning": "enoturismo",
   "utdrag": "bodegas la cigarrera | manzanilla y enoturismo en sanlaocar",
   "provningssida": "https://bodegaslacigarrera.com/visitas-bodega/"
- },
- "https://www.bodegasolcaviana.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegaslacorte.com/": {
   "status": "ok",
@@ -8492,10 +7696,6 @@
   "status": "ok",
   "ord": 605
  },
- "https://www.bodegaspeique.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.bodegaspenafalcon.com/": {
   "status": "ok",
   "ord": 2585,
@@ -8504,10 +7704,6 @@
   "provningssida": "https://bodegaspenafalcon.com/enoturismo-valladolid-ribera-del-duero/",
   "bokning": "reserva",
   "pris": "os de santacruz, carraovejas y la blanquera, en penafiel. 21.00 € - 102.00 € rang"
- },
- "https://www.bodegasonmayol.es": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.bodegaslastirajanas.com/": {
   "status": "ok",
@@ -8539,10 +7735,6 @@
   "utdrag": "vinos martinez zabala gallery arquitectura enologo enoturismo noticias ✖ bodegas faustino, un referent",
   "bokning": "reserva"
  },
- "https://www.bodegasportalesperez.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bodegasosca.com/tienda/": {
   "status": "ok",
   "ord": 3243,
@@ -8552,10 +7744,6 @@
   "bokning": "reserva",
   "pris": "os gustos visita y cata: precio de la visita es de 15€ por persona. catas"
  },
- "https://www.bodegasprotos.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.bodegaspaezmorilla.net/visitas": {
   "status": "ok",
   "ord": 431,
@@ -8563,14 +7751,6 @@
   "utdrag": "n adulto) visita bodega museo, bodegas de vinagre y sherry casks + cata tierra blan",
   "pris": "ques insignia: tierra blanca seco y tierra blanca semidulce 15 €/persona (descuento",
   "bokning": "reserva"
- },
- "https://www.bodegasramonbilbao.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasrasohuete.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bodegaspozanco.es/": {
   "status": "ok",
@@ -8583,10 +7763,6 @@
   "utdrag": "viticultura organica bodega sostenible los bobalistas enoturismo contacto tienda facebook page ope",
   "provningssida": "https://www.bodegasillana.com/enoturismo-en-la-provincia-de-cuenca/",
   "bokning": "cita previa"
- },
- "https://www.bodegasprimitivocollantes.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegasriojanas.com/bodegas/bodegas-viore/": {
   "status": "ok",
@@ -8609,21 +7785,9 @@
   "status": "ok",
   "ord": 557
  },
- "https://www.bodegasprotos.com/es/vino_category/cigales/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.bodegassantiagoapostol.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bodegassantodomingo.com/": {
   "status": "ok",
   "ord": 0
- },
- "https://www.bodegasrikoxalo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegaspigar.com/": {
   "status": "ok",
@@ -8711,10 +7875,6 @@
   "provning": "enoturismo",
   "utdrag": "tio pio | bodegas y enoturismo"
  },
- "https://www.bodegasaster.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.bodegassimbolo.com": {
   "status": "ok",
   "ord": 1334,
@@ -8723,10 +7883,6 @@
   "provningssida": "https://bodegassimbolo.com/visitas-guiadas/",
   "bokning": "reserva",
   "pris": "t (valido el dia de la visita) la tarifa de precios sera de 15€/persona, siendo el"
- },
- "https://www.bodegasvalbusenda.es": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.bodegassentencia.com": {
   "status": "ok",
@@ -8753,10 +7909,6 @@
  "https://www.bodegastrobat.com": {
   "status": "ok",
   "ord": 709
- },
- "https://www.bodegasvaldequiruoga.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.bodegasvirgendelorea.com": {
   "status": "ok",
@@ -8799,10 +7951,6 @@
  "https://www.bodegasvibe.com/": {
   "status": "ok",
   "ord": 54
- },
- "https://www.bodegasvegamenacho.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://www.bodegastavera.com": {
   "status": "ok",
@@ -8851,14 +7999,6 @@
   "utdrag": "iendo de la familia la escencia de nuestro vino enoturismo de autor nuestro proyecto enoturistico ha sido galard",
   "provningssida": "https://www.bodegasvaldelana.com/tienda/reserva-visita-a-la-bodega-museo-y-a-nuestro-jardin-de-las-variedades/",
   "bokning": "reserva"
- },
- "https://www.bonjorne.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.callluisot.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.campoeliseo.es/": {
   "status": "ok",
@@ -8909,10 +8049,6 @@
   "status": "ok",
   "ord": 1
  },
- "https://www.canfumat.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.candidobesa.com/": {
   "status": "ok",
   "ord": 293
@@ -8945,10 +8081,6 @@
   "provning": "cata",
   "utdrag": "saborea nuestros vinos disfruta de una cata guiada en nuestras bodegas al norte de mallorca, y dejate l",
   "bokning": "reserva"
- },
- "https://www.capandritxol.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.canmajoral.com": {
   "status": "ok",
@@ -9043,10 +8175,6 @@
   "bokning": "reserva",
   "pris": "oras personas: a partir de 2 personas precio adultos: 32€/persona precio ni"
  },
- "https://www.castellmiquel.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cartema.es": {
   "status": "ok",
   "ord": 1
@@ -9085,10 +8213,6 @@
   "bokning": "reserva",
   "pris": "grandes cosechas: cata cava +100 meses de crianza 55€ / persona"
  },
- "http://www.menceychasna.com": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
  "https://www.castelodepedregosa.com/": {
   "status": "sparrad"
  },
@@ -9122,17 +8246,9 @@
   "status": "ok",
   "ord": 94
  },
- "https://www.cavasimodepalau.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.casadomorales.es/": {
   "status": "ok",
   "ord": 191
- },
- "https://www.cavesartium.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.carlania.com": {
   "status": "ok",
@@ -9144,10 +8260,6 @@
   "provning": "cata",
   "utdrag": "vinos de calidad, de produccion muy reducida. reserva tu cata nuestra seleccion nuestros vinos",
   "bokning": "reserva"
- },
- "https://www.cavavarias.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.castelldelremei.com": {
   "status": "ok",
@@ -9181,21 +8293,9 @@
   "provningssida": "https://www.cavarovellats.com/enoturisme/",
   "bokning": "reserva"
  },
- "https://www.cellerarchepages.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cellerbalaguercabre.blogspot.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.celleraibar.eu/": {
   "status": "ok",
   "ord": 410
- },
- "https://www.cellercecilio.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.cellercomunica.com/": {
   "status": "ok",
@@ -9220,20 +8320,8 @@
   "provningssida": "https://www.cellergrauigrau.com/enoturisme/",
   "bokning": "reserva"
  },
- "https://www.cellerescodapalleja.blogspot.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.celleresclanya.com": {
   "status": "sparrad"
- },
- "https://www.cellercastellet.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cellerespolla.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.cellermasbella.com/": {
   "status": "ok",
@@ -9285,10 +8373,6 @@
   "bokning": "reserva",
   "pris": "2 h aprox. cata de 5 vinos 30€/persona"
  },
- "https://www.cellerpardas.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cellerpujolcargol.com": {
   "status": "ok",
   "ord": 18
@@ -9314,10 +8398,6 @@
   "provning": "tasting",
   "utdrag": "the old vines with the winemaker, a visit to the cellar, a tasting at the long table above the vines, and the library opened v",
   "bokning": "by appointment"
- },
- "https://www.cellersunio.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.cepa21.com/": {
   "status": "ok",
@@ -9354,10 +8434,6 @@
  "https://www.cellermartifabra.com": {
   "status": "ok",
   "ord": 700
- },
- "https://www.closbarenys.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.cellercalpla.com": {
   "status": "ok",
@@ -9396,10 +8472,6 @@
   "utdrag": "ir al contenido la bodega enoturismo nuestros vinos actualidad",
   "provningssida": "https://www.comenge.com/enoturismo/"
  },
- "https://www.conatvs.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.castelldencus.com": {
   "status": "ok",
   "ord": 427
@@ -9423,10 +8495,6 @@
  "https://www.closdelom.wine": {
   "status": "ok",
   "ord": 474
- },
- "https://www.cooperativagarriguella.com www.cellergerisena.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.clos93.com": {
   "status": "ok",
@@ -9512,10 +8580,6 @@
   "provning": "enoturisme",
   "utdrag": "idioma espaa±ol english deutsch botiga i enoturisme"
  },
- "https://www.covijerez.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.cuevadorretxe.com/": {
   "status": "ok",
   "ord": 393
@@ -9556,10 +8620,6 @@
   "bokning": "reserva",
   "pris": "s y solideo , con aperitivo. visita guiada · 90 minutos · 30 € por persona"
  },
- "https://www.debrujasyvino.blogspot.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.demoya.es/home-es/": {
   "status": "ok",
   "ord": 334
@@ -9576,10 +8636,6 @@
   "provningssida": "https://cellersblanch.com/enoturisme/",
   "bokning": "cita previa",
   "pris": "oportunitat. durada : 90 minuts (aprox) preu : adults (35€/p) public : minim"
- },
- "https://www.destiladoresybodegueros.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.dgviticultors.com/": {
   "status": "sparrad"
@@ -9622,10 +8678,6 @@
   "status": "ok",
   "ord": 227
  },
- "https://www.dominiodelaguila.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.dominiodetares.com/": {
   "status": "ok",
   "ord": 769
@@ -9659,10 +8711,6 @@
  "https://www.donbernardino.com/": {
   "status": "ok",
   "ord": 278
- },
- "https://www.dominiodeatauta.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.dehesadelcarrizal.com": {
   "status": "ok",
@@ -9727,14 +8775,6 @@
  "https://www.ernestodelpalacio.com/": {
   "status": "sparrad"
  },
- "https://www.cavaberdie.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.escuadrabodega.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.donienegorrondona.com/": {
   "status": "ok",
   "ord": 911,
@@ -9750,19 +8790,11 @@
   "pris": "on aproximada 1,5 horas  minimo 2 personas - 15€ por persona",
   "bokning": "reserva"
  },
- "https://www.estevezbodegas.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.empordalia.com": {
   "status": "ok",
   "ord": 1238,
   "provning": "enoturisme",
   "utdrag": "ves al contingut empordalia vins do emporda oli de pau enoturisme agrobotigues agrobotigues venda de proximitat botiga online"
- },
- "https://www.espluga.altanet.org/turisme/celler.php": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.eidodafonte.com/": {
   "status": "ok",
@@ -9908,10 +8940,6 @@
   "status": "ok",
   "ord": 644
  },
- "https://www.fincaconstancia.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.fincabatllori.com/ca/": {
   "status": "ok",
   "ord": 660
@@ -9978,10 +9006,6 @@
   "status": "ok",
   "ord": 514
  },
- "https://www.genesi.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.fincaloranque.com": {
   "status": "ok",
   "ord": 938,
@@ -9997,10 +9021,6 @@
   "provningssida": "https://fincalosaljibes.com/enoturismo/",
   "bokning": "reserva",
   "pris": "os aljibes – sabado 13 de febrero 50,00 € iva incl. en el p"
- },
- "https://www.giolporrera.cat/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.garciacarrion.com/": {
   "status": "ok",
@@ -10021,10 +9041,6 @@
  "https://www.galmesiribot.com": {
   "status": "ok",
   "ord": 57
- },
- "https://www.fincavalldosera.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.giroribot.es": {
   "status": "ok",
@@ -10069,10 +9085,6 @@
   "status": "ok",
   "ord": 1056
  },
- "https://www.coopllorenc.cat": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.grupoyllera.com/": {
   "status": "ok",
   "ord": 720,
@@ -10086,10 +9098,6 @@
   "provning": "visitas a la bodega",
   "utdrag": "inicio sobre nosotros vinos/brandies/vinagre fotos visitas a la bodega distribuidores contacto es en fr de nl bodega gutierrez col",
   "provningssida": "https://www.gutierrezcolosia.com/es/Visitas-a-la-bodega/"
- },
- "https://www.grupoestevez.es/instalaciones.cfm": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.haciendadelcarche.com": {
   "status": "ok",
@@ -10131,10 +9139,6 @@
   "bokning": "reserva",
   "pris": "vas. horario: de lunes a viernes de 11 a 12:30h / precio: 20€ / minimo 5 personas"
  },
- "https://www.heredad-pallares.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.fincalapintora.com/": {
   "status": "ok",
   "ord": 829,
@@ -10164,10 +9168,6 @@
   "bokning": "reserva",
   "pris": "inicio: 9:00 h duracion: 3 horas aproximadamente precio: 35€ la realizacion de e"
  },
- "https://www.heredad-larreina.com/es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.instagram.com/bodega_michaelcandelario/": {
   "status": "andras"
  },
@@ -10186,10 +9186,6 @@
   "utdrag": "ariedades la tierra uvas prieto picudo albarin enoturismo entrecepas sabores entrecepas wine bar visitas y",
   "provningssida": "https://www.gordonzello.com/component/zoo/item/día-mundial-del-enoturismo-3?Itemid=101",
   "bokning": "reserva"
- },
- "https://www.grupoadolfo.com/cigarral/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.heredaduruena.com/": {
   "status": "sparrad"
@@ -10252,10 +9248,6 @@
   "status": "ok",
   "ord": 1045
  },
- "https://www.hidalgo.com/instalaciones.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.josepforaster.com": {
   "status": "ok",
   "ord": 254,
@@ -10278,10 +9270,6 @@
   "utdrag": "tem rose 2022 totem white 2023 tasting & events wine tastings wine tasting faq entre dos vinas press view a",
   "provningssida": "https://www.ibizkus.com/ibiza-wine-tasting.php",
   "pris": "e maps ) 1 hr. no prior wine knowledge required cost: 25,00 €/pers. select"
- },
- "https://www.karretania.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.jaumellopartalemany.com": {
   "status": "ok",
@@ -10335,18 +9323,6 @@
  "https://www.lanticmagatzem.com/": {
   "status": "sparrad"
  },
- "https://www.lanzarote-natural.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.larioja.org/agricultura/es/vinedo-vino-rioja/bodega-grajera": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.latevacooperativa.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.lagarblanco.es": {
   "status": "ok",
   "ord": 350
@@ -10398,10 +9374,6 @@
   "bokning": "reserva",
   "pris": "os. ​ duracion: 60 minutos aproximadamente. precio: 26 € por persona. incl"
  },
- "https://www.luculo.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.losinsensatos.com": {
   "status": "ok",
   "ord": 782,
@@ -10415,10 +9387,6 @@
   "ord": 832,
   "provning": "visitas a la bodega",
   "utdrag": "21 14,00 € seleccionar opciones visitas a la bodega ¿por que es una gran opcion visitar"
- },
- "https://www.manchonmieres.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.lavinyeta.es": {
   "status": "ok",
@@ -10527,10 +9495,6 @@
   "provning": "enoturisme",
   "utdrag": "petrea classic penedes gran angular vins dolcos enoturisme lloguer d’espais winebar botiga online sele"
  },
- "https://www.geniumceller.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.mariabargiela.com": {
   "status": "ok",
   "ord": 1290,
@@ -10623,24 +9587,12 @@
   "provningssida": "https://www.menade.es/enoturismo-en-rueda-valladolid/",
   "bokning": "reserva"
  },
- "https://www.gruposaltoalcielo.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.matarromera.es": {
   "status": "ok",
   "ord": 630,
   "provning": "enoturismo",
   "utdrag": "premios por anadas de matarromera saber mas enoturismo enoturismo en bodega matarromera, descubriendo su ese",
   "provningssida": "https://matarromera.es/enoturismo"
- },
- "https://www.haciendaalbae.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.merumpriorati.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.mendezrojo.com/": {
   "status": "ok",
@@ -10650,21 +9602,9 @@
   "provningssida": "https://www.mendezrojo.com/noticia/Via-Romana-Anada-Mencia-logra-el-Acio-de-Prata-en-las-Catas-de-Galicia-2023/",
   "bokning": "reserva"
  },
- "https://www.microbiowines.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.miqueloliver.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.molidelscapellans.com": {
   "status": "ok",
   "ord": 16
- },
- "https://www.molidenblanc.com": {
-  "status": "fel",
-  "fel": "HTTP 401"
  },
  "https://www.masdelboto.cat": {
   "status": "ok",
@@ -10677,10 +9617,6 @@
   "utdrag": "re mas de les vinyes crianca raco d’atans crianca enoturisme – visites al celler celler noticies",
   "provningssida": "https://www.masdelesvinyes.com/enoturisme-priorat-montsant/",
   "bokning": "reserva"
- },
- "https://www.mont-reaga.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.mestres.es": {
   "status": "ok",
@@ -10718,14 +9654,6 @@
   "provningssida": "https://www.mundovinum.com/8-enoturismo-y-catas",
   "pris": "bodega mas blanch i jove (1) precio hasta 10€"
  },
- "https://www.navarrolopez.com/compania.php": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.ladrondelunas.es/bodega.php": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.mesquidamora.com": {
   "status": "ok",
   "ord": 1326,
@@ -10758,10 +9686,6 @@
   "bokning": "reserva",
   "pris": "in virgen extra arbequina. ¡la visita y cata por solo 15 €/persona! nues"
  },
- "https://www.lajablanca.es/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.nekatur.net/senoriodelasvinas": {
   "status": "ok",
   "ord": 1168,
@@ -10784,10 +9708,6 @@
   "utdrag": "breeze caress the vineyards, ojo de ibiza invites you to a tasting experience unlike any other—a journey of the senses, where",
   "provningssida": "https://www.ojoibiza.com/tastings"
  },
- "https://www.olivardots.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.naveran.com": {
   "status": "ok",
   "ord": 1305,
@@ -10795,10 +9715,6 @@
   "utdrag": "visitas y experiencias enoturismo en naveran visita a la finca y las cavas wine bar y cat",
   "provningssida": "https://naveran.com/visitas-y-experiencias/",
   "bokning": "reserva"
- },
- "https://www.laverea.wine": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.moliparellada.com": {
   "status": "ok",
@@ -10816,10 +9732,6 @@
  "https://www.olivellagalimany.com": {
   "status": "ok",
   "ord": 544
- },
- "https://www.orotbodega.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.oliverviticultors.com": {
   "status": "ok",
@@ -10894,16 +9806,8 @@
   "provningssida": "https://montelareina.es/blog/enoturismo-con-amigos/",
   "bokning": "reserva"
  },
- "https://www.masanglada.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.pagosdeanguix.com/": {
   "status": "andras"
- },
- "https://www.masblanchijove.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.pagosdelrey.com/": {
   "status": "ok",
@@ -10931,10 +9835,6 @@
  "https://www.pablopadin.com": {
   "status": "ok",
   "ord": 438
- },
- "https://www.pagosdefamilia.es/html_es/home.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.pagocalzadilla.com": {
   "status": "ok",
@@ -11030,10 +9930,6 @@
   "status": "ok",
   "ord": 257
  },
- "https://www.qubel.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.primitivoquiles.com/index.html": {
   "status": "ok",
   "ord": 281
@@ -11045,14 +9941,6 @@
  "https://www.piodelramo.com": {
   "status": "ok",
   "ord": 726
- },
- "https://www.masllunes.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.masrodo.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.quadernavia.com/": {
   "status": "ok",
@@ -11085,10 +9973,6 @@
   "status": "ok",
   "ord": 11
  },
- "https://www.mgwinesgroup.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.rayalaehijos.com/": {
   "status": "ok",
   "ord": 259
@@ -11096,10 +9980,6 @@
  "https://www.recaredo.com/": {
   "status": "ok",
   "ord": 600
- },
- "https://www.raventos-rosell.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.resalte.com/": {
   "status": "ok",
@@ -11192,10 +10072,6 @@
   "bokning": "reserva",
   "pris": "leer mas precio habitual €28,00 precio"
  },
- "https://www.monteabellon.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.senoriodelosllanos.com/": {
   "status": "ok",
   "ord": 565,
@@ -11239,17 +10115,9 @@
   "status": "ok",
   "ord": 422
  },
- "https://www.shaya.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.ramonizquierdovinos.com": {
   "status": "ok",
   "ord": 504
- },
- "https://www.señoriodemonterruiz.es": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.sanstrave.com": {
   "status": "ok",
@@ -11311,10 +10179,6 @@
   "provningssida": "https://silvanogarcia.com/enoturismo/",
   "bokning": "reserva"
  },
- "https://www.sonramon.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.sonjuliana.es": {
   "status": "ok",
   "ord": 923,
@@ -11327,10 +10191,6 @@
  "https://www.solaclassic.com": {
   "status": "ok",
   "ord": 618
- },
- "https://www.oliverconti.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.sotaelsangels.com": {
   "status": "ok",
@@ -11363,14 +10223,6 @@
  "https://www.temposvegasicilia.com/es/presentacion/bodegas/4/alion": {
   "status": "ok",
   "ord": 1204
- },
- "https://www.tagonius.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.ontalba.es/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.stjoannes.com": {
   "status": "ok",
@@ -11412,10 +10264,6 @@
   "utdrag": "terra de asorei | adega de vino albarino, enoturismo e tienda online",
   "provningssida": "https://www.terradeasorei.com/enoturismo"
  },
- "https://www.tierradecubas.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.tintocarme.es/": {
   "status": "ok",
   "ord": 706,
@@ -11423,10 +10271,6 @@
   "utdrag": "ir al contenido inicio bodega enoturismo contacto 0 0 menu cerrar edad minima pa",
   "provningssida": "https://tintocarme.es/enoturismo-valladolid/",
   "bokning": "reserva"
- },
- "https://www.tiendabodegasdiaz.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.tiopepe.com/": {
   "status": "ok",
@@ -11461,16 +10305,8 @@
   "utdrag": "experiencias solana roivert catas, visitas guiadas y mas nuestros vinos tienda onl",
   "provningssida": "https://sroivert.com/experiencias-enoturismo"
  },
- "https://www.tomelloso.es/negocios/www.osborne.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.tocatdelala.cat": {
   "status": "sparrad"
- },
- "https://www.torello.es": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.tomascusine.com": {
   "status": "ok",
@@ -11488,24 +10324,12 @@
   "provningssida": "https://www.tresmano.com/enoturismo-ribera-del-duero/",
   "bokning": "reserva"
  },
- "https://www.pagodelarrea.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.turismepriorat.org/ca/que-fer/ruta-dels-cellers/celler-cubells-i-cubells": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.txakolina-k5.com/": {
   "status": "ok",
   "ord": 480,
   "provning": "visita a la bodega",
   "utdrag": "alaciones y, lo mas importante, nuestro equipo humano. la visita a la bodega k5 implica descubrir nuestra cultura, degustar nuestro pais",
   "bokning": "reserva"
- },
- "https://www.urium.es/en/index.cfm": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.uvaguilera.com/": {
   "status": "ok",
@@ -11623,20 +10447,12 @@
   "status": "ok",
   "ord": 55
  },
- "https://www.vidauba.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.villacreces.com/": {
   "status": "ok",
   "ord": 258,
   "provning": "enoturismo",
   "utdrag": "specimen nebro creta enoturismo experiencias visita a finca villacreces picnic",
   "provningssida": "https://www.villacreces.com/enoturismo"
- },
- "https://www.pazodealmuina.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.vina-mayor.es/": {
   "status": "ok",
@@ -11658,14 +10474,6 @@
   "provning": "enoturisme",
   "utdrag": "ves al contingut qui som enoturisme els nostres vins botiga viticultura celler altres",
   "provningssida": "https://venuslauniversal.cat/enoturisme/"
- },
- "https://www.vinadogrobe.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.vinanora.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.vegadeyuso.com": {
   "status": "ok",
@@ -11730,14 +10538,6 @@
   "bokning": "reserva",
   "pris": "do el proceso. duracion visita: 1.5h aprox. precio: 8€/persona haz t"
  },
- "https://www.vinos-saac.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.senoriodelaestrella.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.vinosaltoturia.com/": {
   "status": "ok",
   "ord": 451
@@ -11758,18 +10558,6 @@
   "utdrag": "dega (el arte) caracteristicas visitas y cursos enoturismo nuestros vinos (el place",
   "provningssida": "http://vinoscarballal.com/es/bodega/enoturismo/"
  },
- "https://www.vinosferrer.com/en/contact-us/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.vinosiberian.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.songrau.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.vinoslaveguilla.com/": {
   "status": "ok",
   "ord": 741,
@@ -11789,10 +10577,6 @@
  "https://www.vinoslof.com/": {
   "status": "ok",
   "ord": 559
- },
- "https://www.sonpuig.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.vinodiscolo.com": {
   "status": "ok",
@@ -11848,14 +10632,6 @@
  "https://www.vinsdetaller.com/": {
   "status": "sparrad"
  },
- "https://www.taoviticultores.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.talaiberri.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.vinsdelcomtat.com": {
   "status": "ok",
   "ord": 1575
@@ -11900,10 +10676,6 @@
   "pris": "nos y productos de la zona precio por persona : 15€. 2.",
   "bokning": "reserva"
  },
- "https://www.vinyataujana.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.vinslaconreria.com/": {
   "status": "ok",
   "ord": 168
@@ -11930,10 +10702,6 @@
   "utdrag": "vinos barco vinedo bodega tienda enoturismo feder menu vinedo bodega tienda eno",
   "provningssida": "https://www.vinosbarco.com/enoturismo/"
  },
- "https://www.tobelos.com/bodega/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.vinyesdomenech.com/": {
   "status": "ok",
   "ord": 497
@@ -11956,18 +10724,6 @@
  "https://www.vitisnatura.com": {
   "status": "ok",
   "ord": 1216
- },
- "https://www.ventalavega.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.xenysel.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.xn--bodegalamontaa-2nb.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.williams-humbert.com/": {
   "status": "ok",
@@ -12040,17 +10796,9 @@
   "utdrag": "l extremadura radio. en nuestra nueva web, en las fichas de cata de nuestros vinos, hemos incorporado una parte de las notas",
   "provningssida": "https://www.viticultoresdebarros.es/cata-vizana-crianza-2017/"
  },
- "https://www.vinasmurillo.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.zarate.es": {
   "status": "ok",
   "ord": 607
- },
- "https://www.vinobelardi.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.virtuswine.com/": {
   "status": "ok",
@@ -12061,10 +10809,6 @@
   "bokning": "reserva",
   "pris": ":00h / 17:00h sabados – 11:00h / 17:00h precios l / v – 30€ por persona sabados"
  },
- "https://www.vinyajanine.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.vinosjeromin.com/": {
   "status": "ok",
   "ord": 726,
@@ -12072,16 +10816,1363 @@
   "utdrag": "e enoturismo. ven a degustar nuestros vinos ¿quieres par",
   "provningssida": "https://www.vinosjeromin.com/enoturismo/"
  },
- "https://www.vinostomillar.com": {
+ "http://Ramón Bigotes": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://Minius": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://clementegarcia.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www. Lagardebendana.com": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://aldealbar.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegasnajerilla.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegasviloria.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ladeirasdoribeiro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://los-barrancos.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://poetaennuevayork.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.abadiadetortoreos.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegaslleiroso.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.adegatrasdovento.es": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.adegasgandara.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.beldui.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.adegaadral.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegacamporedondo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://7navasgarnacha.es/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegafrontio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegapazodevaldeconde.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegapincelo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.adegasgalegas.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://lasluceras.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://irving.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasarlanza.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://aldeavino.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegairi.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.bodegablecua.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegascanasgomez.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegaschaves.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegasaquitania.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegascincoleguas.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.adegadodemo.wine": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.bodegasdunviro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegascesardelrio.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegaselhoyo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegasladivisa.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasabinasa.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegaselcidacos.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegashmartin.com/vinia-la-constancia/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasjosemolina.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://terete.es/bodega/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.agejasbodega.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasimperiales.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.adegapombal.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegaslicinia.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasmanero.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasfrontaura.com": {
+  "status": "ok",
+  "ord": 1133,
+  "provningssida": "https://www.bodegasfrontaura.com/enoturismo/",
+  "provning": "enoturismo",
+  "utdrag": "scroll bodega frontaura enoturismo no se encontro nada parece que no podem"
+ },
+ "http://www.bodegasmontepio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasmuntra.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaslabastida.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://devinssi.com/ca/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasomalo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasmurcal.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasoutelo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaspenos.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasnaia.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegascasas.com": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "http://www.bodegaslaserres.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegatabu.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegazacatin.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bogegamontesacro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.byva.mteralv.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasfelixsanz.es": {
+  "status": "ok",
+  "ord": 926,
+  "provning": "enoturismo",
+  "utdrag": "0 bodega vinedo vinos premios enoturismo tienda contacto multimedia multimedia galeria",
+  "provningssida": "https://www.bodegasfelixsanz.es/enoturismo/"
+ },
+ "http://www.artadi.com/seque-alicante": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegaslatente.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cialu.es / www.vitilia.es": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://www.cividades.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bornosbodegas.com": {
+  "status": "ok",
+  "ord": 94
+ },
+ "http://www.bodegaspinoso.com/es/inicio/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.dominiodeloscerezos.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dvt.biz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.catavinum.net": {
+  "status": "ok",
+  "ord": 580
+ },
+ "http://aceitespeset.com": {
+  "status": "ok",
+  "ord": 1193,
+  "provning": "visitas guiadas",
+  "utdrag": "peset valles tienda online envasadora visitas guiadas y tours +100 olivos recupera",
+  "provningssida": "https://www.aceitespeset.com/shop/visitas-guiadas-olivos-milenarios-traiguera/visita-guiada-particulares-minimo-4/",
+  "pris": "iene wifi. precios, duracion y horarios 2 personas: 50 € (25 € por visitante",
+  "bokning": "reserva"
+ },
+ "http://www.fazendapradio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.espadaojeda.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.costeira.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegasmedranoirazu.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.codorniu.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.heredadmartinezcastillo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.jfernandofamilywines.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasjuliocrespo.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.liberalia.es": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.luismarin.eu": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegastorreduero.com": {
+  "status": "ok",
+  "ord": 237
+ },
+ "http://www.cellerlagranada.com/cellercooperatiu_agrobotiga.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.gabardawines.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lusco.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.marcoslojo.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.grupopesquera.com": {
+  "status": "ok",
+  "ord": 1516,
+  "provning": "enoturismo",
+  "utdrag": "era condado de haza dehesa la granja el vinculo enoturismo historia bodegas tinto pesquera conda"
+ },
+ "http://www.bodegasconcejodeollauri.com/": {
+  "status": "ok",
+  "ord": 192,
+  "provning": "visita bodegas",
+  "utdrag": "visita bodegas en la rioja - turismo de vino | bodegas concejo de ollauri"
+ },
+ "http://www.benetakoa.com/es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.nondum.es": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.morlanda.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.operello.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pagocasabran.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.minusculawines.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.parentegarcia.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pazosdelrey.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.elhatoyelgarabato.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.palaciodebornos.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.cazapitas.com": {
+  "status": "ok",
+  "ord": 754
+ },
+ "http://www.teardosdodi.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tierradefrontos.com": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "http://www.bodegas-osborne.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.suertesdelmarques.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.matarredonda.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.txakolielkano.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.remelluri.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinalaguardia.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.viaarxenta.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinos-menchero.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.valdaya.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vega-sicilia.com": {
+  "status": "fel",
+  "fel": "HTTP 520"
+ },
+ "http://www.viñaargomaniz.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://wwwbodegasluismarin.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.senoriodeurarte.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://adegasdorexurdir.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://altolandon.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://adega-o-cotarelo.negocio.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinaromana.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.marquesdelaconcordia.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://bernardoharapa.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegaelfabulista.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bizkaikotxakolina.eus/bodegas/bodega-abio/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://bodegabinibona.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegamatarromera.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegasalanterra.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://bodegasduraton.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://bodegacooperativacigales.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://bodegasmarcos.com/nuestra-bodega": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bodegasvaloria.wpengine.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://bodegassierra.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bodegasbentayga.com/wp/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://bohedal.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://almacenesorense.es/": {
+  "status": "ok",
+  "ord": 765
+ },
+ "https://cavapererius.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://canleandro.com/es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cellermasdesantiscle.cat": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cohombrillo424.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cooperativadesotes.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://fernandezdearcaya.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://galeriadeljerez.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://https:wwwelmasferrer.com/": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "https://isla.wine": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://jumilla.fm.wine/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://laalcublana.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegasayagar.es": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://presasocampo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://rincondelguiniguada.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://stratvs.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegasinsularestenerife.es": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://terravinyada.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://umesufantres.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.lagardecandes.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cavabertha.com/": {
+  "status": "ok",
+  "ord": 676,
+  "provningssida": "https://cavabertha.com/visita-bodega/",
+  "provning": "enoturisme",
+  "utdrag": "enoturisme – cava bertha",
+  "bokning": "reserva"
+ },
+ "https://canfeixes.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://vinosbelmontedetajo.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasrivero.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://vilacorona.cat": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://web.melendres.net": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.alvarodomecq.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://vinosdelapoveda.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.atavuspriorat.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ametller.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.baronia-m.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bjn1963.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://vinicolatomelloso.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ojuelwine.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegamambrilla.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bodegamil300.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegaelangosto.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegabernal.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegaobalo.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.jorge-ordonez.es": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.bodegaribas.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasalconde.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasbreton.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://pagosdequintana.com/": {
+  "status": "ok",
+  "ord": 244
+ },
+ "http://www.fontalbacapote.es/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.bodegascrisve.com/base.html": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bodegasgalmesiferrer.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegaselgato.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasfrontaura.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bodegasjuanpinero.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegashydria.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasmiguelguerra.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegaignacioromero.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasolcaviana.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasnodus.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasportalesperez.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasmedina.net/": {
+  "status": "ok",
+  "ord": 4792
+ },
+ "https://www.bodegasonmayol.es": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.bodegaspeique.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasprotos.com/es/vino_category/cigales/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bodegasprotos.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bodegasprimitivocollantes.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegassantiagoapostol.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasrasohuete.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasvaldequiruoga.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasramonbilbao.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasrikoxalo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.callluisot.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasvalbusenda.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasvegamenacho.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.quintalasvelas.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.castellmiquel.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.adegalecrin.com/": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "https://www.bonjorne.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cavasimodepalau.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.capandritxol.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cavavarias.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cellerbalaguercabre.blogspot.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cellerarchepages.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cellerescodapalleja.blogspot.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.canfumat.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasanmartin.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.cellersunio.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.txakolitxabarri.com": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.cellerespolla.cat": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cooperativagarriguella.com www.cellergerisena.com": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "https://www.cellerpardas.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cellercastellet.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinosdelbierzo.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.cellercecilio.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.debrujasyvino.blogspot.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.destiladoresybodegueros.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.closbarenys.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.dominiodeatauta.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.escuadrabodega.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.estevezbodegas.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.dominiodelaguila.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.covijerez.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.conatvs.com/": {
+  "status": "ok",
+  "ord": 231,
+  "provning": "visitas guiadas",
+  "utdrag": "lo la bodega icons / navicon blog contacto visita conatvs visitas guiadas en grupo y privadas. reservar ver detalles descubre conatvs",
+  "provningssida": "https://www.conatvs.com/catas-bodega-conatvs-fuerteventura",
+  "bokning": "reserva"
+ },
+ "https://www.espluga.altanet.org/turisme/celler.php": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.giolporrera.cat/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.genesi.cat": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.grupoestevez.es/instalaciones.cfm": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegastrus.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.fincaconstancia.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.heredad-pallares.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.heredad-larreina.com/es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasantacatarina.com": {
+  "status": "ok",
+  "ord": 442,
+  "provning": "enoturismo",
+  "utdrag": "nuestra historia vinedo vinos enoturismo cata & visitas almuerzos en el vinedo experienc",
+  "provningssida": "https://www.bodegasantacatarina.com/enoturismo/",
+  "bokning": "reserva"
+ },
+ "https://www.grupoadolfo.com/cigarral/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.karretania.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ladrondelunas.es/bodega.php": {
+  "status": "ok",
+  "ord": 2754,
+  "provning": "enoturismo",
+  "utdrag": "menu catalogo bodega vinedos enoturismo tienda blog contacto catalogo bodega",
+  "provningssida": "https://ladrondelunas.es/enoturismo.php",
+  "bokning": "reserva"
+ },
+ "https://www.lanzarote-natural.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.latevacooperativa.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.hidalgo.com/instalaciones.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.larioja.org/agricultura/es/vinedo-vino-rioja/bodega-grajera": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.luculo.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.manchonmieres.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.masanglada.es": {
+  "status": "ok",
+  "ord": 212
+ },
+ "https://www.laverea.wine": {
+  "status": "ok",
+  "ord": 123
+ },
+ "https://www.haciendaalbae.com": {
+  "status": "ok",
+  "ord": 895
+ },
+ "https://www.fincavalldosera.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cellersanmarti.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.merumpriorati.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.gruposaltoalcielo.com": {
+  "status": "ok",
+  "ord": 301
+ },
+ "https://www.miqueloliver.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.molidenblanc.com": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "https://www.mont-reaga.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.masrodo.com": {
+  "status": "ok",
+  "ord": 523,
+  "provning": "enoturismo",
+  "utdrag": "n menu nuestros vinos monovarietales incognit enoturismo open menu visitas y catas calendario tienda p",
+  "provningssida": "https://www.masrodo.com/enoturismo/",
+  "bokning": "reserva",
+  "pris": "revia) incluye cata de 3 vinos. (agosto cerrado) precio: 20€ reserva por whats"
+ },
+ "https://www.mgwinesgroup.com/": {
+  "status": "ok",
+  "ord": 1176,
+  "provning": "enoturismo",
+  "utdrag": "s mgw vinos eco y veganos packs | regala vino enoturismo a la carta blog | de vino en familia acceder",
+  "provningssida": "https://www.mgwinesgroup.com/enoturismo/",
+  "bokning": "reserva"
+ },
+ "https://www.oliverconti.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.olivardots.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.masblanchijove.com": {
+  "status": "ok",
+  "ord": 1018,
+  "provning": "enoturisme",
+  "utdrag": "em viladot josep vallverdu cristina mejias alba e. peligero enoturisme a lleida visita’ns allotja’t amb nosaltres actualitat conta",
+  "provningssida": "https://www.masblanchijove.com/enoturisme-a-lleida/",
+  "pris": "s i preus a sota): tarifes visites amb degustacio tast a: 12 € per adult, nens gra",
+  "bokning": "reserva"
+ },
+ "https://www.geniumceller.com": {
+  "status": "ok",
+  "ord": 516
+ },
+ "https://www.microbiowines.com/": {
+  "status": "ok",
+  "ord": 647
+ },
+ "https://www.orotbodega.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.navarrolopez.com/compania.php": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.qubel.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.pagosdefamilia.es/html_es/home.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.pagodelarrea.com/": {
+  "status": "ok",
+  "ord": 564,
+  "provning": "enoturismo",
+  "utdrag": "conocenos la familia la finca la bodega enoturismo tienda ✕",
+  "provningssida": "https://www.pagodelarrea.com/enoturismo/",
+  "bokning": "reserva",
+  "pris": "e la region. · duracion: 1 hora aprox. p.v.p. por persona: 18€ nota: las activ"
+ },
+ "https://www.raventos-rosell.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.señoriodemonterruiz.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://valserrano.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.ontalba.es/": {
+  "status": "ok",
+  "ord": 723,
+  "provning": "cata",
+  "utdrag": "coste minimo de 10,00€ por persona. dependiendo del tipo de cata que se reserve puede oscilar el precio. para visita en fi",
+  "pris": ": 16.00 a 18.00h minimo de 10 personas. coste minimo de 10,00€ por persona. depend"
+ },
+ "https://vegaspinola.delanzarote.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.monteabellon.com/": {
+  "status": "ok",
+  "ord": 1336,
+  "provning": "enoturismo",
+  "utdrag": "del duero rioja rueda valdeorras rias baixas enoturismo tienda comunicacion noticias premios acappe",
+  "provningssida": "https://www.monteabellon.com/enoturismo/",
+  "bokning": "reserva"
+ },
+ "https://www.shaya.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tagonius.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tiendabodegasdiaz.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.sonramon.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tierradecubas.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.masllunes.es": {
+  "status": "ok",
+  "ord": 852,
+  "provning": "visita guiada",
+  "utdrag": "musica i projeccions audiovisuals. l’activitat tambe inclou visita guiada al celler i tast d’olis. reservar tast sensoria",
+  "bokning": "reserva"
+ },
+ "https://www.tomelloso.es/negocios/www.osborne.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.turismepriorat.org/ca/que-fer/ruta-dels-cellers/celler-cubells-i-cubells": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.torello.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vidauba.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.talaiberri.com/": {
+  "status": "ok",
+  "ord": 579,
+  "provning": "enoturismo",
+  "utdrag": "tro tienda online menu nuestros productos enoturismo denominacion de origen historia localizac",
+  "provningssida": "https://www.talaiberri.com/enoturismo",
+  "bokning": "reserva",
+  "pris": "estivos. con reserva. precio 20 €/persona. visitas pr"
+ },
+ "https://www.urium.es/en/index.cfm": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.taoviticultores.com/": {
+  "status": "ok",
+  "ord": 278
+ },
+ "https://www.vinanora.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinos-saac.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ventalavega.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tobelos.com/bodega/": {
+  "status": "ok",
+  "ord": 2155,
+  "provning": "enoturismo",
+  "utdrag": "vinos tobelos vinos de parcela enoturismo tienda contacto es en 0",
+  "provningssida": "https://www.tobelos.com/enoturismo/"
+ },
+ "https://www.senoriodelaestrella.es": {
+  "status": "ok",
+  "ord": 1134,
+  "provning": "catas",
+  "utdrag": "co. ¿quieres visitar nuestra bodega? organizamos visitas y catas para que descubras el proceso de elaboracion de nuestros vi"
+ },
+ "https://www.pazodealmuina.es": {
+  "status": "ok",
+  "ord": 173,
+  "provning": "enoturismo",
+  "utdrag": "pazo de almuina - alojamiento, enoturismo y tienda",
+  "provningssida": "https://pazodealmuina.es/enoturismo/",
+  "pris": "toria de la viticultura do condado de tea. 24.00 €/persona"
+ },
+ "https://www.vinosiberian.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinyataujana.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinsjaumedepuntiro.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.xenysel.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.xn--bodegalamontaa-2nb.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinasmurillo.es": {
+  "status": "ok",
+  "ord": 181
+ },
+ "https://www.vinadogrobe.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.bodegasaster.com": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
  "https://www.vinyesdelsaspres.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
+  "status": "ok",
+  "ord": 189,
+  "provning": "enoturisme",
+  "utdrag": "la manera de fer reportatges enoturisme visiteu-nos!!! bo",
+  "provningssida": "https://www.vinyesdelsaspres.cat/ca/visiteunos.html"
  },
- "https://www.vinsjaumedepuntiro.com": {
+ "https://www.vinosferrer.com/en/contact-us/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.songrau.com": {
+  "status": "ok",
+  "ord": 49
+ },
+ "https://www.cavaberdie.com": {
   "status": "fel",
   "fel": "ConnectTimeout"
+ },
+ "https://www.vinostomillar.com": {
+  "status": "ok",
+  "ord": 1196,
+  "provning": "enoturismo",
+  "utdrag": "lmazara nuestros aceites la almazara olivares enoturismo cultura certamen cultural bases del concurso prem",
+  "provningssida": "https://vinostomillar.es/enoturismo-2/"
+ },
+ "https://www.cavesartium.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.coopllorenc.cat": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.lajablanca.es/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinyajanine.com": {
+  "status": "ok",
+  "ord": 452,
+  "provning": "enoturisme",
+  "utdrag": "navigation home qui som els vins enoturisme agrobotiga noticies contacte ca es en",
+  "provningssida": "https://www.vinyajanine.com/enoturisme/"
+ },
+ "https://www.sonpuig.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinobelardi.com/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.menceychasna.com": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
  }
 }

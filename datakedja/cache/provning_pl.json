@@ -31,10 +31,6 @@
   "provning": "degustacja",
   "utdrag": "degustacja - winnica - minoga pałac"
  },
- "http://www.ekoagro.pl": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.folga.farm": {
   "status": "ok",
   "ord": 891
@@ -120,10 +116,6 @@
   "utdrag": "do produkcji oraz degustacji naszych win. dołacz do naszych degustacji, gdzie opowiemy ci fascynujace historie o naszych winach i",
   "provningssida": "https://www.winnicagoja.pl/degustacje/"
  },
- "http://www.winnicamotanka.pl": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.winnicadoslonce.pl": {
   "status": "ok",
   "ord": 623
@@ -161,10 +153,6 @@
   "provningssida": "https://winnicajadwiga.pl/enoturystyka/",
   "provning": "degustacje",
   "utdrag": "1 069 biuro@winnicajadwiga.pl sklep degustacje i zwiedzanie degustacje i zwiedzanie degustac"
- },
- "http://www.winnicawiarus.pl/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.winnicaadoria.pl": {
   "status": "ok",
@@ -292,10 +280,6 @@
   "provningssida": "https://winnicamilosz.pl/degustacje/",
   "provning": "degustacje",
   "utdrag": "degustacje | winnica miłosz"
- },
- "https://winnicanapolanie.pl/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://winnicanatale.pl": {
   "status": "ok",
@@ -467,10 +451,6 @@
   "status": "ok",
   "ord": 297
  },
- "https://www.jaslo.pl": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.winnicanobilis.pl/": {
   "status": "ok",
   "ord": 320
@@ -506,10 +486,6 @@
   "provning": "degustacje",
   "utdrag": "e polskie wina oferta cennik noclegow słupki akacjowe degustacje zestawy win galeria atrakcje kontakt dojazd e",
   "provningssida": "https://www.polomia.pl/degustacja-wina-polskie-podkarpacie"
- },
- "https://www.winnicamilena.pl/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.winnicazagardle.pl": {
   "status": "ok",
@@ -575,10 +551,6 @@
   "provning": "degustacji",
   "utdrag": "wiatecznymi oraz niespodziankami dla uczestnikow. szczegoły degustacji udostepnilismy w ogłoszeniu na naszym profilu na facebooku."
  },
- "https://www.winnicarodzinystecow.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.winospodslezy.pl": {
   "status": "ok",
   "ord": 44
@@ -589,5 +561,33 @@
   "provningssida": "https://winnicaniemczanska.pl/services/tasting-tours/",
   "provning": "degustacji",
   "utdrag": "powyzej 10 osob) oferujemy mozliwosc zorganizowania takiej degustacji na zyczenie, w indywidualnie ustalonym terminie. to swietna"
+ },
+ "https://www.winnicarodzinystecow.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.winnicamilena.pl/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winnicawiarus.pl/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://winnicanapolanie.pl/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winnicamotanka.pl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.jaslo.pl": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ekoagro.pl": {
+  "status": "fel",
+  "fel": "HTTP 500"
  }
 }

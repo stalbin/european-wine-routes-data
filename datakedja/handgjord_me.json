@@ -41,7 +41,8 @@
   "anmarkning": "Provning efter bokning kl. 12, 14, 16 eller 18; brant tillfartsväg",
   "lat": 42.217244,
   "lon": 19.111912,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n8884085817"
  },
  {
   "namn": "Winery Ivo Ukšanović",
@@ -71,7 +72,8 @@
   "anmarkning": "Provning med hemlagad mat; övernattning i Studio Kalimut",
   "lat": 42.224464,
   "lon": 19.084387,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n13767460802"
  },
  {
   "namn": "Winery Tradicija",

@@ -17,18 +17,6 @@
   "status": "ok",
   "ord": 2436
  },
- "http://sektbarpavlov.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://brumovin.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://vino.j.morava.sweb.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://vinarstvibarina.cz/cs/": {
   "status": "ok",
   "ord": 454
@@ -49,10 +37,6 @@
   "ord": 378,
   "provning": "degustace",
   "utdrag": "utnaja­ si ma a3⁄4ete zakoupit s sebou doma . degustace degustace prova¡da­me od 6 osob, nebo dle individua¡lna­"
- },
- "http://na-frejde.sklepymoravy.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://vinarstvihavraniky.cz/": {
   "status": "ok",
@@ -152,10 +136,6 @@
   "provning": "ochutnavku",
   "utdrag": "nase hosty, pro nahodne kolemjdouci ale i turisty nabizime ochutnavku vin z naseho sklepu „pod mezu“. nase sluzby jsme rozsirili"
  },
- "http://www.avs.wz.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://uvrbu.cz": {
   "status": "ok",
   "ord": 575,
@@ -243,10 +223,6 @@
   "status": "ok",
   "ord": 1
  },
- "http://www.cechzmoravy.cz": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.bvvinarstvi.cz": {
   "status": "ok",
   "ord": 771,
@@ -264,10 +240,6 @@
   "ord": 541,
   "provning": "degustace",
   "utdrag": "dstavime vam nase vinarstvi, ochutnate uplne vsechno, behem degustace vam postupne nalijeme vsechny vzorky z nasi aktualni nabidk"
- },
- "http://www.degustacnienoteca.cz/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.cicha.cz": {
   "status": "ok",
@@ -295,10 +267,6 @@
   "status": "ok",
   "ord": 210
  },
- "http://www.dejvi.unas.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bilekarpatyvinarstvi.cz": {
   "status": "ok",
   "ord": 763,
@@ -311,10 +279,6 @@
  "http://vinarstvihanak.cz": {
   "status": "ok",
   "ord": 468
- },
- "http://www.drapalovoslamovevino.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.dietrichsteinskydvur.cz": {
   "status": "ok",
@@ -375,10 +339,6 @@
   "provningssida": "https://www.dworacek.cz/cz/degustace-vinny-sklep-valtice/#text",
   "bokning": "objedn"
  },
- "http://www.edb.cz/vinarstvimikulsky": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.grmolec.cz": {
   "status": "ok",
   "ord": 1180,
@@ -402,10 +362,6 @@
   "ord": 636,
   "provning": "ochutnavky",
   "utdrag": "va i lahvova. v ramci osvety realizujeme rizene degustace a ochutnavky primo s vinari. v jarnich a podzimnich mesicich poradame tr"
- },
- "http://www.hoteltempl.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domaineeisgrub.com": {
   "status": "ok",
@@ -474,10 +430,6 @@
   "provningssida": "https://emivino.cz/sluzby",
   "bokning": "rezerv"
  },
- "http://www.kamennydzban.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bonitasbrod.cz": {
   "status": "ok",
   "ord": 224,
@@ -538,10 +490,6 @@
  "http://www.josefpadalik.cz": {
   "status": "ok",
   "ord": 357
- },
- "http://www.leopold.vlk.sweb.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.kamilprokes.cz": {
   "status": "ok",
@@ -604,10 +552,6 @@
   "ord": 825,
   "provning": "ochutnavkach",
   "utdrag": "in z me produkce ve vasi vinotece ci na firemnim vecirku.na ochutnavkach mne bavi kontakt s lidmi, jejich nazory na vina a jejich be"
- },
- "http://www.kralvin.cz/archiv-krale-vin": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.marcuswines.com": {
   "status": "ok",
@@ -678,10 +622,6 @@
   "status": "ok",
   "ord": 655
  },
- "http://www.moravskysklipekznovin.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.modre-sklepy.cz": {
   "status": "ok",
   "ord": 6449,
@@ -743,10 +683,6 @@
   "provningssida": "https://www.moravskysommelier.cz/degustace/",
   "bokning": "objedn"
  },
- "http://www.nesytlakewines.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.artevini.cz": {
   "status": "ok",
   "ord": 320
@@ -779,14 +715,6 @@
   "status": "ok",
   "ord": 299
  },
- "http://www.osicka.com": {
-  "status": "fel",
-  "fel": "HTTP 512"
- },
- "http://www.palava.unas.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.otecdcera.cz": {
   "status": "ok",
   "ord": 320,
@@ -812,10 +740,6 @@
   "provning": "degustace",
   "utdrag": "cas s prateli a dobrym vinem, je vzdy spravne straveny cas. degustace o vine i. 10 vzorku vin studene obcerstveni minimalni po",
   "bokning": "objedn"
- },
- "http://www.pavelmayer.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.palavin.cz": {
   "status": "ok",
@@ -887,10 +811,6 @@
  "http://www.penzion-kurdejov.cz": {
   "status": "ok",
   "ord": 245
- },
- "http://www.penzionvenuse.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.penzion-klimes.cz": {
   "status": "ok",
@@ -1041,20 +961,12 @@
   "status": "ok",
   "ord": 355
  },
- "http://www.roseta-pension.cz": {
-  "status": "fel",
-  "fel": "HTTP 525"
- },
  "http://www.rajhradskeklasterni.cz": {
   "status": "ok",
   "ord": 773,
   "provning": "ochutnavku",
   "utdrag": "realu rajhradskych klasternich sklepu. navstevnici si uzili ochutnavku vice nez 50 vzorku vin, hudebni program i prohlidky histori",
   "provningssida": "https://www.rajhradskeklasterni.cz/degustace/a-2/"
- },
- "http://www.rodinakolbelova.cz": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.prath.cz": {
   "status": "ok",
@@ -1084,10 +996,6 @@
   "status": "ok",
   "ord": 434
  },
- "http://www.rovenius.cz": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.salonvin.cz": {
   "status": "ok",
   "ord": 984,
@@ -1112,10 +1020,6 @@
  "http://www.rosacoeli-vino.cz": {
   "status": "ok",
   "ord": 675
- },
- "http://www.sklep-u-dvoraku.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.sklepblucina.cz/": {
   "status": "ok",
@@ -1200,10 +1104,6 @@
   "provning": "ochutnavkou",
   "utdrag": "vrele doporucuji byli jsme s prateli na 1 noc s ochutnavkou vina a veceri u cimbalu. perfektni cimbal... jarka"
  },
- "http://www.sklipekcerny.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.sklepmarysa.cz": {
   "status": "ok",
   "ord": 189
@@ -1235,10 +1135,6 @@
  "http://www.sklipekvaltice.cz": {
   "status": "ok",
   "ord": 73
- },
- "http://www.sklipekpasohlavky.wz.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.sklepy-podluzi.cz": {
   "status": "ok",
@@ -1330,10 +1226,6 @@
   "status": "ok",
   "ord": 72
  },
- "http://www.turhandl.eu": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.tanzberg.cz": {
   "status": "ok",
   "ord": 1012
@@ -1359,20 +1251,12 @@
   "pris": "3 vzorky vina - 120 kc/osoba. rizene d",
   "bokning": "objedn"
  },
- "http://www.ubytovani-sustr.kvalitne.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.turold-mikulov.cz": {
   "status": "ok",
   "ord": 808,
   "provning": "ochutnavky",
   "utdrag": "primo v objektu vinarstvi. hostum nabizi moznost nakupu a ochutnavky cele produkce vin spolu s kvalitnimi syry, kavou a drobnym",
   "bokning": "rezerv"
- },
- "http://www.hotel-akademie.cz": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.uhafana.cz": {
   "status": "ok",
@@ -1382,10 +1266,6 @@
   "status": "ok",
   "ord": 250
  },
- "http://www.udufku.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.tradicnivina.cz": {
   "status": "ok",
   "ord": 570,
@@ -1393,14 +1273,6 @@
   "provning": "degustace",
   "utdrag": "degustace u nas - buchtovin prejit na obsah p",
   "bokning": "objedn"
- },
- "http://www.ubytovaninasklipku.cz": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.ukonselu.unas.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.ucapku.cz": {
   "status": "ok",
@@ -1428,10 +1300,6 @@
   "provningssida": "https://ubytovani-strachotin-knapek.cz/sklep",
   "provning": "ochutnavky",
   "utdrag": "nase vina kontakt vinny sklep - vinohrady nabizime moznost ochutnavky nasich vin v typickem kvelbenem sklepe. degustace pouze p"
- },
- "http://www.ulisu.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.ujenoura.cz": {
   "status": "ok",
@@ -1467,10 +1335,6 @@
   "status": "ok",
   "ord": 515
  },
- "http://www.uzajicemikulov.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ukratochvilu.cz": {
   "status": "ok",
   "ord": 282,
@@ -1493,10 +1357,6 @@
   "ord": 371,
   "provning": "degustace",
   "utdrag": "cnich vystavach vin. soucasti programu pro navstevniky je i degustace vin ulozenych v archivu. jeji soucasti je vyklad o jednotli"
- },
- "http://www.valtice.com/sklep": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.ukulate.cz": {
   "status": "ok",
@@ -1532,10 +1392,6 @@
   "utdrag": "lity den vina v hotelu madl 15.ledna 2027 ochutnavky vin snoubenych s pokrmy a cimbalovou muzikou hotel madl ve",
   "bokning": "objedn",
   "pris": "va muzika vladimira benese. tesime se na vas! vstupne cini 1.990 kc na osobu. zahrnuje"
- },
- "http://www.kolby.cz": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.tasovickevinarstvi.cz": {
   "status": "ok",
@@ -1691,10 +1547,6 @@
   "provning": "degustace",
   "utdrag": "vinarstvi machalinek | degustace top of page vinar"
  },
- "http://www.vinarstvi-oplustil.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinarstvi-minarik.cz": {
   "status": "ok",
   "ord": 169
@@ -1743,10 +1595,6 @@
   "status": "ok",
   "ord": 304
  },
- "http://www.vinarstvi-stejskal.unas.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vinarstvi-rusnakovi.cz": {
   "status": "ok",
   "ord": 36
@@ -1786,10 +1634,6 @@
   "provning": "degustace",
   "utdrag": "degustace s moznosti posezeni ve sklipku minimalni pocet - 6"
  },
- "http://www.vinarstvi-veritas.cz/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.vinarstvi-tomanovi.cz": {
   "status": "ok",
   "ord": 245,
@@ -1807,10 +1651,6 @@
   "status": "ok",
   "ord": 355
  },
- "http://www.vinarstvi.webra.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vinarstviambroz.cz": {
   "status": "ok",
   "ord": 170
@@ -1822,10 +1662,6 @@
   "utdrag": "ernimi pristupy. jsme jiri a ivona benickovi a zveme vas na ochutnavku vin, ktera maji jasny puvod a poctivy rukopis.",
   "provningssida": "https://www.vinarstvi1838.cz/o-nas/",
   "bokning": "rezerv"
- },
- "http://www.vinarstvibarabas.cz": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.vinarstvi-uher.cz": {
   "status": "ok",
@@ -1974,10 +1810,6 @@
   "status": "ok",
   "ord": 480
  },
- "http://www.vinarstvihnidak.czn": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinarstviherufek.cz": {
   "status": "ok",
   "ord": 401,
@@ -2119,10 +1951,6 @@
   "provning": "ochutnavku",
   "utdrag": "bneho prostredi srdce moravy, vam nabizime nejen exkluzivni ochutnavku tech nejlepsich vin, ale take zazitek, ktery propojuje gast"
  },
- "http://www.vinarstvimachovec.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinarstvimaderic.cz": {
   "status": "ok",
   "ord": 102
@@ -2217,14 +2045,6 @@
   "bokning": "objedn",
   "pris": "ku vin s vykladem vinare, neutralizacnim soustem a vodou je 300 kc / osobu. doplnuji"
  },
- "http://www.vinarstvimrkva.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinarstvimikulica.eu": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vinarstvimraz.cz": {
   "status": "ok",
   "ord": 291
@@ -2269,10 +2089,6 @@
  "http://www.vinarstvimusilovi.cz/": {
   "status": "ok",
   "ord": 1121
- },
- "http://www.vinarstvinosreti.cz": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.vinarstviorisek.cz": {
   "status": "ok",
@@ -2322,10 +2138,6 @@
   "provning": "degustace",
   "utdrag": "domu vinarstvi ubytovani degustace aktuality kontakty menu posezeni"
  },
- "http://www.uhejtmanu.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.vinarstvipekarek.cz": {
   "status": "ok",
   "ord": 279,
@@ -2333,14 +2145,6 @@
   "provning": "ochutnavka",
   "utdrag": "velka degustace soucasti velke degustace je ochutnavka 12 vzorku bilych, cervenych i rose vin a zajistime bohat",
   "bokning": "rezerv"
- },
- "http://www.vinarstvipodzamkem.cz": {
-  "status": "fel",
-  "fel": "HTTP 512"
- },
- "http://www.vinarstviprokop.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinarstvipavlica.cz": {
   "status": "ok",
@@ -2364,10 +2168,6 @@
  "http://www.vinarstvipoppovi.cz": {
   "status": "ok",
   "ord": 738
- },
- "http://www.vinarstviskrasek.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinarstvimikulica.cz": {
   "status": "ok",
@@ -2409,10 +2209,6 @@
   "provning": "ochutnavka",
   "utdrag": "ubytovani v penzionu a ochutnavka vin vinarstvi simenon | vinarstvi simeno"
  },
- "http://www.vinarstvistrouhal.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinarstvismudla.cz": {
   "status": "ok",
   "ord": 338
@@ -2423,10 +2219,6 @@
   "provningssida": "http://www.vinarstvistraka.cz/ochutnavky.html",
   "provning": "ochutnavku",
   "utdrag": "e. degustace provadime po pøedchozi dohodi pro 5  25 osob. ochutnavku jsme schopni realizovat dle vaich poadavku i na ruznych a"
- },
- "http://www.vinarstvisvoboda.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.vinarstvipurynky.cz": {
   "status": "ok",
@@ -2457,10 +2249,6 @@
  "http://www.vinarstvitichy.cz": {
   "status": "ok",
   "ord": 787
- },
- "http://www.vinarstviuhlik.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinarstvithaya.cz": {
   "status": "ok",
@@ -2564,14 +2352,6 @@
   "provning": "ochutnavka",
   "utdrag": "inarske ulicky, kde se sklep nachazi. neni nic lepsiho, nez ochutnavka vynikajicich vin, ktere muzete kostovat na terase u sklep"
  },
- "http://www.vinarstvizpodpalavi.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vineaznojmo.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinarstvivalka.cz": {
   "status": "ok",
   "ord": 896,
@@ -2644,20 +2424,12 @@
   "bokning": "rezerv",
   "pris": "prohlidka sklepa syr a pecivo 90 min od 8 osob 390 kc za osobu"
  },
- "http://www.vinnysklep.cz24.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinarstvivolarik.cz": {
   "status": "ok",
   "ord": 459,
   "provning": "wine tasting",
   "utdrag": "about winery wine tasting sales point contact e‐shop cs en czk €",
   "provningssida": "https://www.vinarstvivolarik.cz/en/wine-tasting/"
- },
- "http://www.vinny-sklep.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vino-fabicovic.eu/": {
   "status": "ok",
@@ -2683,10 +2455,6 @@
  "http://www.vinnysklep.stavbypalka.cz": {
   "status": "ok",
   "ord": 37
- },
- "http://www.vino-masarik.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vino-brazdova.cz": {
   "status": "ok",
@@ -2736,10 +2504,6 @@
   "utdrag": "degustace nabizime ochutnavky vin ve vinarstvi s prohlidkou provozu, rizene degustace pro",
   "bokning": "objedn",
   "pris": "navka predem je nutna, minimalni pocet dve osoby. 250 – 600 kc / za osobu pod"
- },
- "http://www.vino-palava.cz": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.vino-osicka.cz": {
   "status": "ok",
@@ -2843,10 +2607,6 @@
   "status": "ok",
   "ord": 544
  },
- "http://www.vinobustik.cz": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.vinobenes.cz": {
   "status": "ok",
   "ord": 485,
@@ -2886,10 +2646,6 @@
   "provning": "degustace",
   "utdrag": "degustace | vino cervenka je vam 18 let nebo vice?",
   "bokning": "objedn"
- },
- "http://www.vinohlavka.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinarstviplesingr.cz": {
   "status": "ok",
@@ -2935,10 +2691,6 @@
   "provning": "degustace",
   "utdrag": "azi konkurovat. degustace po domluve lze objednat rizenou degustaci vin. je mozne",
   "bokning": "objedn"
- },
- "http://www.vinohycl.sweb.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinohriba.cz": {
   "status": "ok",
@@ -3088,10 +2840,6 @@
   "provningssida": "https://www.vinohruska.cz/e-shop/degustace-kurzy-o-vine",
   "bokning": "objedn"
  },
- "http://www.vinoperina.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinomachacek.cz": {
   "status": "ok",
   "ord": 138
@@ -3110,14 +2858,6 @@
   "provning": "ochutnavku",
   "utdrag": "sem vinarstvi, jednotlivych vinech i miste, kde je tvorime. ochutnavku muzeme doplnit drobnym obcerstvenim a prizpusobit ji vasim",
   "bokning": "objedn"
- },
- "http://www.vinorichard.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinoricica.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinorakvice.cz": {
   "status": "ok",
@@ -3162,10 +2902,6 @@
   "provning": "ochutnavka",
   "utdrag": "a celou skupinu degustace mini 1 500 kc pro celou skupinu ochutnavka 4 lahvi ruznych druhu vin voda degustace rizena profesi",
   "pris": "eho posezeni ve sklepe cena za celou skupinu degustace mini 1 500 kc pro celou skupinu"
- },
- "http://www.vinosojak.cz": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.vinosedlacek.cz": {
   "status": "ok",
@@ -3264,10 +3000,6 @@
   "status": "ok",
   "ord": 60
  },
- "http://www.vinovlnka.cz": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.vinoveverka.cz": {
   "status": "ok",
   "ord": 572
@@ -3283,10 +3015,6 @@
  "http://www.vinozborovsky.cz": {
   "status": "ok",
   "ord": 137
- },
- "http://www.vinozidek.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinozamecnik.cz": {
   "status": "ok",
@@ -3314,17 +3042,9 @@
   "status": "ok",
   "ord": 288
  },
- "http://www.vinumcelebratum.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.vinotour.cz": {
   "status": "ok",
   "ord": 187
- },
- "http://www.vitismoravia.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinozlomekvavra.cz": {
   "status": "ok",
@@ -3334,10 +3054,6 @@
   "provningssida": "https://www.vinozlomekvavra.cz/degustace/",
   "pris": "vocem. max. 4 hodiny skupina do 20 osob 10 vzorku 750 kc / osoba det",
   "bokning": "objedn"
- },
- "http://www.vsvpenzion.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinozurek.cz": {
   "status": "ok",
@@ -3359,10 +3075,6 @@
  "http://www.vinumbonum.cz": {
   "status": "ok",
   "ord": 248
- },
- "http://www.winery.webnode.cz": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.vsmarsovice.cz": {
   "status": "ok",
@@ -3387,10 +3099,6 @@
  "http://www.wineherko.cz": {
   "status": "ok",
   "ord": 515
- },
- "http://www.zavalama.cz": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.vinummoravicum.cz": {
   "status": "ok",
@@ -3487,10 +3195,6 @@
   "pris": "ve. degustace vina (10-12 vzorku) - 8 osob a vice 450 kc / osoba pokud",
   "bokning": "objedn"
  },
- "https://napergole.cz/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://iwayini.cz": {
   "status": "ok",
   "ord": 507
@@ -3519,14 +3223,6 @@
   "provningssida": "https://www.zernosecke-vinarstvi.cz/degustace/",
   "bokning": "rezerv"
  },
- "https://pragerovi-cz.webnode.cz/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://penziondiana.webnode.cz/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://sklipek-u-maradu-pavlov.weebly.com/": {
   "status": "ok",
   "ord": 48
@@ -3538,10 +3234,6 @@
   "utdrag": "u vin primo z nasich vinic. v nasem sklepe poradame rizene degustace nebo si jen muzete prijit posedet primo do naseho degusta",
   "provningssida": "https://obchod.vinarskydumsedlec.cz/degustacni-sklep/",
   "bokning": "objedn"
- },
- "https://penzionuspacku-cz.webnode.cz/o-nas/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://odsvobodu.cz/": {
   "status": "ok",
@@ -3590,14 +3282,6 @@
   "status": "ok",
   "ord": 0
  },
- "https://szp.mendelu.cz/o-nas/26431-cinnosti": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://vinarstvimarekkorab.cz/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://vinarstviblazek.cz": {
   "status": "ok",
   "ord": 140,
@@ -3614,14 +3298,6 @@
  "https://sedlacekkurdejov.cz/": {
   "status": "ok",
   "ord": 184
- },
- "http://www.vinnysklep.penzion.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://vinarstvipres.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://vinarstvisebesta.cz/": {
   "status": "ok",
@@ -3720,14 +3396,6 @@
   "status": "ok",
   "ord": 319
  },
- "https://www.bio-produkty.cz/index.php/cs/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.bojanovskebudy.cz/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.adamevino.cz/": {
   "status": "ok",
   "ord": 108
@@ -3735,10 +3403,6 @@
  "https://www.ceske-vinarstvi.cz/": {
   "status": "ok",
   "ord": 170
- },
- "https://www.chateaubzenec.cz/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.arcibiskupskevino.cz/": {
   "status": "ok",
@@ -3941,10 +3605,6 @@
   "utdrag": "objednejte si degustaci po dohode take radi vyrazime udelat ochutnavku za vami. romantika na vinohrade kdyz na to prijde, muzete s",
   "bokning": "objedn"
  },
- "https://www.padesatosm.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.dvurpodstarymahorama.cz": {
   "status": "ok",
   "ord": 964,
@@ -4013,10 +3673,6 @@
   "status": "ok",
   "ord": 169
  },
- "https://www.skleepek.cz/sklipek/120-vinny-sklep-u-cermaku": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.hzvinarstvi.cz": {
   "status": "ok",
   "ord": 452,
@@ -4039,10 +3695,6 @@
  "https://www.sklepnarozku.cz": {
   "status": "ok",
   "ord": 790
- },
- "https://www.sonberk.cz/cs/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.spalek.bio/spalek/": {
   "status": "ok",
@@ -4074,10 +3726,6 @@
   "utdrag": "sauvignac a hibernal. prohlednout nabidku historicke sklepy degustace a posezeni v historickych vinnych sklepech petrov – plze, p",
   "provningssida": "https://www.tomanovsky.cz/degustace/",
   "bokning": "objedn"
- },
- "https://www.ubytovani-pod-palavou.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.podkravihorou.cz/": {
   "status": "ok",
@@ -4165,10 +3813,6 @@
   "status": "ok",
   "ord": 209
  },
- "https://www.vinarstvi-leos-urbanek.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinarstvi-mach.cz/": {
   "status": "ok",
   "ord": 791
@@ -4186,10 +3830,6 @@
   "provning": "degustace",
   "utdrag": "vzorka obaerstvena­ bohata¡ hostina * minima¡lna 6 osob degustace 600 ka/osoba kompletna­ cena­k degustace & hostina 1 200 k",
   "bokning": "objedn"
- },
- "https://www.vinarstvi-u-nesporu.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.vinarstvi-jestrab.cz/": {
   "status": "ok",
@@ -4289,10 +3929,6 @@
   "status": "ok",
   "ord": 399
  },
- "https://www.vinarstvikovar.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinarstvikrejcirik.cz/?v=928568b84963": {
   "status": "ok",
   "ord": 560,
@@ -4335,10 +3971,6 @@
   "provning": "degustace",
   "utdrag": "degustace vin – vinarstvi paulus | pavlov, palava | vinarstvi paulus",
   "pris": "e pro male skupinky. 45 min 1 - 30 osob 16 vzorku 450 kc detail"
- },
- "http://www.vinovarmuza.cz": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.vinarstviplener.cz/cs/": {
   "status": "ok",
@@ -4452,10 +4084,6 @@
   "status": "ok",
   "ord": 131
  },
- "https://www.vinarstvisustovi.cz/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.vinarstvi-knoll.cz/sklep-pod-krizkem/": {
   "status": "ok",
   "ord": 380,
@@ -4538,10 +4166,6 @@
   "status": "ok",
   "ord": 386
  },
- "http://www.vinspol.cz": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.vinochromecek.cz/": {
   "status": "ok",
   "ord": 293,
@@ -4549,10 +4173,6 @@
   "provning": "degustace",
   "utdrag": "ky degustacni balik v ramci tohoto balicku probiha rizena degustace az dvanacti vzorku s vykladem vinare a naslednou neomezenou",
   "bokning": "objedn"
- },
- "https://www.vinorobek.cz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.vinodrabek.cz": {
   "status": "ok",
@@ -4647,14 +4267,6 @@
   "provning": "degustace",
   "utdrag": "na­. poptat tento bala­aek a terma­n a koneanou podobu degustace domlouva¡me individua¡lna online nebo telefonicky. konkra©",
   "bokning": "rezerv"
- },
- "https://www.vurv.cz/index.php?p=vyzkumna_stanice_vinarska_karlstejn&site=vyzkum": {
-  "status": "fel",
-  "fel": "HTTP 455"
- },
- "http://www.zd-nemcicky.cz": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.zameckevinarstvi.cz/": {
   "status": "ok",
@@ -4762,5 +4374,430 @@
  "https://www.vinarstviplchut.cz": {
   "status": "ok",
   "ord": 521
+ },
+ "http://www.kamennydzban.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://sektbarpavlov.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.edb.cz/vinarstvimikulsky": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://brumovin.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.moravskysklipekznovin.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.nesytlakewines.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://vino.j.morava.sweb.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.drapalovoslamovevino.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://na-frejde.sklepymoravy.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.leopold.vlk.sweb.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pavelmayer.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cechzmoravy.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.dejvi.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.penzionvenuse.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.avs.wz.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.sklep-u-dvoraku.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hoteltempl.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sklipekcerny.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.palava.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.roseta-pension.cz": {
+  "status": "fel",
+  "fel": "HTTP 525"
+ },
+ "http://www.udufku.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.turhandl.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sklipekpasohlavky.wz.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.ulisu.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.uzajicemikulov.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvi-oplustil.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kralvin.cz/archiv-krale-vin": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.ubytovani-sustr.kvalitne.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.osadahavranu.cz": {
+  "status": "ok",
+  "ord": 793
+ },
+ "http://www.osicka.com": {
+  "status": "fel",
+  "fel": "HTTP 512"
+ },
+ "http://www.rovenius.cz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ukonselu.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://vino-riha.cz/": {
+  "status": "ok",
+  "ord": 398
+ },
+ "http://www.vinarstvihnidak.czn": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvi.webra.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.valtice.com/sklep": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.ubytovaninasklipku.cz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinarstvimrkva.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvimachovec.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvi-stejskal.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinarstviskrasek.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvistrouhal.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstviuhlik.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvizpodpalavi.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstviprokop.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vineaznojmo.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvimikulica.eu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinnysklep.cz24.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvipodzamkem.cz": {
+  "status": "fel",
+  "fel": "HTTP 512"
+ },
+ "http://www.vinarstvibarabas.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vino-masarik.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinohlavka.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvisvoboda.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinohycl.sweb.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinny-sklep.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinorichard.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvinosreti.cz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinoricica.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rodinakolbelova.cz": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.vinarstviklasek.cz": {
+  "status": "ok",
+  "ord": 419,
+  "provningssida": "https://www.vinarstviklasek.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": ", piti a cimbal vas zahreji po tele. rizena degustace sluzba zahrnuje komentovanou prohlidku pamatkove reze",
+  "bokning": "rezerv",
+  "pris": "vin voda, syr, chleb trvani akce cca 90 minut cena: 300 kc na osobu (pri minim"
+ },
+ "http://www.vinovlnka.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinumcelebratum.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.davidosicka.cz": {
+  "status": "ok",
+  "ord": 751,
+  "provning": "degustace",
+  "utdrag": "en deti od peti let 400 kc/noc ubytovani na jednu noc bez degustace + 100 kc vanoce a silvestr ubytovani mimo provoz. vice",
+  "provningssida": "https://davidosicka.cz/degustace/",
+  "pris": "ustace ceny degustaci cena degustace bez obcerstveni 250 kc osoba (prohlidka s"
+ },
+ "http://www.vino-palava.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinarstvi-veritas.cz/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vitismoravia.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinosojak.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinoperina.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vsvpenzion.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.zavalama.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winery.webnode.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://penziondiana.webnode.cz/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://pragerovi-cz.webnode.cz/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vinarstvipres.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinobustik.cz": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vinozidek.cz": {
+  "status": "ok",
+  "ord": 933,
+  "provningssida": "https://www.vinozidek.cz/sluzby.html#degustace",
+  "provning": "degustace",
+  "utdrag": "zaa3⁄4ijte vinaastva­ naplno aa­zena¡ degustace s vinaaem a prostory pro vaa¡i akci sp",
+  "bokning": "rezerv"
+ },
+ "https://napergole.cz/": {
+  "status": "ok",
+  "ord": 352
+ },
+ "https://www.padesatosm.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://penzionuspacku-cz.webnode.cz/o-nas/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bio-produkty.cz/index.php/cs/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.skleepek.cz/sklipek/120-vinny-sklep-u-cermaku": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ubytovani-pod-palavou.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarstvi-leos-urbanek.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.chateaubzenec.cz/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bojanovskebudy.cz/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinarstvi-u-nesporu.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarstvikovar.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarstvisustovi.cz/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinorobek.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinomilbach.cz/": {
+  "status": "ok",
+  "ord": 755,
+  "provningssida": "https://vinomilbach.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "egustace trva priblizne 1,5 az 2 hodiny a zahrnuje nejenom ochutnavku vybranych vzorku , ale dozvite se i spoustu informaci k vyr",
+  "bokning": "rezerv"
+ },
+ "https://szp.mendelu.cz/o-nas/26431-cinnosti": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vurv.cz/index.php?p=vyzkumna_stanice_vinarska_karlstejn&site=vyzkum": {
+  "status": "fel",
+  "fel": "HTTP 455"
+ },
+ "https://www.sonberk.cz/cs/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://vinarstvimarekkorab.cz/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.hotel-akademie.cz": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.uhejtmanu.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.degustacnienoteca.cz/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.kolby.cz": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.vinnysklep.penzion.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.vinovarmuza.cz": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.zd-nemcicky.cz": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.vinspol.cz": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

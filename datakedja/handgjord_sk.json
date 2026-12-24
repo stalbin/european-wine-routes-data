@@ -383,7 +383,8 @@
   "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
   "lat": 48.266342,
   "lon": 17.309771,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n9251650871"
  },
  {
   "namn": "DeGusto winery, s.r.o.",
@@ -4206,7 +4207,8 @@
   "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
   "lat": 48.293212,
   "lon": 17.269316,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n11931566318"
  },
  {
   "namn": "Víno Uher - Jaroslav Uher",
@@ -4519,7 +4521,8 @@
   "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
   "lat": 48.327866,
   "lon": 17.599026,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n8871641288"
  },
  {
   "namn": "Čičko Radovan, Mgr.",
@@ -5207,7 +5210,8 @@
   "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 19; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
   "lat": 48.465128,
   "lon": 21.653262,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n10025956943"
  },
  {
   "namn": "Varanai Vinum",
@@ -5240,7 +5244,8 @@
   "anmarkning": "malé tokajské vinárstvo; prechádzky vinicami, ubytovanie",
   "lat": 48.466667,
   "lon": 21.683333,
-  "lage": "ort"
+  "lage": "ort",
+  "osm": "n6835370243"
  },
  {
   "namn": "Zlatnický Family Winery",

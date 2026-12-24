@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-23T06:19:06Z",
-    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "timestamp_osm_base": "2026-12-24T08:22:09Z",
+    "timestamp_areas_base": "2026-12-24T06:28:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -3631,6 +3631,21 @@
     "ref:vatin": "IT01944350220",
     "shop": "wine",
     "website": "https://cobelli.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 5229220221,
+  "lat": 44.6365543,
+  "lon": 7.9837549,
+  "tags": {
+    "addr:city": "Serralunga d'Alba",
+    "addr:housenumber": "13",
+    "addr:postcode": "12050",
+    "addr:street": "Via Alba",
+    "craft": "winery",
+    "name": "Giuseppe Cappellano",
+    "website": "http://www.cappellano1870.it/"
   }
 },
 {
@@ -10054,8 +10069,8 @@
 {
   "type": "node",
   "id": 11947705525,
-  "lat": 44.6383107,
-  "lon": 7.9871137,
+  "lat": 44.6389260,
+  "lon": 7.9871505,
   "tags": {
     "addr:city": "Serralunga d'Alba",
     "addr:housenumber": "15",
@@ -10063,7 +10078,6 @@
     "addr:street": "Via Alba",
     "alt_name": "Tenimenti di Fontanafredda",
     "craft": "winery",
-    "fixme": "da modificare da punto in area",
     "name": "Cantine Fontanafredda",
     "opening_hours": "Mo-Su 10:00-19:30; PH closed",
     "payment:debit_cards": "yes",
@@ -15631,6 +15645,50 @@
     "name": "Vinicola Arno",
     "shop": "wine",
     "website": "https://vinicolaarno.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14516227500,
+  "lat": 40.3976962,
+  "lon": 17.6062198,
+  "tags": {
+    "craft": "winery",
+    "name": "TENUTEBLASI",
+    "phone": "+39 099 9713630",
+    "website": "https://tenuteblasi.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 14516947000,
+  "lat": 44.6370711,
+  "lon": 7.9836175,
+  "tags": {
+    "addr:city": "Serralunga d'Alba",
+    "addr:housenumber": "13a",
+    "addr:postcode": "12050",
+    "addr:street": "Via Alba",
+    "craft": "winery",
+    "name": "Cantina La Biòca",
+    "phone": "+39 0173 613022",
+    "website": "http://www.labioca.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 14516947002,
+  "lat": 44.6373250,
+  "lon": 7.9834300,
+  "tags": {
+    "addr:city": "Serralunga d'Alba",
+    "addr:housenumber": "13b",
+    "addr:postcode": "12050",
+    "addr:street": "Via Alba",
+    "craft": "winery",
+    "name": "Achille Viglione",
+    "phone": "+39 339 2294571",
+    "website": "http://www.achilleviglione.com/it/"
   }
 },
 {

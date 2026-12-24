@@ -32,10 +32,6 @@
   "provningssida": "https://www.ktimagerolemo.com/wine-tastings-masterclasses/",
   "bokning": "book now"
  },
- "https://kamanterena.com.cy/": {
-  "status": "fel",
-  "fel": "HTTP 525"
- },
  "http://www.monolithos.eu/": {
   "status": "ok",
   "ord": 11
@@ -52,29 +48,9 @@
   "status": "ok",
   "ord": 453
  },
- "https://linoswines.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://erimoudeswinery.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://vlassideswinery.com/": {
   "status": "ok",
   "ord": 269
- },
- "https://michaelideswinery.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://makkaswinery.com.cy": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://oenouyi.wine": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.commandaria.wine/": {
   "status": "ok",
@@ -119,20 +95,12 @@
   "status": "ok",
   "ord": 286
  },
- "https://keo.com.cy": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.instagram.com/lagria_winery1991": {
   "status": "andras"
  },
  "https://papaioannouwinery.com": {
   "status": "ok",
   "ord": 0
- },
- "https://www.hadjiantonas.com.cy": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.commandariakarseras.com": {
   "status": "ok",
@@ -180,10 +148,6 @@
   "ord": 505,
   "provning": "γευσιγνωσια",
   "utdrag": "ξεναγηση στους αμπελωνες και το οινοποιειο 02 καθοδηγουμενη γευσιγνωσια 03 επιλογες διαρκειας απο 1 εως 3 ωρες δειτε τα πακετα επισ"
- },
- "https://www.nikolettino.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.sterna-winery.com": {
   "status": "ok",
@@ -293,8 +257,40 @@
   "bokning": "reservation",
   "pris": "servation. wine tasting options wine tasting for 2 wines – € 5 per person wine tas"
  },
- "https://www.etkowines.com": {
+ "https://www.nikolettino.com": {
   "status": "fel",
-  "fel": "ReadTimeout"
+  "fel": "ConnectionError"
+ },
+ "https://erimoudeswinery.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.hadjiantonas.com.cy": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://michaelideswinery.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://kamanterena.com.cy/": {
+  "status": "fel",
+  "fel": "HTTP 525"
+ },
+ "https://oenouyi.wine": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://makkaswinery.com.cy": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://keo.com.cy": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.etkowines.com": {
+  "status": "ok",
+  "ord": 15294
  }
 }

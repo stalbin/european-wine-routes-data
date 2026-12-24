@@ -1,20 +1,4 @@
 {
- "http://www.corvus.com.tr": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://doseluna.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://lermonos.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://lermonos.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://pamukkalewinery.com": {
   "status": "ok",
   "ord": 13
@@ -84,10 +68,6 @@
   "status": "ok",
   "ord": 16
  },
- "http://urlice.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://gulor.com.tr/": {
   "status": "ok",
   "ord": 236
@@ -142,5 +122,25 @@
  "https://portacaeli.com.tr/": {
   "status": "ok",
   "ord": 433
+ },
+ "https://doseluna.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://urlice.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://lermonos.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://lermonos.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.corvus.com.tr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

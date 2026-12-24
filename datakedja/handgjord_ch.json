@@ -3370,7 +3370,8 @@
   "anmarkning": "Services: Terrasse | Restauration: Grillades | Langues: Allemand, Anglais, Portugais",
   "lat": 46.949079,
   "lon": 7.085545,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n4461505612"
  },
  {
   "namn": "Petermann",
@@ -15280,7 +15281,8 @@
   "anmarkning": "Services (NVT): Lieu de dégustation, Lieux de vente",
   "lat": 46.963592,
   "lon": 6.858583,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n4386248757"
  },
  {
   "namn": "Maison Muster",
@@ -20020,7 +20022,8 @@
   "anmarkning": "Horaires: Sur rendez-vous | Oenotourisme: Forfait dégustation | Langues: DE / EN / FR",
   "lat": 46.313282,
   "lon": 7.576756,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n13142949844"
  },
  {
   "namn": "Camille Crettol",
@@ -21823,8 +21826,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.swisswine.com/fr/vignerons"
-  ],
-  "osm": "w449177144"
+  ]
  },
  {
   "namn": "Cave Reserve des Amis",
@@ -23983,7 +23985,8 @@
    "https://swisswinevalais.ch/deguster/caves/magliocco/",
    "https://www.swisswine.com/fr/vignerons"
   ],
-  "anmarkning": "Horaires: Lundi au vendredi 08:00-19:00 / Samedi 09:00-13:00 | Oenotourisme: Forfait dégustation, Evénements | Langues: DE / FR | Koordinater från swisswine.com delas av 5 poster (troligen ortens mittpunkt)"
+  "anmarkning": "Horaires: Lundi au vendredi 08:00-19:00 / Samedi 09:00-13:00 | Oenotourisme: Forfait dégustation, Evénements | Langues: DE / FR | Koordinater från swisswine.com delas av 5 poster (troligen ortens mittpunkt)",
+  "osm": "n9215171222"
  },
  {
   "namn": "David Héritier",
@@ -26193,8 +26196,7 @@
    "https://swisswinevalais.ch/deguster/caves/les-fils-de-rene-favre-john-et-mike-favre/",
    "https://www.swisswine.com/fr/vignerons"
   ],
-  "anmarkning": "Horaires: Lundi au vendredi 08:00-12:00 / 13:00-18:00 / Samedi sur rendez-vous | Oenotourisme: Visite de cave, Visite du vignoble, Forfait dégustation | Langues: DE / EN / FR | Koordinater från swisswine.com delas av 5 poster (troligen ortens mittpunkt)",
-  "osm": "n10020177902"
+  "anmarkning": "Horaires: Lundi au vendredi 08:00-12:00 / 13:00-18:00 / Samedi sur rendez-vous | Oenotourisme: Visite de cave, Visite du vignoble, Forfait dégustation | Langues: DE / EN / FR | Koordinater från swisswine.com delas av 5 poster (troligen ortens mittpunkt)"
  },
  {
   "namn": "Les Follaterres",
@@ -26973,8 +26975,7 @@
    "https://swisswinevalais.ch/deguster/caves/roduit-la-combe-enfer/",
    "https://www.swisswine.com/fr/vignerons"
   ],
-  "anmarkning": "Horaires: Sur rendez-vous | Oenotourisme: Forfaits dégustation, Evénements | Langues: FR",
-  "osm": "n2163323729"
+  "anmarkning": "Horaires: Sur rendez-vous | Oenotourisme: Forfaits dégustation, Evénements | Langues: FR"
  },
  {
   "namn": "Salzgeber Weine",

@@ -1,16 +1,4 @@
 {
- "http://www.cobowineryonline.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://wineroad.al/?page_id=527": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.kokomani-winery.com/winery/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://abaiawinery.al/": {
   "status": "ok",
   "ord": 759
@@ -22,5 +10,17 @@
  "https://maxmavrud.com/": {
   "status": "ok",
   "ord": 651
+ },
+ "http://www.kokomani-winery.com/winery/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://wineroad.al/?page_id=527": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cobowineryonline.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  }
 }

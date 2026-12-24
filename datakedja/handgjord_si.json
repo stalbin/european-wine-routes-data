@@ -2030,8 +2030,7 @@
    "https://www.visitkras.info/vinska-klet-stok_1",
    "https://www.openstreetmap.org/node/6459474633"
   ],
-  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
-  "osm": "n6459474633"
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)"
  },
  {
   "namn": "Čotova klet",
@@ -4551,8 +4550,7 @@
    "https://www.visitmaribor.si/sl/ponudba/kulinarika/6877-hisa-vina-doppler/",
    "https://www.openstreetmap.org/node/933734475"
   ],
-  "anmarkning": "Delovni čas (visitmaribor): ponedeljek : 17:00–22:00 petek : 17:00–22:00 sobota–nedelja : 12:00–22:00 torek–četrtek : zaprto",
-  "osm": "n933734475"
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek : 17:00–22:00 petek : 17:00–22:00 sobota–nedelja : 12:00–22:00 torek–četrtek : zaprto"
  },
  {
   "namn": "Izletniška kmetija Bajc",
@@ -5306,8 +5304,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.stajerska.si/maribor-vinagova-klet"
-  ],
-  "osm": "w687618382"
+  ]
  },
  {
   "namn": "Vinarstvo Avguštin",

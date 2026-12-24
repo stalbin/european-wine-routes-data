@@ -366,10 +366,6 @@
   "provningssida": "https://oerbyvingaard.dk/event/vinsmagning-paa-oerby-vingaard-inkl-tapas/",
   "bokning": "bestil"
  },
- "https://www.frederiksborg-vin.dk/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://vinfrafyn.dk/": {
   "status": "ok",
   "ord": 645,
@@ -389,10 +385,6 @@
  "https://www.kolleroedgaard.dk/": {
   "status": "ok",
   "ord": 563
- },
- "https://www.hebbelstrupvingaard.dk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://oddekystvineri.dk/": {
   "status": "ok",
@@ -414,10 +406,6 @@
   "provningssida": "https://www.annisse-vingaard.dk/vinsmagning.aspx",
   "pris": "ris pa mellem kr. 125,- og 200,- pr. person. mindstepris er 1.200 kr. baseret pa smagnin",
   "bokning": "booking"
- },
- "https://www.lerbjergskov.dk/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.saxtrup.dk/": {
   "status": "ok",
@@ -458,10 +446,6 @@
   "ord": 311,
   "provning": "vinsmagninger",
   "utdrag": "annelis: om malerier ring pa¥ 30249336 obs! ikke flere vinsmagninger og rundvisninger i vinmarken i 2026 rosa vin ra dvin aronia"
- },
- "https://www.naesbydale.dk/k": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.soenderstrandvin.dk/": {
   "status": "ok",
@@ -545,10 +529,6 @@
   "utdrag": "kontakt rundvisninger & vinsmagninger rundvisning med vinsmagning vi arrangerer rundv",
   "bokning": "bestil"
  },
- "https://www.vesterulslevvin.dk/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.nyballe.dk/": {
   "status": "ok",
   "ord": 555,
@@ -569,10 +549,6 @@
   "status": "ok",
   "ord": 3784
  },
- "https://www.sneumvingaard.com/vineri/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.vvvingaard.dk/": {
   "status": "ok",
   "ord": 954,
@@ -581,10 +557,6 @@
   "provningssida": "https://www.vvvingaard.dk/19034283/rundvisninger-guided-tours",
   "pris": "talk. - - - rundvisning i vinmarken og vineriet : 95 kr. pr. pers guided"
  },
- "https://www.vincenter.dk/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.staevingaard.dk/": {
   "status": "ok",
   "ord": 572,
@@ -592,15 +564,43 @@
   "utdrag": "om stae vingaard vingarden vinmarken vineri vine/spiritus rundvisninger butik galleri stae vingaard",
   "provningssida": "https://www.staevingaard.dk/rundvisninger/"
  },
- "https://www.vh-gabriel.dk/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.tranekaervin.dk": {
   "status": "ok",
   "ord": 25
  },
  "https://www.godset.dk/vin/": {
   "status": "sparrad"
+ },
+ "https://www.hebbelstrupvingaard.dk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.naesbydale.dk/k": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vh-gabriel.dk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lerbjergskov.dk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vincenter.dk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.sneumvingaard.com/vineri/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vesterulslevvin.dk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.frederiksborg-vin.dk/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

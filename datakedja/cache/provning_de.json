@@ -8,14 +8,6 @@
   "ord": 9,
   "vinstuga": "straußwirtschaft"
  },
- "http://jeanette-eger.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://wein-andreashof.de": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://sgsteffenpruem.com": {
   "status": "ok",
   "ord": 190,
@@ -35,10 +27,6 @@
   "ord": 336,
   "provning": "weinproben",
   "utdrag": "ahlreiche veranstaltungen zum thema wein und kultur sowie weinproben und der betrieb von ferienwohnungen runden das angebot un"
- },
- "http://weingut-brauer.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://georg-breuer.com/": {
   "status": "ok",
@@ -64,10 +52,6 @@
   "utdrag": "weingut birnfeld: urlaub beim winzer, weinproben, events & weinerlebnisse fur ihren moselurlaub",
   "provningssida": "https://weingut-birnfeld.de/erlebnis-weinprobe-und-schifffahrt/",
   "pris": "k schifffahrt von lieser nach bernkastel preise 39,00 € pro person 19,50 €"
- },
- "http://schneiders-moritz.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://marienfelderhof.de": {
   "status": "ok",
@@ -100,17 +84,9 @@
   "provningssida": "https://www.buchenlaenderhof.de/vinothek/",
   "bokning": "buchen"
  },
- "http://http//:www.weingut-boch.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://weingut-badischer-hof.de/": {
   "status": "ok",
   "ord": 3234
- },
- "http://ferienweingut-andries.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://sturm-weingut.de/": {
   "status": "ok",
@@ -148,10 +124,6 @@
   "pris": "iergang mit 6 weinen (dauer ca. 1.5 stunden) 1–6 personen: 150 € pauschal | gruppen",
   "bokning": "anmeldung"
  },
- "http://aufderhub.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://hinterbichler.de": {
   "status": "ok",
   "ord": 2
@@ -181,10 +153,6 @@
  "http://gaststaette-winzerverein-deidesheim.eatbu.com": {
   "status": "ok",
   "ord": 2493
- },
- "http://home.arcor.de/werner1hill/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://rheingoldschenke.de/": {
   "status": "ok",
@@ -299,14 +267,6 @@
   "status": "ok",
   "ord": 92
  },
- "http://weingut-marte.de/57/impressum": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://weingut-haigis.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://weingut-harald-bottler.de/": {
   "status": "ok",
   "ord": 105,
@@ -339,10 +299,6 @@
  "http://weingut-huller.de/": {
   "status": "ok",
   "ord": 169
- },
- "http://weingut-meurer.de/home.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://weingut-gernot-baeder.de/": {
   "status": "ok",
@@ -377,10 +333,6 @@
   "utdrag": "ingut-heim.de genuss und geschichten nehmen sie an unseren weinverkostungen teil, genießen sie die vielfalt unserer weine und lernen si",
   "bokning": "reservier"
  },
- "http://weingut-marienheim.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://weingut-lorenz-sauer.de/": {
   "status": "ok",
   "ord": 197
@@ -393,10 +345,6 @@
   "provningssida": "https://weingut-quint.de/f-a-q/",
   "bokning": "nach vereinbarung",
   "vinstuga": "straußwirtschaft"
- },
- "http://weingut-grotz.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://weingut-steinmacher.de/": {
   "status": "ok",
@@ -470,10 +418,6 @@
   "provning": "weinproben",
   "utdrag": "sersport, drachenfliegen, und naturlich – den interessanten weinproben. we renovated a 120 year old wine press building into"
  },
- "http://weingut.gasthaus-stahl.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://weingutleonhard.de/": {
   "status": "ok",
   "ord": 246,
@@ -512,19 +456,11 @@
   "status": "ok",
   "ord": 60
  },
- "http://www-mueller-catoir.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.MichaelTriebel.de": {
   "status": "ok",
   "ord": 5249,
   "provning": "probierstube",
   "utdrag": "deutschlandweit per spedition oder paketdienst. in unserer probierstube konnen sie die weine kosten. unsere offnungszeiten: diensta"
- },
- "http://ww.weingut-moebus.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://weingut-steinmeister.de/": {
   "status": "ok",
@@ -628,10 +564,6 @@
   "utdrag": "eite aktuelles das weingut historisches unser weinsortiment weinprobe und wanderung ferienwohnung kontakt & anfahrt galerie impre",
   "provningssida": "https://www.wein-gymnicher-hof.de/Weinproben-Wanderungen/"
  },
- "http://www.ao-weine.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.FJEifel.de": {
   "status": "ok",
   "ord": 741
@@ -667,10 +599,6 @@
   "provningssida": "https://www.affentaler.de/wein-erleben/weinproben-keller-und-weinbergfuehrungen",
   "bokning": "auf anfrage"
  },
- "http://www.apfelbacher-wein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.amthof12.de/": {
   "status": "ok",
   "ord": 319,
@@ -693,10 +621,6 @@
  "http://www.alter-hohenzoller.de": {
   "status": "ok",
   "ord": 139
- },
- "http://www.annenhof-trier.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.anetteclosheim.de": {
   "status": "ok",
@@ -728,10 +652,6 @@
   "utdrag": "rach e +496353 5049871 ​ ​ besprochene weinproben ​ fur unsere weinkunden ist die zufahrt zur altstadt und",
   "provningssida": "https://www.altes-landhaus.com/weingut",
   "bokning": "anmeldung"
- },
- "http://www.aries-weingut.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.avanti-baunatal.de/": {
   "status": "ok",
@@ -875,10 +795,6 @@
   "status": "ok",
   "ord": 155
  },
- "http://www.bernard-massard.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.beyer-wein-sekt.de/": {
   "status": "ok",
   "ord": 234,
@@ -892,10 +808,6 @@
  "http://www.beitzel-roemer.de/": {
   "status": "ok",
   "ord": 4
- },
- "http://www.beim-weinbauer.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.bernard-kieren.de": {
   "status": "ok",
@@ -949,10 +861,6 @@
  "http://www.bohn-leimbrock.de": {
   "status": "ok",
   "ord": 215
- },
- "http://www.besenkeller-röck.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bezirkskellerei.de/": {
   "status": "ok",
@@ -1015,10 +923,6 @@
   "status": "ok",
   "ord": 79
  },
- "http://www.braun-mosel.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.born-wein.de/": {
   "status": "ok",
   "ord": 368
@@ -1063,10 +967,6 @@
   "status": "ok",
   "ord": 579
  },
- "http://www.brockmueller-stein.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.brennerei-pohl.de/": {
   "status": "ok",
   "ord": 46
@@ -1074,10 +974,6 @@
  "http://www.breuer-wein.de/": {
   "status": "ok",
   "ord": 1346
- },
- "http://www.burggarten.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.burg-schneider.de/": {
   "status": "ok",
@@ -1089,10 +985,6 @@
   "provning": "weinproben",
   "utdrag": ". weinshop aktuelles weingut vorstellung historie weinlagen weinproben destillerie vorstellung destillate likore roter weinbergspf",
   "provningssida": "https://blenz.net/weinproben/"
- },
- "http://www.butzenwein.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.buechler-wein.de": {
   "status": "ok",
@@ -1125,10 +1017,6 @@
   "provningssida": "https://carl-koch.de/ueber-uns/#besuch",
   "provning": "vinothek",
   "utdrag": "enberg dienheim tafelstein unsere vinothek & garten besuchen sie unser bio-weingut in oppenheim – wi"
- },
- "http://www.christiani-ostermann.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.brunnenhof-hatzenport.de/": {
   "status": "ok",
@@ -1197,10 +1085,6 @@
   "status": "ok",
   "ord": 532
  },
- "http://www.churtrierischer-weinhof.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.dambach-wein.de": {
   "status": "ok",
   "ord": 1437
@@ -1237,14 +1121,6 @@
  "http://www.dashofgut.com": {
   "status": "ok",
   "ord": 224
- },
- "http://www.das-weingut.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.conrad-sausenheim.de": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.destillerie-kettern.de": {
   "status": "ok",
@@ -1311,10 +1187,6 @@
   "utdrag": "unsere veranstaltungen ob afterwork-tasting, kulinarische weinproben, musikalische events oder entspannte abende in unserer wein",
   "bokning": "nach vereinbarung"
  },
- "http://www.domus-vini.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.dorotheenhof-fey.de": {
   "status": "ok",
   "ord": 4
@@ -1337,10 +1209,6 @@
   "status": "ok",
   "ord": 506
  },
- "http://www.edmund-loewen.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.desoi-wein.de": {
   "status": "ok",
   "ord": 243,
@@ -1359,10 +1227,6 @@
   "provning": "weinproben",
   "utdrag": "weinproben mit leckerem catering gleich termin reservie",
   "bokning": "reservier"
- },
- "http://www.elke-theo-orthmann.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.dr-leimbrock.de": {
   "status": "ok",
@@ -1405,10 +1269,6 @@
   "bokning": "anmeldung",
   "vinstuga": "weinschanke"
  },
- "http://www.erbes-henn.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.ediger-mosel.de/": {
   "status": "ok",
   "ord": 617,
@@ -1416,10 +1276,6 @@
   "provning": "weinprobe",
   "utdrag": "seltals runden ihr geschmackserlebnis in der vinothek ab. weinprobe in der ehem. kelterscheune -dachmarke mosel – qualitatsbe",
   "bokning": "buchen"
- },
- "http://www.esseln.de/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.engelhof.de/": {
   "status": "ok",
@@ -1453,10 +1309,6 @@
   "utdrag": "he am telefon. unseren raum kannst du auch fur deine eigene weinprobe buchen. 06247 7584 13. bis 14. februar 2027 weinfruhlin",
   "bokning": "buchen"
  },
- "http://www.ernst-landsmann.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.fass-weine.de": {
   "status": "ok",
   "ord": 48,
@@ -1482,10 +1334,6 @@
   "status": "ok",
   "ord": 67
  },
- "http://www.ferienweingut-becker.de/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.ferien-weingut-kuehn.de/": {
   "status": "ok",
   "ord": 237
@@ -1493,14 +1341,6 @@
  "http://www.ferienweingut-conrad.de/": {
   "status": "ok",
   "ord": 21
- },
- "http://www.ferienhaus-am-steingebiss.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.feller-porten.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.feindelanselmann.de": {
   "status": "ok",
@@ -1515,10 +1355,6 @@
  "http://www.ferienweingut-kochems.de": {
   "status": "ok",
   "ord": 8
- },
- "http://www.ferienweingut-ketter.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.ferien-weingut-knodt.de": {
   "status": "ok",
@@ -1629,14 +1465,6 @@
   "status": "ok",
   "ord": 26
  },
- "http://www.ferienweingut-scholtes.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.ferienweingut-steuer.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.ferienweingut-wassermann.de/": {
   "status": "ok",
   "ord": 94
@@ -1652,10 +1480,6 @@
   "utdrag": "e kennen und erleben sie unvergessliche stunden bei einer weinprobe mit planwagenfahrt in burgen bei bernkastel. wenn sie la",
   "provningssida": "https://ferienweingut-sauer-platz.de/programm#weinprobe"
  },
- "http://www.florian-thiel.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ferres-wein.de/": {
   "status": "ok",
   "ord": 146
@@ -1665,10 +1489,6 @@
   "ord": 324,
   "provning": "weinprobe",
   "utdrag": "01 weine vom eigenen gut 02 personliche weinprobe 03 verkauf in der vinothek wein online"
- },
- "http://www.ferienwohnung-hoehnen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.friedrich-fendel.de": {
   "status": "ok",
@@ -1809,10 +1629,6 @@
  "http://www.Weingut-Klingel-Baum.de": {
   "status": "sparrad"
  },
- "http://www.griebel-weine.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.grans-fassian.de/": {
   "status": "ok",
   "ord": 386,
@@ -1903,10 +1719,6 @@
   "status": "ok",
   "ord": 1056
  },
- "http://www.grundhof-meckenheim.de/index.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.gruenewald-schnell.de/": {
   "status": "ok",
   "ord": 332,
@@ -1990,14 +1802,6 @@
   "provningssida": "https://haus-liane.de/urlaub/panorama-express-und-weinprobe/",
   "bokning": "buchung"
  },
- "http://www.heinrich-busch.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.hehner-kiltz.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.heger-weine.de": {
   "status": "ok",
   "ord": 94,
@@ -2063,10 +1867,6 @@
   "status": "ok",
   "ord": 7
  },
- "http://www.heymann-loewenstein.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.heinz-nikolai.de": {
   "status": "ok",
   "ord": 307,
@@ -2126,10 +1926,6 @@
   "utdrag": "in die hiesige weinbereitung und lassen bei einer gefuhrten weinprobe mit den hauseigenen weinen den abend ausklingen. oder sie",
   "bokning": "buchung"
  },
- "http://www.horheimer-weingaertner.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.hoffmanns-weingut.de": {
   "status": "ok",
   "ord": 534
@@ -2181,10 +1977,6 @@
   "status": "ok",
   "ord": 658
  },
- "http://www.hofgut-eichen.de/WordPress/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.hotel-mosella.de": {
   "status": "ok",
   "ord": 722
@@ -2230,10 +2022,6 @@
  "http://www.jakobypur.de/": {
   "status": "ok",
   "ord": 215
- },
- "http://www.im-alten-keller.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.im-linsenbusch.de": {
   "status": "ok",
@@ -2303,10 +2091,6 @@
   "provning": "weinprobe",
   "utdrag": "s unserer probierpakete ordern oder uns personlich zu einer weinprobe auf unserem weingut besuchen wollen, wir freuen uns auf sie"
  },
- "http://www.kalkwein.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.joerg-beth.de/": {
   "status": "ok",
   "ord": 1279
@@ -2328,10 +2112,6 @@
   "status": "ok",
   "ord": 59
  },
- "http://www.kees-kieren.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.junglenwein.de/": {
   "status": "ok",
   "ord": 826,
@@ -2349,10 +2129,6 @@
  "http://www.kelterhaus.de/": {
   "status": "ok",
   "ord": 0
- },
- "http://www.karl-essig.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.karl-petgen.de/": {
   "status": "ok",
@@ -2389,10 +2165,6 @@
  "http://www.kelterei-conrad.de/": {
   "status": "ok",
   "ord": 61
- },
- "http://www.kastanienhof-esseln.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.klosterhof-gilles.de/": {
   "status": "ok",
@@ -2452,10 +2224,6 @@
  "http://www.korrell-wein.de": {
   "status": "ok",
   "ord": 63
- },
- "http://www.kraemer-lorscheider.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.krack-sekt.de/": {
   "status": "ok",
@@ -2589,10 +2357,6 @@
   "bokning": "nach vereinbarung",
   "pris": "sonen liegen. der preis pro person liegt zwischen 20 – 40 € und richte"
  },
- "http://www.lehnert-veit.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.linden-weingut.de": {
   "status": "ok",
   "ord": 0
@@ -2604,10 +2368,6 @@
   "utdrag": "tillate angebot . weinbrunnen . termine . weinprobe . uber uns winterweine jetz",
   "provningssida": "https://www.landmann-wein.de/weinproben.php",
   "pris": "es brot. sie durfen gespannt sein. rebberg-fuhrung 59,90 €/person (ab 10 perso"
- },
- "http://www.kronenbergerhof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.lindenhof-kroehler.de/": {
   "status": "ok",
@@ -2670,14 +2430,6 @@
   "status": "ok",
   "ord": 31
  },
- "http://www.loosen-weine.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.lunkenheimer-lager.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.maennlin-bamlach.de/": {
   "status": "ok",
   "ord": 95,
@@ -2686,10 +2438,6 @@
  "http://www.maeurer-weine.de": {
   "status": "ok",
   "ord": 84
- },
- "http://www.markelsheimer-wein.de": {
-  "status": "fel",
-  "fel": "HTTP 400"
  },
  "http://www.luetticken-feine-weine.de": {
   "status": "ok",
@@ -2760,10 +2508,6 @@
   "provning": "weinproben",
   "utdrag": "n das weingut geschichte brennerei forderung wein leben weinproben marmann's gastronomie shop herzlich willkomme"
  },
- "http://www.mathildenhof-winnenden.de/": {
-  "status": "fel",
-  "fel": "HTTP 423"
- },
  "http://www.ferienweingut-weber.de/": {
   "status": "sparrad"
  },
@@ -2823,10 +2567,6 @@
   "status": "ok",
   "ord": 407
  },
- "http://www.meyer-weingut.de": {
-  "status": "fel",
-  "fel": "HTTP 400"
- },
  "http://www.mkon.de/": {
   "status": "ok",
   "ord": 398
@@ -2840,10 +2580,6 @@
   "ord": 481,
   "vinstuga": "besenwirtschaft"
  },
- "http://www.mfg-wein.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.michel-wein.com": {
   "status": "ok",
   "ord": 222
@@ -2855,10 +2591,6 @@
  "http://www.minges-kirrweiler.de": {
   "status": "ok",
   "ord": 192
- },
- "http://www.monzeler-kaetzchen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.mosel-hotel-loewen.de/": {
   "status": "ok",
@@ -2936,10 +2668,6 @@
   "provningssida": "https://philipps-muehle.de/de/weinproben/",
   "bokning": "buchen"
  },
- "http://www.moselweingut-marx.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.moselweingut.com": {
   "status": "ok",
   "ord": 831,
@@ -2990,10 +2718,6 @@
  "http://www.mundelsheimerwein.de": {
   "status": "ok",
   "ord": 213
- },
- "http://www.oekoweingut-geier.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.muellen.de": {
   "status": "ok",
@@ -3093,17 +2817,9 @@
   "status": "ok",
   "ord": 24
  },
- "http://www.petershof-kenn.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.petgen-dahm.de/": {
   "status": "ok",
   "ord": 273
- },
- "http://www.pfarrgut-deidesheim.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.peth.de/": {
   "status": "ok",
@@ -3129,10 +2845,6 @@
   "ord": 664,
   "provning": "vinothek",
   "utdrag": "sehen karr’s vinothek jeden mittwoch offnen wir von 18 bis 2"
- },
- "http://www.pfeiffer-weine.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.pfaffenweiler-wein.de": {
   "status": "ok",
@@ -3160,10 +2872,6 @@
   "status": "ok",
   "ord": 1141
  },
- "http://www.porten-leiwen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.prinzsalm.de/": {
   "status": "ok",
   "ord": 809,
@@ -3176,10 +2884,6 @@
   "provning": "sektproben",
   "utdrag": "ieren sie uns. seien sie unser gast bei veranstaltungen wie sektproben, zum deutschen sekttag oder den tagen des offenen weingutes",
   "bokning": "nach vereinbarung"
- },
- "http://www.raubritter-vom-wiesental.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.rebenhof-roess.de/": {
   "status": "ok",
@@ -3200,10 +2904,6 @@
   "status": "ok",
   "ord": 109
  },
- "http://www.proffert.de": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.phillip-heinz.de": {
   "status": "ok",
   "ord": 103,
@@ -3216,10 +2916,6 @@
   "ord": 1089,
   "provning": "verkostung",
   "utdrag": "chen sie uns gerne in unserem weingut und genießen sie eine verkostung in gemutlicher atmosphare. oder bestellen sie bequem online"
- },
- "http://www.reis-kroth.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.rebenhof.de/": {
   "status": "ok",
@@ -3249,10 +2945,6 @@
   "utdrag": "gastronomie weinproben gastefuhrungen kontakt geschenkeservice gutsc",
   "provningssida": "https://www.rebhann.de/weinprobe/",
   "bokning": "buchen"
- },
- "http://www.rhein-pfalz-wein.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.reuter-dusemund.de": {
   "status": "ok",
@@ -3285,10 +2977,6 @@
   "provningssida": "http://www.rheingauerhof-kellerei.de/vinothek.htm",
   "provning": "vinothek",
   "utdrag": "ich, spanien, portugal und ubersee. direkt vor unserer vinothek finden sie ausreichend parkplatze. das team des rheingaue"
- },
- "http://www.roessler-schneider.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.roemerhof-detzem.de": {
   "status": "ok",
@@ -3333,10 +3021,6 @@
   "provning": "weinproben",
   "utdrag": "weinevents weintouren weinproben 2024 aufbruch in neue zeiten mit einem außerg",
   "vinstuga": "strausswirtschaft"
- },
- "http://www.roth-weingut.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.rueff-roechling.de/": {
   "status": "ok",
@@ -3449,10 +3133,6 @@
   "utdrag": "eßen klostergut weinberg weine galerie weinproben klosterschanke region",
   "provningssida": "https://www.schelzberg.de/weinproben/"
  },
- "http://www.schlicksrestaurant.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.schilling-wiesenmuehle.de/": {
   "status": "ok",
   "ord": 91
@@ -3466,10 +3146,6 @@
  "http://www.schlagkamp-desoye.de/": {
   "status": "ok",
   "ord": 36
- },
- "http://www.schlossgut-istein.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.schlossmuehlenhof.de/": {
   "status": "ok",
@@ -3512,10 +3188,6 @@
   "provningssida": "https://www.schmitt-weber.de/weinerlebnisse/#vinothek",
   "provning": "weinproben",
   "utdrag": "026 perler wein- & kellerfest fur weinproben & individuelle weinevents schreiben sie uns gerne an!"
- },
- "http://www.schmittgraf.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.schmitt-weine.com": {
   "status": "ok",
@@ -3566,10 +3238,6 @@
   "provningssida": "https://www.schneider-faber.de/gaestehaus/weinproben-in-kinheim/",
   "bokning": "buchung",
   "vinstuga": "strausswirtschaft"
- },
- "http://www.schneiders-josefshof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.schneider-nierstein.de/": {
   "status": "ok",
@@ -3816,10 +3484,6 @@
   "utdrag": "s zusammenfließt und erinnerung hinterlasst. eine geraumige probierstube oder ein lauschiges platzchen im hof wartet auf unsere gast",
   "bokning": "anmeldung"
  },
- "http://www.stiftshof.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.stolleis.de": {
   "status": "ok",
   "ord": 256,
@@ -3845,10 +3509,6 @@
   "status": "ok",
   "ord": 69,
   "vinstuga": "strausswirtschaft"
- },
- "http://www.strub-wein.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.strubwein.de/": {
   "status": "ok",
@@ -3882,10 +3542,6 @@
   "status": "ok",
   "ord": 258
  },
- "http://www.thanisch.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.thomas-hoereth.de/": {
   "status": "ok",
   "ord": 712
@@ -3900,14 +3556,6 @@
   "provning": "weinprobe",
   "utdrag": "navigation uberspringen lieferbedingungen weinprobe navigation uberspringen home pr",
   "provningssida": "https://www.thiesen-rees.de/index.php/Weinprobe"
- },
- "http://www.thomas-weingut.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.thomasweine.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.thulwein.de": {
   "status": "ok",
@@ -3956,10 +3604,6 @@
  "http://www.trischelsberg.de": {
   "status": "ok",
   "ord": 1125
- },
- "http://www.trossen-weine.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.trossenwein.de/": {
   "status": "ok",
@@ -4017,10 +3661,6 @@
   "status": "ok",
   "ord": 741,
   "vinstuga": "straußwirtschaft"
- },
- "http://www.vinoforum-ernst.de/index.html": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.vinitor.de": {
   "status": "ok",
@@ -4107,10 +3747,6 @@
   "provning": "vinothek",
   "utdrag": "ch, charaktervoll lebensfroh. kollektion wachtenburg events vinothek events weinerlebnisse mit den wachtenburg winzern wir biet",
   "bokning": "anmeldung"
- },
- "http://www.walz-wein.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.wagner-wein-bretzenheim.de": {
   "status": "ok",
@@ -4211,10 +3847,6 @@
   "status": "ok",
   "ord": 71
  },
- "http://www.wein-thul.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.wein-und-mut.de": {
   "status": "ok",
   "ord": 361
@@ -4247,10 +3879,6 @@
   "bokning": "nach vereinbarung",
   "vinstuga": "gutsausschank"
  },
- "http://www.wein-wsd.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.wein-wendel.de/": {
   "status": "ok",
   "ord": 1333
@@ -4266,10 +3894,6 @@
  "http://www.weinbau-gugel.de": {
   "status": "ok",
   "ord": 267
- },
- "http://www.weinbau-escher.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weinbau-moeckl.de": {
   "status": "ok",
@@ -4313,14 +3937,6 @@
   "status": "ok",
   "ord": 566
  },
- "http://www.weinbauernhaus.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weinbaulex.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinelite.com": {
   "status": "ok",
   "ord": 155
@@ -4351,17 +3967,9 @@
   "ord": 666,
   "vinstuga": "straußwirtschaft"
  },
- "http://www.weinfelderhof.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.weineundwohnen-a-kettermann.de/": {
   "status": "ok",
   "ord": 311
- },
- "http://www.weingalerie-weikersheim.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-KunzDries.de": {
   "status": "ok",
@@ -4381,10 +3989,6 @@
  "http://www.weingut-Richard-Scheid.de": {
   "status": "ok",
   "ord": 635
- },
- "http://www.weingut-abels.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-acker.de/": {
   "status": "ok",
@@ -4408,10 +4012,6 @@
  "http://www.weingut-adamy.de/": {
   "status": "ok",
   "ord": 255
- },
- "http://www.weingut-albert-welter.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-alfons-rohles.de": {
   "status": "ok",
@@ -4442,10 +4042,6 @@
   "bokning": "auf anfrage",
   "pris": "nd kohlensaurehaltiges wasser dauer: 60–90 minuten preis: 17 € pro person die wein",
   "vinstuga": "straußwirtschaft"
- },
- "http://www.weingut-ambré.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-alten.com": {
   "status": "ok",
@@ -4490,10 +4086,6 @@
  },
  "http://www.rosenberg-wein.de/": {
   "status": "sparrad"
- },
- "http://www.weingut-as.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.weingut-arns.de/": {
   "status": "ok",
@@ -4588,17 +4180,9 @@
   "utdrag": "ion uberspringen weingut philosophie weinkeller weinproben weinberge service vertriebspartner weine pens",
   "provningssida": "https://www.weingut-basten.de/weinproben.html"
  },
- "http://www.weingut-bautz.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.weingut-bechtel.de": {
   "status": "ok",
   "ord": 146
- },
- "http://www.weingut-becker-ortenberg.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-beckerlandgraf.de/": {
   "status": "ok",
@@ -4628,10 +4212,6 @@
  "http://www.weingut-bender.de/": {
   "status": "ok",
   "ord": 231
- },
- "http://www.weingut-bertel.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-bergdolt.de": {
   "status": "ok",
@@ -4781,10 +4361,6 @@
   "provningssida": "http://www.weingut-brunck.de/weinproben.php",
   "bokning": "auf anfrage"
  },
- "http://www.weingut-brunken.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-brunnenhof.de/": {
   "status": "ok",
   "ord": 2
@@ -4823,10 +4399,6 @@
   "status": "ok",
   "ord": 119
  },
- "http://www.weingut-bunk-hirschmann.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-burger.de": {
   "status": "ok",
   "ord": 2110,
@@ -4843,10 +4415,6 @@
   "status": "ok",
   "ord": 1296
  },
- "http://www.weingut-carlshof.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-bus.de": {
   "status": "ok",
   "ord": 699,
@@ -4857,10 +4425,6 @@
  "http://www.weingut-charisse.com": {
   "status": "ok",
   "ord": 173
- },
- "http://www.weingut-condne.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.weingut-carsten-schmitt.de": {
   "status": "ok",
@@ -4891,10 +4455,6 @@
   "utdrag": "weine christoffel worldwide uberzeugung weinlagen weinproben weinwanderungen shop planwagenfahrt unser ferie",
   "provningssida": "https://www.ferienweingut-christoffel.de/weinproben/",
   "bokning": "anmeldung"
- },
- "http://www.weingut-cornelius.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-csteinmetz.de": {
   "status": "ok",
@@ -4984,10 +4544,6 @@
   "utdrag": "vorherige anmeldung sind auch großere gruppen fur essen und weinprobe herzlich willkommen. zur tischreservierung",
   "bokning": "anmeldung"
  },
- "http://www.weingut-dick-kaub.de/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.weingut-dhom.de/": {
   "status": "ok",
   "ord": 281
@@ -5052,10 +4608,6 @@
   "status": "ok",
   "ord": 276
  },
- "http://www.weingut-eberle.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-eberle.de/": {
   "status": "ok",
   "ord": 359,
@@ -5098,10 +4650,6 @@
   "bokning": "auf anfrage",
   "pris": "probe mit vier weinen, laugenbrezel ab/an rudesheim (29,00 eur) fur einzelperson",
   "vinstuga": "strausswirtschaft"
- },
- "http://www.weingut-emmerich-koebernik.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-emil-franz.com/": {
   "status": "ok",
@@ -5159,17 +4707,9 @@
   "status": "ok",
   "ord": 407
  },
- "http://www.weingut-ewald-schuetz.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-ewen.de/": {
   "status": "ok",
   "ord": 400
- },
- "http://www.weingut-falkenburg.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-faigle.de": {
   "status": "ok",
@@ -5202,10 +4742,6 @@
  "http://www.weingut-felix-wey.de/": {
   "status": "ok",
   "ord": 3
- },
- "http://www.weingut-feiten.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-fellini.de": {
   "status": "ok",
@@ -5279,10 +4815,6 @@
   "status": "ok",
   "ord": 109
  },
- "http://www.weingut-friderichs.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-fries.de/": {
   "status": "ok",
   "ord": 122
@@ -5301,10 +4833,6 @@
   "provning": "weinproben",
   "utdrag": "ek konnen alle aktuellen weine probiert werden, auch kleine weinproben sind moglich. wir bieten ubernachtungsmoglichkeiten in uns",
   "provningssida": "https://www.weingut-froehlich.de/vinothek"
- },
- "http://www.weingut-gaestehaus-thiesen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-gabel-mueller.de": {
   "status": "ok",
@@ -5329,10 +4857,6 @@
   "bokning": "reservier",
   "pris": "lebt sie bei einer 6er weinprobe unsere naheweine: preis 14€/person erlebt sie",
   "vinstuga": "gutsausschank"
- },
- "http://www.weingut-gemuenden.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-geissler.de": {
   "status": "ok",
@@ -5367,14 +4891,6 @@
   "provning": "wine tasting",
   "utdrag": "our vinotheque with sun terrace regularly invites you to a wine tasting. to the wine lofts",
   "pris": "noch besser kennenlernen mochten. preis: 28,00 €"
- },
- "http://www.weingut-giessen.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-gieg.de": {
-  "status": "fel",
-  "fel": "HTTP 502"
  },
  "http://www.weingut-ginz.de/": {
   "status": "ok",
@@ -5412,10 +4928,6 @@
  "http://www.weingut-goebel.de/": {
   "status": "ok",
   "ord": 38
- },
- "http://www.weingut-goedert.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.weingut-goebenich.de": {
   "status": "ok",
@@ -5473,10 +4985,6 @@
   "ord": 427,
   "vinstuga": "strauße"
  },
- "http://www.weingut-gross": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-grosse.de/": {
   "status": "ok",
   "ord": 620,
@@ -5517,10 +5025,6 @@
  "http://www.weingut-haeussling.de": {
   "status": "ok",
   "ord": 1005
- },
- "http://www.weingut-hagmaier.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-breth.de": {
   "status": "sparrad"
@@ -5570,10 +5074,6 @@
   "status": "ok",
   "ord": 450
  },
- "http://www.weingut-haraldschaeffer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-hartmann.de/": {
   "status": "ok",
   "ord": 301
@@ -5618,10 +5118,6 @@
   "status": "ok",
   "ord": 289,
   "vinstuga": "straußwirtschaften"
- },
- "http://www.weingut-heinz-jakoby.de/index.html": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-heimfarth.de/": {
   "status": "ok",
@@ -5706,10 +5202,6 @@
  "http://www.weingut-hilmes.de": {
   "status": "ok",
   "ord": 296
- },
- "http://www.weingut-hilsamer.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-hexamer.com/": {
   "status": "ok",
@@ -5862,10 +5354,6 @@
   "status": "ok",
   "ord": 137
  },
- "http://www.weingut-immich-herberts.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.weingut-jacoby.de/": {
   "status": "ok",
   "ord": 9
@@ -5875,10 +5363,6 @@
   "ord": 206,
   "provning": "vinothek",
   "utdrag": "pausieren vom 24.12.2026 bis einschließlich 03.01.2027, die vinothek und das buro bleiben hier geschlossen.gerne sind wir ab 04."
- },
- "http://www.weingut-jaeger.homepage.t-online.de/": {
-  "status": "fel",
-  "fel": "HTTP 423"
  },
  "http://www.weingut-jakob-jung.de": {
   "status": "ok",
@@ -5994,14 +5478,6 @@
   "status": "ok",
   "ord": 299
  },
- "http://www.weingut-junk-hoffmann.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-juttafassian.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.weingut-justen-schmitges.de/index.html": {
   "status": "ok",
   "ord": 103
@@ -6009,10 +5485,6 @@
  "http://www.weingut-junk.de/": {
   "status": "ok",
   "ord": 306
- },
- "http://www.weingut-karl-mueller.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-justen-kiebel.de/": {
   "status": "ok",
@@ -6157,10 +5629,6 @@
   "status": "ok",
   "ord": 2
  },
- "http://www.weingut-klemens-weber.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingut-klein.de/": {
   "status": "ok",
   "ord": 971
@@ -6257,10 +5725,6 @@
   "status": "ok",
   "ord": 245
  },
- "http://www.weingut-konrathgassen.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingut-koehr.de/": {
   "status": "ok",
   "ord": 2089,
@@ -6305,10 +5769,6 @@
  "http://www.weingut-kreis.de": {
   "status": "ok",
   "ord": 905
- },
- "http://www.weingut-kremer-herres.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-kreuzgarten.de/": {
   "status": "ok",
@@ -6481,10 +5941,6 @@
   "status": "ok",
   "ord": 106
  },
- "http://www.weingut-lorscheider.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingut-ludwig.de/": {
   "status": "ok",
   "ord": 603,
@@ -6580,10 +6036,6 @@
   "utdrag": "weingut impressionen philosophie weinshop weinprobe aktuelles kontakt ferienwohnung ferienwohnung nah",
   "provningssida": "https://weingut-m-gruenewald.de/weinprobe/"
  },
- "http://www.weingut-matheus.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingut-marmann-probst.de/": {
   "status": "ok",
   "ord": 229
@@ -6625,10 +6077,6 @@
   "provning": "vinothek",
   "utdrag": "hren besuch in unserem weingut in zell-merl oder in unserer vinothek mitten in der fußgangerzone in zell. weingut & brennerei",
   "vinstuga": "straußwirtschaften"
- },
- "http://www.weingut-meierer.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.weingut-meinhard.de": {
   "status": "ok",
@@ -6690,10 +6138,6 @@
   "status": "ok",
   "ord": 708
  },
- "http://www.weingut-mhaubst.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-metternich.de/": {
   "status": "ok",
   "ord": 495,
@@ -6745,14 +6189,6 @@
   "provningssida": "https://www.weingut-moosmann.com/veranstaltungen/#weinprobe",
   "bokning": "reservier",
   "pris": "m wir wahrend der probe brot und wasser reichen. 3 weine: 14 € pro person 4 weine:"
- },
- "http://www.weingut-moselurlaub-keifer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-mueller-mueden.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-missbach.de": {
   "status": "ok",
@@ -6828,10 +6264,6 @@
   "provning": "weinprobe",
   "utdrag": "chtungen ausgebaut werden. haben sie interesse an einer weinprobe, kellerfuhrung oder unserer weinliste? sprechen sie uns"
  },
- "http://www.weingut-norbert-michel.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingut-nikolaushof.de/": {
   "status": "ok",
   "ord": 74,
@@ -6851,10 +6283,6 @@
  "http://www.weingut-norwig.de": {
   "status": "ok",
   "ord": 106
- },
- "http://www.weingut-ockenfels.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-ochs.de/": {
   "status": "ok",
@@ -6923,17 +6351,9 @@
   "utdrag": "s freuen, wenn sie uns besuchen! wir sind fur verkostungen (nach vereinbarung) und weinabholung am bordstein geoffnet.",
   "bokning": "reservier"
  },
- "http://www.weingut-peter-wolf.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.weingut-pfefferle.de/": {
   "status": "ok",
   "ord": 320
- },
- "http://www.weingut-pfaff.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.weingut-pfleger.de": {
   "status": "ok",
@@ -6999,10 +6419,6 @@
  "http://www.weingut-rasp-lambert.de": {
   "status": "ok",
   "ord": 79
- },
- "http://www.weingut-rapp.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-preis.de/": {
   "status": "ok",
@@ -7083,10 +6499,6 @@
   "status": "ok",
   "ord": 11
  },
- "http://www.weingut-rieth.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingut-reuscher.de": {
   "status": "ok",
   "ord": 1021
@@ -7118,10 +6530,6 @@
   "status": "ok",
   "ord": 19
  },
- "http://www.weingut-rosenberger.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-rosenbaum.de/": {
   "status": "ok",
   "ord": 433
@@ -7152,10 +6560,6 @@
   "status": "ok",
   "ord": 10
  },
- "http://www.weingut-rudi-blesius.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-runkel.de/": {
   "status": "ok",
   "ord": 217
@@ -7169,10 +6573,6 @@
   "ord": 224,
   "provning": "weinproben",
   "utdrag": "weinverkauf alles wissenswerte zum verkauf, versand und weinproben mehr erfahren wir"
- },
- "http://www.weingut-russbach.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.weingut-schauss.de": {
   "status": "ok",
@@ -7206,16 +6606,8 @@
   "status": "ok",
   "ord": 117
  },
- "http://www.weingut-schlarb.de/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
  "http://www.weingut-kurt-wolf.de": {
   "status": "sparrad"
- },
- "http://www.weingut-scheuer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-schleimer.de/": {
   "status": "ok",
@@ -7260,10 +6652,6 @@
   "provningssida": "http://www.weingut-schlumberger.de/de_DE/vorbeikommen/weinprobe",
   "pris": "robe-pakete konnen wir ihnen anbieten: kleine weinprobe (18 € p.p. / mindestens 1"
  },
- "http://www.weingut-schmachtenberger.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingut-schneider-endingen.de": {
   "status": "ok",
   "ord": 65,
@@ -7287,10 +6675,6 @@
  "http://www.ksb-schmitt.wine": {
   "status": "sparrad"
  },
- "http://www.weingut-schneiders-frey.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-schmitt.eu": {
   "status": "ok",
   "ord": 417,
@@ -7306,14 +6690,6 @@
  "http://www.weingut-schneider.com/": {
   "status": "ok",
   "ord": 560
- },
- "http://www.weingut-schoenbeck.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-schommer.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-schuetzenhof.de/": {
   "status": "ok",
@@ -7340,10 +6716,6 @@
  "http://www.weingut-schunck.de/": {
   "status": "ok",
   "ord": 102
- },
- "http://www.weingut-schwaab-dietz.de/": {
-  "status": "fel",
-  "fel": "inte html"
  },
  "http://www.weingut-schoenbrunn.de": {
   "status": "ok",
@@ -7383,10 +6755,6 @@
   "status": "ok",
   "ord": 57,
   "vinstuga": "besenwirtschaft"
- },
- "http://www.weingut-sebastiani.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.weingut-sechzehn-einundvierzig.de": {
   "status": "ok",
@@ -7447,10 +6815,6 @@
   "utdrag": "weingut selbach-erz home weingut weinprobe unsere weine ferienwohnung gastezimmer ihr urla",
   "provningssida": "https://weingut-selbach-erz.de/weinprobe/",
   "bokning": "buchung"
- },
- "http://www.weingut-sommer-haberschlacht.de": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.weingut-sonntag.de/": {
   "status": "ok",
@@ -7628,10 +6992,6 @@
   "status": "ok",
   "ord": 709
  },
- "http://www.weingut-thomas-rickes.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingut-thomas-mueller.de/": {
   "status": "ok",
   "ord": 227,
@@ -7653,10 +7013,6 @@
  "http://www.weingut-thul.de": {
   "status": "ok",
   "ord": 365
- },
- "http://www.weingut-thön.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-thomas-rueb.de/": {
   "status": "ok",
@@ -7686,10 +7042,6 @@
   "provning": "weinprobe",
   "utdrag": "hilflich. sprechen sie uns gerne an! bei interesse an einer weinprobe, konnen sie diese gerne im kuhlen weinkeller oder in unsere",
   "bokning": "anmeldung"
- },
- "http://www.weingut-treis.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.weingut-trenz.de/": {
   "status": "ok",
@@ -7830,10 +7182,6 @@
   "status": "ok",
   "ord": 160
  },
- "http://www.weingut-weilbaecher.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingut-weich.de": {
   "status": "ok",
   "ord": 580,
@@ -7875,14 +7223,6 @@
  "http://www.weingut-wiesler.de": {
   "status": "ok",
   "ord": 717
- },
- "http://www.weingut-wieder.de/": {
-  "status": "fel",
-  "fel": "HTTP 401"
- },
- "http://www.weingut-weyand.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-wey.de/": {
   "status": "ok",
@@ -7992,10 +7332,6 @@
   "status": "ok",
   "ord": 690
  },
- "http://www.weingutberweiler.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingutarens.de": {
   "status": "ok",
   "ord": 72
@@ -8083,10 +7419,6 @@
   "provningssida": "https://weingut-gunther.de/events/weinprobe/",
   "bokning": "reservier"
  },
- "http://www.weinguthulbert.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingutheinrich.de/": {
   "status": "ok",
   "ord": 99
@@ -8136,10 +7468,6 @@
   "status": "ok",
   "ord": 480
  },
- "http://www.weingutkraft.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingutknobloch.de/": {
   "status": "ok",
   "ord": 1259,
@@ -8164,21 +7492,9 @@
   "provning": "weinverkostung",
   "utdrag": "uns... „deutschlands bedeutendste und großte internationale weinverkostung – wir freuen uns riesig uber 4x gold bei der berliner wein"
  },
- "http://www.weingutludwigwagnerundsohn.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.weingutpeterbarzen.de/": {
   "status": "ok",
   "ord": 378
- },
- "http://www.weingutmoessner.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.weingutmann.info/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingutpjkuehn.de/": {
   "status": "ok",
@@ -8254,10 +7570,6 @@
   "status": "ok",
   "ord": 185
  },
- "http://www.weingutscholisch.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.weingutschultheiss.de/": {
   "status": "ok",
   "ord": 870,
@@ -8267,10 +7579,6 @@
  "http://www.weingutshotelsanktmichael.de/": {
   "status": "ok",
   "ord": 18
- },
- "http://www.weingutschuster.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.weingutullmer.de/": {
   "status": "ok",
@@ -8309,10 +7617,6 @@
  "http://www.weingutwind.de/": {
   "status": "ok",
   "ord": 14
- },
- "http://www.weingutzoeller.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingutwolf.de": {
   "status": "ok",
@@ -8367,10 +7671,6 @@
   "status": "ok",
   "ord": 4
  },
- "http://www.weinhaus-neumuehle.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinhaus-karina.de/": {
   "status": "ok",
   "ord": 1875,
@@ -8383,10 +7683,6 @@
   "ord": 274,
   "vinstuga": "gutsausschank"
  },
- "http://www.weinhaus-schneiders.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.weinhaus-nuesslein.de": {
   "status": "ok",
   "ord": 105,
@@ -8394,10 +7690,6 @@
   "utdrag": "nu wir uber uns events weine shop weinprobe kontakt wir uber uns events weine",
   "provningssida": "https://www.weinhaus-nuesslein.de/weinprobe/",
   "bokning": "buchung"
- },
- "http://www.weinhaus-schild.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://www.weinhaus-renker.de/": {
   "status": "ok",
@@ -8493,10 +7785,6 @@
   "status": "ok",
   "ord": 213
  },
- "http://www.weinmanufaktur-moebus.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weinpavillon-zornheim.de/": {
   "status": "ok",
   "ord": 75
@@ -8508,10 +7796,6 @@
  "http://www.weinschroeterhof.de/": {
   "status": "ok",
   "ord": 201
- },
- "http://www.weinsimon.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "http://www.weinstube-feess.de": {
   "status": "ok",
@@ -8592,10 +7876,6 @@
   "utdrag": "uber uns magazin veranstaltungen vinothek prasente eu-forderung warenkorb",
   "provningssida": "https://eindorflebtwein.de/pages/besuchen-sie-uns"
  },
- "http://www.wg-mundingen.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "http://www.wg-oberschopfheim.de": {
   "status": "ok",
   "ord": 385,
@@ -8618,10 +7898,6 @@
   "utdrag": "uns weine und sekte shop aktuell kontakt weinproben probierpakete downloads agb datenschutz hinwe",
   "provningssida": "https://www.bassgeige-wein.de/weinprobe.html",
   "bokning": "auf anfrage"
- },
- "http://www.wgwalporzheim.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.willundwürz.de": {
   "status": "ok",
@@ -8696,10 +7972,6 @@
   "ord": 213,
   "vinstuga": "straußwirtschaft"
  },
- "http://www.winzerhof-eberle.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.winzerhof-greif.de/": {
   "status": "ok",
   "ord": 1676,
@@ -8759,10 +8031,6 @@
   "status": "ok",
   "ord": 423
  },
- "http://www.winzerhof-wambsganss.de/index.html": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.winzerhof-wallhaeuser.de": {
   "status": "ok",
   "ord": 171,
@@ -8795,22 +8063,6 @@
   "status": "ok",
   "ord": 210
  },
- "http://www.wonnegauer-hof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.wohlfuehlweine.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.xn--naheweingut-schfer-ztb.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.xn--weingut-herbert-lwen-kbc.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.xn--weis-prm-d6a.de/": {
   "status": "ok",
   "ord": 112
@@ -8822,10 +8074,6 @@
  "http://www.zehnthof-weickert.de": {
   "status": "ok",
   "ord": 197
- },
- "http://www.zeller-abtsberg.de": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "http://www.zeter-wein.de": {
   "status": "ok",
@@ -8880,10 +8128,6 @@
   "status": "ok",
   "ord": 1871
  },
- "http://zellmosel24.de/shop/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://zgm.de": {
   "status": "ok",
   "ord": 305
@@ -8899,10 +8143,6 @@
   "provning": "weinproben",
   "utdrag": "sen home wissenswertes uber wein weinangebot weinkultur weinproben service kontakt ihre weinkultur aus bornheim / rhh.",
   "provningssida": "https://engelhardt-weinkultur.de/Weinproben"
- },
- "https://HTTPS://www.weingut-weiberle.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://adriane-moll.de/": {
   "status": "ok",
@@ -8951,10 +8191,6 @@
   "provningssida": "https://bacchus-speicher.com/pages/weinproben",
   "bokning": "buchen",
   "pris": "weinprobe - von uns personlich - mit 3 verschiedenen weinen 15,00 € pp zu jeder weinpro"
- },
- "https://baerenhof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://baehr-alkoholfrei.de/": {
   "status": "ok",
@@ -9147,10 +8383,6 @@
   "status": "ok",
   "ord": 513
  },
- "https://christmannfaller.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://chat-sauvage.de/": {
   "status": "ok",
   "ord": 118,
@@ -9158,10 +8390,6 @@
   "utdrag": "decken vinothek verkostung & weinverkauf offnungszeiten fr",
   "provningssida": "https://chat-sauvage.de/pages/vinothek",
   "bokning": "anmeldung"
- },
- "https://chwbernhard.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://cluesserath-weiler.de/": {
   "status": "ok",
@@ -9177,10 +8405,6 @@
   "provning": "weinprobe",
   "utdrag": "oad . unser weingut gemutliche atmosphare weinprobe gemutlicher hof unser gastehaus charismat",
   "provningssida": "http://cleres.de/wp-content/uploads/2020/01/cleres-weinprobe.jpg"
- },
- "https://der-wein-engel.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://clemensweingut.de": {
   "status": "ok",
@@ -9294,10 +8518,6 @@
  "https://fullminant.de/": {
   "status": "ok",
   "ord": 288
- },
- "https://friedelrussler.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://friedbaumgaertner.de/": {
   "status": "ok",
@@ -9443,10 +8663,6 @@
   "status": "ok",
   "ord": 402
  },
- "https://https.//knabweingut.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://hofmann-herkert.de": {
   "status": "ok",
   "ord": 369
@@ -9459,14 +8675,6 @@
   "status": "ok",
   "ord": 162
  },
- "https://http://www.abtei-st-hildegard.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://intergram.de/weingutpau_bioweingutmaya.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://johanneshof-im-sonnenschein.de/": {
   "status": "ok",
   "ord": 477,
@@ -9475,10 +8683,6 @@
  "https://jakobshof-lehr.de/": {
   "status": "ok",
   "ord": 168
- },
- "https://karthaeuserhof.net/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://juwel-weine.de/": {
   "status": "ok",
@@ -9581,14 +8785,6 @@
   "status": "ok",
   "ord": 615
  },
- "https://lauermannundweyer.de/schlaffaesser/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://larsgoergenweine.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://landhaus-christmann.de/": {
   "status": "ok",
   "ord": 633,
@@ -9600,18 +8796,10 @@
   "status": "ok",
   "ord": 1995
  },
- "https://kuhnwein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://laurentiushof.com/": {
   "status": "ok",
   "ord": 195,
   "vinstuga": "straußwirtschaft"
- },
- "https://margarethenhof-forst.de/f.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://malterdinger-weine.de/weingut-h-p-schmidt.html": {
   "status": "ok",
@@ -9699,10 +8887,6 @@
   "utdrag": "blichen offnungszeiten, gerne auch spontan. individuelle weinproben mit kellerfuhrung und weiteren exklusiven einblicken in die",
   "bokning": "auf anfrage"
  },
- "https://nagel-weingut.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://oswald-puravida-wein.de/": {
   "status": "ok",
   "ord": 385,
@@ -9713,10 +8897,6 @@
  "https://peterswein.de/": {
   "status": "ok",
   "ord": 442
- },
- "https://petnat.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://ogv-etzenhofen.de/kelterei": {
   "status": "ok",
@@ -9834,10 +9014,6 @@
   "provning": "verkostungen",
   "utdrag": "reserve und cabertin reserve werden von weinfachleuten bei verkostungen als hervorragende beispiele fur das potenzial der piwis pra"
  },
- "https://schlosskeller-zell.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-thielen-schunk.de": {
   "status": "ok",
   "ord": 148
@@ -9943,10 +9119,6 @@
   "status": "ok",
   "ord": 146
  },
- "https://sommer.wine": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://staatsweingut-meersburg.de": {
   "status": "ok",
   "ord": 1307,
@@ -9955,10 +9127,6 @@
   "provningssida": "https://staatsweingut-meersburg.de/pages/weinproben",
   "bokning": "buchung",
   "pris": "dauer: max. 1,5 stunden 23 € p.p. 10% ermaßigun"
- },
- "https://segtour-ortenau.de/wein.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://stausswein.de": {
   "status": "ok",
@@ -9972,10 +9140,6 @@
   "provningssida": "https://staatsweingut-meersburg.de/pages/weinproben",
   "bokning": "buchung",
   "pris": "dauer: max. 1,5 stunden 23 € p.p. 10% ermaßigun"
- },
- "https://steffes-leiwen.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://stefan-fischer-weingut.de": {
   "status": "ok",
@@ -10133,10 +9297,6 @@
   "provning": "weinproben",
   "utdrag": "bei uns: auf hoffesten, juttas walking-wein-dinner oder bei weinproben auf dem weingut. wir schaffen besondere momente rund um den"
  },
- "https://wein-weissbach.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://von-roeder.de/": {
   "status": "ok",
   "ord": 289,
@@ -10239,10 +9399,6 @@
   "provning": "weinproben",
   "utdrag": "ichnete architektur, unsere vinothek, die abril lounge oder weinproben und den blick uber die weinberge. erleben sie wein dort, wo",
   "provningssida": "https://weingut-abril.de/OEffnungszeiten/"
- },
- "https://weingut-andreas-hery.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://weingut-am-fuerstweg.de": {
   "status": "ok",
@@ -10362,10 +9518,6 @@
   "provning": "weinproben",
   "utdrag": "ab sofort bis ostern weinproben & verkauf nach voranmeldung sonn- und feiertags geschlossen"
  },
- "https://weingut-ellwanger.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://weingut-duetsch.de/": {
   "status": "ok",
   "ord": 443,
@@ -10471,10 +9623,6 @@
   "provningssida": "https://weingut-eugen-mueller.de/de/weinprobe.php",
   "bokning": "anmeldung"
  },
- "https://weingut-frederik-janus.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://weingut-friedrich.de/": {
   "status": "ok",
   "ord": 649,
@@ -10502,10 +9650,6 @@
   "provning": "vinothek",
   "utdrag": "t weißwein rosewein rotwein sekt, secco & brand gastehaus vinothek kontakt preisliste loading...",
   "provningssida": "https://weingut-erich-hirth.de/vinothek/"
- },
- "https://weingut-gruenwald.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://weingut-grimm.de/": {
   "status": "ok",
@@ -10549,10 +9693,6 @@
   "provningssida": "https://weingut-gottwald.de/weinprobe-kommenden-samstag-save-the-date-gaenseessen-am-7-11-8-11-2026/",
   "bokning": "nach vereinbarung",
   "vinstuga": "straußwirtschaft"
- },
- "https://weingut-heidrich.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://weingut-hillabrand.de/": {
   "status": "ok",
@@ -10738,10 +9878,6 @@
   "utdrag": "en. gerne richten wir fur sie und ihre familie/freunde auch weinproben aus. des weiteren bieten wir schnapse und likore aus unsere",
   "vinstuga": "heuriger"
  },
- "https://weingut-knell.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://weingut-koenig.wixsite.com/weingut-koenig": {
   "status": "ok",
   "ord": 339
@@ -10920,10 +10056,6 @@
   "status": "ok",
   "ord": 356
  },
- "https://weingut-philipp.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://weingut-pauser.de": {
   "status": "ok",
   "ord": 31
@@ -10935,10 +10067,6 @@
  "https://weingut-persöhnlich.de": {
   "status": "ok",
   "ord": 426
- },
- "https://weingut-plag.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://weingut-merl.de/": {
   "status": "ok",
@@ -11015,10 +10143,6 @@
   "status": "ok",
   "ord": 790
  },
- "https://weingut-scherr.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://weingut-schulze.de/shop/": {
   "status": "ok",
   "ord": 31
@@ -11033,10 +10157,6 @@
  "https://weingut-schueler-katz.de": {
   "status": "ok",
   "ord": 85
- },
- "https://weingut-seibel.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://weingut-seelos.de/": {
   "status": "ok",
@@ -11183,10 +10303,6 @@
   "utdrag": "e gaste aus unterschiedlichsten landern besuchen uns in der vinothek. das bereitet uns große freude. zuhoren",
   "provningssida": "https://weingut-toni-mueller.de/wp-content/uploads/2019/08/weingut-mueller-kunden-weinprobe.jpg"
  },
- "https://weingut-stuebinger.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://weingut-volz.de/": {
   "status": "ok",
   "ord": 1517,
@@ -11309,10 +10425,6 @@
   "utdrag": "weinprobe & picknick busine",
   "provningssida": "https://www.karl-schaefer.com/pages/weinprobe-picknick"
  },
- "https://weingutmichaelklein.wordpress.com/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
  "https://schreieck-wein.de/": {
   "status": "sparrad"
  },
@@ -11364,10 +10476,6 @@
   "status": "ok",
   "ord": 333
  },
- "https://weinhof-mayer.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://weingutshotel.de": {
   "status": "ok",
   "ord": 395
@@ -11387,10 +10495,6 @@
   "utdrag": "elzen weinproben in uelzen fur gruppen",
   "provningssida": "https://weinhaus-schramm.de/weinproben-in-uelzen-fuer-gruppen/",
   "bokning": "anmeldung"
- },
- "https://weinvon3.de/weine": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://weinvongreif.de/kontakt/": {
   "status": "ok",
@@ -11485,10 +10589,6 @@
   "ord": 379,
   "vinstuga": "hackerwirtschaft"
  },
- "https://wp.weingut-drhermann.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://wormser-vinothek.de/": {
   "status": "ok",
   "ord": 1005,
@@ -11524,10 +10624,6 @@
   "status": "ok",
   "ord": 443
  },
- "https://www.Magdalenenhof-Bluemel.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.abtei-st-hildegard.de/klosterweingut/": {
   "status": "ok",
   "ord": 1094,
@@ -11536,10 +10632,6 @@
   "provningssida": "https://abtei-st-hildegard.de/der-neue-geheimtipp-schlender-weinproben/",
   "bokning": "buchen",
   "pris": "raum der abtei st. hildegard / dauer 1, 5 stunden preis: 20 € pro person fa"
- },
- "https://www.agritiushof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.70469r.de/": {
   "status": "ok",
@@ -11573,18 +10665,10 @@
   "provningssida": "https://www.ahrweiler-winzerverein.de/weinprobe/",
   "pris": "atswein b.a. trocken 10,90 € ursprunglicher preis war: 10,90 € 9,90 € aktueller p"
  },
- "https://www.ae-wein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.Besenwirtschaft-Dierking.de": {
   "status": "ok",
   "ord": 374,
   "vinstuga": "besenwirtschaft"
- },
- "https://www.ahlwein.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.aldegott.de/": {
   "status": "ok",
@@ -11700,10 +10784,6 @@
   "utdrag": "u (m/w/d) in teilzeit weinprobe & verkauf",
   "provningssida": "https://www.altes-schloesschen.com/Weinprobe-Verkauf/"
  },
- "https://www.artur-steinmann.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.anhaeusser-wein.de": {
   "status": "ok",
   "ord": 379
@@ -11769,17 +10849,9 @@
   "status": "ok",
   "ord": 251
  },
- "https://www.banzhaf-7eich.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.august-ziegler.de": {
   "status": "ok",
   "ord": 663
- },
- "https://www.baldeles-weinstube.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.baron-knyphausen.de": {
   "status": "ok",
@@ -11788,10 +10860,6 @@
   "utdrag": "raumlichkeiten & flachen weinproben einkaufen onlineshop",
   "provningssida": "https://www.baron-knyphausen.de/feiern-tagen/weinproben-führungen",
   "bokning": "anmeldung"
- },
- "https://www.balzhaeuser.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.beckers-trier.de": {
   "status": "ok",
@@ -11838,10 +10906,6 @@
  "https://www.benderbechtheim.de/": {
   "status": "ok",
   "ord": 615
- },
- "https://www.bernkastel.de/gastro/weingut-franz-friedrich-kern/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.bernhardraeder.de": {
   "status": "ok",
@@ -11950,14 +11014,6 @@
  "https://www.bollig-lehnert.com/": {
   "status": "ok",
   "ord": 537
- },
- "https://www.bollig-weingut.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://www.bonnheimerhof.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.biowein-diehlmann.de": {
   "status": "ok",
@@ -12072,10 +11128,6 @@
  "https://www.burgjonas.de/weingut/": {
   "status": "ok",
   "ord": 241
- },
- "https://www.burg-windeck.de/Anbau_D.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.bwg-wonnegau.de": {
   "status": "ok",
@@ -12256,10 +11308,6 @@
   "utdrag": "llungen passt. mehr erfahren ihre personliche weinprobe unter dem motto \"learning by tasting\" bieten wir ihnen",
   "pris": ", begeben wir uns auf unbekanntes terrain voller geschmack. 21,90 € p.p oder 23,90 € p."
  },
- "https://www.dieweinwerkstatt-stephanpfistner.de/%C3%BCber-die-weinwerkstatt/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.diel.eu": {
   "status": "ok",
   "ord": 991
@@ -12293,10 +11341,6 @@
   "ord": 685,
   "provning": "weinprobe",
   "utdrag": "findet in unserer vinothek euren lieblingswein. eine kurze weinprobe ist zu unseren offnungszeiten immer moglich. oder bestellt"
- },
- "https://www.dhomwein.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.diefenhardt.com/": {
   "status": "ok",
@@ -12388,10 +11432,6 @@
   "provningssida": "https://www.doppler-hertel.de/products/offene-weinprobe-samstags-pfalz-kostenlos",
   "bokning": "buchung"
  },
- "https://www.ehses-weine.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.echter-wein.de/": {
   "status": "ok",
   "ord": 458
@@ -12432,10 +11472,6 @@
   "status": "ok",
   "ord": 208
  },
- "https://www.elkemuckenfuss.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.draisberghof.com": {
   "status": "ok",
   "ord": 352,
@@ -12446,10 +11482,6 @@
   "ord": 872,
   "provning": "weinprobe",
   "utdrag": "ann-schlepper.de/shop.php im weingut sind wir fur sie zur weinprobe & verkauf da: mittwoch - freitag 9-12 uhr & 13-18 uhr sam"
- },
- "https://www.es-hexehaeusi.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.eser-wein.de": {
   "status": "ok",
@@ -12593,10 +11625,6 @@
   "provningssida": "https://felsengartenkellerei.de/erlebnis/freitags-weinprobe/",
   "bokning": "anmeldung"
  },
- "https://www.ferienweingut-roemerhof.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.ferienweingut-klein-goetz.de": {
   "status": "ok",
   "ord": 186,
@@ -12661,10 +11689,6 @@
   "status": "ok",
   "ord": 264
  },
- "https://www.franzdahm.de/de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.fitz-ritter.de/": {
   "status": "ok",
   "ord": 310,
@@ -12696,10 +11720,6 @@
   "status": "ok",
   "ord": 304
  },
- "https://www.fritzweine.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.fritz-walter.de/": {
   "status": "ok",
   "ord": 457,
@@ -12716,10 +11736,6 @@
  "https://www.fuchs-jacobus.de": {
   "status": "ok",
   "ord": 1014
- },
- "https://www.gaestehaus-mosella.de/wein": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.fritzklein.de/": {
   "status": "ok",
@@ -12754,10 +11770,6 @@
   "provning": "weinproben",
   "utdrag": "rebstock, beliebt auch als geschenk mehr... weinproben vereinbaren sie mit und eine weinprobe und uberzeugen s",
   "provningssida": "https://fuerst-von-elsheim.de/services/weinproben/"
- },
- "https://www.gehlen-cornelius.de/de/weingut.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.friderichs-wein.de": {
   "status": "ok",
@@ -12880,17 +11892,9 @@
   "status": "ok",
   "ord": 286
  },
- "https://www.goering-wein.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.goldhand.de": {
   "status": "ok",
   "ord": 401
- },
- "https://www.goebel-schleyer.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.goehring-wein.de": {
   "status": "ok",
@@ -13031,10 +12035,6 @@
   "ord": 441,
   "vinstuga": "gutsausschank"
  },
- "https://www.haeckerstubelutz.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.gurksvinum.de": {
   "status": "ok",
   "ord": 825,
@@ -13071,10 +12071,6 @@
   "status": "ok",
   "ord": 89
  },
- "https://www.guterweinrockt.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.gutzler.de": {
   "status": "ok",
   "ord": 525,
@@ -13103,10 +12099,6 @@
   "status": "ok",
   "ord": 198
  },
- "https://www.hallgartener-wein.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.herrenhof-eschbach.de/": {
   "status": "ok",
   "ord": 234
@@ -13126,10 +12118,6 @@
  "https://www.heimat-schmeckt.de/": {
   "status": "ok",
   "ord": 266
- },
- "https://www.hesselborner-muehle.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.hirschhof.com/": {
   "status": "ok",
@@ -13156,10 +12144,6 @@
   "provning": "verkostung",
   "utdrag": "osel schon geplant? wir bieten an: \"ein wein-wochenende mit verkostung in der weinlaube\" weingut brennerei pension",
   "bokning": "buchen"
- },
- "https://www.hofbrennerei-steinmann.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.hellmer-wein.de": {
   "status": "ok",
@@ -13192,10 +12176,6 @@
  "https://www.hofgutbattenberg.de/": {
   "status": "ok",
   "ord": 396
- },
- "https://www.hohenloher-scheune.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.hofgutgeil.de": {
   "status": "ok",
@@ -13248,10 +12228,6 @@
  "https://www.hs-geisenheim.de": {
   "status": "ok",
   "ord": 2105
- },
- "https://www.immerheiser-wein.de/2.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.hotel-immenhof.de/vinothek-maikammer/": {
   "status": "ok",
@@ -13333,10 +12309,6 @@
   "bokning": "buchen",
   "pris": "6 individuell abgestimmte gutsweine wasser ca. 1-1,5h € 15,-/ person hie"
  },
- "https://www.johanneshof-becker.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.jeanbuscher.wine/": {
   "status": "ok",
   "ord": 675
@@ -13390,10 +12362,6 @@
   "bokning": "buchung",
   "pris": "ein bis hin zu unseren spitzenweinen. die verkostung kostet 20 € pro person. entsche"
  },
- "https://www.kalkboedele.eu/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.johanneshof.org/": {
   "status": "ok",
   "ord": 130
@@ -13415,14 +12383,6 @@
   "provning": "weinprobe",
   "utdrag": "aktuelles veranstaltungen auszeichnungen weinprobe hier finden sie uns auch kontakt seite wahlen",
   "provningssida": "https://www.jesuitenhof.de/weinprobe/"
- },
- "https://www.kanzem.de/buch-und-wein": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.kapellenhof-selzen.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.karthaeuserhof.com/": {
   "status": "ok",
@@ -13471,10 +12431,6 @@
  "https://www.kernlinghof.de/": {
   "status": "ok",
   "ord": 592
- },
- "https://www.jungwinzer-nextgeneration.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.kellerwein-baden.de/": {
   "status": "ok",
@@ -13626,10 +12582,6 @@
   "provning": "vinothek",
   "utdrag": "weinberge bestellliste shop offnungszeiten der vinothek in der weinstrasse 41 mo 10 – 12:00 di-fr"
  },
- "https://www.koenigschaffhauser-wein.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.knopps-alm.de": {
   "status": "ok",
   "ord": 87
@@ -13707,10 +12659,6 @@
   "ord": 583,
   "vinstuga": "besen"
  },
- "https://www.kruppenbacher.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.kuehborth-sinn.de": {
   "status": "ok",
   "ord": 333
@@ -13750,17 +12698,9 @@
   "status": "ok",
   "ord": 815
  },
- "https://www.königsrain.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.langguth-ulrich.com": {
   "status": "ok",
   "ord": 387
- },
- "https://www.langguth.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.lammjung-wein.de/": {
   "status": "ok",
@@ -13795,10 +12735,6 @@
   "utdrag": "contact our vinothek is open for tasting. please arrange your individual wine co",
   "provningssida": "https://lauer-ayl.de/en/shop/tasting-package-dry/"
  },
- "https://www.lauermannundweyer.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.leitz-wein.de": {
   "status": "ok",
   "ord": 100
@@ -13806,10 +12742,6 @@
  "https://www.lentes-trittenheim.de/": {
   "status": "ok",
   "ord": 511
- },
- "https://www.lebenshilfe-weinbau.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.lembergerland.de": {
   "status": "ok",
@@ -13876,10 +12808,6 @@
  "https://www.loose-wein.de/": {
   "status": "ok",
   "ord": 768
- },
- "https://www.losen-bockstanz.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.leo-fuchs.de": {
   "status": "ok",
@@ -14209,10 +13137,6 @@
   "utdrag": "start aktuelles wein weinlagen weinshop weinproben weinkeller videos weinshop start galerie ga",
   "provningssida": "https://www.molitor-wein.de/weinproben.php"
  },
- "https://www.mohr-weingut.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.michel-wein.de": {
   "status": "ok",
   "ord": 839,
@@ -14324,17 +13248,9 @@
   "status": "ok",
   "ord": 1352
  },
- "https://www.obstweingut-knoerzer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.obst-jacoby.de/": {
   "status": "ok",
   "ord": 62
- },
- "https://www.oekonomierat-rebholz.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.obstweinkellerei-waesserchen.de": {
   "status": "ok",
@@ -14417,23 +13333,11 @@
   "provningssida": "https://www.oekowein-schuette.de/online-weinprobe-rheinhessen-bio/",
   "bokning": "buchen"
  },
- "https://www.pfalz.de/de/winzer/wein-und-sektgut-horst-u-uwe-acuntius-sohn": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.pfalz.de/de/winzer/weingut-eger": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.piedmont.de": {
   "status": "ok",
   "ord": 403,
   "provning": "weinproben",
   "utdrag": "ngutes gibt es verschiedene festra¤ume und salons, in denen weinproben und kulinarische festlichkeiten stattfinden. das haus ist a"
- },
- "https://www.pfalz.de/de/winzer/weingut-wolfgang-fischer": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.pfeffingen.de/": {
   "status": "ok",
@@ -14459,10 +13363,6 @@
  "https://www.philipps-saar.de/": {
   "status": "ok",
   "ord": 46
- },
- "https://www.pfaffmann-wein.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.pierre-marie.de/": {
   "status": "ok",
@@ -14601,17 +13501,9 @@
   "status": "ok",
   "ord": 258
  },
- "https://www.roemerhof-weingut.de/home/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.rheinterrassenhof.de/": {
   "status": "ok",
   "ord": 311
- },
- "https://www.rogenwieser.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.rabenhof.de": {
   "status": "ok",
@@ -14683,10 +13575,6 @@
   "status": "ok",
   "ord": 735
  },
- "https://www.rotkaeppchen.de/sektkellerei/uebersicht/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.saalwaechter.de/": {
   "status": "ok",
   "ord": 581
@@ -14706,10 +13594,6 @@
   "utdrag": "enior volz junior lorenz hundsbuckel kapisch kelterbaumchen weinprobe team kontakt fragen und wunsche ?",
   "provningssida": "https://www.saar-riesling-roots.de/weinprobe/",
   "pris": "+ - weinprobe mit: weinprobe 20€/person weinprobe"
- },
- "https://www.saarweine-lorenz.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.ruppertsberger.de/": {
   "status": "ok",
@@ -14790,10 +13674,6 @@
   "status": "ok",
   "ord": 110
  },
- "https://www.schauf-katharinenhof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.schaefferwein.de/": {
   "status": "ok",
   "ord": 572
@@ -14857,17 +13737,9 @@
   "status": "ok",
   "ord": 250
  },
- "https://www.saechsische-vinothek.de/wettiner-weinlaedchen/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.scherer-zimmer.de/": {
   "status": "ok",
   "ord": 252
- },
- "https://www.schloss-proschwitz.de/vinothek/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.schittler-becker.de/": {
   "status": "ok",
@@ -14900,10 +13772,6 @@
  "https://www.schiefer-trifft-muschelkalk.de/de/": {
   "status": "ok",
   "ord": 625
- },
- "https://www.schloss-reinhartshausen.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.schloss-wachenheim-pfalz.de": {
   "status": "ok",
@@ -14987,10 +13855,6 @@
   "ord": 971,
   "provning": "weinprobe",
   "utdrag": "im hof und garten des schlossgutes mit großer weinprobe im gewolbekeller. genießen sie rheinhessische gemutlichkeit"
- },
- "https://www.schmittweine.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.schluchters-weinstube.de": {
   "status": "ok",
@@ -15084,10 +13948,6 @@
   "utdrag": "weinproben",
   "provningssida": "https://weingut-friedrich.de/pages/weinproben"
  },
- "https://www.schoenborn.de/100.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.schneider-sanktmartin.de/": {
   "status": "ok",
   "ord": 298,
@@ -15096,14 +13956,6 @@
   "provningssida": "https://www.schneider-sanktmartin.de/probe",
   "bokning": "nach vereinbarung",
   "pris": "weine unseres hauses in der probierstube. preis hierfur 2 euro pro probe. voranmel"
- },
- "https://www.schweizer-hof-partenheim.de/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.schweppenheiser.de/uebersicht.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.schottwein.de/": {
   "status": "ok",
@@ -15166,14 +14018,6 @@
  "https://www.sermann.de": {
   "status": "ok",
   "ord": 180
- },
- "https://www.shop.sigloch.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.smw-trier.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.sinss.de": {
   "status": "ok",
@@ -15321,10 +14165,6 @@
   "provning": "weinproben",
   "utdrag": "eine auswahl an weinen gibt es bei geileweine . online-weinproben finden sie bei 4finest . weinkarte und weintoure",
   "bokning": "auf anfrage"
- },
- "https://www.steffens-kess.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.steinmanns-toechter.de/": {
   "status": "ok",
@@ -15493,10 +14333,6 @@
   "status": "ok",
   "ord": 142
  },
- "https://www.thomaslorch.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.trendwine-shop.de/": {
   "status": "ok",
   "ord": 3457
@@ -15508,10 +14344,6 @@
  "https://www.tuniberg-wein.de/oberrimsingen/": {
   "status": "ok",
   "ord": 329
- },
- "https://www.turmglueck.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.urlaub-wein-pfalz.de/": {
   "status": "ok",
@@ -15588,14 +14420,6 @@
   "status": "ok",
   "ord": 1004
  },
- "https://www.vinnicombe.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.vinolismus.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.verrenberg.de": {
   "status": "ok",
   "ord": 467,
@@ -15618,10 +14442,6 @@
   "provning": "weinproben",
   "utdrag": "sie doch mal nach longuich und nehmen sie an einer unserer weinproben teil. wir freuen uns auf ihren besuch! ihre familie",
   "provningssida": "https://www.vinothek-alte-burg.de/www.vinothek-alte-burg.de/shop5c5f996d/pages/returns"
- },
- "https://www.vineamea.org": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.volker-krug.de/": {
   "status": "ok",
@@ -15719,10 +14539,6 @@
   "ord": 589,
   "provning": "weinproben",
   "utdrag": "s und freuen uns sehr, unser ga¤ste hier auf gema1⁄4tliche weinproben einzuladen. bei interesse meldet euch gerne. der naturgart"
- },
- "https://www.waldlaubersheim.de/winzer_burckhardt_w.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.weber-brueder.de/": {
   "status": "ok",
@@ -15887,10 +14703,6 @@
   "status": "ok",
   "ord": 339
  },
- "https://www.wein-meier.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.wein-felsenberghof.de/": {
   "status": "ok",
   "ord": 99,
@@ -15913,10 +14725,6 @@
  "https://www.wein-pauly.de": {
   "status": "ok",
   "ord": 541
- },
- "https://www.wein-permesang.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.wein-obsthof-eckert.de/": {
   "status": "ok",
@@ -15970,10 +14778,6 @@
   "ord": 405,
   "provning": "vinothek",
   "utdrag": "neue heimat gefunden – mit einer wunderschonen, gemutlichen vinothek, in der sie uns und unsere weine personlich kennenlernen ko"
- },
- "https://www.wein-rothe.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weinbau-anders.de": {
   "status": "ok",
@@ -16082,10 +14886,6 @@
   "status": "ok",
   "ord": 574
  },
- "https://www.weinbau-scharfbillig.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.wein-longen.de": {
   "status": "ok",
   "ord": 234,
@@ -16128,10 +14928,6 @@
   "provningssida": "https://weinerlebniswelt-heise.de/weinerlebniswelt/#weinprobe",
   "pris": "wasser & baguette als probenbegleitung preis pro person: 18,50 € tipp : sie"
  },
- "https://www.weingaertner-esslingen.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weinfuersleben.de/": {
   "status": "ok",
   "ord": 458
@@ -16139,10 +14935,6 @@
  "https://www.weinfieber.de": {
   "status": "ok",
   "ord": 248
- },
- "https://www.weingut": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingasthaus-wisser.de": {
   "status": "ok",
@@ -16155,10 +14947,6 @@
  "https://www.weinfrequenz.com": {
   "status": "ok",
   "ord": 306
- },
- "https://www.weingut-ackermann.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-abstatt.de/": {
   "status": "ok",
@@ -16175,10 +14963,6 @@
   "provning": "weinproben",
   "utdrag": "home blog shop weingut weinproben events datenschutzerklarung impressum agb widerrufsbe",
   "provningssida": "https://www.weingut-adam-mueller.de/weinproben/"
- },
- "https://www.weingut-adolf-schreiner.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-adamshof.de/": {
   "status": "ok",
@@ -16220,10 +15004,6 @@
  "https://www.weingut-alt.de/": {
   "status": "ok",
   "ord": 48
- },
- "https://www.weingut-alexanderlaible.de/startseite/": {
-  "status": "fel",
-  "fel": "HTTP 410"
  },
  "https://www.weingut-alexander-bauer.de/": {
   "status": "ok",
@@ -16282,17 +15062,9 @@
   "provning": "weinproben",
   "utdrag": "rstube umgebaut, die platz fur 60 personen bietet und neben weinproben auch fur feste und feiern gemietet werden kann. naturlic"
  },
- "https://www.weingut-antweiler.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-andre-kg.de/": {
   "status": "ok",
   "ord": 586
- },
- "https://www.weingut-antony.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://www.weingut-az.de/": {
   "status": "ok",
@@ -16400,10 +15172,6 @@
   "ord": 836,
   "provning": "weinproben",
   "utdrag": "mit gold ausgezeichnet. shop weinproben wir bieten weinproben an, bei denen sie unse"
- },
- "https://www.weingut-bastian.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-bayer-esslingen.de/": {
   "status": "ok",
@@ -16531,10 +15299,6 @@
   "status": "ok",
   "ord": 134
  },
- "https://www.weingut-bischofsmuehle.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-blankenhorn.de/": {
   "status": "ok",
   "ord": 731
@@ -16542,10 +15306,6 @@
  "https://www.weingut-blesius.de/": {
   "status": "ok",
   "ord": 192
- },
- "https://www.weingut-bierle.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-bernhard.de": {
   "status": "ok",
@@ -16575,10 +15335,6 @@
   "provning": "weinprobe",
   "utdrag": "nnenlernen unserer produkte konnen sie sich fur ihre eigene weinprobe zuhause kostengunstig ein eigenes probepaket zusammenstelle"
  },
- "https://www.weingut-boehm.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-binz.de": {
   "status": "ok",
   "ord": 149
@@ -16590,10 +15346,6 @@
   "utdrag": "daten und fakten rebstockpatenschaft weine weine im detail weinproben bezugsquellen goethes sturmnacht steillagenerhalt shop kont",
   "provningssida": "https://www.weingut-boecking.de/wein-erleben",
   "pris": "e, die von unserem fachkundigen personal zu einem preis von 15€ bzw. 20€ pro person"
- },
- "https://www.weingut-bodenheim.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-bischmann.de/": {
   "status": "ok",
@@ -16622,18 +15374,6 @@
   "provning": "weinprobe",
   "utdrag": "rotweinprobierpaket \"erfolge\" weine fur die weinprobe@home details rotweinprobierpaket \"erfolge\"",
   "pris": "preis / liter: 20,67 eur preis"
- },
- "https://www.weingut-bobbe.de/": {
-  "status": "fel",
-  "fel": "HTTP 502"
- },
- "https://www.weingut-born.de/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.weingut-bott.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-borst.de": {
   "status": "ok",
@@ -16722,10 +15462,6 @@
   "utdrag": "startseite weingut sektmanufaktur weinprobe shop aktuelles kontakt will",
   "provningssida": "https://www.weingut-buerk.de/weinprobe.html",
   "pris": "zur begra1⁄4aung (ca. 2-stunden) oder sektprobe mit 6-7 sekten. (teilnehmerza"
- },
- "https://www.weingut-burkhard.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-botzet.de/": {
   "status": "ok",
@@ -16856,10 +15592,6 @@
   "status": "ok",
   "ord": 2503
  },
- "https://www.weingut-dietmar-ott.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-dilger.de/": {
   "status": "ok",
   "ord": 51,
@@ -16908,10 +15640,6 @@
   "status": "ok",
   "ord": 658
  },
- "https://www.weingut-doerrschuck.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-dr-hage.de": {
   "status": "ok",
   "ord": 512
@@ -16928,10 +15656,6 @@
   "provning": "vinothek",
   "utdrag": "events liefertouren aktuelles instagram vinothek offnungszeiten kontakt mein konto war",
   "provningssida": "https://www.weingut-dorst.de/vinothek/"
- },
- "https://www.weingut-eberhard.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-diehl.com": {
   "status": "ok",
@@ -16995,18 +15719,6 @@
   "bokning": "buchung",
   "vinstuga": "straußwirtschaft"
  },
- "https://www.weingut-egert.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.weingut-ehrhart.de/go.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-eimernann.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-ellwanger.de/": {
   "status": "ok",
   "ord": 765
@@ -17032,10 +15744,6 @@
   "status": "ok",
   "ord": 707
  },
- "https://www.weingut-emrich.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-engels.de/": {
   "status": "ok",
   "ord": 127,
@@ -17053,10 +15761,6 @@
  "https://www.weingut-erb.de/": {
   "status": "ok",
   "ord": 221
- },
- "https://www.weingut-eser.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-estelmann.de/": {
   "status": "ok",
@@ -17086,10 +15790,6 @@
   "utdrag": "gation aufklappen/zuklappen startseite uber uns aktuelles weinproben offnungszeiten kontakt anfahrt impressum",
   "provningssida": "https://www.weingut-engels-weiler.de/weinproben/",
   "vinstuga": "straußwirtschaft"
- },
- "https://www.weingut-fleckenstein.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-fluch-gaul.de/": {
   "status": "ok",
@@ -17125,10 +15825,6 @@
  },
  "https://www.uni-weinhaus.de/": {
   "status": "sparrad"
- },
- "https://www.weingut-friedhelm-lenz.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-franzen.de": {
   "status": "ok",
@@ -17310,10 +16006,6 @@
   "status": "ok",
   "ord": 198
  },
- "https://www.weingut-gerhard-karle.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-geisser.de": {
   "status": "ok",
   "ord": 672,
@@ -17419,10 +16111,6 @@
   "provningssida": "https://weingut-goseck.de/weinverkostung-saale-unstrut-goseck",
   "bokning": "buchen"
  },
- "https://www.weingut-haeusser.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-hans-abel.de/": {
   "status": "ok",
   "ord": 217
@@ -17437,10 +16125,6 @@
  "https://www.weingut-hammes.de/": {
   "status": "ok",
   "ord": 292
- },
- "https://www.weingut-haessler.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.weingut-harald-bottler.de/": {
   "status": "ok",
@@ -17480,10 +16164,6 @@
   "ord": 1452,
   "provning": "tasting",
   "utdrag": "aft inspirieren. genuss in lockerer atmosphare mit lassigem tasting – heck yes! mehr erfahren wir haben betriebsferien vom 21.1"
- },
- "https://www.weingut-hauck.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-hagemann.de/": {
   "status": "ok",
@@ -17580,10 +16260,6 @@
   "provningssida": "https://www.weingut-hildegardishof.de/vinothek-bingen",
   "vinstuga": "gutsausschank"
  },
- "https://www.weingut-hoch.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-hiss.de": {
   "status": "ok",
   "ord": 537,
@@ -17663,10 +16339,6 @@
   "utdrag": "nzer-alltag. mehr erfahren events & aktuelles besentermine, weinproben und events - hier finden sie die neuesten updates",
   "vinstuga": "besenwirtschaft"
  },
- "https://www.weingut-horst-eberle.eu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-hubach.de/": {
   "status": "ok",
   "ord": 63,
@@ -17737,10 +16409,6 @@
   "provningssida": "https://www.weingut-huemmler.de/weinerlebnis/weinprobe",
   "vinstuga": "heckenwirtschaft"
  },
- "https://www.weingut-hummel.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weingut-huff.de": {
   "status": "ok",
   "ord": 530,
@@ -17767,10 +16435,6 @@
  "https://www.weingut-irene-soengen.de": {
   "status": "ok",
   "ord": 41
- },
- "https://www.weingut-isler.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-hund.de/": {
   "status": "ok",
@@ -17825,14 +16489,6 @@
   "ord": 956,
   "vinstuga": "straußwirtschaft"
  },
- "https://www.weingut-julianenhof.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.weingut-juergen-bernhard.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.weingut-johannkoch.de/": {
   "status": "ok",
   "ord": 148
@@ -17844,10 +16500,6 @@
   "utdrag": "weine & weinverkostung | weingut jan ulrich | nunchritz",
   "provningssida": "https://www.weingut-jan-ulrich.de/kontakt",
   "bokning": "buchen"
- },
- "https://www.weingut-k46.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-jung-knobloch.de": {
   "status": "ok",
@@ -17869,14 +16521,6 @@
   "ord": 624,
   "provning": "weinproben",
   "utdrag": "weinproben ein sinneserlebnis der besonderen art"
- },
- "https://www.weingut-junker.de/cms/cms/front_content.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-kahl.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-kanitz.de": {
   "status": "ok",
@@ -17909,19 +16553,11 @@
   "provning": "vinothek",
   "utdrag": "ben, kannst du dich zu unserem newsletter anmelden. vinothek in stetten: weingut karl haidle hindenburgstraße 21 71394"
  },
- "https://www.weingut-karlsmuehle.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-karthaeuserhof.de": {
   "status": "ok",
   "ord": 531,
   "provning": "weinverkostung",
   "utdrag": "13. und 14. marz 18.04. weinzeit in der kulturei weinverkostung mit den mainzer winzern 30.04. rock in den mai wie in"
- },
- "https://www.weingut-keber.de/i": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.weingut-katrin-wind.com/": {
   "status": "ok",
@@ -17987,10 +16623,6 @@
   "status": "ok",
   "ord": 290
  },
- "https://www.weingut-kirsch.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-kneisel.de/": {
   "status": "ok",
   "ord": 497,
@@ -18023,10 +16655,6 @@
   "utdrag": "ente lagen weinshop weinshop widerruf weinbestellung events weinproben hoffest ferienwohnungen appartement riesling fewo \"silvaner",
   "provningssida": "https://www.weingut-kirch.de/weinproben.html",
   "bokning": "buchung"
- },
- "https://www.weingut-kohlheyer.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-klosterebernach.de/": {
   "status": "ok",
@@ -18067,14 +16695,6 @@
   "provningssida": "https://weingut-knauer.de/weingut-knauer.de/weinproben",
   "bokning": "buchung"
  },
- "https://www.weingut-kopp.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.weingut-kreutz.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-krebs.de/": {
   "status": "ok",
   "ord": 1344,
@@ -18103,14 +16723,6 @@
   "provning": "weinproben",
   "utdrag": "ge (geburtstag, hochzeit, gruppen etc.) cateringanfrage weinproben & weinwanderung sonstiges bitte um ruckru",
   "vinstuga": "besen"
- },
- "https://www.weingut-kroeber.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.weingut-kroll.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-kreiselmeyer.de": {
   "status": "ok",
@@ -18194,10 +16806,6 @@
   "provning": "weinprobe",
   "utdrag": "das sagen unsere kunden „ich habe selten so herzlich eine weinprobe erlebt.“ zitate unserer geschatzten kundschaft und weingut-"
  },
- "https://www.weingut-kublin.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.weingut-landua.de": {
   "status": "ok",
   "ord": 415
@@ -18219,10 +16827,6 @@
   "bokning": "buchung",
   "vinstuga": "straußwirtschaft"
  },
- "https://www.weingut-laubenstein.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-laicher.de/": {
   "status": "ok",
   "ord": 686,
@@ -18231,10 +16835,6 @@
   "provningssida": "https://www.weingut-laicher.de/besen-weinproben/",
   "bokning": "nach vereinbarung",
   "vinstuga": "besen"
- },
- "https://www.weingut-leber.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.weingut-langenwalter.de/": {
   "status": "ok",
@@ -18334,10 +16934,6 @@
   "status": "ok",
   "ord": 771
  },
- "https://www.weingut-loesch.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-lucius.de": {
   "status": "ok",
   "ord": 26
@@ -18384,10 +16980,6 @@
   "status": "ok",
   "ord": 642,
   "vinstuga": "gutsausschanken"
- },
- "https://www.weingut-luy.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.weingut-manfredstein.de": {
   "status": "ok",
@@ -18623,17 +17215,9 @@
   "provningssida": "https://www.weingut-mussel.de/weingut/-vinothek",
   "bokning": "buchung"
  },
- "https://www.weingut-naegle.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-nickel.de/": {
   "status": "ok",
   "ord": 360
- },
- "https://www.weingut-niessner.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-nies.de/": {
   "status": "ok",
@@ -18650,10 +17234,6 @@
   "utdrag": "info@weingut-neuberger.de unsere vinothek ist geoffnet dienstag – freitag: 9.00 – 12.00 uhr . 14.00",
   "bokning": "nach vereinbarung",
   "vinstuga": "hackerwirtschaft"
- },
- "https://www.weingut-nonnenmacher.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-neder.de": {
   "status": "ok",
@@ -18720,10 +17300,6 @@
  "https://www.weingut-perabo.de/": {
   "status": "ok",
   "ord": 359
- },
- "https://www.weingut-pelzer.de/index.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.weingut-persch-klemens.de": {
   "status": "ok",
@@ -18855,18 +17431,10 @@
   "provning": "weinproben",
   "utdrag": "willkommen aktuelles unsere weinliste uber uns weinproben weingut rec"
  },
- "https://www.weingut-reinhold-riske.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-reitz.de": {
   "status": "ok",
   "ord": 72,
   "vinstuga": "gutsausschank"
- },
- "https://www.weingut-rheingrafenhof.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-reichert.de/": {
   "status": "ok",
@@ -18911,10 +17479,6 @@
   "provning": "weinprobe",
   "utdrag": "eine riesling & co. aktuelle weinliste shop / wein-boutique weinprobe lieferangebot ferien-appartements whg. 1 \"domherrensuite\" w",
   "provningssida": "https://www.weingut-reuscher-haart.de/unsere-weine/weinprobe/"
- },
- "https://www.weingut-roell.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-riske.de/": {
   "status": "ok",
@@ -19032,10 +17596,6 @@
   "provning": "weinprobe",
   "utdrag": "home grundstock weinberge weinprobe shop termine versand kontakt impressum"
  },
- "https://www.weingut-scherr.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingut-schaeffer.de": {
   "status": "ok",
   "ord": 5793,
@@ -19055,10 +17615,6 @@
  "https://www.weingut-schilling.de": {
   "status": "ok",
   "ord": 423
- },
- "https://www.weingut-scheuring.de": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "https://www.weingut-scheu.de/": {
   "status": "ok",
@@ -19184,10 +17740,6 @@
   "utdrag": "tellen und wir liefern versandkostenfrei! zum shop offene probierstube jeden samstag von 11 bis 16 uhr – alle weine zum probieren",
   "bokning": "buchen"
  },
- "https://www.weingut-schwoerer.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-schweikart.de": {
   "status": "ok",
   "ord": 308,
@@ -19198,10 +17750,6 @@
  "https://www.weingut-senfter.de/": {
   "status": "ok",
   "ord": 779
- },
- "https://www.weingut-seitz-schreiner.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.weingut-seywald.de/": {
   "status": "ok",
@@ -19344,10 +17892,6 @@
   "utdrag": "den zeiten - abweichungen pflegen wir uber google - ist die vinothek zum weinkauf geoffnet: ​ montag bis freitag: 9-12 uhr",
   "bokning": "nach vereinbarung"
  },
- "https://www.weingut-steuer.de/index.php/weingut": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.weingut-steigerwald.de/": {
   "status": "ok",
   "ord": 664,
@@ -19379,10 +17923,6 @@
  "https://www.weingut-sturm.com/": {
   "status": "ok",
   "ord": 893
- },
- "https://www.weingut-struppler.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-theisen.de/": {
   "status": "ok",
@@ -19543,10 +18083,6 @@
   "status": "ok",
   "ord": 169
  },
- "https://www.weingut-wasem.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-wechsler.de": {
   "status": "ok",
   "ord": 59
@@ -19644,10 +18180,6 @@
   "status": "ok",
   "ord": 68
  },
- "https://www.weingut-wild.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-willi-schaefer.de/": {
   "status": "ok",
   "ord": 617
@@ -19681,10 +18213,6 @@
   "ord": 865,
   "provning": "probierstube",
   "utdrag": "n wohnra¤umen und kelterei auch eine ferienwohnung und eine probierstube. a fakten fakten anbaufla¤che: 9 hektar lag"
- },
- "https://www.weingut-zeimet-conen.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingut-zelt.de/": {
   "status": "ok",
@@ -19902,10 +18430,6 @@
   "provningssida": "https://www.weingutdeiss.de/vinothek",
   "bokning": "auf anfrage"
  },
- "https://www.weingutgruen.de": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.weingutfritzwassmer.de": {
   "status": "ok",
   "ord": 534,
@@ -19989,10 +18513,6 @@
   "pris": "ive verkostung von 3 ausgewahlten weinen von unserem gut. 15 € pro person | dauer:",
   "bokning": "buchen"
  },
- "https://www.weingutkirchen.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weingutkirch.de/": {
   "status": "ok",
   "ord": 171,
@@ -20006,10 +18526,6 @@
   "provningssida": "https://www.weingutkilburg.de/vinothek",
   "bokning": "buchen",
   "pris": "10 euro pro person bei einem anschließenden weineinkauf ab 50 € ist die weinprobe f"
- },
- "https://www.weinguthermen.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://www.weingutkilburg.de": {
   "status": "ok",
@@ -20147,14 +18663,6 @@
   "ord": 268,
   "vinstuga": "spargelbesen"
  },
- "https://www.weingutprana.de/weingut": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingutsonnenhof.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.weingutschmitt.com/": {
   "status": "ok",
   "ord": 5176
@@ -20281,10 +18789,6 @@
   "provningssida": "https://www.weingutweber.com/weinproben",
   "bokning": "nach vereinbarung"
  },
- "https://www.weinhaus-boelinger.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weinhaus-franz-schaefer.de/": {
   "status": "ok",
   "ord": 6
@@ -20310,10 +18814,6 @@
  "https://www.weinhaus-kirrweiler.de": {
   "status": "ok",
   "ord": 128
- },
- "https://www.weinhaus-krause.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weinhaus-steffen-gruenewald.de": {
   "status": "ok",
@@ -20387,10 +18887,6 @@
   "provning": "weinproben",
   "utdrag": "jung weinproben offn",
   "provningssida": "https://www.weinhaus-angelajung.de/pages/weinproben"
- },
- "https://www.weinhuette-roehrborn.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weinkeller-wallendorf.de/": {
   "status": "ok",
@@ -20490,10 +18986,6 @@
   "status": "ok",
   "ord": 172
  },
- "https://www.weinpause.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.weinkellerei-hohenlohe.de": {
   "status": "ok",
   "ord": 184,
@@ -20560,10 +19052,6 @@
   "status": "ok",
   "ord": 126
  },
- "https://www.weinstube-alt-freinsheim.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.weinwerkstatt-hess.de": {
   "status": "ok",
   "ord": 584
@@ -20615,10 +19103,6 @@
   "ord": 738,
   "provning": "weinprobe",
   "utdrag": "nisse rund um unsere weine und die weinregion heilbronn. ob weinprobe, weinwanderung, weinfest oder festraum zur miete – hier fin"
- },
- "https://www.weinwerk-stepp.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.wg-herxheim.com/": {
   "status": "ok",
@@ -20674,10 +19158,6 @@
  "https://www.wg-lauffen.de": {
   "status": "ok",
   "ord": 218
- },
- "https://www.wiedemann-wein.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.wendel-weingut.de/": {
   "status": "ok",
@@ -20769,10 +19249,6 @@
   "utdrag": "ngen rund um die historische kelterhalle, bei kulinarischen weinproben, musikevents und weinfeste in der region. seien sie unser g",
   "pris": "0 € 50,49 € aktueller"
  },
- "https://www.winzerfamilie-flick.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.winklerwein.de/": {
   "status": "ok",
   "ord": 518,
@@ -20839,10 +19315,6 @@
   "status": "ok",
   "ord": 84
  },
- "https://www.winzerhof-mattmueller.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.winzerhof-gierer.de": {
   "status": "ok",
   "ord": 415,
@@ -20870,10 +19342,6 @@
   "utdrag": "weingut philosophie weinberge weinprobe weinshop ferien im weingut ferien im weingut",
   "provningssida": "https://www.winzerhof-gietzen.com/weinprobe/",
   "bokning": "buchen"
- },
- "https://www.winzerhof-krauss-abtswind.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.winzerhof-niederau.de/": {
   "status": "ok",
@@ -20982,10 +19450,6 @@
   "provningssida": "https://winzervonbaden.de/pages/erlebnisse/weinverkostung-individuell-fur-gruppen",
   "bokning": "nach vereinbarung"
  },
- "https://www.wp.weingut-minges.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.winzervereinigung-freyburg.de": {
   "status": "ok",
   "ord": 202,
@@ -20998,10 +19462,6 @@
  "https://www.wolf-weingut.de": {
   "status": "ok",
   "ord": 393
- },
- "https://www.zellerland.de/gastro/viezgut-joachim-meyer": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.wj-schaefer.de/": {
   "status": "ok",
@@ -21069,10 +19529,6 @@
   "status": "ok",
   "ord": 600
  },
- "https://zehe-clauss.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.zumstein.de": {
   "status": "ok",
   "ord": 312,
@@ -21085,10 +19541,6 @@
   "provning": "weinprobe",
   "utdrag": "t! sie haben fragen, anregungen oder mochten uns zu einer weinprobe auf unserem weingut in ludwigshohe besuchen? dann schreiben"
  },
- "https://ziegler-ullrich.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://www.zipf.com/": {
   "status": "ok",
   "ord": 805,
@@ -21096,10 +19548,6 @@
   "utdrag": "nungen bei weinwettbewerben presseartikel termine weinprobe weinprobe auf dem weingut weinerlebnisfuhrung k",
   "provningssida": "https://www.zipf.com/weinprobe-auf-dem-weingut/",
   "bokning": "auf anfrage"
- },
- "https://zaisserei-weingut.de/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
  },
  "https://zwaj-weine.de": {
   "status": "ok",
@@ -21162,5 +19610,1845 @@
   "provning": "weinprobe",
   "utdrag": "die geschichte das anwesen events open menu weinprobe eventkalender galerie shop ferienwohnung kont",
   "provningssida": "https://weingut-treis.de/weinprobe/"
+ },
+ "http://http//:www.weingut-boch.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-marienheim.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://aufderhub.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://schneiders-moritz.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www-mueller-catoir.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://jeanette-eger.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-haigis.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.annenhof-trier.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ww.weingut-moebus.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-meurer.de/home.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://weingut-brauer.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.besenkeller-röck.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://home.arcor.de/werner1hill/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.brockmueller-stein.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.andresundmugler.de": {
+  "status": "ok",
+  "ord": 1392
+ },
+ "http://weingut-grotz.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://weingut-marte.de/57/impressum": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.churtrierischer-weinhof.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bernard-massard.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.domus-vini.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.edmund-loewen.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ao-weine.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.apfelbacher-wein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ernst-landsmann.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.aries-weingut.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://weingut.gasthaus-stahl.de/": {
+  "status": "ok",
+  "ord": 326,
+  "provning": "weinprobe",
+  "utdrag": "erwesel · mittelrhein menu offnen weine weingut weinprobe mittelrhein riesling charta kontakt gasthaus stahl ↗",
+  "provningssida": "https://weingut.gasthaus-stahl.de/weinprobe/"
+ },
+ "http://www.conrad-sausenheim.de": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.braun-mosel.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.ferienhaus-am-steingebiss.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.elke-theo-orthmann.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.erbes-henn.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.feller-porten.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.eckes-wein.de": {
+  "status": "ok",
+  "ord": 333
+ },
+ "http://www.ferienwohnung-hoehnen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.florian-thiel.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.esseln.de/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.hehner-kiltz.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.benjamin-beth.de": {
+  "status": "ok",
+  "ord": 652,
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.ferienweingut-becker.de/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.beim-weinbauer.de/": {
+  "status": "ok",
+  "ord": 334,
+  "provning": "weinprobe",
+  "utdrag": "nbar wohnen arrangement kulinarik weingut weinprobe urlaub partner kontakt impressum agb date",
+  "provningssida": "https://beim-weinbauer.de/weinprobe/",
+  "bokning": "buchen",
+  "pris": "weingut/terrasse, weinhotel sonnenschein in ernst preis: 13 €"
+ },
+ "http://www.heinrich-busch.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.hammel-wein.de": {
+  "status": "ok",
+  "ord": 83
+ },
+ "http://www.horheimer-weingaertner.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hofgut-eichen.de/WordPress/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heymann-loewenstein.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.das-weingut.com/": {
+  "status": "ok",
+  "ord": 576,
+  "provning": "weinverkostungen",
+  "utdrag": "architektur mit mediterranem flair genießen sie exzellente weinverkostungen mitten in krover weinbergen. zur vinothek",
+  "provningssida": "https://www.das-weingut.com/vinothek.html",
+  "bokning": "anmeldung"
+ },
+ "http://www.karl-essig.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.christiani-ostermann.de/": {
+  "status": "ok",
+  "ord": 233
+ },
+ "http://www.ferienweingut-ketter.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.im-alten-keller.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.kees-kieren.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.loosen-weine.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.burggarten.de/": {
+  "status": "ok",
+  "ord": 312,
+  "provning": "weinprobe",
+  "utdrag": "n , einer netten unterhaltung oder auch einer interessanten weinprobe. aus der vogelperspektive einen gan"
+ },
+ "http://www.lunkenheimer-lager.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kraemer-lorscheider.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.markus-burg.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ferienweingut-scholtes.de/": {
+  "status": "ok",
+  "ord": 80
+ },
+ "http://www.mfg-wein.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.monzeler-kaetzchen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.meyer-weingut.de": {
+  "status": "fel",
+  "fel": "HTTP 400"
+ },
+ "http://www.mathildenhof-winnenden.de/": {
+  "status": "fel",
+  "fel": "HTTP 423"
+ },
+ "http://www.petershof-kenn.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.oekoweingut-geier.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pfarrgut-deidesheim.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hick-estelmann.de": {
+  "status": "ok",
+  "ord": 573
+ },
+ "http://www.porten-leiwen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pfeiffer-weine.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.raubritter-vom-wiesental.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.reis-kroth.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rhein-pfalz-wein.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schlicksrestaurant.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.markelsheimer-wein.de": {
+  "status": "fel",
+  "fel": "HTTP 400"
+ },
+ "http://www.schlossgut-istein.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.schmittgraf.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.roessler-schneider.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.butzenwein.de/": {
+  "status": "ok",
+  "ord": 66
+ },
+ "http://www.kastanienhof-esseln.com/": {
+  "status": "ok",
+  "ord": 373
+ },
+ "http://www.thomas-weingut.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.proffert.de": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.ferienweingut-steuer.de/": {
+  "status": "ok",
+  "ord": 224
+ },
+ "http://www.griebel-weine.de/": {
+  "status": "ok",
+  "ord": 494,
+  "provningssida": "https://griebel-weine.de/vinothek/",
+  "provning": "vinothek",
+  "utdrag": "vinothek – weingut jens griebel"
+ },
+ "http://www.roth-weingut.de": {
+  "status": "ok",
+  "ord": 299,
+  "provning": "weinprobe",
+  "utdrag": "sich durch – wir beraten sie gern. weinliste ansehen weinprobe anfragen 15 rebsorten auf 10 ha",
+  "provningssida": "https://www.roth-weingut.de/kontakt",
+  "bokning": "anmeldung"
+ },
+ "http://www.grundhof-meckenheim.de/index.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.wein-wsd.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbau-escher.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbauernhaus.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weinbaulex.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kalkwein.com": {
+  "status": "ok",
+  "ord": 282,
+  "provning": "vinothek",
+  "utdrag": "um | angaben gemaß § 5 tmg offnungszeiten vinothek/weinverkauf montag – donnerstag | nach vereinbar",
+  "bokning": "nach vereinbarung"
+ },
+ "http://www.weingalerie-weikersheim.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-abels.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kronenbergerhof.de/": {
+  "status": "ok",
+  "ord": 1541,
+  "provning": "weinproben",
+  "utdrag": "keiten und ideen in die weingutsarbeit mit ein. weinproben wir laden sie ein, uns im schonen weindorf wallhausen zu"
+ },
+ "http://www.thomasweine.de/": {
+  "status": "ok",
+  "ord": 624,
+  "provning": "weinprobe",
+  "utdrag": "rabener lagen wurzgarten und krauterhaus. machen sie eine weinprobe in unserem jahrhunderte alten gewolbekeller und erleben sie"
+ },
+ "http://www.weingut-ambré.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.stiftshof.com/": {
+  "status": "ok",
+  "ord": 39
+ },
+ "http://www.weingut-becker-ortenberg.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-bertel.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-brunken.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-bunk-hirschmann.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.strub-wein.de/": {
+  "status": "ok",
+  "ord": 3818,
+  "provning": "weinprobe",
+  "utdrag": "verkehrsverein ladt bereits am donnerstag zur interessanten weinprobe in den park, gefolgt von weiteren zwei konzertabenden jewei",
+  "bokning": "reservier",
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.weingut-carlshof.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-cornelius.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-as.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-eberle.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-bautz.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.weingut-condne.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-ewald-schuetz.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ferienweingut-andries.de": {
+  "status": "ok",
+  "ord": 418,
+  "provning": "weinproben",
+  "utdrag": "chonheit der region in vollen zugen. erganzend zu unseren weinproben bieten wir ihnen auch die moglichkeit, gemutliche und moder"
+ },
+ "http://www.lehnert-veit.de/": {
+  "status": "ok",
+  "ord": 1253,
+  "provning": "weinprobe",
+  "utdrag": "buchung weingut zum weingut zurzeit weinshop anfrage weinprobe historieundphilosophie terroir nachhaltigkeit events impre",
+  "provningssida": "https://lehnert-veit.de/weingut#weinprobe",
+  "bokning": "buchung",
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.weingut-gaestehaus-thiesen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinfelderhof.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-emmerich-koebernik.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-gemuenden.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-falkenburg.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-dick-kaub.de/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.weingut-gross": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-gerber-erben.de/": {
+  "status": "ok",
+  "ord": 38
+ },
+ "http://www.moselweingut-marx.de": {
+  "status": "ok",
+  "ord": 364,
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.weingut-goedert.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-heinz-jakoby.de/index.html": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-haraldschaeffer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-hilsamer.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-hagmaier.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-junk-hoffmann.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.trossen-weine.de/": {
+  "status": "ok",
+  "ord": 772,
+  "provning": "weinprobe",
+  "utdrag": "gastezimmer/fewo vinothek royal die vinothek weinprobe/planwagenfahrt mosel-escape urlaub traben-trarb",
+  "provningssida": "https://trossen-weine.de/weinprobe-planwagenfahrt/",
+  "pris": "esichtigung • hunde sind herzlich willkommen! • kosten: €30,00 pro person, ca. 2 s",
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.weingut-karl-mueller.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-gieg.de": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "http://www.wein-thul.de/": {
+  "status": "ok",
+  "ord": 320,
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.weingut-juttafassian.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-kremer-herres.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-jaeger.homepage.t-online.de/": {
+  "status": "fel",
+  "fel": "HTTP 423"
+ },
+ "http://www.weingut-immich-herberts.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-mhaubst.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-moselurlaub-keifer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-mueller-mueden.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-friderichs.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schneiders-josefshof.de/": {
+  "status": "ok",
+  "ord": 736
+ },
+ "http://www.weingut-ockenfels.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.thanisch.de/": {
+  "status": "ok",
+  "ord": 477,
+  "provning": "weinverkostung",
+  "utdrag": "entdecke unsere weine in besonderer atmosphare – bei einer weinverkostung in unserer vinothek in lieser. unsere vinothek besuchen",
+  "provningssida": "https://thanisch.de/weingut-thanisch-vinothek/"
+ },
+ "http://www.weingut-pension-lehmen.de": {
+  "status": "ok",
+  "ord": 64
+ },
+ "http://www.weingut-norbert-michel.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-rapp.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-klemens-weber.de/": {
+  "status": "ok",
+  "ord": 1606,
+  "provning": "weinprobe",
+  "utdrag": "weine zu probieren, ist ein besuch in unserem weingut zur weinprobe . auf unserem weingut ist stets viel betrieb – da",
+  "vinstuga": "straußwirtschaft"
+ },
+ "http://www.weingut-rosenberger.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-rudi-blesius.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-rohles.de": {
+  "status": "ok",
+  "ord": 161
+ },
+ "http://www.weingut-scheuer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-russbach.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weingut-peter-wolf.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weingut-schlarb.de/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "http://www.weingut-schneiders-frey.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-schoenbeck.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-lorscheider.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-pfaff.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.weingut-hensler.de": {
+  "status": "ok",
+  "ord": 300
+ },
+ "http://www.weingut-schommer.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-thomas-rickes.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-thön.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-sommer-haberschlacht.de": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.walz-wein.de/": {
+  "status": "ok",
+  "ord": 703,
+  "provning": "vinothek",
+  "utdrag": "wir regelmaßig tur und hof fur unsere gaste. als wir unsere vinothek geschaffen haben, kam die terrasse direkt unter der alten l",
+  "provningssida": "https://www.walz-wein.de/vinothek/"
+ },
+ "http://www.weingut-weyand.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-schmachtenberger.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-giessen.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weinguthulbert.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingutkraft.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutmann.info/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-wieder.de/": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "http://www.weingutport.de": {
+  "status": "ok",
+  "ord": 8
+ },
+ "http://www.weingutludwigwagnerundsohn.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weingut-rieth.de/": {
+  "status": "ok",
+  "ord": 461
+ },
+ "http://www.vinoforum-ernst.de/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-schwaab-dietz.de/": {
+  "status": "fel",
+  "fel": "inte html"
+ },
+ "http://www.weingutschuster.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weinhaus-neumuehle.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutzoeller.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-sebastiani.de/": {
+  "status": "ok",
+  "ord": 203,
+  "provning": "weinprobe",
+  "utdrag": "e und großere gruppen bei uns in angenehmer atmosphare eine weinprobe. daruber hinaus verfugen wir uber sechs geraumige und gesch"
+ },
+ "http://www.weingut-matheus.de/": {
+  "status": "ok",
+  "ord": 2541,
+  "provning": "weinproben",
+  "utdrag": "ren produkten ist unsere kraftquelle. weinproben mochten sie wein live erleben? wir laden sie"
+ },
+ "http://www.weingutzelt.de": {
+  "status": "ok",
+  "ord": 1680,
+  "provning": "verkostungen",
+  "utdrag": "weinkritiken wir nehmen regelmaßig an verkostungen der großen weinfuhrer teil. dies sind unsere ergebnisse."
+ },
+ "http://www.weinhaus-schneiders.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://wein-andreashof.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winzerhof-eberle.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutberweiler.de/": {
+  "status": "ok",
+  "ord": 472,
+  "vinstuga": "strausse"
+ },
+ "http://www.weingut-meierer.de/": {
+  "status": "ok",
+  "ord": 681,
+  "provning": "weinprobe",
+  "utdrag": "weingut winzer weine weinkarte bestellen weinprobe vereinbaren gastehaus",
+  "provningssida": "https://www.weingut-meierer.de/weinprobe-vereinbaren/",
+  "bokning": "booking"
+ },
+ "http://www.xn--naheweingut-schfer-ztb.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.xn--weingut-herbert-lwen-kbc.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-treis.de/": {
+  "status": "ok",
+  "ord": 791,
+  "provning": "weinprobe",
+  "utdrag": "die geschichte das anwesen events open menu weinprobe eventkalender galerie shop ferienwohnung kont",
+  "provningssida": "https://weingut-treis.de/weinprobe/"
+ },
+ "http://www.wohlfuehlweine.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://HTTPS://www.weingut-weiberle.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://zellmosel24.de/shop/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingutmoessner.de/": {
+  "status": "ok",
+  "ord": 677,
+  "provning": "probierstube",
+  "utdrag": "r da und bedienen sie gerne. wir haben eine gemutliche probierstube, in der bis zu 45 personen platz finden. zu angemeldeten we"
+ },
+ "http://www.wgwalporzheim.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weinsimon.de": {
+  "status": "ok",
+  "ord": 475
+ },
+ "http://www.weinhaus-schild.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://baerenhof.de/": {
+  "status": "ok",
+  "ord": 60
+ },
+ "http://www.weingut-albert-welter.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://http://www.abtei-st-hildegard.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://https.//knabweingut.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-konrathgassen.com": {
+  "status": "ok",
+  "ord": 45
+ },
+ "https://cluesserath-eifel.de": {
+  "status": "ok",
+  "ord": 468
+ },
+ "https://gerharz-weinerlebnis.de/": {
+  "status": "ok",
+  "ord": 1196,
+  "provning": "weinproben",
+  "utdrag": "heine sonstiges peter s bike-weine gefuhrte weinproben termine & events uber unsere vinothek",
+  "provningssida": "https://gerharz-weinerlebnis.de/products/geschenkkarte-weinprobe-nach-wahl",
+  "pris": "lier“ oder „von furztrocken bis drecksack“ fur eine person. 50 € passen fur das pake"
+ },
+ "https://karthaeuserhof.net/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://larsgoergenweine.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://kuhnwein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.wonnegauer-hof.de/": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://chwbernhard.de/": {
+  "status": "ok",
+  "ord": 157
+ },
+ "https://nagel-weingut.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://schlosskeller-zell.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://intergram.de/weingutpau_bioweingutmaya.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://christmannfaller.de/": {
+  "status": "ok",
+  "ord": 214,
+  "vinstuga": "gutsausschank"
+ },
+ "https://manufaktur-molitor.de/": {
+  "status": "ok",
+  "ord": 1211
+ },
+ "https://wein-weissbach.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://margarethenhof-forst.de/f.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-weilbaecher.de/": {
+  "status": "ok",
+  "ord": 496,
+  "provning": "weinproben",
+  "utdrag": "gutsausschank erweitern getrankekarte speisekarte weinproben feiern im klosterhof weinpreisliste die weine erw",
+  "provningssida": "https://gutsausschank-klosterhof.de/weinproben/",
+  "vinstuga": "gutsausschank"
+ },
+ "https://segtour-ortenau.de/wein.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://weingut-frederik-janus.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://weingut-heidrich.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://der-wein-engel.de/": {
+  "status": "ok",
+  "ord": 287,
+  "provning": "weinprobe",
+  "utdrag": "probierpaket termine termine – veranstaltungen weinprobe besuch im weingut auslieferung news! bezugsquel",
+  "provningssida": "https://der-wein-engel.de/termine-u-veranstaltungen/weinprobe/"
+ },
+ "https://weingut-ellwanger.com/": {
+  "status": "ok",
+  "ord": 465,
+  "provning": "weinprobe",
+  "utdrag": "junges schwaben kulinarische weinprobe hohly lowenstein 10 weine – 5 gange freuen sie s",
+  "provningssida": "https://ellwanger-bio.com/produkt/weinprobe-am-05-02-2027/",
+  "pris": "angebot! duo null 25,80 € ursprunglicher preis war: 25,80 € 24,00 € aktueller"
+ },
+ "https://petnat.de": {
+  "status": "ok",
+  "ord": 294
+ },
+ "http://www.weingutscholisch.de/": {
+  "status": "ok",
+  "ord": 478
+ },
+ "https://weingut-rainer-sauer.de/": {
+  "status": "ok",
+  "ord": 193
+ },
+ "https://weingut-gruenwald.de/": {
+  "status": "ok",
+  "ord": 422
+ },
+ "https://sommer.wine": {
+  "status": "ok",
+  "ord": 559,
+  "provning": "weinproben",
+  "utdrag": "shop widerruf events veranstaltungen weinproben unser betrieb unsere geschichte und philosoph",
+  "provningssida": "https://sommer.wine/weinproben/",
+  "pris": "weine, mineralwasser und brot dauer: ca 2 stunden preis: 12,50 € pro person gern"
+ },
+ "https://lauermannundweyer.de/schlaffaesser/": {
+  "status": "ok",
+  "ord": 777,
+  "provning": "weinprobe",
+  "utdrag": "ede ubernachtung enthalt ein genusspaket mit allabendlicher weinprobe, einer flasche secco, wein und wasser sowie ein abwechslung"
+ },
+ "https://weingutmichaelklein.wordpress.com/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "https://weingut-plag.de/": {
+  "status": "ok",
+  "ord": 275,
+  "provning": "weinproben",
+  "utdrag": "tar 100.000 weinflaschen pro jahr unsere events weinmarkte, weinproben, weinwanderungen ... wir freuen uns auf sie! plags weinstub",
+  "bokning": "reservier"
+ },
+ "https://weingutmuellerreil.jimdofree.com/": {
+  "status": "ok",
+  "ord": 149,
+  "vinstuga": "straußwirtschaft"
+ },
+ "https://weingut-stefan-sauer.de/": {
+  "status": "ok",
+  "ord": 1227,
+  "provning": "weinprobe",
+  "utdrag": "wein schmeckt am besten dort, wo er wa¤chst. bei einer weinprobe in unserem hof oder einer wanderung durch die weinberge ze",
+  "bokning": "nach vereinbarung"
+ },
+ "https://steffes-leiwen.de/": {
+  "status": "ok",
+  "ord": 800,
+  "provning": "weinprobe",
+  "utdrag": "rson, ab 2 nachten – 65 € / person essen – 20,00 € / person weinprobe – 18 € / person",
+  "pris": "artment): 1 nacht – 60 € / person – 3. perso"
+ },
+ "https://weingut-andreas-hery.de": {
+  "status": "ok",
+  "ord": 320,
+  "provning": "weinprobe",
+  "utdrag": "shop produkte zahlungsarten versandarten weinprobe „on tour“ buchungsanfrage unser weingut uber",
+  "bokning": "buchung"
+ },
+ "http://www.weingut-feiten.de": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://wp.weingut-drhermann.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.Magdalenenhof-Bluemel.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.albigeindorfmachtwein.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://weingut-stuebinger.de/": {
+  "status": "ok",
+  "ord": 300,
+  "vinstuga": "strausswirtschaft"
+ },
+ "https://www.ae-wein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.artur-steinmann.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://weingut-philipp.de": {
+  "status": "ok",
+  "ord": 349,
+  "provning": "weinproben",
+  "utdrag": "einzigartige atmosphare fur besondere anlasse schaffen. ob weinproben, hochzeiten oder firmenevents – bei uns finden sie die perf"
+ },
+ "https://www.balzhaeuser.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://friedelrussler.de": {
+  "status": "ok",
+  "ord": 494
+ },
+ "https://www.baldeles-weinstube.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.banzhaf-7eich.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bernkastel.de/gastro/weingut-franz-friedrich-kern/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bonnheimerhof.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bollig-weingut.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.burg-windeck.de/Anbau_D.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.ehses-weine.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.dhomwein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinmanufaktur-moebus.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://weinvon3.de/weine": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.es-hexehaeusi.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ferienweingut-roemerhof.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.elkemuckenfuss.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://weingut-knell.de": {
+  "status": "ok",
+  "ord": 407,
+  "provning": "weinprobe",
+  "utdrag": "menu weingut knell wein weinshop weinprobe auslieferungsfahrten preisliste preisliste zum ausdru",
+  "provningssida": "https://weingut-knell.de/weinprobe/"
+ },
+ "https://www.franzdahm.de/de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bioweingut-pazen.de": {
+  "status": "ok",
+  "ord": 276,
+  "provning": "weinproben",
+  "utdrag": "olker pazen marienstr. 49 d-54492 zeltingen-rachtig weinproben nach vereinbarung informationen startseite uber uns k",
+  "provningssida": "https://www.bioweingut-pazen.de/wp-content/uploads/2020/07/weinprobe_hof_2.jpg",
+  "bokning": "nach vereinbarung"
+ },
+ "https://www.fritzweine.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.gaestehaus-mosella.de/wein": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.ahlwein.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.haeckerstubelutz.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.gehlen-cornelius.de/de/weingut.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.clemens-busch.de": {
+  "status": "ok",
+  "ord": 673
+ },
+ "https://www.hesselborner-muehle.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.hohenloher-scheune.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.guterweinrockt.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dieweinwerkstatt-stephanpfistner.de/%C3%BCber-die-weinwerkstatt/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.immerheiser-wein.de/2.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.jungwinzer-nextgeneration.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kapellenhof-selzen.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.koenigschaffhauser-wein.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kalkboedele.eu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kanzem.de/buch-und-wein": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.langguth.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.hofbrennerei-steinmann.de/": {
+  "status": "ok",
+  "ord": 177
+ },
+ "https://www.hallgartener-wein.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://weingut-seibel.de/": {
+  "status": "ok",
+  "ord": 208,
+  "provning": "weinprobe",
+  "utdrag": "h unsere weinberge bieten wir ihnen einen sektempfang, eine weinprobe und ein winzervesper. wahrend der fahrt erfahren sie wisse"
+ },
+ "https://www.königsrain.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.mohr-weingut.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.johanneshof-becker.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.goering-wein.de": {
+  "status": "ok",
+  "ord": 257,
+  "provning": "verkostung",
+  "utdrag": "uns auch uns nach vorheriger anmeldung besuchen zu einer verkostung – wir freuen uns auf ihren besuch! aktuelle termine:",
+  "bokning": "anmeldung"
+ },
+ "https://www.obstweingut-knoerzer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.oekonomierat-rebholz.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.goebel-schleyer.com": {
+  "status": "ok",
+  "ord": 673,
+  "provning": "weinproben",
+  "utdrag": "gebote sektmanufaktur geschichte weinbau weinwerk weinproben verkaufsstellen weinpreisliste (pdf) destillerie",
+  "provningssida": "https://goebel-schleyer.com/weinproben/",
+  "bokning": "buchen",
+  "pris": "nderen perspektive. jeden freitag von 14:00 bis 16:30 uhr · 24 € pro person weinprob"
+ },
+ "https://www.pfaffmann-wein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.rogenwieser.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pfalz.de/de/winzer/weingut-eger": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.pfalz.de/de/winzer/wein-und-sektgut-horst-u-uwe-acuntius-sohn": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.pfalz.de/de/winzer/weingut-wolfgang-fischer": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://weinhof-mayer.de": {
+  "status": "ok",
+  "ord": 326,
+  "provning": "weinproben",
+  "utdrag": "eingut familie weine shop vinothek offnungszeiten weinproben wohnmobilstellplatze events & termine e",
+  "provningssida": "https://weinhof-mayer.de/vinothek/",
+  "bokning": "nach vereinbarung",
+  "pris": "uchbar ab 6 peronen ca. 2,5 stunden 15 € pro person"
+ },
+ "https://www.roemerhof-weingut.de/home/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.schloss-proschwitz.de/vinothek/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.schloss-reinhartshausen.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.schmittweine.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.schauf-katharinenhof.de/": {
+  "status": "ok",
+  "ord": 277
+ },
+ "https://www.schweppenheiser.de/uebersicht.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.rotkaeppchen.de/sektkellerei/uebersicht/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.shop.sigloch.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.steffens-kess.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lebenshilfe-weinbau.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://weingut-scherr.de": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.thiesen-eller.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.smw-trier.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.wg-mundingen.de": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.vineamea.org": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.thomaslorch.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.turmglueck.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinnicombe.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.saechsische-vinothek.de/wettiner-weinlaedchen/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.wein-rothe.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.agritiushof.de/": {
+  "status": "ok",
+  "ord": 560
+ },
+ "https://www.wein-meier.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinbau-scharfbillig.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.winzerhof-wambsganss.de/index.html": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinolismus.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.trossen.wine": {
+  "status": "ok",
+  "ord": 814,
+  "provning": "wine tasting",
+  "utdrag": "-alcoholic rot-und roseweine about us wine tasting vacation contact account log in",
+  "provningssida": "https://trossen.wine/en/pages/weinprobe",
+  "bokning": "buchen",
+  "pris": "asting in krov sale price regular price 14,00 € ( /"
+ },
+ "https://www.saarweine-lorenz.de/": {
+  "status": "ok",
+  "ord": 247
+ },
+ "https://www.weingaertner-esslingen.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.schoenborn.de/100.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-antweiler.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.zeller-abtsberg.de": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.losen-bockstanz.de": {
+  "status": "ok",
+  "ord": 655,
+  "provning": "weinprobe",
+  "utdrag": "te: preisliste@losen-bockstanz.de oder besuchen sie uns. weinprobe bzw. weinverkauf wahrend unserer offnungszeiten: mo – fr"
+ },
+ "https://www.weingut-bierle.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-alexanderlaible.de/startseite/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "https://www.weingut-adolf-schreiner.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-antony.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.weingut-boehm.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-bischofsmuehle.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-bodenheim.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.waldlaubersheim.de/winzer_burckhardt_w.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-eberhard.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-dietmar-ott.de": {
+  "status": "ok",
+  "ord": 557,
+  "provning": "weinprobe",
+  "utdrag": "sonliche kontakt zu unseren gasten und kunden. ob bei einer weinprobe, einer weinwanderung, einer veranstaltung oder direkt in un"
+ },
+ "https://www.weingut-eimernann.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-fleckenstein.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-eser.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-friedhelm-lenz.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-bobbe.de/": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "https://www.weingut-gerhard-karle.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-haessler.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-doerrschuck.de/": {
+  "status": "ok",
+  "ord": 252,
+  "provning": "weinprobe",
+  "utdrag": "2024: 3x gold und 6x silber __________ online weinprobe uber videokonferenz. mehr infos hier >> unser wein"
+ },
+ "https://www.weingut-hoch.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-hummel.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-hauck.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-juergen-bernhard.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.wein-permesang.de/": {
+  "status": "ok",
+  "ord": 862,
+  "provning": "vinothek",
+  "utdrag": "em sanierten bereich der alten remise haben wir eine kleine vinothek , das weinreich ,eingerichtet. dort laden wir sie zur verko",
+  "provningssida": "https://www.wein-permesang.de/vinothek/",
+  "bokning": "buchung",
+  "vinstuga": "straußwirtschaft"
+ },
+ "https://www.weingut-ehrhart.de/go.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-born.de/": {
+  "status": "ok",
+  "ord": 995,
+  "provning": "kellerfuhrungen",
+  "utdrag": "ugust ab 13:00 tage des offenen weinkellers aller 2 stunden kellerfuhrungen 9. august 2026 sonntagsbrunch mit den winzern von breitengr",
+  "pris": "erstubchen “ bietet platz fur 10 personen und kann man fur 100€ mieten. wir stellen",
+  "bokning": "nach vereinbarung",
+  "vinstuga": "straußwirtschaften"
+ },
+ "https://www.weingut-horst-eberle.eu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-kahl.de/": {
+  "status": "ok",
+  "ord": 167,
+  "vinstuga": "straußwirtschaft"
+ },
+ "https://www.weingut-haeusser.de/": {
+  "status": "ok",
+  "ord": 634,
+  "provning": "weinproben",
+  "utdrag": "ops gluhwein private veranstaltungen weinstube verkaufsraum weinproben rebstockpatenschaft termine freunde shop willkommen a",
+  "provningssida": "https://www.weingut-haeusser.de/weinproben/",
+  "bokning": "nach vereinbarung"
+ },
+ "https://www.weingut-isler.de/": {
+  "status": "ok",
+  "ord": 276
+ },
+ "https://www.weingut-julianenhof.de/": {
+  "status": "ok",
+  "ord": 161
+ },
+ "https://www.weingut-keber.de/i": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-kirsch.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lauermannundweyer.de": {
+  "status": "ok",
+  "ord": 313
+ },
+ "https://www.weingut-emrich.de": {
+  "status": "ok",
+  "ord": 771
+ },
+ "https://www.weingut-kohlheyer.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-ackermann.de/": {
+  "status": "ok",
+  "ord": 1241,
+  "provning": "weinprobe",
+  "utdrag": "ns auf deinen besuch zu einer genussvollen und informativen weinprobe! — we’re glad you found your way to us! a warm",
+  "pris": "raum bietet platz fur bis zu 25 personen. fur nur 15 € pro person und mit",
+  "bokning": "reservation"
+ },
+ "https://www.weingut-junker.de/cms/cms/front_content.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-leber.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-kreutz.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kruppenbacher.de": {
+  "status": "ok",
+  "ord": 2269,
+  "provning": "weinprobe",
+  "utdrag": "zum inhalt springen shop now & next events weinprobe & rundfahrt mobile weinbar weingut team n"
+ },
+ "https://www.weingut-niessner.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-laubenstein.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-karlsmuehle.de": {
+  "status": "ok",
+  "ord": 1279,
+  "provning": "weinprobe",
+  "utdrag": "u den qualitatsbestimmenden merkmalen . mehr lesen weinprobe wenn sie lust auf unseren wein bekommen haben, konnen sie d",
+  "provningssida": "https://www.weingut-karlsmuehle.de/weinproben"
+ },
+ "https://www.weingut-reinhold-riske.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-luy.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-k46.de": {
+  "status": "ok",
+  "ord": 273
+ },
+ "https://www.weingut-egert.de/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.weingut-nonnenmacher.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-rheingrafenhof.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-kroll.com/": {
+  "status": "ok",
+  "ord": 779
+ },
+ "https://www.weingut-kopp.com/": {
+  "status": "ok",
+  "ord": 119
+ },
+ "https://www.weingut-kublin.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-pelzer.de/index.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-scherr.de": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.weingut-schwoerer.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-struppler.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-steuer.de/index.php/weingut": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-thielen-nilles.de/index.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-wasem.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-bastian.de/": {
+  "status": "ok",
+  "ord": 445,
+  "provning": "weinprobe",
+  "utdrag": "ur dich da! online weinprobe nie mehr schlechten wein im glas! ihr weg"
+ },
+ "https://www.weingutsonnenhof.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-wild.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinhaus-krause.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingutprana.de/weingut": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingutgruen.de": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.weinhuette-roehrborn.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinstube-alt-freinsheim.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinhaus-boelinger.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-bott.de/": {
+  "status": "ok",
+  "ord": 543
+ },
+ "https://www.wiedemann-wein.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinwerk-stepp.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-seitz-schreiner.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.zangwein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerhof-krauss-abtswind.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerfamilie-flick.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.wp.weingut-minges.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.zellerland.de/gastro/viezgut-joachim-meyer": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-loesch.de": {
+  "status": "ok",
+  "ord": 107
+ },
+ "https://www.zumgruenenkranz.de": {
+  "status": "ok",
+  "ord": 229,
+  "provning": "vinothek",
+  "utdrag": "e angebote anfrage/buchen restaurant restaurant speisekarte vinothek terrasse rosa saal weinstube feiern/tagungen wellness weing",
+  "provningssida": "https://zumgruenenkranz.de/restaurant/vinothek",
+  "bokning": "buchen"
+ },
+ "https://www.weingut-burkhard.de/": {
+  "status": "ok",
+  "ord": 705,
+  "provning": "weinprobe",
+  "utdrag": "an. gerne konnen wir dies nach absprache mit einer kleinen weinprobe verbinden. wir freuen uns auf ihren besuch! hier direkt ei"
+ },
+ "https://www.weinguthermen.de/": {
+  "status": "ok",
+  "ord": 2567
+ },
+ "https://www.weingutkirchen.de/": {
+  "status": "ok",
+  "ord": 63
+ },
+ "https://www.winzerhof-mattmueller.de/": {
+  "status": "ok",
+  "ord": 316
+ },
+ "https://ziegler-ullrich.de/": {
+  "status": "ok",
+  "ord": 319
+ },
+ "https://www.schweizer-hof-partenheim.de/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://zaisserei-weingut.de/": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://www.weingut-roell.de": {
+  "status": "ok",
+  "ord": 30
+ },
+ "https://www.weingut-scheuring.de": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://www.weingut-naegle.de/": {
+  "status": "ok",
+  "ord": 591,
+  "provning": "weinproben",
+  "utdrag": "suchen das weingut warum bio? weinangebot weinproben eplr – eulle das gasthaus gruppen willkommen",
+  "provningssida": "https://weingut-naegle.de/weinproben/"
+ },
+ "https://www.weingut-kroeber.de/": {
+  "status": "ok",
+  "ord": 436,
+  "provning": "weinprobe",
+  "utdrag": "nhalt springen uber uns weinlagen weinprobe shop sekt / secco tro",
+  "provningssida": "https://weingut-kroeber.de/weinprobe/",
+  "pris": "weinprobe mit 6 weinen und brot bis 10 personen 200 €, jede weitere perso"
+ },
+ "https://www.weingut-zeimet-conen.de/": {
+  "status": "ok",
+  "ord": 616,
+  "provning": "weinprobe",
+  "utdrag": "nd edelbrande angeboten. gerne bieten wir ihnen auch eine weinprobe fur ihre gruppe an. bis zu 20 personen finden platz in unse"
+ },
+ "https://zehe-clauss.de/": {
+  "status": "ok",
+  "ord": 2057
+ },
+ "https://www.weinpause.de": {
+  "status": "fel",
+  "fel": "ReadTimeout"
  }
 }

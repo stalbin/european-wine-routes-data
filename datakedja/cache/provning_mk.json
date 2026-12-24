@@ -8,20 +8,12 @@
   "bokning": "book now",
   "pris": "max: 30 persons  price per person: 55 euro"
  },
- "https://chateaukamnik.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://mironvinarija.mk": {
   "status": "ok",
   "ord": 972,
   "provning": "tastings",
   "utdrag": "winery wines tastings our story reviews visit order book a tastin",
   "bokning": "reservation"
- },
- "https://www.stobiwinery.mk": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.lazarwinery.mk/": {
   "status": "ok",
@@ -44,14 +36,6 @@
   "bokning": "reservation",
   "pris": "tasting in the winery not available price: 25 euro per person minimu"
  },
- "https://mk.gdtikveswinery.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://wineryqueenmaria.com/mk": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://venec.mk": {
   "status": "ok",
   "ord": 663
@@ -59,10 +43,6 @@
  "https://www.movino.mk": {
   "status": "ok",
   "ord": 27
- },
- "http://www.winerypivka.com.mk": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.tikves.com.mk": {
   "status": "ok",
@@ -74,5 +54,25 @@
   "provningssida": "https://popovakula.com.mk/tasting/",
   "provning": "дегустации",
   "utdrag": "дегустации – попова кула"
+ },
+ "https://mk.gdtikveswinery.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://wineryqueenmaria.com/mk": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://chateaukamnik.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.winerypivka.com.mk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.stobiwinery.mk": {
+  "status": "fel",
+  "fel": "SSLError"
  }
 }

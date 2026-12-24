@@ -3,18 +3,6 @@
   "status": "ok",
   "ord": 574
  },
- "http://cramamircesti.md/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://vinariaialoveni.md/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.nectars.md/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.kazayak.com/": {
   "status": "ok",
   "ord": 48
@@ -27,10 +15,6 @@
   "status": "ok",
   "ord": 70
  },
- "http://karagani.md/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://bostavan.md/": {
   "status": "ok",
   "ord": 172
@@ -42,10 +26,6 @@
  "http://www.asconi.md/": {
   "status": "ok",
   "ord": 611
- },
- "https://basvinex.md/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://gitana.md/": {
   "status": "ok",
@@ -77,10 +57,6 @@
   "provningssida": "https://doinavin.md/en/winery-tour-razeni-near-chisinau/",
   "bokning": "booking",
   "pris": "(for example; the selection may vary with availability) 280 mdl per person ≈ €14 /"
- },
- "https://ha": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.maurt.md/": {
   "status": "ok",
@@ -126,10 +102,6 @@
   "status": "ok",
   "ord": 245
  },
- "https://vinariahincesti.md/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://denovie-group.com/": {
   "status": "ok",
   "ord": 2120
@@ -172,10 +144,6 @@
   "status": "ok",
   "ord": 135
  },
- "https://www.chirsovawine.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.viniatraian.md/": {
   "status": "ok",
   "ord": 671
@@ -187,10 +155,6 @@
  "https://vinum.md/": {
   "status": "ok",
   "ord": 1304
- },
- "https://www.vartely.md/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://goguwinery.md/": {
   "status": "ok",
@@ -226,10 +190,6 @@
   "utdrag": "agrici wine family winery & wine tastings in moldova discover the history of agrici win",
   "provningssida": "https://agrici.wine/wine-tastings/"
  },
- "http://novak.md/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://pripa.md/": {
   "status": "ok",
   "ord": 221
@@ -245,7 +205,47 @@
   "status": "ok",
   "ord": 874
  },
+ "https://ha": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.chirsovawine.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://cramamircesti.md/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://basvinex.md/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.nectars.md/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://vinariaialoveni.md/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://karagani.md/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vartely.md/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://novak.md/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "http://leuntea-vin.md/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinariahincesti.md/": {
   "status": "fel",
   "fel": "ConnectionError"
  }

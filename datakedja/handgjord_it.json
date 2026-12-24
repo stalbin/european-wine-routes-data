@@ -906,7 +906,8 @@
   "anmarkning": "Medlem i Movimento Turismo del Vino Marche",
   "lat": 43.275638,
   "lon": 13.003095,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "r11505608"
  },
  {
   "namn": "Benforte Di Giuliana Campolucci & C Sas",
@@ -1178,7 +1179,8 @@
   "anmarkning": "Winedering: Offre 3 degustazioni e visita alla cantina (bokning online)",
   "lat": 41.878599,
   "lon": 15.028849,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w352616754"
  },
  {
   "namn": "CM Centumbrie",
@@ -4290,7 +4292,8 @@
   ],
   "lat": 43.265998,
   "lon": 13.008695,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w449765252"
  },
  {
   "namn": "Societa Agricola La Staffa Di Baldi Riccardo E C. S.S",
@@ -7615,7 +7618,8 @@
   "anmarkning": "Attività: Experience, Degustazioni, Hospitality, Shop",
   "lat": 45.534445,
   "lon": 10.737399,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n8346179216"
  },
  {
   "namn": "Azienda Agricola Le Tende di Fortuna e Lucillini S.S.",
@@ -7803,7 +7807,8 @@
   "anmarkning": "Attività: Degustazioni, Shop",
   "lat": 45.531548,
   "lon": 10.769597,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n5597010052"
  },
  {
   "namn": "Cantina Caorsa",
@@ -8781,7 +8786,8 @@
   "anmarkning": "Attività: Degustazioni, Ristorazione, Shop",
   "lat": 45.38272,
   "lon": 10.815383,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w146011555"
  },
  {
   "namn": "Tenuta Bardali / Cantine Giubertoni",
@@ -10458,7 +10464,8 @@
   ],
   "lat": 39.589146,
   "lon": 8.900386,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w355965863"
  },
  {
   "namn": "Casa Grazia",
@@ -19551,7 +19558,8 @@
   "anmarkning": "Movimento Turismo del Vino.",
   "lat": 43.353189,
   "lon": 11.839196,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w722294241"
  },
  {
   "namn": "Villa La Ripa",
@@ -19684,7 +19692,8 @@
   "anmarkning": "Visite/degustazioni prenotabili via Winedering (bokning krävs)",
   "lat": 44.484169,
   "lon": 11.210135,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n14161946742"
  },
  {
   "namn": "Cantina Lodi Corazza",
@@ -20412,7 +20421,8 @@
   "anmarkning": "Visite: Solo su prenotazione; Orari: Lunedì 9-12 / 14-18; Martedì 9-12 / 14-18; Mercoledì 9-12 / 14-18; Giovedì 9-12 / 14-18; Venerdì 9-12 / 14-18; Sabato 9-12 / 14-17; Domenica Chiuso; Servizi: Animali domestici di piccola taglia, Azienda vitivinicola",
   "lat": 46.048318,
   "lon": 13.437352,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n5230118146"
  },
  {
   "namn": "Roi Clâr",
@@ -21470,7 +21480,8 @@
   "anmarkning": "Visite/degustazioni prenotabili via Winedering (bokning krävs)",
   "lat": 44.309838,
   "lon": 11.732908,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n4762418963"
  },
  {
   "namn": "Umberto Cesari",
@@ -22807,7 +22818,8 @@
   "anmarkning": "Medlem i Movimento Turismo del Vino Abruzzo | Winedering: Offre 3 degustazioni e visita alla cantina (bokning online)",
   "lat": 42.702316,
   "lon": 13.995048,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w1135716365"
  },
  {
   "namn": "Cerulli Spinozzi",
@@ -26365,8 +26377,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.prosecco.it/it/scheda-cantina/corvezzo/"
-  ],
-  "osm": "n8319856655"
+  ]
  },
  {
   "namn": "Ca' Dal Molin",
@@ -27210,7 +27221,8 @@
   "kallor": [
    "https://www.prosecco.it/it/scheda-cantina/frozza/"
   ],
-  "anmarkning": "Servizi: Vendita al dettaglio; Apertura al pubblico: Lunedì - Venerdì 8:30-12:30, 15:00-19:00 / Sabato 8:30-12:00"
+  "anmarkning": "Servizi: Vendita al dettaglio; Apertura al pubblico: Lunedì - Venerdì 8:30-12:30, 15:00-19:00 / Sabato 8:30-12:00",
+  "osm": "n12875619748"
  },
  {
   "namn": "Follador dal 1769",
@@ -27291,8 +27303,7 @@
   "kallor": [
    "https://www.coneglianovaldobbiadene.it/soci/frozza-az-agr/10554"
   ],
-  "anmarkning": "Socio Strada del Prosecco e Vini dei Colli Conegliano Valdobbiadene; Servizi: degustazione-vini, vendita-vini-al-dettaglio, visite-in-cantina; Orari: lun-sab 8:00-12:00 14:00-19:00; domenica chiuso",
-  "osm": "n12875619748"
+  "anmarkning": "Socio Strada del Prosecco e Vini dei Colli Conegliano Valdobbiadene; Servizi: degustazione-vini, vendita-vini-al-dettaglio, visite-in-cantina; Orari: lun-sab 8:00-12:00 14:00-19:00; domenica chiuso"
  },
  {
   "namn": "Furlan",
@@ -27339,7 +27350,8 @@
   "kallor": [
    "https://www.prosecco.it/it/scheda-cantina/gregoletto/"
   ],
-  "anmarkning": "Servizi: Vendita al dettaglio / Visita e degustazione; Apertura al pubblico: lunedì - venerdì 8:00-12:00, 13:30-17:30 / Sabato 9:00-12:00"
+  "anmarkning": "Servizi: Vendita al dettaglio / Visita e degustazione; Apertura al pubblico: lunedì - venerdì 8:00-12:00, 13:30-17:30 / Sabato 9:00-12:00",
+  "osm": "n10980860338"
  },
  {
   "namn": "GUIZZO CASA VINICOLA SAS E C.",
@@ -35436,8 +35448,7 @@
   "kallor": [
    "https://www.consorziogavi.com/produttori/"
   ],
-  "anmarkning": "Produttore, Consorzio Tutela del Gavi",
-  "osm": "n11903806463"
+  "anmarkning": "Produttore, Consorzio Tutela del Gavi"
  },
  {
   "namn": "LA PIASOLA DI DE PASQUALE MARCO",
@@ -36726,7 +36737,8 @@
   "anmarkning": "Visite/degustazioni prenotabili via Winedering (bokning krävs)",
   "lat": 46.033596,
   "lon": 9.366621,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n11037595653"
  },
  {
   "namn": "Azienda Agricola Concordia",
@@ -37030,7 +37042,8 @@
   "anmarkning": "Visite/degustazioni prenotabili via Winedering (bokning krävs)",
   "lat": 44.743922,
   "lon": 10.502878,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n13979903780"
  },
  {
   "namn": "OPERA|02",
@@ -37610,7 +37623,8 @@
   "anmarkning": "Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.720442,
   "lon": 8.38394,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n4511193158"
  },
  {
   "namn": "ATTILIO GHISOLFI s.s.a",
@@ -38193,7 +38207,8 @@
   "kallor": [
    "https://langhe.net/azienda/alice-bel-colle/"
   ],
-  "anmarkning": "Orario: 8:00 → 12:00 14:00 → 18:00; Vacanze: 25/12 → 06/01"
+  "anmarkning": "Orario: 8:00 → 12:00 14:00 → 18:00; Vacanze: 25/12 → 06/01",
+  "osm": "n4492746207"
  },
  {
   "namn": "Alterris",
@@ -39795,7 +39810,8 @@
   "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 0 - 60; Light lunch; Vigneti visitabili | Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.483291,
   "lon": 7.899609,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w257692420"
  },
  {
   "namn": "CANTINA DEL PINO AZ. AGR. Società Agricola Semplice",
@@ -40199,7 +40215,8 @@
   "anmarkning": "Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.770755,
   "lon": 8.033574,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w383709497"
  },
  {
   "namn": "CASCINA DELLE ROCCHE DI MONCUCCO",
@@ -43555,7 +43572,8 @@
   "anmarkning": "Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.726121,
   "lon": 8.080712,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w382138184"
  },
  {
   "namn": "GANCIA",
@@ -44906,7 +44924,8 @@
    "https://www.winedering.com/it/winery-cantina-la-bica_d3460",
    "https://www.langhevini.it/member/la-bioca-srl/"
   ],
-  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 5 - 50; Pernottamento"
+  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 5 - 50; Pernottamento",
+  "osm": "n14516947000"
  },
  {
   "namn": "La Bruciata",
@@ -45601,7 +45620,8 @@
   "anmarkning": "Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.718179,
   "lon": 8.084631,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n275603933"
  },
  {
   "namn": "MOLINO Az. Agr. S.S.",
@@ -45652,7 +45672,8 @@
   "anmarkning": "Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.622014,
   "lon": 7.974649,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w780395634"
  },
  {
   "namn": "MONFALLETTO Az. Agr. S.S. di G. e E. Cordero di M.",
@@ -47926,7 +47947,8 @@
   "anmarkning": "Socio vinificatore Consorzio Barolo Barbaresco Alba Langhe e Dogliani",
   "lat": 44.57817,
   "lon": 8.194622,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w380499425"
  },
  {
   "namn": "Rabajà di Bruno Rocca",
@@ -49467,7 +49489,8 @@
   "anmarkning": "Esperienze prenotabili online (winedering, 1)",
   "lat": 44.732858,
   "lon": 8.468722,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n4492631704"
  },
  {
   "namn": "Tère Rüse",
@@ -50570,7 +50593,9 @@
    "https://www.stradadelbarolo.it/associati/monchiero/"
   ],
   "anmarkning": "Giorni e orari: Su prenotazione; Chiusure annuali: Solo i giorni rossi; Prenotazione obbligatoria; Vendita diretta; Vigneti visitabili",
-  "osm": "w780395634"
+  "lat": 44.622014,
+  "lon": 7.974649,
+  "lage": "namn"
  },
  {
   "namn": "Monvino",
@@ -51673,7 +51698,8 @@
   "anmarkning": "Cantina con vendita vino (Consorzio Lugana); Visita guidata/degustazione prenotabile (Enoturismo in Lugana); regione ej angiven",
   "lat": 45.529491,
   "lon": 10.762096,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w546362351"
  },
  {
   "namn": "Citari",
@@ -52456,7 +52482,9 @@
    "https://www.consorziolugana.it/s/Enoturismo-in-Lugana.pdf"
   ],
   "anmarkning": "Cantina con vendita vino (Consorzio Lugana); Esperienze enoturistiche prenotabili (Enoturismo in Lugana)",
-  "osm": "n10068050827"
+  "lat": 45.444129,
+  "lon": 10.613201,
+  "lage": "namn"
  },
  {
   "namn": "One Piò",
@@ -52632,7 +52660,8 @@
   "anmarkning": "Cantina con vendita vino (Consorzio Lugana)",
   "lat": 45.439475,
   "lon": 10.620682,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n3352172251"
  },
  {
   "namn": "Pirenei",
@@ -52943,7 +52972,8 @@
   "anmarkning": "Cantina con vendita vino (Consorzio Lugana)",
   "lat": 45.431528,
   "lon": 10.638172,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n6860028315"
  },
  {
   "namn": "Tenuta Tosi",
@@ -53461,7 +53491,8 @@
   "anmarkning": "Winedering: Offre 1 degustazione e visita alla cantina (bokning online)",
   "lat": 42.984749,
   "lon": 10.814127,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w1343032783"
  },
  {
   "namn": "Poggio al Rigoloccio",
@@ -54196,7 +54227,8 @@
   "anmarkning": "Winedering: Offre 2 degustazioni e visita alla cantina (bokning online)",
   "lat": 42.664967,
   "lon": 11.254621,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w715601220"
  },
  {
   "namn": "Tenuta Belguardo",
@@ -54437,8 +54469,7 @@
    "https://movimentoturismovino.it/ansaldi-baglio-donna-franca/",
    "https://www.winedering.com/it/winery-donna-franca_d4610"
   ],
-  "anmarkning": "bokningsbara upplevelser via Winedering",
-  "osm": "w1497393602"
+  "anmarkning": "bokningsbara upplevelser via Winedering"
  },
  {
   "namn": "Baglio Curatolo Arini",
@@ -54621,7 +54652,8 @@
   "anmarkning": "orari: da Lunedì a Venerdì 9:00-13:00/15:30-18:00",
   "lat": 37.786691,
   "lon": 12.447223,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n7892009560"
  },
  {
   "namn": "Gandolfo Vini",
@@ -56749,8 +56781,7 @@
    "https://www.visitlmr.it/it/cantine/enrico-vaudano",
    "https://www.consorziodelroero.it/produttori/enrico-vaudano/"
   ],
-  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 1 - 50",
-  "osm": "w984915396"
+  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 1 - 50"
  },
  {
   "namn": "Enoteca Colli Astiani",
@@ -57113,7 +57144,8 @@
   "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 4 - 50; Light lunch",
   "lat": 44.781239,
   "lon": 8.213492,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n936955399"
  },
  {
   "namn": "Gran Collina",
@@ -58432,8 +58464,7 @@
   "kallor": [
    "https://www.visitlmr.it/it/cantine/vecchia-cantina-sociale-di-alice-bel-colle-e-sessame-d-asti-casa-bertalero"
   ],
-  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 0 - 100; Light lunch",
-  "osm": "n4492746207"
+  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 0 - 100; Light lunch"
  },
  {
   "namn": "Vicara",
@@ -58530,8 +58561,7 @@
   "kallor": [
    "https://www.visitlmr.it/it/cantine/viticoltori-associati-vinchio-vaglio-serra"
   ],
-  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 0 - 50",
-  "osm": "w1459864767"
+  "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 0 - 50"
  },
  {
   "namn": "iDivini",
@@ -61596,7 +61626,8 @@
   "anmarkning": "Winedering: Offre 5 degustazioni e visita alla cantina (bokning online)",
   "lat": 43.052554,
   "lon": 11.452577,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n9855789473"
  },
  {
   "namn": "Ferrini Bianca - Giodo",
@@ -61862,7 +61893,8 @@
   "anmarkning": "Winedering: Offre 4 degustazioni e visita alla cantina (bokning online)",
   "lat": 42.892336,
   "lon": 12.648913,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w983150403"
  },
  {
   "namn": "Cantina Le Cimate",
@@ -62231,7 +62263,8 @@
   "anmarkning": "Strada del Sagrantino. Orari: Da Lunedì a Venerdì: 9:00–12:30 / 14:30-17:00 apertura su prenotazione",
   "lat": 42.868114,
   "lon": 12.664441,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w529550094"
  },
  {
   "namn": "Tenuta ColFalco",
@@ -65899,8 +65932,7 @@
    "https://www.assovinisicilia.it/sulle-tracce-della-magna-via-francigena/",
    "https://www.winedering.com/it/winery-duca-di-salaparuta_d4765"
   ],
-  "anmarkning": "bokningsbara upplevelser via Winedering; orter skiljer mellan källor: Casteldaccia, Santa Flavia",
-  "osm": "n7892009560"
+  "anmarkning": "bokningsbara upplevelser via Winedering; orter skiljer mellan källor: Casteldaccia, Santa Flavia"
  },
  {
   "namn": "Feudo Disisa",
@@ -67219,7 +67251,8 @@
   "anmarkning": "Winedering: Offre 1 degustazione e visita alla cantina (bokning online)",
   "lat": 42.853814,
   "lon": 13.625627,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w545648991"
  },
  {
   "namn": "Vigneti Vallorani",
@@ -67929,7 +67962,8 @@
   "anmarkning": "endast konsortiemedlem; besök ej bekräftat",
   "lat": 40.41045,
   "lon": 17.530581,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n5336545047"
  },
  {
   "namn": "Azienda Agricola Altomonte",
@@ -69652,7 +69686,8 @@
   "anmarkning": "Socio Consorzio Tutela Roero (produttore)",
   "lat": 44.799597,
   "lon": 7.998602,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n5419620121"
  },
  {
   "namn": "Maiolo Renato",
@@ -69846,7 +69881,8 @@
   "anmarkning": "Cantina aperta per: Degustazioni, Vendite, Visite; Numero partecipanti: 0 - 16",
   "lat": 44.789012,
   "lon": 7.972769,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n10278130373"
  },
  {
   "namn": "Michele Brezzo",
@@ -72496,8 +72532,7 @@
   "kallor": [
    "https://www.consorziovinidiromagna.it/cantina/tre-monti/"
   ],
-  "anmarkning": "Medlem Consorzio Vini di Romagna",
-  "osm": "n4762418963"
+  "anmarkning": "Medlem Consorzio Vini di Romagna"
  },
  {
   "namn": "Trerè",
@@ -73567,7 +73602,8 @@
   "anmarkning": "Movimento Turismo del Vino.",
   "lat": 43.642902,
   "lon": 10.796935,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n8975122771"
  },
  {
   "namn": "Azienda Agricola Castelle",
@@ -73644,7 +73680,8 @@
   ],
   "lat": 41.184174,
   "lon": 14.689278,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w827598137"
  },
  {
   "namn": "Cantine Mustilli",
@@ -81515,8 +81552,7 @@
    "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/36787d5e-b421-4be6-a0e6-32ef935ef90d",
    "https://tourism.api.opendatahub.com/v1/ODHActivityPoi/e624cc08-79f6-4ab9-8c99-e384cc7e521e"
   ],
-  "anmarkning": "Führungen: Auf Anfrage; Weinverkauf: Montag&nbsp;- Freitag 8.30 - 12.00 Uhr und 13.30&nbsp;- 17.00 Uhr <br /> | Führungen: <p>Auf Anfrage</p>; Weinverkauf: <p>Montag - Freitag 8.30 - 12.00 Uhr und 13.30 - 17.00 Uhr <br /></p>",
-  "osm": "n13409110553"
+  "anmarkning": "Führungen: Auf Anfrage; Weinverkauf: Montag&nbsp;- Freitag 8.30 - 12.00 Uhr und 13.30&nbsp;- 17.00 Uhr <br /> | Führungen: <p>Auf Anfrage</p>; Weinverkauf: <p>Montag - Freitag 8.30 - 12.00 Uhr und 13.30 - 17.00 Uhr <br /></p>"
  },
  {
   "namn": "Manincor",
@@ -83030,7 +83066,8 @@
   "anmarkning": "Medlem i Movimento Turismo del Vino Abruzzo",
   "lat": 42.488546,
   "lon": 14.066876,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "r13324328"
  },
  {
   "namn": "Storiche Cantine Bosco Nestore",
@@ -83163,7 +83200,8 @@
   "anmarkning": "Medlem i Movimento Turismo del Vino Abruzzo",
   "lat": 42.212431,
   "lon": 13.912979,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n8084330236"
  },
  {
   "namn": "Tenuta Secolo IX",
@@ -84799,7 +84837,8 @@
   "anmarkning": "Casa spumantistica Trentodoc (ingen besöksinfo)",
   "lat": 46.08221,
   "lon": 11.148673,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n13159744222"
  },
  {
   "namn": "Ferrari Trento",
@@ -85393,7 +85432,8 @@
   "anmarkning": "Casa spumantistica Trentodoc (ingen besöksinfo)",
   "lat": 45.377257,
   "lon": 9.209752,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n5690750251"
  },
  {
   "namn": "Pedrotti Spumanti",
@@ -87553,7 +87593,8 @@
   "anmarkning": "Produttore, Consorzio Vini Valle d'Aosta",
   "lat": 45.755201,
   "lon": 7.048156,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w161202379"
  },
  {
   "namn": "Feudo di San Maurizio",
@@ -87740,7 +87781,8 @@
   "anmarkning": "Produttore, Consorzio Vini Valle d'Aosta",
   "lat": 45.718082,
   "lon": 7.277844,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n14006402002"
  },
  {
   "namn": "Le Grain",
@@ -88699,7 +88741,8 @@
   "anmarkning": "Offerta: Degustazioni; Orari: Lun - Ven 9/12.30 15.30/19, Sab 9/12.30",
   "lat": 45.51545,
   "lon": 10.894596,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n9461359760"
  },
  {
   "namn": "Cantina Valpolicella Negrar",
@@ -90451,7 +90494,8 @@
   "anmarkning": "Esperienze prenotabili online (winedering, 1)",
   "lat": 46.11208,
   "lon": 8.279654,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w943151934"
  },
  {
   "namn": "Sonia Giardini",
@@ -90515,7 +90559,8 @@
   "anmarkning": "Winedering: Offre 8 degustazioni e visita alla cantina (bokning online)",
   "lat": 43.567755,
   "lon": 13.185157,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n3674333270"
  },
  {
   "namn": "Mazzola Di Giobbi Manuel Az. Agr.",
@@ -90834,7 +90879,8 @@
   "anmarkning": "medlem i Movimento Turismo del Vino",
   "lat": 38.643937,
   "lon": 15.886007,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n12186743279"
  },
  {
   "namn": "Torre Zambra",

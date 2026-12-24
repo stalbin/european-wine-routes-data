@@ -278,10 +278,6 @@
   "utdrag": "producerar vitt, rose och rott vin. ​ vi erbjuder aven vinprovningar samt guidad tur med besok i var gardsbutik. ​ vi levere",
   "pris": "der se instagram! ​ priser: vinprovning 4 olika viner 395 sek/person ​ smakpr"
  },
- "https://www.tvaliljor.se": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.kullabergs.se": {
   "status": "ok",
   "ord": 1805,
@@ -356,5 +352,12 @@
   "provning": "tastings",
   "utdrag": "rs a range of seasonal experiences. private dinners, guided tastings, and curated pairings provide a deeper way to connect with",
   "provningssida": "https://www.thoravingard.com/experience"
+ },
+ "https://www.tvaliljor.se": {
+  "status": "ok",
+  "ord": 3715,
+  "provning": "vinprovningar",
+  "utdrag": "nna, huskvarna och jonkoping/asecs. alla vinprovningar och gardsforsaljning sker vid var produktionsanlaggning i r",
+  "bokning": "boka"
  }
 }

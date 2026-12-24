@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-23T06:04:02Z",
-    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "timestamp_osm_base": "2026-12-24T08:12:02Z",
+    "timestamp_areas_base": "2026-12-24T06:28:28Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6431,6 +6431,7 @@
   "lon": 6.8279269,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "22",
     "addr:postcode": "54346",
     "addr:street": "Am Rebenhang",
@@ -6445,6 +6446,7 @@
   "lon": 6.8281170,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "16",
     "addr:postcode": "54346",
     "addr:street": "Im Blumengarten",
@@ -6460,6 +6462,7 @@
   "lon": 6.8263896,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "1",
     "addr:postcode": "54346",
     "addr:street": "Im Blumengarten",
@@ -6505,6 +6508,7 @@
   "lon": 6.8256089,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "38",
     "addr:postcode": "54346",
     "addr:street": "Medardusstraße",
@@ -6532,6 +6536,7 @@
   "lon": 6.8258716,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "8",
     "addr:postcode": "54346",
     "addr:street": "Neustraße",
@@ -6550,6 +6555,7 @@
   "lon": 6.8278154,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "35",
     "addr:postcode": "54346",
     "addr:street": "Brückenstraße",
@@ -6570,6 +6576,7 @@
   "lon": 6.8262330,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "13",
     "addr:postcode": "54346",
     "addr:street": "Am Rebenhang",
@@ -6587,6 +6594,7 @@
   "lon": 6.8263589,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "10",
     "addr:postcode": "54346",
     "addr:street": "Neustraße",
@@ -6605,6 +6613,7 @@
   "lon": 6.8244358,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "26",
     "addr:postcode": "54346",
     "addr:street": "Medardusstraße",
@@ -12628,6 +12637,7 @@
   "lon": 6.8255000,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "2-4",
     "addr:postcode": "54346",
     "addr:street": "Am Rebenhang",
@@ -22288,6 +22298,7 @@
   "lon": 6.8214495,
   "tags": {
     "addr:city": "Mehring",
+    "addr:country": "DE",
     "addr:housenumber": "3",
     "addr:postcode": "54346",
     "addr:street": "Bachstraße",
@@ -35113,6 +35124,32 @@
     "name": "Weingut Bachtler",
     "shop": "wine",
     "website": "https://weingutbachtler.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 14514361216,
+  "lat": 50.9651302,
+  "lon": 11.7005124,
+  "tags": {
+    "addr:door": "-",
+    "addr:housenumber": "13",
+    "addr:street": "Dorfstraße",
+    "check_date": "2026-12-23",
+    "craft": "winery",
+    "description": "Das Weingut Wolfram Proppe (Wolfram & Wencke Proppe GbR) ist ein familiengeführtes Weingut aus dem Saale-Unstrut-Anbaugebiet mit Sitz in Löberschütz (Dorfstraße 13, 07751) nahe Jena.",
+    "email": "info@wolfram-proppe.de",
+    "internet_access": "no",
+    "name": "WEINGUT WOLFRAM PROPPE",
+    "opening_hours": "Tu 15:00-18:00; Sa 10:00-14:00",
+    "operator": "Wolfram Proppe und Wencke Proppe",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "036427 149773",
+    "website": "https://www.wolfram-proppe.de",
+    "wheelchair": "limited"
   }
 },
 {

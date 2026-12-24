@@ -3630,7 +3630,8 @@
   "anmarkning": "Grekiska: Κτήμα Νέμειον; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Δυνατότητα διαμονής, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Δευτέρα-Παρασκευή 8:00 – 16:00 Κυριακές και αργίες κλειστά",
   "lat": 37.829902,
   "lon": 22.65432,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w770853265"
  },
  {
   "namn": "Nicolas Repanis Winery",
@@ -4072,7 +4073,8 @@
   "anmarkning": "Οινοποιείο Αχαιών / Kintonis. Beskriver sig som 'επισκέψιμο οινοποιείο' (besöksvinery). Tel +30 26910 28062. OSM har 'Kintonis Winery' på annan plats (38.2335,22.1019).",
   "lat": 38.233272,
   "lon": 22.100788,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w770859033"
  },
  {
   "namn": "Karanikolas Winery",
@@ -4106,7 +4108,8 @@
   "anmarkning": "Αμπελώνες Ρίρα. 'Ο αμπελώνας είναι επισκέψιμος' (vingården kan besökas). Tel 26910 20123 / 22377.",
   "lat": 38.293759,
   "lon": 22.008685,
-  "lage": "ort"
+  "lage": "ort",
+  "osm": "n7195372423"
  },
  {
   "namn": "Rouvalis Winery",
@@ -4548,7 +4551,8 @@
   "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Tue–Sat 9:30–15:30, year-round; Booking (santoriniwinetours.com, kommersiell turarrangör): Appointment only — no walk-ins; 12-wine tasting ≥1 day ahead; Tastings (santoriniwinetours.com, kommersiell turarrangör): €40 (4 wines) / €80 (6 + vineyard walk) / €160 (12 incl. old vintages) — official",
   "lat": 36.371345,
   "lon": 25.439353,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n4418910291"
  },
  {
   "namn": "Koutsoyannopoulos Wine Museum (Volcan Wines)",

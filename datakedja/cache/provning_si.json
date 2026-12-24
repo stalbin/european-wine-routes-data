@@ -27,10 +27,6 @@
   "provningssida": "https://lepavida.wine/wine-tasting",
   "bokning": "book now"
  },
- "http://www.bregovi.si": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://vina-monvi.weebly.com": {
   "status": "ok",
   "ord": 33,
@@ -45,10 +41,6 @@
  "http://turizem-toplak.si/": {
   "status": "ok",
   "ord": 226
- },
- "http://www.anima-wine.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.burjaestate.com": {
   "status": "ok",
@@ -78,10 +70,6 @@
   "provningssida": "http://www.cultus.si/wine-tasting.html",
   "bokning": "booking"
  },
- "http://www.doraerzelj.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.bric-vino.si": {
   "status": "ok",
   "ord": 1479,
@@ -102,10 +90,6 @@
   "status": "ok",
   "ord": 887
  },
- "http://www.karlovcek.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://kmetija-cigoj.com": {
   "status": "ok",
   "ord": 313
@@ -125,10 +109,6 @@
  "http://www.jnk.si": {
   "status": "ok",
   "ord": 76
- },
- "http://www.kmetija-radikon.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.jeruzalempuklavec.si/": {
   "status": "ok",
@@ -193,10 +173,6 @@
   "status": "ok",
   "ord": 28
  },
- "http://www.nafa.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.kosovel.eu": {
   "status": "ok",
   "ord": 141
@@ -217,10 +193,6 @@
  "http://www.prikrcarju-osmica.si": {
   "status": "ok",
   "ord": 274
- },
- "http://www.soncniskol.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.steyer.si/index.php": {
   "status": "ok",
@@ -291,10 +263,6 @@
  "http://www.vina-vidus.si": {
   "status": "ok",
   "ord": 22
- },
- "http://www.martincic.si/kjesmo.htm#kjesmo": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.vinapoljsak.com": {
   "status": "ok",
@@ -418,10 +386,6 @@
   "status": "ok",
   "ord": 29
  },
- "https://malecnik.si/vinarstvo-in-vinotoc-mak/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vino-petric.com": {
   "status": "ok",
   "ord": 168,
@@ -479,10 +443,6 @@
   "utdrag": "aga kontakt navigacija domaca stran trgovina degustacija hisa penin nasa penina kosarica",
   "provningssida": "https://hisapeninfrangez.si/degustacija-penin-frangez/"
  },
- "https://svino.si/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://hlebec-kog.com/": {
   "status": "ok",
   "ord": 611
@@ -502,10 +462,6 @@
  "http://www.vinalisjak.si": {
   "status": "ok",
   "ord": 1168
- },
- "https://vina-kerin.si/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "https://turizempungracic.si/": {
   "status": "ok",
@@ -538,14 +494,6 @@
  "https://lovrec.com/": {
   "status": "ok",
   "ord": 912
- },
- "http://www.agroromana.si/vinarstvo/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "http://strancar.si": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://vino-gaube.si/sl/": {
   "status": "ok",
@@ -831,10 +779,6 @@
   "utdrag": "jka do sobote po predhodni rezervaciji. ogled kleti brez degustacije je 4 € na osebo. v ceni je vkljucen ddv. posamezna cena deg",
   "bokning": "rezerv"
  },
- "https://www.nakoncuvasi.si/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://rejavino.com": {
   "status": "ok",
   "ord": 390,
@@ -878,10 +822,6 @@
  "https://www.ostrouska-pelicon.com": {
   "status": "ok",
   "ord": 74
- },
- "https://www.pullus.si/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.posestvo-pintar.si": {
   "status": "ok",
@@ -943,10 +883,6 @@
   "provning": "wine tasting",
   "utdrag": "santei wine tasting place"
  },
- "https://www.sirkwine.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.princic.si": {
   "status": "ok",
   "ord": 3006
@@ -954,10 +890,6 @@
  "https://www.meumwinery.si/": {
   "status": "ok",
   "ord": 604
- },
- "https://www.td-kamnica.si/vinotoc-jost/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.smodis.eu/": {
   "status": "ok",
@@ -1068,10 +1000,6 @@
   "status": "ok",
   "ord": 57
  },
- "https://www.vinastoka.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.pulec.com": {
   "status": "ok",
   "ord": 1334,
@@ -1105,10 +1033,6 @@
   "status": "ok",
   "ord": 100
  },
- "https://www.vino-sibav.si": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.vrabci.si": {
   "status": "ok",
   "ord": 208,
@@ -1119,10 +1043,6 @@
  "https://www.vinamastnak.com/": {
   "status": "ok",
   "ord": 370
- },
- "https://www.klet-krsko.si/degustacije-in-ogledi": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.vinafabjan.si": {
   "status": "ok",
@@ -1188,8 +1108,88 @@
   "status": "ok",
   "ord": 470
  },
+ "http://www.karlovcek.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://svino.si/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.sirkwine.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.nafa.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.doraerzelj.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.kmetija-radikon.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinastoka.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bregovi.si": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.nakoncuvasi.si/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.soncniskol.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.anima-wine.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "https://www.rozengrunt.si/": {
   "status": "fel",
   "fel": "SSLError"
+ },
+ "https://www.vino-sibav.si": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pullus.si/": {
+  "status": "ok",
+  "ord": 2404
+ },
+ "https://vina-kerin.si/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://malecnik.si/vinarstvo-in-vinotoc-mak/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.klet-krsko.si/degustacije-in-ogledi": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.td-kamnica.si/vinotoc-jost/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.martincic.si/kjesmo.htm#kjesmo": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://strancar.si": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.agroromana.si/vinarstvo/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  }
 }

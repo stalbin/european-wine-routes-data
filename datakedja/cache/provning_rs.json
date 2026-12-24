@@ -36,10 +36,6 @@
   "status": "ok",
   "ord": 280
  },
- "https://vinarijamagaza.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
  "https://maurer.rs": {
   "status": "ok",
   "ord": 588,
@@ -54,17 +50,9 @@
   "provning": "degustacija",
   "utdrag": "sokolov zamak vinarija - degustacija vina 2026"
  },
- "https://www.krstacica.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.podrumradovanovic.rs": {
   "status": "ok",
   "ord": 341
- },
- "https://www.podrum-acanski.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.sapat.rs/": {
   "status": "ok",
@@ -77,21 +65,9 @@
   "utdrag": "a¡tu vinograda van naselja, uz dozu luksuza u vidu bazena i degustacije premijum vina. rezervacije za smea¡taj moa3⁄4ete izvra¡iti",
   "bokning": "rezerv"
  },
- "https://www.janucic.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.vimmid.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.quetwine.com/": {
   "status": "ok",
   "ord": 1
- },
- "https://www.belobrdo.com/": {
-  "status": "fel",
-  "fel": "HTTP 401"
  },
  "http://www.podrum-miljevic.co.rs/": {
   "status": "ok",
@@ -100,10 +76,6 @@
  "https://www.francuskavinarija.com/": {
   "status": "ok",
   "ord": 1487
- },
- "https://www.vinarijabrindza.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "http://vinarijaverkat.com": {
   "status": "ok",
@@ -132,10 +104,6 @@
   "status": "ok",
   "ord": 1928
  },
- "https://www.vinarijakm.rs/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinarijamitrovic.com/": {
   "status": "ok",
   "ord": 395
@@ -143,10 +111,6 @@
  "https://www.vinarijapetra.com/": {
   "status": "ok",
   "ord": 1056
- },
- "https://www.vinarijapodrumdanguba.rs/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.mataljvinarija.rs/": {
   "status": "ok",
@@ -192,17 +156,9 @@
   "status": "ok",
   "ord": 2338
  },
- "https://www.vinarijakis.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://podrumsukac.rs/": {
   "status": "ok",
   "ord": 370
- },
- "https://www.vinogradiurosevic.rs/": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.vinarija-acumincum.com/": {
   "status": "ok",
@@ -236,10 +192,6 @@
   "utdrag": "slanina, barena jaja, sir i hleb) 1.750rsd / osobi ili b. degustacija 5 vina (optimus, pinot grigio, lex rose, chardonnay barik",
   "pris": "gustacioni tanjir (sunka, slanina, barena jaja, sir i hleb) 1.750rsd / osobi ili b. de"
  },
- "https://www.dvasunca.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.vinarija-in.rs/": {
   "status": "ok",
   "ord": 110
@@ -261,6 +213,54 @@
  "https://www.vinum.rs/": {
   "status": "ok",
   "ord": 304
+ },
+ "https://www.vimmid.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.janucic.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.krstacica.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.podrum-acanski.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarijakis.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinarijakm.rs/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarijapodrumdanguba.rs/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.belobrdo.com/": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "https://www.vinogradiurosevic.rs/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinarijabrindza.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://vinarijamagaza.com/": {
+  "status": "ok",
+  "ord": 298
+ },
+ "https://www.dvasunca.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.vinarijadeuric.com/": {
   "status": "fel",

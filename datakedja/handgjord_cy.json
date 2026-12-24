@@ -323,7 +323,8 @@
   "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25422700, 99672104; Källan: kontakta vingården i förväg för att boka besök/provning | linoswines.com löser inte upp (DNS); linoswinery.com visar \"Website not configured\". Webb ej verifierad.",
   "lat": 34.838401,
   "lon": 32.809406,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w1109015187"
  },
  {
   "namn": "Malia Winery (KEO)",
@@ -507,7 +508,8 @@
   "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25942424, 99300166; Källan: kontakta vingården i förväg för att boka besök/provning | Turer och provningar (\"Tours & Tastings\"); kontakta för besök. Inga öppettider angivna.",
   "lat": 34.776703,
   "lon": 32.824201,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n4069907489"
  },
  {
   "namn": "Zenon Winery",
@@ -677,8 +679,7 @@
    "https://aesambelis.com/",
    "https://aesambelis.com/contact-us/"
   ],
-  "anmarkning": "Wine Route 7 (Mountainous Larnaca-Nicosia) enligt Wine Map of Cyprus (nov 2026); Tel: 22050015, 99335358, 99651361; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet för besök och provning året runt; provningssal; butik. Koordinat från kartmarkör på kontaktsidan.",
-  "osm": "n5002701624"
+  "anmarkning": "Wine Route 7 (Mountainous Larnaca-Nicosia) enligt Wine Map of Cyprus (nov 2026); Tel: 22050015, 99335358, 99651361; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet för besök och provning året runt; provningssal; butik. Koordinat från kartmarkör på kontaktsidan."
  },
  {
   "namn": "Dafermou Winery",

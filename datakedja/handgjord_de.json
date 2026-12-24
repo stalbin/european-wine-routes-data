@@ -3121,8 +3121,7 @@
   "anmarkning": "Übernachtung",
   "lat": 47.873841,
   "lon": 7.671136,
-  "lage": "adress",
-  "osm": "w451797287"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Schweizer",
@@ -4333,8 +4332,7 @@
   "anmarkning": "Vinothek",
   "lat": 49.857647,
   "lon": 10.187888,
-  "lage": "adress",
-  "osm": "n10833532833"
+  "lage": "adress"
  },
  {
   "namn": "Müller! Das Weingut und Weinhotel",
@@ -5006,8 +5004,7 @@
   "anmarkning": "Vinothek",
   "lat": 49.829237,
   "lon": 10.203561,
-  "lage": "adress",
-  "osm": "n6834240108"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Geßner",
@@ -5136,8 +5133,7 @@
   "anmarkning": null,
   "lat": 49.861883,
   "lon": 10.173815,
-  "lage": "kalla",
-  "osm": "w474660059"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Huller",
@@ -5705,8 +5701,7 @@
   "anmarkning": "Weinstube",
   "lat": 49.856533,
   "lon": 10.182702,
-  "lage": "adress",
-  "osm": "n11272967728"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Streng Inh. Tobias Streng",
@@ -7733,8 +7728,7 @@
   ],
   "lat": 50.021842,
   "lon": 7.116983,
-  "lage": "kalla",
-  "osm": "n4086883376"
+  "lage": "kalla"
  },
  {
   "namn": "Beckers Hotel, Restaurant und Weingut",
@@ -7873,8 +7867,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage gerne möglich.",
   "lat": 49.964555,
   "lon": 7.002726,
-  "lage": "kalla",
-  "osm": "n7149837375"
+  "lage": "kalla"
  },
  {
   "namn": "Bio-Weingut die Traubenhüter",
@@ -8320,8 +8313,7 @@
   ],
   "lat": 50.02708,
   "lon": 7.14763,
-  "lage": "kalla",
-  "osm": "n768053387"
+  "lage": "kalla"
  },
  {
   "namn": "Ferienweingut Herres",
@@ -8458,8 +8450,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.",
   "lat": 49.911416,
   "lon": 7.05669,
-  "lage": "kalla",
-  "osm": "n4776305281"
+  "lage": "kalla"
  },
  {
   "namn": "Ferienweingut Rainer Hirschen",
@@ -8790,8 +8781,7 @@
   "anmarkning": "Während der Saison: Von Dienstag bis Sonntag servieren wir Mittags bei schönen Wetter immer unsere Flammenkuchen und Salate. Unser Restaurant ist für Sie bis 22:00 Uhr geöffnet.; Außerhalb der Saison telefonisch vereinbare Proben. Tel. +49 6542 98610",
   "lat": 50.024147,
   "lon": 7.181979,
-  "lage": "kalla",
-  "osm": "n4119441353"
+  "lage": "kalla"
  },
  {
   "namn": "Inga Schmitt Weine",
@@ -9252,8 +9242,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich. Kommen Sie gerne vorbei, wir freuen uns auf Sie!; Straußwirtschaft/Winzerschänke: Geöffnet ab 09. Mai - Ende September, täglich ab 16.00 Uhr, Samstag, Sonntag und Feiertage ab 13.00 Uhr, Mittwoch Ruhetag.",
   "lat": 49.91593,
   "lon": 7.07669,
-  "lage": "kalla",
-  "osm": "n13586721956"
+  "lage": "kalla"
  },
  {
   "namn": "Rinke Weine",
@@ -9568,8 +9557,7 @@
   ],
   "lat": 50.02351,
   "lon": 7.11415,
-  "lage": "kalla",
-  "osm": "n4086883359"
+  "lage": "kalla"
  },
  {
   "namn": "Springiersbacher Hof",
@@ -10303,8 +10291,7 @@
   "anmarkning": "bitte vorher telefonisch anfragen Tel. +49 6542 4768",
   "lat": 50.0296,
   "lon": 7.14755,
-  "lage": "kalla",
-  "osm": "n4364328429"
+  "lage": "kalla"
  },
  {
   "namn": "Wein- u. Sektgut Thielen, Peter",
@@ -10912,8 +10899,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.; Kellerführung möglich; Weinprobe auf Englisch",
   "lat": 49.973682,
   "lon": 7.046257,
-  "lage": "kalla",
-  "osm": "n4357649119"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut & Sektmanufaktur Stephan Fischer",
@@ -10948,8 +10934,7 @@
   "anmarkning": "Ab Juli bis Ende Oktober Ab 18:00 Uhr Ruhetag: Sonntag und Montag",
   "lat": 49.98056,
   "lon": 7.089151,
-  "lage": "kalla",
-  "osm": "n4354713273"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut & Straußwirtschaft Burger",
@@ -11303,8 +11288,7 @@
   "anmarkning": "Öffnungszeiten auf Anfrage!",
   "lat": 49.771381,
   "lon": 6.780282,
-  "lage": "kalla",
-  "osm": "n4382571174"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Alfons Schmitz",
@@ -11497,8 +11481,7 @@
   ],
   "lat": 49.982214,
   "lon": 7.124943,
-  "lage": "kalla",
-  "osm": "w942848004"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Anja Lorenz",
@@ -12132,8 +12115,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.; Kellerführung möglich; Weinprobe auf Englisch",
   "lat": 49.879795,
   "lon": 6.999862,
-  "lage": "kalla",
-  "osm": "w644762945"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Bollig",
@@ -12609,8 +12591,7 @@
   "anmarkning": "Weinprobe auf Anfrage",
   "lat": 49.823345,
   "lon": 6.897226,
-  "lage": "kalla",
-  "osm": "n9431281835"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Christoph Koenen",
@@ -12699,8 +12680,7 @@
   "anmarkning": "VDP-Mitglied; Verkaufszeiten: Mo-Sa nach Vereinbarung",
   "lat": 50.04276,
   "lon": 7.12954,
-  "lage": "kalla",
-  "osm": "n4361825962"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Clemens-Ferdinand",
@@ -12734,8 +12714,7 @@
   "anmarkning": "Weinprobe auf Anfrage",
   "lat": 49.824469,
   "lon": 6.901274,
-  "lage": "kalla",
-  "osm": "n13188510823"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Clüsserath-Weiler",
@@ -13157,7 +13136,8 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.",
   "lat": 49.880713,
   "lon": 7.000011,
-  "lage": "kalla"
+  "lage": "kalla",
+  "osm": "w644762945"
  },
  {
   "namn": "Weingut Edgar Comes",
@@ -13258,8 +13238,7 @@
   "anmarkning": "Weinverkauf und Weinproben nach telefonischer Anmeldung möglich.",
   "lat": 49.564888,
   "lon": 6.375268,
-  "lage": "kalla",
-  "osm": "n4086834264"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Egon Müller-Scharzhof",
@@ -13765,8 +13744,7 @@
   ],
   "lat": 50.02457,
   "lon": 7.114566,
-  "lage": "kalla",
-  "osm": "n4086883378"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Forstmeister Geltz Zilliken",
@@ -14296,8 +14274,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.",
   "lat": 49.91397,
   "lon": 7.069835,
-  "lage": "kalla",
-  "osm": "w144736040"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Gerd Kettermann",
@@ -14368,8 +14345,7 @@
   "anmarkning": "Montag - Samstag nach telefonischer Absprache Ruhetag: Sonntag; DWI-Angebote: Gruppenbesuche, Lesehelfer für eine Saison einstellen, Weinprobe im Weinberg",
   "lat": 49.976066,
   "lon": 7.081033,
-  "lage": "kalla",
-  "osm": "n4356130693"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Geschwister Köwerich",
@@ -14618,7 +14594,7 @@
   "lat": 50.144391,
   "lon": 7.222546,
   "lage": "adress",
-  "osm": "n7953857121"
+  "osm": "n7954688497"
  },
  {
   "namn": "Weingut Göbel-Schleyer-Erben",
@@ -16863,8 +16839,7 @@
   "anmarkning": "Verkauf: jederzeit nach telefonischer Vereinbarung Straußwirtschaft an Christi Himmelfahrt und zum Oktoberweinfest geöffnet",
   "lat": 49.746801,
   "lon": 6.74652,
-  "lage": "kalla",
-  "osm": "n9293918796"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Krüger",
@@ -16971,8 +16946,7 @@
   "anmarkning": "Öffnungszeiten von April bis November Montag, Donnerstag, Freitag ab 17 Uhr Samstag / Sonntag ab 13 Uhr Brücken und Feiertage ab 13 Uhr Weinproben & Grill Events auf Anfrage Telefonischer Kontakt: +49 160 912 66 406",
   "lat": 50.02482,
   "lon": 7.17825,
-  "lage": "kalla",
-  "osm": "n4119441371"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Lehnert-Später",
@@ -18770,8 +18744,7 @@
   "anmarkning": "Bei Anfragen wenden Sie sich bitte telefonisch an +49 6542 4439.",
   "lat": 50.02775,
   "lon": 7.14749,
-  "lage": "kalla",
-  "osm": "n4364328428"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Peter Greif",
@@ -20818,8 +20791,7 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.",
   "lat": 49.866222,
   "lon": 6.939056,
-  "lage": "kalla",
-  "osm": "n2925680590"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Thielen-Prüm",
@@ -20853,7 +20825,8 @@
   "anmarkning": "Weinverkostungen sind auf Anfrage sehr gerne möglich.",
   "lat": 49.866045,
   "lon": 6.938666,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n2925680590"
  },
  {
   "namn": "Weingut Thiesen",
@@ -20887,8 +20860,7 @@
   "anmarkning": "Straußwirtschaft/Winzerschänke: 14. Mai - 21. Juni & 07. Aug. - 25. Okt., Fr. ab 17.00 Uhr, Sa. & So. ab 15.00 Uhr, Ruhetage Mo. - Do., Chr. Himmelfahrt & Fronleich- nam ab 13.00 Uhr geöffnet",
   "lat": 50.101049,
   "lon": 7.142879,
-  "lage": "adress",
-  "osm": "n3774122313"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Thomas Hoffmann",
@@ -21009,8 +20981,7 @@
   ],
   "lat": 49.864242,
   "lon": 6.934014,
-  "lage": "kalla",
-  "osm": "w231996092"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Toni Müller",
@@ -21077,7 +21048,8 @@
   "anmarkning": "Je nach Frühlingserwachen ist unser Hof von März oder April bis Ende Oktober täglich von 10 - 18 Uhr geöffnet. Weineinkauf kann in den Wintermonaten nach telefonischer Absprache stattfinden.",
   "lat": 50.024661,
   "lon": 7.179191,
-  "lage": "kalla"
+  "lage": "kalla",
+  "osm": "n4119441371"
  },
  {
   "namn": "Weingut Ulrich Göbel",
@@ -21798,8 +21770,7 @@
   ],
   "lat": 49.741173,
   "lon": 6.745119,
-  "lage": "kalla",
-  "osm": "n3205259307"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Wolfgang Mies",
@@ -23091,7 +23062,8 @@
   "anmarkning": "Weinstube von 14.00 Uhr bis 21.00 Uhr Winzerstübchen von 21.00 Uhr bis 01.00 Uhr Terrasse von 14.00 Uhr bis 21.00 Uhr",
   "lat": 50.023992,
   "lon": 7.182056,
-  "lage": "kalla"
+  "lage": "kalla",
+  "osm": "n4119441353"
  },
  {
   "namn": "Weinkellerei Doppeltes D - Weinduo",
@@ -24146,8 +24118,7 @@
   ],
   "lat": 49.886969,
   "lon": 7.766337,
-  "lage": "adress",
-  "osm": "n5555903872"
+  "lage": "adress"
  },
  {
   "namn": "Weingut & Gästehaus Merz",
@@ -27998,8 +27969,7 @@
   "anmarkning": "Angebote: Vinothek, Weinbar, Virtuelle Weinprobe, Gruppenbesuche, Sommelier-Tasting, Showküche, Online Versand ab Hof",
   "lat": 49.961529,
   "lon": 8.023435,
-  "lage": "kalla",
-  "osm": "n12444749689"
+  "lage": "kalla"
  },
  {
   "namn": "German Wine Group GWG GmbH",
@@ -28071,7 +28041,7 @@
   "lat": 49.051952,
   "lon": 7.951858,
   "lage": "adress",
-  "osm": "n12626327739"
+  "osm": "w301814532"
  },
  {
   "namn": "Gutsausschank Acham-Magin",
@@ -28268,8 +28238,7 @@
   "anmarkning": "Angebote: Gruppenbesuche",
   "lat": 49.270228,
   "lon": 8.103596,
-  "lage": "kalla",
-  "osm": "n8422470395"
+  "lage": "kalla"
  },
  {
   "namn": "Hinterbichler - Weingut",
@@ -29322,8 +29291,7 @@
   "anmarkning": null,
   "lat": 49.399631,
   "lon": 8.202581,
-  "lage": "adress",
-  "osm": "n1775322007"
+  "lage": "adress"
  },
  {
   "namn": "Sektkellerei Deidesheim GmbH & Co. KG",
@@ -29417,8 +29385,7 @@
   "anmarkning": null,
   "lat": 49.523612,
   "lon": 8.151124,
-  "lage": "adress",
-  "osm": "n14175505174"
+  "lage": "adress"
  },
  {
   "namn": "Spielmann-Schindler",
@@ -29802,8 +29769,7 @@
   "anmarkning": "Angebote: Vinothek",
   "lat": 49.372632,
   "lon": 8.165323,
-  "lage": "adress",
-  "osm": "w424274363"
+  "lage": "adress"
  },
  {
   "namn": "Vinothek/Gutsausschank Weingut Schwedhelm",
@@ -32414,7 +32380,8 @@
   "anmarkning": null,
   "lat": 49.372681,
   "lon": 8.164948,
-  "lage": "kalla"
+  "lage": "kalla",
+  "osm": "w424274363"
  },
  {
   "namn": "Weingut Eugen Eibel",
@@ -33240,8 +33207,7 @@
   "anmarkning": null,
   "lat": 49.610259,
   "lon": 8.16122,
-  "lage": "adress",
-  "osm": "n4419406629"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Gies-Düppel",
@@ -34004,8 +33970,7 @@
   "anmarkning": null,
   "lat": 49.462975,
   "lon": 8.261546,
-  "lage": "kalla",
-  "osm": "n4098998464"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Herbert Messmer",
@@ -35952,7 +35917,8 @@
   "anmarkning": null,
   "lat": 49.461602,
   "lon": 8.259902,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n4098998464"
  },
  {
   "namn": "Weingut Manfred Deimel & Sohn Gbr",
@@ -36084,8 +36050,7 @@
   "anmarkning": null,
   "lat": 49.552062,
   "lon": 8.238197,
-  "lage": "kalla",
-  "osm": "n13069716749"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Markus Braun",
@@ -36336,8 +36301,7 @@
   "anmarkning": null,
   "lat": 49.413579,
   "lon": 8.23891,
-  "lage": "adress",
-  "osm": "n5812309639"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Meyer",
@@ -42055,8 +42019,7 @@
   "anmarkning": "Führungen",
   "lat": 50.027685,
   "lon": 8.405734,
-  "lage": "adress",
-  "osm": "n2853556233"
+  "lage": "adress"
  },
  {
   "namn": "Weingut Hans Prinz",
@@ -43940,8 +43903,7 @@
   "anmarkning": "Angebote: Virtuelle Weinprobe",
   "lat": 49.772,
   "lon": 8.115,
-  "lage": "kalla",
-  "osm": "n8092356637"
+  "lage": "kalla"
  },
  {
   "namn": "Altes Weingut Moebus",
@@ -47886,8 +47848,7 @@
   "anmarkning": null,
   "lat": 49.84947,
   "lon": 8.35388,
-  "lage": "kalla",
-  "osm": "n12062578654"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Bürgermeister Hermann Weber Erbe",
@@ -49257,7 +49218,8 @@
   "anmarkning": "Angebote: Vinothek, Virtuelle Weinprobe, Weinbergsfahrten, Online Versand ab Hof, Radreisende willkommen",
   "lat": 49.96187,
   "lon": 8.02282,
-  "lage": "kalla"
+  "lage": "kalla",
+  "osm": "n12444749689"
  },
  {
   "namn": "Weingut Gernot und Thomas Michel Gbr",
@@ -51343,8 +51305,7 @@
   "anmarkning": null,
   "lat": 49.692911,
   "lon": 8.202624,
-  "lage": "kalla",
-  "osm": "n9936946705"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Mankel",
@@ -53356,8 +53317,7 @@
   "anmarkning": null,
   "lat": 49.619296,
   "lon": 8.219694,
-  "lage": "kalla",
-  "osm": "n1071605829"
+  "lage": "kalla"
  },
  {
   "namn": "Weingut Spies, Inh. Tobias Leib",
@@ -54890,7 +54850,8 @@
   "anmarkning": null,
   "lat": 49.7718,
   "lon": 8.11473,
-  "lage": "kalla"
+  "lage": "kalla",
+  "osm": "n8092356637"
  },
  {
   "namn": "Winzerhof Biegler",
@@ -55976,7 +55937,8 @@
   ],
   "lat": 50.965082,
   "lon": 11.700513,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n14514361216"
  },
  {
   "namn": "Weinhaus Altenburg Andrä",

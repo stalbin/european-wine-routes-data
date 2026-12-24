@@ -30,21 +30,9 @@
   "pris": "сетивни усещания за всеки участник. цена – 30 евро/човек (58,67 лв/човек) само след пр",
   "bokning": "reservation"
  },
- "http://www.dosalamos.net/index.php": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.burgozone.bg/": {
   "status": "ok",
   "ord": 9
- },
- "https://vinarna-nitchev.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://villavranya.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.kiossev-wine.eu/": {
   "status": "ok",
@@ -70,18 +58,6 @@
  "https://www.orbeliawinery.bg/": {
   "status": "ok",
   "ord": 837
- },
- "https://www.orbelus.bg/en/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.agrofitnes.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://vinarnanovoselo.bg/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.winemakeryclub.com/": {
   "status": "ok",
@@ -145,10 +121,6 @@
   "provningssida": "https://magurawinery.bg/tastings/",
   "pris": "в. ) 3 вина включва серии medium и premium €28.12 (55 лв.) на човек"
  },
- "https://www.borovitzawinery.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://www.haralambievi.com/": {
   "status": "ok",
   "ord": 310
@@ -159,5 +131,33 @@
   "provningssida": "https://daniels-plain.com/wine-tasting/",
   "provning": "wine tasting",
   "utdrag": "wine tasting - daniels plain"
+ },
+ "http://www.dosalamos.net/index.php": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.agrofitnes.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://villavranya.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinarna-nitchev.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vinarnanovoselo.bg/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.orbelus.bg/en/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.borovitzawinery.com/": {
+  "status": "ok",
+  "ord": 335
  }
 }

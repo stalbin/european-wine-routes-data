@@ -4273,7 +4273,8 @@
   "anmarkning": "Anmeldung erforderlich",
   "lat": 48.514168,
   "lon": 15.673222,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n6549919048"
  },
  {
   "namn": "Hagmann",
@@ -4574,8 +4575,7 @@
   "kallor": [
    "https://heurigenkalender.at/heuriger-zum-hauermandl-langenlois/"
   ],
-  "anmarkning": "Öffnungszeiten wenn ausg’steckt: Mo 16:00–24:00; Di 16:00–24:00; Mi 16:00–24:00; Do 16:00–24:00; Fr 16:00–24:00; Sa 16:00–24:00; So 16:00–24:00",
-  "osm": "n10836687762"
+  "anmarkning": "Öffnungszeiten wenn ausg’steckt: Mo 16:00–24:00; Di 16:00–24:00; Mi 16:00–24:00; Do 16:00–24:00; Fr 16:00–24:00; Sa 16:00–24:00; So 16:00–24:00"
  },
  {
   "namn": "Hiedler",
@@ -5977,7 +5977,8 @@
   "anmarkning": "Öffnungszeiten: Mo 08:00 – 17:00; Di 08:00 – 17:00; Mi 08:00 – 17:00; Do 08:00 – 17:00; Fr 08:00 – 17:00; Sa 08:00 – 12:00; So geschlossen; Fe geschlossen",
   "lat": 48.477045,
   "lon": 15.670362,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n10836687762"
  },
  {
   "namn": "Steininger",
@@ -6041,7 +6042,8 @@
   ],
   "lat": 48.411185,
   "lon": 15.72543,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n6284664586"
  },
  {
   "namn": "Strom",
@@ -6315,8 +6317,7 @@
   "kallor": [
    "https://heurigenkalender.at/weinbeisserei-hager-mollands/"
   ],
-  "anmarkning": "Öffnungszeiten wenn ausg’steckt: Mo Ruhetag; Di Ruhetag; Mi Ruhetag; Do 16:00–24:00; Fr 16:00–24:00; Sa 12:00–24:00; So 12:00–24:00",
-  "osm": "n6549919048"
+  "anmarkning": "Öffnungszeiten wenn ausg’steckt: Mo Ruhetag; Di Ruhetag; Mi Ruhetag; Do 16:00–24:00; Fr 16:00–24:00; Sa 12:00–24:00; So 12:00–24:00"
  },
  {
   "namn": "Weingut Am Heiligenstein Fam. Retzl",
@@ -7210,8 +7211,7 @@
   "kallor": [
    "https://www.donau.com/infrastruktur/weinbau-johann-walzer",
    "https://www.donau.com/infrastruktur/winzerhof-martin-walzer"
-  ],
-  "osm": "r7371329"
+  ]
  },
  {
   "namn": "Weinbau Maier",
@@ -7534,8 +7534,7 @@
    "https://www.donau.com/gastronomie/weingut-hermann-moser",
    "https://www.donau.com/infrastruktur/weingut-hermann-moser"
   ],
-  "anmarkning": "Öffnungszeiten: Tisch telefonisch reservieren / Do-So: ab 17.00 Uhr",
-  "osm": "n5913863687"
+  "anmarkning": "Öffnungszeiten: Tisch telefonisch reservieren / Do-So: ab 17.00 Uhr"
  },
  {
   "namn": "Weingut Kremser Agnes",
@@ -7695,7 +7694,8 @@
   "vinstuga": false,
   "kallor": [
    "https://www.donau.com/infrastruktur/weingut-sepp-moser"
-  ]
+  ],
+  "osm": "n5913863687"
  },
  {
   "namn": "Weingut Stadt Krems",
@@ -8958,8 +8958,7 @@
    "https://www.burgenland.info/dc/detail/POI/weinbar-vinothek-buschenschank-rebhof-sommer",
    "https://www.burgenland.info/dc/detail/POI/weingut-rebhof-sommer-4"
   ],
-  "anmarkning": "Öffnungszeiten: Mo,Di,Mi,Do,Fr,Sa,So 17:00-00:00 (2026-05-01–2026-08-30) | Mo,Mi,Do,Fr,Sa,So 17:00-00:00 (2026-09-01–2026-09-30) | Achtung Witterungsbedingte Öffnungszeiten!; Saison laut burgenland.info: Saison, Frühling, Sommer, Herbst || Öffnungszeiten: Weinabholung & Verkostung nach Vereinbarung.",
-  "osm": "n13914920412"
+  "anmarkning": "Öffnungszeiten: Mo,Di,Mi,Do,Fr,Sa,So 17:00-00:00 (2026-05-01–2026-08-30) | Mo,Mi,Do,Fr,Sa,So 17:00-00:00 (2026-09-01–2026-09-30) | Achtung Witterungsbedingte Öffnungszeiten!; Saison laut burgenland.info: Saison, Frühling, Sommer, Herbst || Öffnungszeiten: Weinabholung & Verkostung nach Vereinbarung."
  },
  {
   "namn": "Buschenschank Ritter",
@@ -13711,8 +13710,7 @@
    "https://www.burgenland.info/dc/detail/POI/die-winzerinnen-vom-see-gmbh",
    "https://www.burgenland.info/dc/detail/POI/heuriger-grammel-boscha"
   ],
-  "anmarkning": "Öffnungszeiten: In unserem Heurigen-Restaurant können unsere Gäste unsere Weine selbstständig laut Karte verkosten. Öffnungszeiten Heuriger: https://golserwein.at/grammel-boscha/ Für Verkostungen mit Winzer bitte um telefonische Anfrage! || Öffnungszeiten: Do,Fr,Sa,So 10:00-23:00 (2025-02-20–2025-11-30) | Mo,Di,Mi,Do,Fr,Sa,So 10:00-23:00 (2025-06-01–2025-09-28) | Do,Fr,Sa,So 10:00-23:00 (2025-09-29–2025-12-21) | Do,Fr,Sa,So 10:00-22:00 (2026-06-18–2026-06-21) | Do,Fr,Sa,So 10:00-22:00 (2026-10-29–2026-11-01) | Do,Fr,Sa,So 10:00-22:00 (2026-08-27–2026-; Saison laut burgenland.info: Ganzjährig",
-  "osm": "n5599657047"
+  "anmarkning": "Öffnungszeiten: In unserem Heurigen-Restaurant können unsere Gäste unsere Weine selbstständig laut Karte verkosten. Öffnungszeiten Heuriger: https://golserwein.at/grammel-boscha/ Für Verkostungen mit Winzer bitte um telefonische Anfrage! || Öffnungszeiten: Do,Fr,Sa,So 10:00-23:00 (2025-02-20–2025-11-30) | Mo,Di,Mi,Do,Fr,Sa,So 10:00-23:00 (2025-06-01–2025-09-28) | Do,Fr,Sa,So 10:00-23:00 (2025-09-29–2025-12-21) | Do,Fr,Sa,So 10:00-22:00 (2026-06-18–2026-06-21) | Do,Fr,Sa,So 10:00-22:00 (2026-10-29–2026-11-01) | Do,Fr,Sa,So 10:00-22:00 (2026-08-27–2026-; Saison laut burgenland.info: Ganzjährig"
  },
  {
   "namn": "ETL wine and spirits GmbH",
@@ -13936,8 +13934,7 @@
   "kallor": [
    "https://www.burgenland.info/dc/detail/POI/heuriger-zum-heideboden-6"
   ],
-  "anmarkning": "Öffnungszeiten: Fr,Sa,So 16:00-23:00 (2026-06-12–2026-06-14) | Di,Mi 17:00-23:00 (2026-07-07–2026-07-08) | Fr,Sa 16:00-23:00 (2026-11-13–2026-11-14) | Fr,Sa,So 16:00-23:00 (2026-10-09–2026-10-11) | Sa,So 17:00-23:00 (2026-07-11–2026-07-12) | Do,Fr,Sa,So 16:00-23:00 (2026-05-14–2026-05-17) | Fr,Sa,So 16:00-23:00 (20; Saison laut burgenland.info: Ganzjährig",
-  "osm": "n3678301025"
+  "anmarkning": "Öffnungszeiten: Fr,Sa,So 16:00-23:00 (2026-06-12–2026-06-14) | Di,Mi 17:00-23:00 (2026-07-07–2026-07-08) | Fr,Sa 16:00-23:00 (2026-11-13–2026-11-14) | Fr,Sa,So 16:00-23:00 (2026-10-09–2026-10-11) | Sa,So 17:00-23:00 (2026-07-11–2026-07-12) | Do,Fr,Sa,So 16:00-23:00 (2026-05-14–2026-05-17) | Fr,Sa,So 16:00-23:00 (20; Saison laut burgenland.info: Ganzjährig"
  },
  {
   "namn": "Holzhammer Der Heurige",
@@ -14612,8 +14609,7 @@
   "kallor": [
    "https://www.burgenland.info/dc/detail/POI/weinbau-horst-georg-schmelzer"
   ],
-  "anmarkning": "Öffnungszeiten: Verkostungen, sowie Betriebsbesichtigungen mit Führung sind nach telefonischer Vereinbarung möglich.",
-  "osm": "w587914837"
+  "anmarkning": "Öffnungszeiten: Verkostungen, sowie Betriebsbesichtigungen mit Führung sind nach telefonischer Vereinbarung möglich."
  },
  {
   "namn": "Weinbau Tschida Angerhof",
@@ -15295,8 +15291,7 @@
   "kallor": [
    "https://www.burgenland.info/dc/detail/POI/weingut-andreas-gsellmann"
   ],
-  "anmarkning": "Öffnungszeiten: Sa 09:00-12:00 (2026-06-13–2026-06-13) | Sa 16:00-20:00 (2026-06-13–2026-06-13) | Nach telefonischer Vereinbarung!",
-  "osm": "n4220794481"
+  "anmarkning": "Öffnungszeiten: Sa 09:00-12:00 (2026-06-13–2026-06-13) | Sa 16:00-20:00 (2026-06-13–2026-06-13) | Nach telefonischer Vereinbarung!"
  },
  {
   "namn": "Weingut Gsellmann Ilse & Christine",
@@ -15312,7 +15307,8 @@
   "kallor": [
    "https://www.burgenland.info/dc/detail/POI/weingut-matthias-ilse-gsellmann"
   ],
-  "anmarkning": "Öffnungszeiten: Gerne bieten wir Weinverkostungen nach telefonischer Vereinbarung an!"
+  "anmarkning": "Öffnungszeiten: Gerne bieten wir Weinverkostungen nach telefonischer Vereinbarung an!",
+  "osm": "n4220794481"
  },
  {
   "namn": "Weingut Göschl & Töchter",
@@ -15328,8 +15324,7 @@
   "kallor": [
    "https://www.burgenland.info/dc/detail/POI/weingut-goeschl-1"
   ],
-  "anmarkning": "Öffnungszeiten: Für Verkostungen und Weingutsbesichtigungen bitten wir um vorherige Terminvereinbarung per Telefon oder E-Mail.",
-  "osm": "n3695009480"
+  "anmarkning": "Öffnungszeiten: Für Verkostungen und Weingutsbesichtigungen bitten wir um vorherige Terminvereinbarung per Telefon oder E-Mail."
  },
  {
   "namn": "Weingut HAFNER bio/koscher",
@@ -16032,7 +16027,7 @@
    "https://www.burgenland.info/dc/detail/POI/weingut-georg-katharina-preisinger-1"
   ],
   "anmarkning": "Öffnungszeiten: Sa 11:00-18:00 (2025-10-18–2025-10-18) | Sa 14:00-20:00 (2026-10-10–2026-10-10) | Sa 14:00-20:00 (2026-12-12–2026-12-12) | Sa 14:00-20:00 (2026-03-14–2026-03-14) | Sa 14:00-20:00 (2026-07-11–2026-07-11) | Fr 11:00-16:00 (2026-05-01–2026-05-01) | Sa 10:00-20:00 (2026-05-09–2026-05-09) | Fr 10:00-18:0",
-  "osm": "w422439831"
+  "osm": "w587914837"
  },
  {
   "namn": "Weingut Pöckl",
@@ -16065,8 +16060,7 @@
   "kallor": [
    "https://www.burgenland.info/dc/detail/POI/weingut-renner-rennersistas-1"
   ],
-  "anmarkning": "Öffnungszeiten: Sa 16:00-23:00 (2026-06-06–2026-06-06) | Fr 17:00-19:00 (2026-10-09–2026-10-09) | Fr 17:00-19:00 (2026-07-10–2026-07-10) | Fr 17:00-19:00 (2026-12-11–2026-12-11) | Fr 17:00-19:00 (2026-05-08–2026-05-08) | Fr 15:00-18:00 (2026-05-19–2026-12-20) | Für Weingutsbesichtigungen und Degustationen bitten wi",
-  "osm": "w361116646"
+  "anmarkning": "Öffnungszeiten: Sa 16:00-23:00 (2026-06-06–2026-06-06) | Fr 17:00-19:00 (2026-10-09–2026-10-09) | Fr 17:00-19:00 (2026-07-10–2026-07-10) | Fr 17:00-19:00 (2026-12-11–2026-12-11) | Fr 17:00-19:00 (2026-05-08–2026-05-08) | Fr 15:00-18:00 (2026-05-19–2026-12-20) | Für Weingutsbesichtigungen und Degustationen bitten wi"
  },
  {
   "namn": "Weingut Riepl",
@@ -18973,8 +18967,7 @@
    "https://steiermark.wine/winzersuche/detail/392/weingut-bernd-stelzl/",
    "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Weingut-Stelzl-Hirritschberg_isd_62768"
   ],
-  "anmarkning": "Öffnungszeiten laut Wein Steiermark: Öffnungszeiten Buschenschank Genauere Informationen zu den Buschenschankzeiten siehe Webseite Montag 16:00 – 22:00 Dienstag 16:00 – 22:00 Freitag 14:00 – 22:00 Samstag 14:00 – 22:00 Öffnungszeiten Ab-Hof Verkauf Nach Vereinbarung auch außerhalb der Öffnungszeiten möglich. Montag 10:00 – 17:00 Dienstag 10:00 – 17:00 Mittwoch 10:00 – 17:00 Donnerstag; Angebote: Online-Shop, Ab-Hof Verkauf || Öffnungszeiten laut steiermark.com: Um telefonische Voranmeldung wird gebeten. 10.11.2026 - 08.03.2027 Montag - Freitag 09:00 - 17:00 Uhr",
-  "osm": "w216975579"
+  "anmarkning": "Öffnungszeiten laut Wein Steiermark: Öffnungszeiten Buschenschank Genauere Informationen zu den Buschenschankzeiten siehe Webseite Montag 16:00 – 22:00 Dienstag 16:00 – 22:00 Freitag 14:00 – 22:00 Samstag 14:00 – 22:00 Öffnungszeiten Ab-Hof Verkauf Nach Vereinbarung auch außerhalb der Öffnungszeiten möglich. Montag 10:00 – 17:00 Dienstag 10:00 – 17:00 Mittwoch 10:00 – 17:00 Donnerstag; Angebote: Online-Shop, Ab-Hof Verkauf || Öffnungszeiten laut steiermark.com: Um telefonische Voranmeldung wird gebeten. 10.11.2026 - 08.03.2027 Montag - Freitag 09:00 - 17:00 Uhr"
  },
  {
   "namn": "Weingut Bernhard Muster - Trautenhof",
@@ -19237,8 +19230,7 @@
   "kallor": [
    "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Weingut-Ertl-Ehmannkeller_isd_62454"
   ],
-  "anmarkning": "Öffnungszeiten laut steiermark.com: 01.01.2026 - 31.12.2026 Samstag, Sonntag 11:00 - 20:00 Uhr",
-  "osm": "w188557906"
+  "anmarkning": "Öffnungszeiten laut steiermark.com: 01.01.2026 - 31.12.2026 Samstag, Sonntag 11:00 - 20:00 Uhr"
  },
  {
   "namn": "Weingut Erwin Sabathi",
@@ -20966,7 +20958,8 @@
   ],
   "lat": 46.668057,
   "lon": 15.494205,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w216729895"
  },
  {
   "namn": "Weingut Tschermonegg",
@@ -21016,7 +21009,8 @@
   ],
   "lat": 46.684094,
   "lon": 15.622362,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w210569408"
  },
  {
   "namn": "Weingut Wechtitsch Zuser",
@@ -27869,7 +27863,8 @@
   "anmarkning": "Öffnungszeiten laut Wein Steiermark: Öffnungszeiten Buschenschank Keine Öffnungszeiten vorhanden Öffnungszeiten Ab-Hof Verkauf Sonn- & Feiertags geschlossen Dienstag 9:00 – 12:00 Mittwoch 9:00 – 12:00 Donnerstag 9:00 – 12:00 Freitag 9:00 – 12:00 Samstag 9:00 – 12:00; Angebote: Online-Shop, Ab-Hof Verkauf, Weintouristische Angebote, Verkostungen",
   "lat": 47.170903,
   "lon": 16.032398,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "r5960806"
  },
  {
   "namn": "Weinbau & Buschenschank Nagl-Hiebaum",
@@ -28721,7 +28716,8 @@
   "anmarkning": "Angebote: Online-Shop, Ab-Hof Verkauf, Weintouristische Angebote, Gastronomie, Zimmer",
   "lat": 46.765282,
   "lon": 15.967439,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n5084532031"
  },
  {
   "namn": "Weingut Edelsbrunner",
@@ -28820,7 +28816,8 @@
   "anmarkning": "Angebote: Online-Shop, Ab-Hof Verkauf, Weintouristische Angebote, Gastronomie, Verkostungen",
   "lat": 46.956569,
   "lon": 16.0012,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w371954254"
  },
  {
   "namn": "Weingut Frauwallner Straden",
@@ -28870,7 +28867,8 @@
   "anmarkning": "Öffnungszeiten laut Wein Steiermark: Öffnungszeiten Buschenschank Keine Öffnungszeiten vorhanden Öffnungszeiten Ab-Hof Verkauf Montag, Sonn- und Feiertags nach telefonischer Vereinbarung Dienstag 10:00 – 18:00 Mittwoch 10:00 – 18:00 Donnerstag 10:00 – 18:00 Freitag 10:00 – 18:00 Samstag 10:00 – 18:00; Angebote: Online-Shop, Ab-Hof Verkauf, Weintouristische Angebote, Verkostungen",
   "lat": 46.777696,
   "lon": 15.931061,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n5084519079"
  },
  {
   "namn": "Weingut Gschaar",
@@ -29199,7 +29197,8 @@
   "anmarkning": "Angebote: Online-Shop, Ab-Hof Verkauf",
   "lat": 46.763853,
   "lon": 15.941343,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n4882868289"
  },
  {
   "namn": "Weingut Schuster-Tegel",
@@ -29699,7 +29698,8 @@
   "anmarkning": "Öffnungszeiten laut Wein Steiermark: Öffnungszeiten Buschenschank Keine Öffnungszeiten vorhanden Öffnungszeiten Ab-Hof Verkauf Weinverkauf auch gerne außerhalb der Öffnungszeiten möglich, dafür bitte anrufen unter 0664/2207411 Montag 10:00 – 15:00 Dienstag 10:00 – 15:00 Donnerstag 10:00 – 15:00 Freitag 10:00 – 15:00 Samstag 09:00 – 14:00; Angebote: Online-Shop, Ab-Hof Verkauf, Weintouristische Angebote, Gastronomie, Verkostungen",
   "lat": 47.138471,
   "lon": 16.025132,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n9376006441"
  },
  {
   "namn": "Weinhof Platzer",
@@ -30586,7 +30586,7 @@
    "https://heurigenkalender.at/heuriger-mang-weissenkirchen-in-der-wachau/"
   ],
   "anmarkning": "Vinea Wachau: Ab Hof | Öffnungszeiten wenn ausg’steckt: Mo 12:00–24:00; Di 12:00–24:00; Mi 12:00–24:00; Do 12:00–24:00; Fr 12:00–24:00; Sa 12:00–24:00; So 12:00–24:00",
-  "osm": "n8711756955"
+  "osm": "n8760904823"
  },
  {
   "namn": "Johannes Glück",
@@ -31120,8 +31120,7 @@
    "https://www.donau.com/gastronomie/weinbau-leopold-u-margit-weidinger",
    "https://www.donau.com/infrastruktur/weinbau-leopold-u-margit-weidinger"
   ],
-  "anmarkning": "Ab-Hof-Verkauf",
-  "osm": "n6591702088"
+  "anmarkning": "Ab-Hof-Verkauf"
  },
  {
   "namn": "Weinbau Ottmann",
@@ -31497,8 +31496,7 @@
    "https://www.donau.com/infrastruktur/weingut-johann-donabaum",
    "https://heurigenkalender.at/weingut-christoph-donabaum-spitz-an-der-donau/"
   ],
-  "anmarkning": "Vinea Wachau: Ab Hof | Ab-Hof-Verkauf | Nächste Aussteckzeit: ab Fr, 5. Februar 2027",
-  "osm": "n4558628294"
+  "anmarkning": "Vinea Wachau: Ab Hof | Ab-Hof-Verkauf | Nächste Aussteckzeit: ab Fr, 5. Februar 2027"
  },
  {
   "namn": "Weingut Der Haslinger",
@@ -32490,8 +32488,7 @@
    "https://www.vinea-wachau.at/mywachau/betriebe/betriebs-details/myw_company/weingut-rudi-pichler",
    "https://www.donau.com/infrastruktur/weingut-rudi-pichler"
   ],
-  "anmarkning": "Vinea Wachau: Ab Hof",
-  "osm": "w171763491"
+  "anmarkning": "Vinea Wachau: Ab Hof"
  },
  {
   "namn": "Weingut Rudi Schrey",
@@ -32867,8 +32864,7 @@
    "https://www.vinea-wachau.at/mywachau/betriebe/betriebs-details/myw_company/weinhauer-brustbauer",
    "https://heurigenkalender.at/weinhauer-brustbauer-duernstein/"
   ],
-  "anmarkning": "Vinea Wachau: Heuriger | Öffnungszeiten wenn ausg’steckt: Mo Ruhetag; Di Ruhetag; Mi Ruhetag; Do Ruhetag; Fr 12:00–24:00; Sa 12:00–24:00; So 12:00–24:00",
-  "osm": "n6404563954"
+  "anmarkning": "Vinea Wachau: Heuriger | Öffnungszeiten wenn ausg’steckt: Mo Ruhetag; Di Ruhetag; Mi Ruhetag; Do Ruhetag; Fr 12:00–24:00; Sa 12:00–24:00; So 12:00–24:00"
  },
  {
   "namn": "Weinhauerei 378",
@@ -34694,8 +34690,7 @@
   "kallor": [
    "https://www.donau.com/infrastruktur/weingut-anton-bauer",
    "https://www.donau.com/infrastruktur/weingut-josef-bauer"
-  ],
-  "osm": "w503198297"
+  ]
  },
  {
   "namn": "Weingut Arkadenhof Hausdorf",
@@ -34928,8 +34923,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.donau.com/infrastruktur/weingut-familie-schuster-wohnen-beim-wein-am-wagram"
-  ],
-  "osm": "n4882868289"
+  ]
  },
  {
   "namn": "Weingut Franz Anton Mayer",
@@ -35022,8 +35016,7 @@
   "vinstuga": false,
   "kallor": [
    "https://www.donau.com/infrastruktur/weingut-harald-ernst"
-  ],
-  "osm": "n13818483145"
+  ]
  },
  {
   "namn": "Weingut Heiderer-Mayer",
@@ -37395,7 +37388,8 @@
   "anmarkning": "Weinviertel DAC: Ab-Hof-Verkauf",
   "lat": 48.713274,
   "lon": 16.112527,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w449244291"
  },
  {
   "namn": "Donn",
@@ -38055,7 +38049,8 @@
   "anmarkning": "Weinviertel DAC: Ab-Hof-Verkauf",
   "lat": 48.414106,
   "lon": 16.638908,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n13057463676"
  },
  {
   "namn": "Gewölbeheuriger Retz",
@@ -39989,7 +39984,8 @@
   "anmarkning": "Weinviertel DAC: Ab-Hof-Verkauf",
   "lat": 48.415002,
   "lon": 16.632728,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n13057441128"
  },
  {
   "namn": "Reinthaler",
@@ -40633,7 +40629,8 @@
   "anmarkning": "Weinviertel DAC: Ab-Hof-Verkauf",
   "lat": 48.440105,
   "lon": 16.129717,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w533527525"
  },
  {
   "namn": "Stöger",

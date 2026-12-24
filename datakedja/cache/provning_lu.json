@@ -38,10 +38,6 @@
   "utdrag": "nce l-5401 ahn t: +352760208 info@cavesberna.lu ​ weinproben nach vereinbarung bis maximal 12 personen. ©2026 by caves",
   "bokning": "nach vereinbarung"
  },
- "http://www.chateau-de-schengen.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.haeremillen.lu": {
   "status": "ok",
   "ord": 763
@@ -77,10 +73,6 @@
  "http://www.krier-welbes.lu": {
   "status": "ok",
   "ord": 88
- },
- "http://www.legill.lu": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://benoitclaude.lu/": {
   "status": "ok",
@@ -127,14 +119,6 @@
   "provning": "degustations",
   "utdrag": "accueil sommelier et maison prestations degustations offres speciales la presse references contact aller au"
  },
- "https://www.bernard-massard.lu": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.bernard-massard.lu/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.caves-kox.lu/": {
   "status": "ok",
   "ord": 360
@@ -146,10 +130,6 @@
   "utdrag": "rds with a tasting. ⇒ corporate workshop with discovery & wine tasting, winemaker's aperitif or wine and cheese pairing room h",
   "bokning": "reservation",
   "pris": "tasting : \"entre bulles et vignes\" 1 cremant and 1 wine €15 incl. vat per perso"
- },
- "https://www.schumacher-knepper.lu/index.php/de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.mathes.lu": {
   "status": "ok",
@@ -238,5 +218,25 @@
   "provning": "weinprobe",
   "utdrag": ") und vom 15. - 30. august 2026 (inklusive). verkostung | weinprobe auf anfrage ( mkohll@pt.lu , t: +352 26 74 77 72) sitzpl",
   "bokning": "nach vereinbarung"
+ },
+ "https://www.schumacher-knepper.lu/index.php/de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.chateau-de-schengen.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.legill.lu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bernard-massard.lu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bernard-massard.lu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
  }
 }

@@ -20,20 +20,8 @@
   "bokning": "rezerv",
   "pris": "janika, caberne sauvignon) cena: 15 €"
  },
- "http://www.ag-travel.org": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.facebook.com/profile.php?id=100023152166477": {
   "status": "andras"
- },
- "http://www.sivric.net": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vilinka.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.z-keza.com/": {
   "status": "ok",
@@ -42,10 +30,6 @@
  "https://www.podrumivukoje1982.com/": {
   "status": "ok",
   "ord": 532
- },
- "http://www.obzor.medjugorje.tel.net.ba": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.knebuwinery.com/": {
   "status": "ok",
@@ -134,6 +118,22 @@
  "http://www.brkic.ba": {
   "status": "ok",
   "ord": 330
+ },
+ "http://www.sivric.net": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vilinka.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ag-travel.org": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.obzor.medjugorje.tel.net.ba": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.puntarwines.com/": {
   "status": "fel",

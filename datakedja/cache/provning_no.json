@@ -5,10 +5,6 @@
  "https://www.instagram.com/husabo_vingard/": {
   "status": "andras"
  },
- "https://lerkekasa.no": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.vestavin.no": {
   "status": "ok",
   "ord": 240
@@ -44,5 +40,9 @@
  "https://www.egge.as": {
   "status": "ok",
   "ord": 393
+ },
+ "https://lerkekasa.no": {
+  "status": "fel",
+  "fel": "SSLError"
  }
 }

@@ -9,14 +9,6 @@
   "provning": "degustacija",
   "utdrag": "renginiai | vyno degustacija. aperityvas"
  },
- "http://www.ceslovovynas.lt/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://shop.gerimetai.lt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.memeliovynas.lt": {
   "status": "ok",
   "ord": 10
@@ -56,5 +48,13 @@
  "https://www.saulesmidus.lt": {
   "status": "ok",
   "ord": 413
+ },
+ "https://shop.gerimetai.lt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ceslovovynas.lt/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  }
 }

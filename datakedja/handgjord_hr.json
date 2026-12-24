@@ -1338,7 +1338,8 @@
   ],
   "lat": 43.181718,
   "lon": 16.671232,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n6003335158"
  },
  {
   "namn": "PZ Svirče",
@@ -3484,7 +3485,8 @@
   ],
   "lat": 45.335787,
   "lon": 13.734992,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n8698416470"
  },
  {
   "namn": "Radanovic Winery",
@@ -4375,8 +4377,7 @@
    "https://www.openstreetmap.org/node/8698416470"
   ],
   "anmarkning": "Producentregister Udruženje vinarstva HGK (vinacroatia.hr); ingen besöksinformation i källan",
-  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
-  "osm": "n8698416470"
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)"
  },
  {
   "namn": "Vina Siljan",
@@ -6005,7 +6006,8 @@
   "anmarkning": "Producentregister Udruženje vinarstva HGK (vinacroatia.hr); ingen besöksinformation i källan",
   "lat": 46.501099,
   "lon": 16.284904,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w380626110"
  },
  {
   "namn": "Cmrečnjak",
@@ -6111,7 +6113,8 @@
   "anmarkning": "Producentregister Udruženje vinarstva HGK (vinacroatia.hr); ingen besöksinformation i källan",
   "lat": 46.493498,
   "lon": 16.298499,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w445012372"
  },
  {
   "namn": "OPG Kunčić Dragutin",
@@ -6127,7 +6130,8 @@
   "anmarkning": "Producentregister Udruženje vinarstva HGK (vinacroatia.hr); ingen besöksinformation i källan",
   "lat": 46.515542,
   "lon": 16.282363,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w462640466"
  },
  {
   "namn": "OPG Lovrec Krešimir",
@@ -6143,7 +6147,8 @@
   "anmarkning": "Producentregister Udruženje vinarstva HGK (vinacroatia.hr); ingen besöksinformation i källan",
   "lat": 46.463817,
   "lon": 16.273229,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w477479334"
  },
  {
   "namn": "OPG Rajka Dvanajščak",
@@ -6279,8 +6284,7 @@
    "https://visitmedimurje.com/storage/2026/12/Medjimurska-vinska-cesta-karta.pdf",
    "https://visitmedimurje.com/okusi/vinska-cesta/"
   ],
-  "anmarkning": "Vinska kuća – kušaonica på Međimurska vinska cesta; obligatorisk telefonbokning före besök (Obavezna telefonska najava)",
-  "osm": "w462640466"
+  "anmarkning": "Vinska kuća – kušaonica på Međimurska vinska cesta; obligatorisk telefonbokning före besök (Obavezna telefonska najava)"
  },
  {
   "namn": "Vina Lovrec",
@@ -6298,8 +6302,7 @@
    "https://visitmedimurje.com/storage/2026/12/Medjimurska-vinska-cesta-karta.pdf",
    "https://visitmedimurje.com/okusi/vinska-cesta/"
   ],
-  "anmarkning": "Vinska kuća – kušaonica på Međimurska vinska cesta; obligatorisk telefonbokning före besök (Obavezna telefonska najava)",
-  "osm": "w477479334"
+  "anmarkning": "Vinska kuća – kušaonica på Međimurska vinska cesta; obligatorisk telefonbokning före besök (Obavezna telefonska najava)"
  },
  {
   "namn": "Vina Novak",
@@ -6336,8 +6339,7 @@
    "https://visitmedimurje.com/storage/2026/12/Medjimurska-vinska-cesta-karta.pdf",
    "https://visitmedimurje.com/okusi/vinska-cesta/"
   ],
-  "anmarkning": "Vinska kuća – kušaonica på Međimurska vinska cesta; obligatorisk telefonbokning före besök (Obavezna telefonska najava)",
-  "osm": "w568907858"
+  "anmarkning": "Vinska kuća – kušaonica på Međimurska vinska cesta; obligatorisk telefonbokning före besök (Obavezna telefonska najava)"
  },
  {
   "namn": "Vinarija Dvanajščak Kozol",
@@ -8034,7 +8036,8 @@
   "anmarkning": "Producentregister Udruženje vinarstva HGK (vinacroatia.hr); ingen besöksinformation i källan",
   "lat": 45.727056,
   "lon": 15.650638,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w796463437"
  },
  {
   "namn": "Izletište Režekov podrum",
@@ -8309,7 +8312,8 @@
   "anmarkning": "Ponuda: kušanje vina, ostalog pića, narezaka i toplog jela pretežito iz vlastite proizvodnje",
   "lat": 45.722997,
   "lon": 15.654811,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w799027785"
  },
  {
   "namn": "Proizvodnja i trgovina poljoprivrednim proizvodima Ivančić",
@@ -8411,7 +8415,8 @@
   "anmarkning": "Ponuda: Bijela suha vina, crvena vina te pjenušac",
   "lat": 45.710462,
   "lon": 15.657015,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "w925292283"
  },
  {
   "namn": "Vinogradarstvo i vinarstvo Golubić",

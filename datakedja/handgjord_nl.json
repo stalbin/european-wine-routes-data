@@ -686,7 +686,8 @@
   "anmarkning": "Achterhoek. Wijngaard, siertuin, brocante en vakantiewoning; wijnverkoop alleen op afspraak (sinds 2023 geen vaste openingstijden).",
   "lat": 52.029478,
   "lon": 6.608884,
-  "lage": "adress"
+  "lage": "adress",
+  "osm": "n14066150864"
  },
  {
   "namn": "Wijngaard Telgt",
@@ -974,8 +975,7 @@
   "kallor": [
    "https://www.visitgroningen.nl/nl/locaties/597954464/wijngaard-hof-van-t-hogeland"
   ],
-  "anmarkning": "Op afspraak te bezoeken.",
-  "osm": "n2812727084"
+  "anmarkning": "Op afspraak te bezoeken."
  },
  {
   "namn": "Wijngaard Petrusberg",
@@ -1408,7 +1408,8 @@
    "https://wijngaard-zonnestraal.nl/agenda/"
   ],
   "anmarkning": "Op Landgoed Zonnestraal (Hilversum/Loosdrecht). Wijnproeverijen, picknicks, First Friday Pizza & Wijn (mrt–okt); buitenplaats met wijnbar/buitenkeuken. Coördinaten uit JSON-LD op eigen website.",
-  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)"
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "w439386134"
  },
  {
   "namn": "Wijntuin Ronja",
@@ -1711,7 +1712,8 @@
    "https://smaakvanbilderhof.nl/wijnproeverij/"
   ],
   "anmarkning": "Dordtse wijnen uit eigen wijngaarden; proeverijen (ook zomerproeverij) en rondleidingen. Coördinaten: OpenStreetMap (ODbL).",
-  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)"
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2753482331"
  },
  {
   "namn": "Apostelhoeve",

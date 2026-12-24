@@ -671,7 +671,8 @@
   "anmarkning": "Restaurang (ute sommar, inne vinter); finns i OSM som \"Barel Vineyards Bağ Evi\"",
   "lat": 41.022826,
   "lon": 27.665629,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "n8423457672"
  },
  {
   "namn": "Chateau Nuzun",
@@ -714,7 +715,8 @@
   "anmarkning": "Turer svåra att boka enligt källan; finns i OSM som \"Gülor Şarapçılık\"",
   "lat": 40.629725,
   "lon": 27.158425,
-  "lage": "namn"
+  "lage": "namn",
+  "osm": "w1434127740"
  },
  {
   "namn": "Melen",

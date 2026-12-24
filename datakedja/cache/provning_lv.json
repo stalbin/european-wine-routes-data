@@ -33,16 +33,8 @@
  "https://www.facebook.com/drubazasvins": {
   "status": "andras"
  },
- "https://visit.valmiera.lv/objekti/vina-daritava-matilde/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.facebook.com/vinadaritavalauskis": {
   "status": "andras"
- },
- "http://www.vinakalns.lv": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.spilves.lv": {
   "status": "ok",
@@ -87,5 +79,13 @@
  "https://windauwines.lv/": {
   "status": "ok",
   "ord": 183
+ },
+ "http://www.vinakalns.lv": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://visit.valmiera.lv/objekti/vina-daritava-matilde/": {
+  "status": "fel",
+  "fel": "HTTP 404"
  }
 }
