@@ -52,6 +52,7 @@ jobs:
             L=$(ls handgjord_*.json | sed 's/handgjord_\(..\)\.json/\1/' | tr '\n' ' ')
           fi
           echo "lista=$L" >> "$GITHUB_OUTPUT"
+          echo "alla=$(ls handgjord_*.json | sed 's/handgjord_\(..\)\.json/\1/' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
           echo "Länder: $L"
           cp ../app/index.json /tmp/index_fore.json
 
@@ -66,12 +67,13 @@ jobs:
 
       - name: Slå ihop med de handgjorda listorna
         run: |
-          for l in ${{ steps.lander.outputs.lista }}; do python handgjord.py "$l"; done
+          # Alla länder (exporten behöver dem), även de vars OSM-data inte hämtades på nytt
+          for l in ${{ steps.lander.outputs.alla }}; do python handgjord.py "$l"; done
 
       - name: Sök igenom nya webbplatser
         run: |
           # Bara webbplatser som inte har sökts igenom förut (cache/provning_<land>.json ligger i repot)
-          for l in ${{ steps.lander.outputs.lista }}; do python sok_provning.py "$l"; done
+          for l in ${{ steps.lander.outputs.alla }}; do python sok_provning.py "$l"; done
 
       - name: Exportera
         run: python exportera_app.py
