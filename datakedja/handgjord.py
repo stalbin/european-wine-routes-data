@@ -15,6 +15,7 @@ Skriver ut/vingardar_<land>.json: OSM-posterna (från cache/osm_<land>.json)
 kompletterade med listan. En post i listan som redan finns i OSM berikar
 OSM-posten i stället för att läggas till.
 """
+import difflib
 import json
 import sys
 import time
@@ -65,9 +66,36 @@ def nara_osm(v, osm):
         return None
     ord_v = ord_i(v["namn"])
     for o in osm:
-        if abs(o["lat"] - v["lat"]) < 0.0018 and abs(o["lon"] - v["lon"]) < 0.0028 and ord_v & ord_i(o["namn"]):
+        if abs(o["lat"] - v["lat"]) < 0.0018 and abs(o["lon"] - v["lon"]) < 0.0028 and ord_v & ord_i(o["namn"]) \
+                and samma_namn(v["namn"], o["namn"]):
             return o
     return None
+
+
+def namnord(namn: str) -> set:
+    s = unicodedata.normalize("NFKD", namn.lower()).replace("ß", "ss")
+    s = "".join(c if c.isalnum() else " " for c in s if not unicodedata.combining(c))
+    return {w for w in s.split() if len(w) >= 3 and w not in STOPP and w not in TYPORD and not w.isdigit()}
+
+
+# Ord som säger vad stället är men inte vems det är (ignoreras när två namn jämförs)
+TYPORD = {"champagne", "pince", "pinceszet", "borospince", "pincehaz", "vendeghaz", "panzio", "vinarstvi", "vinarstvo",
+          "vinarija", "vinarna", "vinny", "sklep", "rodinne", "rodiny", "domacija", "kmetija", "turisticna", "wines",
+          "wine", "vineyard", "vineyards", "vinery", "weinkellerei", "wijngaard", "wijndomein", "viinitila",
+          "edelbrande", "gastehaus", "schankhaus", "weinbauer", "winzerin", "hof", "haus", "kg", "sas", "scv", "sca",
+          "les", "la", "le", "du", "de", "del", "della", "di", "da", "et", "fils", "filles", "freres", "pere",
+          "and", "sons", "family", "rodina", "obitelj", "podrum", "vinograd", "vinogradi", "vignoble", "vigne",
+          "vigneti", "kellerei", "cantinas", "kft", "bor", "boraszat", "winnica", "vinoteka", "vinarska", "klet",
+          "bioweine", "bio", "gmbh", "zrt", "trading", "gastezimmer", "gutsweinstube", "borozo", "borozgatoja",
+          "pinceje", "pincezete", "pinceszete", "csaladi", "domeniile", "domeniul", "produttori", "agrivinicola",
+          "koscher", "farm"}
+
+
+def samma_namn(a: str, b: str) -> bool:
+    """Alla särskiljande ord i det kortare namnet finns (ungefär) i det andra, så att
+    Edi Keber och Renato Keber inte slås ihop bara för att de delar efternamn."""
+    a, b = sorted((namnord(a), namnord(b)), key=len)
+    return all(any(x == y or difflib.SequenceMatcher(None, x, y).ratio() >= 0.85 for y in b) for x in a)
 
 
 def doman(url):
