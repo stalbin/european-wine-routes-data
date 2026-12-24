@@ -1,0 +1,73 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:19:06Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4686048744,
+  "lat": 53.2700978,
+  "lon": -6.2248661,
+  "tags": {
+    "craft": "winery",
+    "name": "Nectar Wines",
+    "operator": "John Mc Grath"
+  }
+},
+{
+  "type": "node",
+  "id": 10696843800,
+  "lat": 53.7991255,
+  "lon": -9.5226976,
+  "tags": {
+    "craft": "winery",
+    "name": "Savoir Fare"
+  }
+},
+{
+  "type": "node",
+  "id": 10696875389,
+  "lat": 53.7990972,
+  "lon": -9.5216504,
+  "tags": {
+    "craft": "winery",
+    "name": "The Gallery"
+  }
+},
+{
+  "type": "node",
+  "id": 11178988551,
+  "lat": 53.3675477,
+  "lon": -6.2552677,
+  "tags": {
+    "addr:housenumber": "155",
+    "addr:street": "Drumcondra Road Lower",
+    "craft": "winery",
+    "name": "Pinto Wines"
+  }
+},
+{
+  "type": "node",
+  "id": 12114580057,
+  "lat": 53.3541766,
+  "lon": -6.2954937,
+  "tags": {
+    "addr:city": "Dublin",
+    "addr:housenumber": "53",
+    "addr:postcode": "D07W862",
+    "addr:street": "North Circular Road",
+    "craft": "winery",
+    "name": "Solera Wine Merchants Limited",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+353 1 5470562",
+    "website": "https://www.solera.ie/"
+  }
+}
+
+  ]
+}

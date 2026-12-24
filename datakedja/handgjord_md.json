@@ -1,0 +1,1074 @@
+[
+ {
+  "namn": "Barza Albă",
+  "ort": "Bălți",
+  "region": "Bălți",
+  "land": "MD",
+  "webb": "https://barzaalba.md/",
+  "adress": "49 Victoriei str., Bălți city, MD-3101, Republic of Moldova",
+  "lat": 47.75845,
+  "lon": 27.898382,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/barza-alba-distillery/",
+   "https://moldova.travel/ro/experiences/26-barza-alba"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 67381183; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Främst destilleri (divin)",
+  "osm": "n14240477460"
+ },
+ {
+  "namn": "ATU Winery",
+  "ort": "Chișinău",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.atu.wine/",
+  "adress": "58 Dacia blvd., Chișinău, Republic of Moldova",
+  "lat": 46.961273,
+  "lon": 28.887816,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/atu-winery/",
+   "https://moldova.travel/ro/experiences/21-atu-winery"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, event/bröllop; Tel: +373 69222237; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Urban vinery på vägen till flygplatsen",
+  "osm": "n5769214579"
+ },
+ {
+  "namn": "Alianța-Vin",
+  "ort": "Strășeni",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://agrici.wine/",
+  "adress": "38 Orheiului str., Strășeni city, 3701, Republic of Moldova",
+  "lat": 47.1450267,
+  "lon": 28.6136736,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/alianta-vin-winery/"
+  ],
+  "anmarkning": "Tel: +373 22213559"
+ },
+ {
+  "namn": "Aroma",
+  "ort": "Chișinău",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://www.aroma.md/",
+  "adress": "38 Toma Ciorbă str., Chişinău, MD-2004, Republic of Moldova",
+  "lat": 47.0320474,
+  "lon": 28.8247946,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/aroma-distillery/"
+  ],
+  "anmarkning": "Tel: +373 22200651; Främst destilleri"
+ },
+ {
+  "namn": "Asconi Winery",
+  "ort": "Puhoi",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://www.asconi.md/",
+  "adress": "1 Stefan cel Mare str., Puhoi village, Ialoveni district, MD-6824, Republic of Moldova",
+  "lat": 46.83932,
+  "lon": 29.027749,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/asconi-winery/",
+   "https://moldova.travel/ro/experiences/16-asconi-winery"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tider: Special Programme during the National Wine Day Celebration (entrance fee applies) Excursii și Degustări de Vin | Atractions in the area | Craftsmen’s workshops from Ulmu and Văsieni villages | Botna V; Tel: +373 79988637; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "n4140953216"
+ },
+ {
+  "namn": "Aurelius",
+  "ort": "Nisporeni",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://aurelius.md/",
+  "adress": "Nisporeni city, Republic of Moldova",
+  "lat": 47.0751349,
+  "lon": 28.1768155,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/aurelius-winery/"
+  ],
+  "anmarkning": "Tel: +373 22871321"
+ },
+ {
+  "namn": "Carlevana Winery",
+  "ort": "Merenii Noi",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://carlevana.md/",
+  "adress": "str. Ștefan cel Mare 9, s. Merenii noi, rn Anenii Noi",
+  "lat": 46.95479,
+  "lon": 29.070007,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/carlevana-winery/",
+   "https://moldova.travel/ro/experiences/57-carlevana-winery"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 767 55 550; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Casa Vinicolă Luca",
+  "ort": "Cricova",
+  "region": "Codru",
+  "land": "MD",
+  "adress": "s.Cricova, str.Buna Vestire 17",
+  "lat": 47.130375,
+  "lon": 28.860687,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/74-casa-vinicola-luca"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; moldova.travel: öppning väntas, bekräfta tillgänglighet",
+  "osm": "n12954531562"
+ },
+ {
+  "namn": "Castel Mimi",
+  "ort": "Bulboaca",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.castelmimi.md/ro/",
+  "adress": "1 Dacia str, Bulboaca village, Anenii Noi district, MD-6512, Republic of Moldova",
+  "lat": 46.890818,
+  "lon": 29.292233,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/castel-mimi-winery/",
+   "https://moldova.travel/ro/experiences/75-castel-mimi"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tel: +373 62001893; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "w115257647"
+ },
+ {
+  "namn": "Château Cojușna",
+  "ort": "Cojușna",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://migdal.md/",
+  "adress": "1 Mecanizatorilor str., Cojuşna village, Republic of Moldova",
+  "lat": 47.092108,
+  "lon": 28.687662,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/chateau-cojusna-winery/",
+   "https://moldova.travel/ro/experiences/87-chateau-cojusna"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tel: +373 68969981; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Château Vartely",
+  "ort": "Orhei",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.vartely.md/",
+  "adress": "170/B Eliberarii str., Orhei city, MD-3501, Republic of Moldova",
+  "lat": 47.379917,
+  "lon": 28.833583,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/chateau-vartely-winery/",
+   "https://moldova.travel/ro/experiences/88-chateau-vartely"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tider: During the Wine Day celebration – Special Program | Restaurant | Sauna | Attractions in the area; Tel: +373 68500555; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Crama Mihai Sava",
+  "ort": "Costești",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.facebook.com/MihaiSava.GT",
+  "adress": "Costești village, Ialoveni district, Republic of Moldova",
+  "lat": 46.864669,
+  "lon": 28.753875,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/mihai-sava-winery/",
+   "https://moldova.travel/ro/experiences/202-crama-mihai-sava"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tel: +373 69309134; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Crama Mircești",
+  "ort": "Mircești",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://cramamircesti.md/",
+  "adress": "Mircești village, Ungheni district, MD-3613, Republic of Moldova",
+  "lat": 47.404445,
+  "lon": 27.997765,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/crama-mircesti-winery/",
+   "https://moldova.travel/ro/experiences/100-crama-mircesti"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tel: +373 60111170; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Vandringsled från kellern (ANTRIM)"
+ },
+ {
+  "namn": "Crama Tataru",
+  "ort": "Pitușca",
+  "region": "Codru",
+  "land": "MD",
+  "adress": "Pitușca, Moldova",
+  "lat": 47.239891,
+  "lon": 28.419947,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/101-crama-tataru"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Crama Tudor",
+  "ort": "Sadova",
+  "region": "Codru",
+  "land": "MD",
+  "adress": "Republica Moldova, r. Călărași, s. Sadova",
+  "lat": 47.192046,
+  "lon": 28.341929,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/crama-tudor-winery/",
+   "https://moldova.travel/ro/experiences/102-crama-tudor"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tel: +373 69763771; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Vandringsled från kellern (ANTRIM)",
+  "osm": "n12314374294"
+ },
+ {
+  "namn": "Cricova",
+  "ort": "Cricova",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://cricova.md/",
+  "adress": "Republica Moldova, MD-2084, or. Cricova, str. Chișinăului 124",
+  "lat": 47.148525,
+  "lon": 28.860647,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/cricova-winery/",
+   "https://moldova.travel/ro/experiences/105-cricova"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tider: Programul Excursiilor: | Luni — Vineri: 10.00 – 20.00 | Sâmbătă — Duminică: 10.00-18.00 | Programul Complexului Turistic, Oenogastronomic “Regatul Vinului” (Restaurant):; Tel: +373 22453659; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Kontor: str. Ungureanu 1, Cricova"
+ },
+ {
+  "namn": "Doina Vin",
+  "ort": "Răzeni",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://doinavin.md/",
+  "adress": "Razeni village, Ialoveni district, Republic of Moldova",
+  "lat": 46.7638662,
+  "lon": 28.8967921,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/doina-vin-winery/"
+  ]
+ },
+ {
+  "namn": "Dumitraș Winery",
+  "ort": "Vadul-Leca",
+  "region": "Codru",
+  "land": "MD",
+  "adress": "s. Vadul-Leca, r-n. Telenești",
+  "lat": 47.625739,
+  "lon": 28.464138,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/118-dumitras-winery"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Kvint",
+  "ort": "Tiraspol",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://www.kvint.md/",
+  "adress": "38 Lenin str., Tiraspol city, MD-3300, Republic of Moldova",
+  "lat": 46.843214,
+  "lon": 29.624767,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/kvint-winery/",
+   "https://moldova.travel/ro/experiences/157-kvint"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tel: +373 53392025; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Ligger i Transnistrien (utbrytarregion, ej kontrollerad av Chișinău)"
+ },
+ {
+  "namn": "Maurt",
+  "ort": "Chișinău",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://www.maurt.md/",
+  "adress": "36/2 Drumul Viilor str., Chișinău city, Republic of Moldova",
+  "lat": 47.0039258,
+  "lon": 28.8063132,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/maurt-winery/"
+  ],
+  "anmarkning": "Tel: +373 22871321"
+ },
+ {
+  "namn": "Mileștii Mici",
+  "ort": "Mileștii Mici",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://milestii-mici.md/ro/",
+  "adress": "Mileștii Mici village, Ialoveni district, MD-6819, Republic of Moldova",
+  "lat": 46.903189,
+  "lon": 28.802238,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/milestii-mici-winery/",
+   "https://moldova.travel/ro/experiences/203-milestii-mici"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tider: Standard program (Monday – Sunday): 09:00 – 17:00 | Period: All year round | Spoken languages: Romanian, English, and Russian | Essentials; Tel: (reservation); moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Guinness-rekord: världens största vinsamling"
+ },
+ {
+  "namn": "Nectar-S",
+  "ort": "Strășeni",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://www.nectars.md/",
+  "adress": "38/А Orheiului str., Străşeni district, Republic of Moldova",
+  "lat": 47.1450267,
+  "lon": 28.6136736,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/nectar-s-winery/"
+  ],
+  "anmarkning": "Tel: +373 68314221"
+ },
+ {
+  "namn": "Pivnițele Brănești",
+  "ort": "Brănești",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.facebook.com/EpocadePiatra",
+  "adress": "Brănești village, Orhei district, MD-3515, Republic of Moldova",
+  "lat": 47.305558,
+  "lon": 28.924489,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/branesti-cellars/",
+   "https://moldova.travel/ro/experiences/269-pivnitele-branesti"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, event/bröllop; Tel: +373 69164445; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Radacini Wines",
+  "ort": "Cricova",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.radacini.md/",
+  "adress": "3 Petru Ungureanu str., Cricova city, MD-2084, Republic of Moldova",
+  "lat": 47.1386615,
+  "lon": 28.8568836,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/radacini-wines-winery/"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tel: +373 22856501; Vinbutik enligt WoM",
+  "osm": "n12620587977"
+ },
+ {
+  "namn": "Vinia Denovi",
+  "ort": "Iargara",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://denovie-group.com/",
+  "adress": "Iargara city, Leova district, Republic of Moldova",
+  "lat": 46.4276979,
+  "lon": 28.4294163,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/vinia-denovi-winery/"
+  ],
+  "anmarkning": "Tel: +373 22234812"
+ },
+ {
+  "namn": "Vinum",
+  "ort": "Ialoveni",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://vinum.md/",
+  "adress": "Sociteni str., Ialoveni district, Republic of Moldova",
+  "lat": 46.9416021,
+  "lon": 28.7246052,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/vinum-winery/"
+  ],
+  "anmarkning": "Tel: +373 799 88 222"
+ },
+ {
+  "namn": "Vinăria Bardar",
+  "ort": "Bardar",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://www.bardar.md/",
+  "adress": "3 Uzinelor str., Bardar village, Ialoveni district, MD-6811, Republic of Moldova",
+  "lat": 46.901365,
+  "lon": 28.670198,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/distillery-bardar/",
+   "https://moldova.travel/ro/experiences/335-vinaria-bardar"
+  ],
+  "anmarkning": "Tel: +373 26837491; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Främst destilleri (divin)"
+ },
+ {
+  "namn": "Vinăria DAC",
+  "ort": "Racovăț",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://www.facebook.com/DACwines",
+  "adress": "Strada Calea Orheiului 115/1, Chișinău, Moldova",
+  "lat": 47.057868,
+  "lon": 28.852863,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/the-dac-winery/",
+   "https://moldova.travel/ro/experiences/336-vinaria-dac"
+  ],
+  "anmarkning": "Tel: +373 62101255; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; moldova.travel anger adress Calea Orheiului 115/1, Chișinău; WoM anger Racovăț, Soroca"
+ },
+ {
+  "namn": "Vinăria Hîncești",
+  "ort": "Hîncești",
+  "region": "Codru",
+  "land": "MD",
+  "adress": "Str. Chișinăului 27, Hîncești",
+  "lat": 46.833166,
+  "lon": 28.599101,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/338-vinaria-hincesti"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "w866226320"
+ },
+ {
+  "namn": "Vinăria Ialoveni",
+  "ort": "Ialoveni",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "http://vinariaialoveni.md/",
+  "adress": "4 Alexandru cel Bun str., Ialoveni,  6801",
+  "lat": 46.9657248,
+  "lon": 28.7657611,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/ialoveni-winery/"
+  ],
+  "anmarkning": "Tel: +373 060667987"
+ },
+ {
+  "namn": "Vinăria Poiana",
+  "ort": "Ulmu",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://poiana.wine/",
+  "adress": "Ulmu village, on the route Chisinau-Leuseni, Republic of Moldova",
+  "lat": 47.065622,
+  "lon": 28.522265,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/poiana-winery/",
+   "https://moldova.travel/ro/experiences/339-vinaria-poiana"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tel: +373 79749725; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "w911139574"
+ },
+ {
+  "namn": "Vinăria Romănești",
+  "ort": "Romănești",
+  "region": "Codru",
+  "land": "MD",
+  "webb": "https://basvinex.md/",
+  "adress": "Romanești village, Strășeni district, Republic of Moldova",
+  "lat": 47.225833,
+  "lon": 28.711111,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/the-romanesti-winery/"
+  ]
+ },
+ {
+  "namn": "Vornic Winery",
+  "ort": "Vorniceni",
+  "region": "Codru",
+  "land": "MD",
+  "adress": "s. Vorniceni, r. Straseni",
+  "lat": 47.152505,
+  "lon": 28.429766,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/343-vornic-winery"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Vinăria Kislov",
+  "region": "Transnistrien",
+  "land": "MD",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/2-vinaria-kislov"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Ligger i Transnistrien; moldova.travel: döttrarna organiserar provningar",
+  "lat": 46.790142,
+  "lon": 29.470734,
+  "lage": "namn"
+ },
+ {
+  "namn": "Bostavan",
+  "ort": "Etulia",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://bostavan.md/",
+  "adress": "Etulia village, Vulcanesti district, ATU Gagauzia,  MD-5352, Republic of Moldova",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/bostavan-winery/"
+  ],
+  "anmarkning": "Tel: +373 22856022",
+  "lat": 45.546034,
+  "lon": 28.424662,
+  "lage": "namn"
+ },
+ {
+  "namn": "Corten Vin",
+  "ort": "Corten",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://www.facebook.com/corten.vin",
+  "adress": "Corten village, Taraclia district, Republic of Moldova",
+  "lat": 46.0116846,
+  "lon": 28.7358587,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/corten-vin-winery/"
+  ],
+  "anmarkning": "Tel: +373 22276592"
+ },
+ {
+  "namn": "Crama Corbu",
+  "ort": "Văleni",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "adress": "satul Văleni, raionul Cahul",
+  "lat": 45.656955,
+  "lon": 28.182258,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/99-crama-corbu"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Del av Eco Village Văleni (pensionat)"
+ },
+ {
+  "namn": "DK Intertrade",
+  "ort": "Vulcănești",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "adress": "6 V. Korolenko str., Vulcăneşti city, ATU Gagauzia,  Republic of Moldova",
+  "lat": 45.6911572,
+  "lon": 28.4858358,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/dk-intertrade-winery/"
+  ],
+  "anmarkning": "Tel: +373 22843776"
+ },
+ {
+  "namn": "Domeniile Davidescu",
+  "ort": "Slobozia Mare",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "adress": "1 Unirii str., Slobozia Mare village, Cahul district, Republic of Moldova",
+  "lat": 45.5865747,
+  "lon": 28.1798305,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/domeniile-davidescu-winery/"
+  ],
+  "anmarkning": "Tel: +373 69388515"
+ },
+ {
+  "namn": "Fautor Winery",
+  "ort": "Tigheci",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://fautor.wine/",
+  "adress": "Tigheci village, Leova district, MD-6329, Republic of Moldova",
+  "lat": 46.385132,
+  "lon": 28.374776,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/fautor-winery/",
+   "https://moldova.travel/ro/experiences/128-fautor-winery"
+  ],
+  "anmarkning": "Tel: +373 22235656; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Gitana Winery",
+  "ort": "Plopi",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://gitana.md/",
+  "adress": "Plopi village, Cantemir district, Republic of Moldova",
+  "lat": 46.196706,
+  "lon": 28.220604,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/gitana-winery/",
+   "https://moldova.travel/ro/experiences/133-gitana-winery"
+  ],
+  "anmarkning": "Tel: +373 69122504; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Imperial Vin",
+  "ort": "Pleșeni",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://imperial-vin.com/",
+  "adress": "Pleseni village, Cantemir district, Republic of Moldova",
+  "lat": 46.364792,
+  "lon": 28.333064,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/imperial-vin-group-winery/"
+  ]
+ },
+ {
+  "namn": "Invinprom (Chirsova Wine)",
+  "ort": "Chirsova",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://www.chirsovawine.com/",
+  "adress": "1 Vinzavodscaia str., Chirsova village, ATU Gagauzia, MD-3813, Republic of Moldova.",
+  "lat": 46.242872,
+  "lon": 28.6600886,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/invinprom-winery/"
+  ],
+  "anmarkning": "Tel: +373 78823335"
+ },
+ {
+  "namn": "Kara Gani",
+  "ort": "Vulcănești",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://karagani.md/",
+  "adress": "31 Krupskaia str., Vulcănești city, Republic of Moldova",
+  "lat": 45.683225,
+  "lon": 28.399053,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/kara-gani-winery/",
+   "https://moldova.travel/ro/experiences/149-kara-gani"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, event/bröllop; Tel: +373 69124996; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Kazayak-Vin",
+  "ort": "Cazaclia",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://www.kazayak.com/",
+  "adress": "2 Lenin str., Cazaclia village, ATU Gagauzia, Republic of Moldova",
+  "lat": 46.0061596,
+  "lon": 28.6615749,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/kazayak-vin-winery/"
+  ],
+  "anmarkning": "Tel: +373 22229198"
+ },
+ {
+  "namn": "Novak Winery",
+  "ort": "Tartaul",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://novak.md/",
+  "adress": "s. Tartaul, r. Cantemir",
+  "lat": 46.204279,
+  "lon": 28.317856,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/novak-winery/",
+   "https://moldova.travel/ro/experiences/228-novak-winery"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 68888814; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; WoM anger Lingura, moldova.travel anger Tartaul (r. Cantemir)"
+ },
+ {
+  "namn": "Podgoria Vin",
+  "ort": "Lingura",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://podgoriavin.md/",
+  "adress": "Lingura village, Cantemir district, Republic of Moldova",
+  "lat": 46.277174,
+  "lon": 28.200965,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/podgoria-vin-winery/",
+   "https://moldova.travel/ro/experiences/272-podgoria-vin"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 79701672; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Taraclia Winery",
+  "ort": "Taraclia",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://taraclia-winery.md/",
+  "adress": "74 Voczalinaia str., Taraclia",
+  "lat": 45.9043354,
+  "lon": 28.6584917,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/taraclia-winery/"
+  ],
+  "anmarkning": "Tel: +373 68755553"
+ },
+ {
+  "namn": "Tomai-Vinex",
+  "ort": "Comrat",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://www.tomaiwine.com/",
+  "adress": "1 Ferapontievskaia str., Comrat city, ATU Gagauzia, Republic of Moldova",
+  "lat": 46.284481,
+  "lon": 28.675979,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/tomai-vinex-winery/",
+   "https://moldova.travel/ro/experiences/323-tomai"
+  ],
+  "anmarkning": "Tel: +373 79808484; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Vinia Traian",
+  "ort": "Găvănoasa",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "http://www.viniatraian.md/",
+  "adress": "Găvănoasa village, Cahul district, MD-5317, Republic of Moldova",
+  "lat": 45.760513,
+  "lon": 28.383872,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/vinia-traian-winery/",
+   "https://moldova.travel/ro/experiences/340-vinia-traian"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, event/bröllop; Tel: +373 29957428; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "w671392315"
+ },
+ {
+  "namn": "Vinuri de Comrat",
+  "ort": "Comrat",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://www.vinuridecomrat.md/",
+  "adress": "1 Vinzavodscaia str., Comrat city, Republic of Moldova",
+  "lat": 46.301813,
+  "lon": 28.674512,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/vinuri-de-comrat-winery/",
+   "https://moldova.travel/ro/experiences/341-vinuri-de-comrat"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, event/bröllop; Tider: Standard visiting programme (Monday – Friday): 11:00 – 19:00 | Programme – Retro Disco (Monday – Friday): 21:00 – 01:00 | Period: All year round | Spoken languages: Romanian, Russian, English; Tel: +373 69113230; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "w287750000"
+ },
+ {
+  "namn": "Vinăria Tronciu",
+  "ort": "Pereni",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "webb": "https://www.facebook.com/tronciuwines",
+  "adress": "Lăpuşna village, Pereni, Republic of Moldova",
+  "lat": 46.996013,
+  "lon": 28.370733,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/vinaria-tronciu-2/",
+   "https://moldova.travel/ro/experiences/326-vinaria-tronciu"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 68056213; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Vinăria din Vale",
+  "ort": "Slobozia Mare",
+  "region": "Valul lui Traian",
+  "land": "MD",
+  "adress": "Strada Unirii 1, Slobozia Mare, Moldova",
+  "lat": 45.586575,
+  "lon": 28.179831,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/vinaria-din-vale-winery/",
+   "https://moldova.travel/ro/experiences/337-vinaria-din-vale"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Basavin",
+  "ort": "Basarabeasca",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "http://basavin.md/",
+  "adress": "205 Karl Marx str, Basarabeasca district, Republic of Moldova",
+  "lat": 46.3304439,
+  "lon": 28.9758649,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/basavin-winery/"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik; Tel: +373 22213148; Vinbutik enligt WoM",
+  "osm": "w736997863"
+ },
+ {
+  "namn": "Château Purcari",
+  "ort": "Purcari",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://purcari.wine/",
+  "adress": "satul Purcari, raionul Ștefan Vodă",
+  "lat": 46.537032,
+  "lon": 29.86326,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/chateau-purcari-winery/",
+   "https://moldova.travel/ro/experiences/277-purcari"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tel: +373 60121221; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; Huvudkontor: str. Calea Ieșilor 10B, Chișinău",
+  "osm": "n10209048975"
+ },
+ {
+  "namn": "Domeniile Pripa",
+  "ort": "Purcari",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://pripa.md/",
+  "adress": "Purcari village, Ștefan Vodă district, Republic of Moldova",
+  "lat": 46.537032,
+  "lon": 29.86326,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/domeniile-pripa-winery/",
+   "https://moldova.travel/ro/experiences/115-domeniile-pripa"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 69108550; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg; moldova.travel: öppning väntas, bekräfta tillgänglighet"
+ },
+ {
+  "namn": "Et Cetera",
+  "ort": "Crocmaz",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://etcetera.md/",
+  "adress": "Crocmaz village, Ștefan Vodă district, Republic of Moldova",
+  "lat": 46.449852,
+  "lon": 29.983221,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/et-cetera-winery/",
+   "https://moldova.travel/ro/experiences/126-et-cetera"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang, boende, event/bröllop; Tel: +373 79050587; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg",
+  "osm": "n4934282021"
+ },
+ {
+  "namn": "Gogu Winery",
+  "ort": "Căușeni",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "http://goguwinery.md/",
+  "adress": "87 Păcii str., Căușeni city, Republic of Moldova",
+  "lat": 46.631094,
+  "lon": 29.40303,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/gogu-winery/",
+   "https://moldova.travel/ro/experiences/136-gogu-winery"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 79825409; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Good Season (Bessarabia)",
+  "ort": "Răscăieții Noi",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://bsrb.wine/",
+  "adress": "Răscăieții Noi village, Ștefan Vodă district, Republic of Moldova",
+  "lat": 46.5755252,
+  "lon": 29.784045,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/good-season-winery/"
+  ],
+  "anmarkning": "Tel: +373 79034570"
+ },
+ {
+  "namn": "Leuntea-Vin",
+  "ort": "Leuntea",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "http://leuntea-vin.md/",
+  "adress": "Leuntea village, Căușeni district, Republic of Moldova",
+  "lat": 46.654588,
+  "lon": 29.582668,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/leuntea-vin-wine-cellars/",
+   "https://moldova.travel/ro/experiences/168-leuntea-vin"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 69207644; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Suvorov-Vin",
+  "ort": "Căușeni",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "http://www.suvorov-vin.md/",
+  "adress": "8a Tighina str., Căuşeni city, Republic of Moldova",
+  "lat": 46.8463361,
+  "lon": 29.4534415,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/suvorov-vin-2/"
+  ],
+  "anmarkning": "Tel: +373 22229198"
+ },
+ {
+  "namn": "Terasele Hagimus",
+  "ort": "Hagimus",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "adress": "Hagimus, Moldova",
+  "lat": 46.761728,
+  "lon": 29.472178,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://moldova.travel/ro/experiences/316-terasele-hagimus"
+  ],
+  "anmarkning": "moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ },
+ {
+  "namn": "Timbrus Purcari Estate",
+  "ort": "Purcari",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://timbrus.com/",
+  "adress": "134 Grigore Vieru str., Purcari village, Ștefan Vodă district, MD-4224, Republic of Moldova",
+  "lat": 46.5268706,
+  "lon": 29.8320822,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/timbrus-purcari-estate-winery/"
+  ],
+  "anmarkning": "Tel: +373 22234244"
+ },
+ {
+  "namn": "Vinăria Javgur",
+  "ort": "Ialpujeni",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://www.facebook.com/VinariaJavgurMD/",
+  "adress": "Ialpujeni village, Cimișlia district, Republic of Moldova",
+  "lat": 46.704444,
+  "lon": 28.641944,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wineofmoldova.com/en/javgur-winery/"
+  ],
+  "anmarkning": "WoM-kategorier: vinbutik, restaurang; Tel: +373 24179640"
+ },
+ {
+  "namn": "Vinăria Sălcuța",
+  "ort": "Sălcuța",
+  "region": "Ștefan Vodă",
+  "land": "MD",
+  "webb": "https://salcutawine.md/",
+  "adress": "3 Pavel Creangă str., Sălcuța village, Republic of Moldova",
+  "lat": 46.595951,
+  "lon": 29.245909,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineofmoldova.com/en/salcuta-winery/",
+   "https://moldova.travel/ro/experiences/292-salcuta"
+  ],
+  "anmarkning": "Tel: +373 22245252; moldova.travel: bokning direkt hos värden; provningar bör bokas i förväg"
+ }
+]

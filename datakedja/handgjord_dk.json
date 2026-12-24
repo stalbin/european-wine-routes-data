@@ -1,0 +1,1324 @@
+[
+ {
+  "namn": "Holtensminde Vingaard",
+  "ort": "",
+  "landskap": "",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://vinavl.dk/pressemeddelelse-vinskue-2025"
+  ],
+  "anmarkning": "Endast känd från Dansk Vinskue (erhverv); holtensminde.dk visar kasinospam – plats ej hittad",
+  "osm": "n10712095956"
+ },
+ {
+  "namn": "Kølbækgård Vingård",
+  "ort": "",
+  "landskap": "",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://vinavl.dk/pressemeddelelse-vinskue-2025"
+  ],
+  "anmarkning": "Endast känd från Dansk Vinskue (erhverv); plats och webb ej hittade"
+ },
+ {
+  "namn": "Graanakke",
+  "ort": "Nexø (Balka)",
+  "landskap": "Bornholm",
+  "webb": "https://graanakke.dk/",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://graanakke.dk/",
+   "https://danishwine.com/bornholms-vingaarde/"
+  ],
+  "anmarkning": "Liten naturvinsproducent; CVR-adress Stenbrudsvej 35, 3730 Nexø är troligen inte vinmarken",
+  "lat": 55.065014,
+  "lon": 15.130727,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vingården Lille Gadegård",
+  "ort": "Pedersker (Aakirkeby)",
+  "landskap": "Bornholm",
+  "webb": "http://www.a7.dk/",
+  "adress": "Søndre Landevej 63, 3720 Aakirkeby",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/vingaarden-lille-gadegaard-gdk1154914",
+   "https://bornholm.info/en/?p=4929"
+  ],
+  "anmarkning": "Provning normalt ons och lör kl. 14 (säsong)",
+  "lat": 55.02924,
+  "lon": 14.968486,
+  "lage": "adress"
+ },
+ {
+  "namn": "Agger VIN & Parkgolf",
+  "ort": "Haarby",
+  "landskap": "Fyn",
+  "webb": "https://agger-vin.dk/",
+  "adress": "Ungersbjerge 7, 5683 Haarby",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/agger-vin-gdk1007729",
+   "https://danishwine.com/agger-vin/"
+  ],
+  "osm": "n8919786463"
+ },
+ {
+  "namn": "Bjørnø Vingård",
+  "ort": "Bjørnø (Faaborg)",
+  "landskap": "Fyn",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/bjoernoe-vingaard-gdk1138144"
+  ],
+  "anmarkning": "Ingen webbplats eller adress på VisitDenmark-sidan",
+  "osm": "n8917137765"
+ },
+ {
+  "namn": "By Stokkebye",
+  "ort": "Nyborg (Bovense)",
+  "landskap": "Fyn",
+  "webb": "https://www.bystokkebye.com",
+  "adress": "Kertemindevej 152, 5800 Nyborg",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/stokkebye-vingaard-gdk1110714"
+  ],
+  "osm": "n8941829229"
+ },
+ {
+  "namn": "Drudgaard",
+  "ort": "Ebberup",
+  "landskap": "Fyn",
+  "webb": "https://www.drudgaard.dk",
+  "adress": "Ravnekærvej 61, 5631 Ebberup",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/drudgaard/"
+  ],
+  "anmarkning": "Gör även cider",
+  "lat": 55.24926,
+  "lon": 9.982976,
+  "lage": "adress"
+ },
+ {
+  "namn": "Frørup Vingård",
+  "ort": "Frørup (Nyborg)",
+  "landskap": "Fyn",
+  "webb": "https://froerupvingaard.dk/",
+  "adress": "Regissevej 3, 5871 Frørup",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/froerup-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/froerup-vingaard-gdk1104803"
+  ],
+  "anmarkning": "Provning efter avtal enligt VisitFyn",
+  "osm": "n13067738434"
+ },
+ {
+  "namn": "Helnæs Vinmark",
+  "ort": "Ebberup (Helnæs)",
+  "landskap": "Fyn",
+  "webb": "https://helnaesvinmark.dk/",
+  "adress": "Bøgeskovsvej 4, 5631 Ebberup",
+  "provning": "troligen",
+  "kallor": [
+   "https://vinvej.dk/helnaesvinmark/"
+  ],
+  "anmarkning": "Vinvej anger rundvisning men inte vinsmagning",
+  "lat": 55.134745,
+  "lon": 10.024555,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hyldeborg Vingård",
+  "ort": "Brunshuse (Fyn)",
+  "landskap": "Fyn",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.se/danmark/planera-resan/hyldeborg-vineyard-gdk1142026"
+  ],
+  "anmarkning": "VisitDenmark-sidan ger nu 404; ca 500 stockar; provningsväxthus planerat 2025",
+  "lat": 55.200267,
+  "lon": 10.00377,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kimesbjerggaard Vingaard",
+  "ort": "Horne (Faaborg)",
+  "landskap": "Fyn",
+  "webb": "https://www.vinfrafyn.dk/",
+  "adress": "Tåstebjerggyden 21, Horne, 5600 Faaborg",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/kimesbjerggaard-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/kimesbjerggaard-vingaard-og-gaardbutik-gdk1106230"
+  ],
+  "anmarkning": "Vinvej länkar till Facebook; egen webb vinfrafyn.dk",
+  "osm": "n8919786465"
+ },
+ {
+  "namn": "Klitgaard Vin",
+  "ort": "Årslev (Sdr. Nærå)",
+  "landskap": "Fyn",
+  "webb": "https://www.klitgaardvin.dk/",
+  "adress": "Hestehavevej 12, Sdr. Nærå, 5792 Årslev",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/klitgaard-vin/",
+   "https://www.visitdenmark.dk/danmark/explore/klitgaard-vin-gdk1163177"
+  ],
+  "osm": "n8940062478"
+ },
+ {
+  "namn": "Langedil Vin",
+  "ort": "Haarby",
+  "landskap": "Fyn",
+  "webb": "https://www.langedil-vin.dk",
+  "adress": "Faaborgvej 43, 5683 Haarby",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/langedil-vin-gdk614001"
+  ],
+  "anmarkning": "Provning efter avtal",
+  "lat": 55.212983,
+  "lon": 10.149481,
+  "lage": "adress",
+  "osm": "n8920522358"
+ },
+ {
+  "namn": "Magtenbølle Vingård",
+  "ort": "Magtenbølle (Vissenbjerg)",
+  "landskap": "Fyn",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://danishwine.com/magtenboelle-vingaard/",
+   "https://www.visitdenmark.com/denmark/explore/magtenboelle-vingaard-gdk1011754"
+  ],
+  "anmarkning": "Ingen egen webb hittad; Clairet-viner",
+  "lat": 55.376996,
+  "lon": 10.17295,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nårupskov Vingård",
+  "ort": "",
+  "landskap": "Fyn",
+  "webb": "http://www.naarupskov.dk",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://vinvej.dk/naarupskov-vingaard/"
+  ],
+  "anmarkning": "Ort ej hittad (troligen Nårup, Faaborg-Midtfyn – kontrollera)",
+  "osm": "n8940062492"
+ },
+ {
+  "namn": "Rose Winery",
+  "ort": "Asperup",
+  "landskap": "Fyn",
+  "webb": "https://rosewinery.dk/",
+  "adress": "Tanggyden 1, 5466 Asperup",
+  "provning": "ja",
+  "kallor": [
+   "https://danishwine.com/rose-winery/",
+   "https://rosewinery.dk/"
+  ],
+  "anmarkning": "Vinförsäljning lördagar 10–13 enligt egen webb",
+  "lat": 55.501781,
+  "lon": 9.892601,
+  "lage": "adress"
+ },
+ {
+  "namn": "Skårupøre Vingaard",
+  "ort": "Skårup Fyn",
+  "landskap": "Fyn",
+  "webb": "https://www.skaaruporevin.dk",
+  "adress": "Skårupørevej 28, 5881 Skårup Fyn",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/skaarupoere-vingaard-gdk1089181",
+   "https://www.visitdenmark.com/denmark/things-do/danish-food/vineyards"
+  ],
+  "lat": 55.07843,
+  "lon": 10.698263,
+  "lage": "adress"
+ },
+ {
+  "namn": "Svendborg Vingård",
+  "ort": "Svendborg",
+  "landskap": "Fyn",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://danishwine.com/danske-vingaarde/"
+  ],
+  "anmarkning": "Endast namnet i DanishWines topp-25-lista; inga övriga uppgifter hittade",
+  "osm": "n8909868737"
+ },
+ {
+  "namn": "Tranekær Vin (Vingården i Tranekær)",
+  "ort": "Tranekær (Langeland)",
+  "landskap": "Fyn",
+  "webb": "https://www.tranekaervin.dk",
+  "adress": "Vinkældervej 2, 5953 Tranekær",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/vingaarden-i-tranekaer-lokal-vinsmagning-gdk1150479"
+  ],
+  "lat": 54.979452,
+  "lon": 10.84816,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vestergaard Vin",
+  "ort": "Assens",
+  "landskap": "Fyn",
+  "webb": "https://www.vestergaardvin.dk",
+  "adress": "Lundagervej 10, 5610 Assens",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/vestergaard-vin/",
+   "https://www.visitdenmark.dk/danmark/explore/vestergaard-vin-gdk1094534",
+   "https://danishwine.com/vestergaard-vin/"
+  ],
+  "osm": "n8922754064"
+ },
+ {
+  "namn": "Vrangbækgaard Vin",
+  "ort": "",
+  "landskap": "Fyn",
+  "webb": "https://www.vrangbaekgaard.dk/",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/vrangbaekgaard-vin/"
+  ],
+  "anmarkning": "Ort ej hittad; vinmarken ligger vid Langelandsbæltet enligt Vinvej"
+ },
+ {
+  "namn": "Ærø Vin",
+  "ort": "Søby (Ærø)",
+  "landskap": "Fyn",
+  "webb": "https://www.aeroe-vin.com",
+  "adress": "Søby Landevej 20, 5985 Søby Ærø",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/aeroe-vin/",
+   "https://www.visitdenmark.dk/danmark/explore/aeroe-vin-gdk1135503"
+  ],
+  "anmarkning": "Gör även fruktvin och mjöd",
+  "osm": "n12902531764"
+ },
+ {
+  "namn": "Andersen Winery",
+  "ort": "Knebel (Mols)",
+  "landskap": "Jylland",
+  "webb": "https://andersenwinery.dk/",
+  "adress": "Vrinners Bygade 45, 8420 Knebel",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/andersen-winery-gdk1107304",
+   "https://danishwine.com/andersen-winery/"
+  ],
+  "anmarkning": "Främst mousserande fruktvin; enligt Vesterhaves guide även druvor – kontrollera att druvvin ingår",
+  "lat": 56.241922,
+  "lon": 10.493317,
+  "lage": "adress"
+ },
+ {
+  "namn": "Dalgårdens Vineri",
+  "ort": "Rødkærsbro",
+  "landskap": "Jylland",
+  "webb": "https://www.dalvin.nu",
+  "adress": "Duelundvej 7, 8840 Rødkærsbro",
+  "provning": "troligen",
+  "kallor": [
+   "https://vinvej.dk/dalgaardens-vineri/"
+  ],
+  "anmarkning": "Vinvej anger rundvisning och butik men inte vinsmagning",
+  "osm": "n12955159288"
+ },
+ {
+  "namn": "Domaine Nyballe",
+  "ort": "",
+  "landskap": "Jylland",
+  "webb": "https://www.nyballe.dk",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/domaine-nyballe/",
+   "https://www.visitdenmark.dk/danmark/explore/vingaard-domaine-nyballe-bed-and-breakfast-gdk1110695"
+  ],
+  "anmarkning": "Listas av VisitSønderjylland; exakt ort/adress ej bekräftad",
+  "osm": "n8856691454"
+ },
+ {
+  "namn": "Engstrup Vin",
+  "ort": "Ikast (Tulstrup)",
+  "landskap": "Jylland",
+  "webb": "https://engstrupvin.dk/",
+  "adress": "Broholmvej 18, 7430 Ikast",
+  "provning": "troligen",
+  "kallor": [
+   "https://engstrupvin.dk/"
+  ],
+  "anmarkning": "Liten, grundad 2020",
+  "lat": 56.152893,
+  "lon": 9.158113,
+  "lage": "adress"
+ },
+ {
+  "namn": "Fjordgård Vin & Vadehav",
+  "ort": "Billum",
+  "landskap": "Jylland",
+  "webb": "https://www.fjordgaard.dk",
+  "adress": "Ho Bugt Vej 37, 6852 Billum",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/fjordgaard-vin-vadehav-gdk1136719"
+  ],
+  "osm": "w363465862"
+ },
+ {
+  "namn": "Frøkær Vingård",
+  "ort": "Vamdrup",
+  "landskap": "Jylland",
+  "webb": "https://froekaervingaard.dk/",
+  "adress": "Bønstrupvej 7, 6580 Vamdrup",
+  "provning": "ja",
+  "kallor": [
+   "https://froekaervingaard.dk/",
+   "https://www.destinationtrekantomraadet.dk/destination-trekantomraadet/planlaeg-din-tur/froekaer-vingaard-og-gaardbutik-vingaard-med-gaardbutik-taet-ved-kolding-gdk1138955"
+  ],
+  "osm": "n8846458033"
+ },
+ {
+  "namn": "Glenholm Vingård",
+  "ort": "Ranum (Næsby)",
+  "landskap": "Jylland",
+  "webb": "https://www.glenholm.dk",
+  "adress": "Fjordlystvej 21, Næsby, 9681 Ranum",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/glenholm-vingaard-gdk1078102"
+  ],
+  "osm": "n9318465427"
+ },
+ {
+  "namn": "Glentebjerg Vingård",
+  "ort": "Randers NV",
+  "landskap": "Jylland",
+  "webb": "https://www.glentebjerg.dk/",
+  "adress": "Engtoften 29, 8920 Randers NV",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/glentebjerg-vingaard/"
+  ],
+  "anmarkning": "Adressen från webbplatsen kan vara kontorsadress – kontrollera",
+  "osm": "n12955203229"
+ },
+ {
+  "namn": "Grippingslund Vingård",
+  "ort": "Vamdrup",
+  "landskap": "Jylland",
+  "webb": "https://www.grippingslund.dk",
+  "adress": "Margrethesmindevej 5, 6580 Vamdrup",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/grippingslund-vingaard/"
+  ],
+  "osm": "n8840523050"
+ },
+ {
+  "namn": "Guldbæk Vingård",
+  "ort": "Svenstrup J",
+  "landskap": "Jylland",
+  "webb": "https://guldbaekvingaard.dk",
+  "adress": "Ærtebjergvej 40B, 9230 Svenstrup J",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/guldbaek-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/guldbaek-vingaard-gdk596654"
+  ],
+  "anmarkning": "Webbplatsen visar två adresser (Ærtebjergvej 40B och Klingerhøjvej 6, 9230 Svenstrup) – kontrollera besöksadress",
+  "osm": "n4895452427"
+ },
+ {
+  "namn": "Hedegårdens Vinavl",
+  "ort": "Djursland",
+  "landskap": "Jylland",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.com/denmark/plan-your-trip/djursland-wine-go-tour-gdk1102888"
+  ],
+  "anmarkning": "Ca 3 000 stockar, vin- och gårdbutik; VisitDenmark-sidan ger nu 404",
+  "osm": "n9288704517"
+ },
+ {
+  "namn": "Holm Vineri",
+  "ort": "Nordborg (Als)",
+  "landskap": "Jylland",
+  "webb": "",
+  "adress": "Damgade 15, 6430 Nordborg",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/holm-vineri-as-gdk1093709"
+  ],
+  "anmarkning": "Besök med rundvisning och tre smakprov för grupper (min. 10 pers); ingen webb hittad",
+  "osm": "n8856357594"
+ },
+ {
+  "namn": "Hylkegaard",
+  "ort": "Voldby (Grenå)",
+  "landskap": "Jylland",
+  "webb": "http://hylkegaard.dk/",
+  "adress": "Sangstrupvej 5, Voldby, 8500 Grenå",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/hylkegaard-galleri-vingaard-og-gaardbutik-gdk1089576"
+  ],
+  "anmarkning": "Gårdbutik och galleri; säljer även importerad vin",
+  "osm": "n9311908883"
+ },
+ {
+  "namn": "Højvang Vin",
+  "ort": "",
+  "landskap": "Jylland",
+  "webb": "https://www.facebook.com/profile.php?id=100008277699327",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://vinvej.dk/hoejvang-vin/"
+  ],
+  "anmarkning": "Endast Facebook; ort ej hittad; Vinvej anger butik och övernattning men inte provning",
+  "lat": 56.414148,
+  "lon": 10.114111,
+  "lage": "namn",
+  "osm": "n9291172594"
+ },
+ {
+  "namn": "Justenborg Vin & Juletræer",
+  "ort": "Skanderborg (Mossø)",
+  "landskap": "Jylland",
+  "webb": "https://justenborg.com/",
+  "adress": "Vroldvej 141, 8660 Skanderborg",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/justenborg-vin-juletraeer-gdk1146930"
+  ],
+  "anmarkning": "Smakning nämns i samband med julgransförsäljning i december",
+  "lat": 56.02434,
+  "lon": 9.845844,
+  "lage": "adress"
+ },
+ {
+  "namn": "Koruplund Vingård",
+  "ort": "Ryomgård (Djursland)",
+  "landskap": "Jylland",
+  "webb": "https://koruplund.dk/",
+  "adress": "Korupskovvej 13, 8550 Ryomgård",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/koruplund-vingaard/"
+  ],
+  "osm": "n13060988247"
+ },
+ {
+  "namn": "Lindely Vingård",
+  "ort": "Kolding",
+  "landskap": "Jylland",
+  "webb": "https://lindely-vin.dk/",
+  "adress": "Sdr. Vilstrupvej 149, 6000 Kolding",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/lindely-vingaard-dansk-vingaard-med-smuk-belligenhed-og-dansk-vin-ved-kolding-fjord-gdk1097051",
+   "https://danishwine.com/lindely-vingaard/"
+  ],
+  "anmarkning": "Truestory nämner Modavi i Kolding (15 000 stockar) – kontrollera om det är samma/tidigare namn",
+  "lat": 55.544298,
+  "lon": 9.57062,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lyngby Winery",
+  "ort": "Terndrup",
+  "landskap": "Jylland",
+  "webb": "https://lyngbywinery.dk/",
+  "adress": "Aalborgvej 26, 9575 Terndrup",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/lyngby-winery/",
+   "https://www.visitdenmark.dk/danmark/explore/lyngby-winery-gdk1147466"
+  ],
+  "lat": 56.83016,
+  "lon": 10.049393,
+  "lage": "adress"
+ },
+ {
+  "namn": "Neder Kjærsholm Vingaard",
+  "ort": "Kjellerup",
+  "landskap": "Jylland",
+  "webb": "https://nederkjaersholm.dk/",
+  "adress": "Vattrupvej 28, 8620 Kjellerup",
+  "provning": "ja",
+  "kallor": [
+   "https://danishwine.com/neder-kjaerholm-vingaard/"
+  ],
+  "osm": "n9210157068"
+ },
+ {
+  "namn": "NiNo Vinmark",
+  "ort": "",
+  "landskap": "Jylland",
+  "webb": "https://www.instagram.com/nino_vinmark/",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/nino-vinmark/"
+  ],
+  "anmarkning": "Mycket liten (ca 1000 flaskor/år, säljer under bagatellgränsen); endast Instagram; ort ej hittad; besök efter avtal"
+ },
+ {
+  "namn": "Nygårdsminde Vingård",
+  "ort": "Brønderslev",
+  "landskap": "Jylland",
+  "webb": "https://nygaardsminde.dk/",
+  "adress": "Tolstrupvej 102, 9700 Brønderslev",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/nygaardsminde-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/rundvisning-paa-nygaardsminde-vingaard-gdk1139191"
+  ],
+  "osm": "n10779696846"
+ },
+ {
+  "namn": "Næsbydale Vingård",
+  "ort": "Ranum",
+  "landskap": "Jylland",
+  "webb": "https://www.gallerigjessing.dk/",
+  "adress": "Næsbydalevej 11, 9681 Ranum",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/naesbydale-vingaard/"
+  ],
+  "anmarkning": "Webbplatsen är galleriets (Galleri Gjessing)",
+  "osm": "n9325446689"
+ },
+ {
+  "namn": "OddeKystVineri",
+  "ort": "Als (Hadsund)",
+  "landskap": "Jylland",
+  "webb": "https://oddekystvineri.dk/",
+  "adress": "Petersborgvej 15, Als, 9560 Hadsund",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/oddekystvineri/",
+   "https://www.visitdenmark.dk/danmark/explore/oddekystvineri-vingaard-ved-als-odde-gdk1100408"
+  ],
+  "anmarkning": "Als här = Als Odde vid Mariager Fjord, inte ön Als",
+  "osm": "n9318413005"
+ },
+ {
+  "namn": "Ribehøj Vingaard",
+  "ort": "Føvling",
+  "landskap": "Jylland",
+  "webb": "https://ribehoejvingaard.dk/",
+  "adress": "Ribevej 34, 6683 Føvling",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/ribehoej-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/ribehoej-vingaard-gdk1148873"
+  ],
+  "anmarkning": "Vinvagnstur med provning torsdagar maj–september",
+  "osm": "n13513522606"
+ },
+ {
+  "namn": "Samsø Vin Syndikat",
+  "ort": "Alstrup (Samsø)",
+  "landskap": "Jylland",
+  "webb": "https://samsovin.com/",
+  "adress": "Alstrup 4, 8305 Samsø",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/samsoe-vin-syndikat/",
+   "https://www.visitdenmark.dk/danmark/explore/samsoe-vinsyndikat-gdk1118904"
+  ],
+  "anmarkning": "Samsø räknas här till Jylland (Region Midtjylland)",
+  "lat": 55.87625,
+  "lon": 10.624901,
+  "lage": "adress"
+ },
+ {
+  "namn": "Saxtrup Vingaard",
+  "ort": "Hjørring (Bjergby)",
+  "landskap": "Jylland",
+  "webb": "https://www.saxtrup.dk/",
+  "adress": "Sakstrupvej 101, 9800 Hjørring",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/saxtrup-vingaard/"
+  ],
+  "osm": "n10742480045"
+ },
+ {
+  "namn": "Sindbjerg Vingård",
+  "ort": "Redsted M (Mors)",
+  "landskap": "Jylland",
+  "webb": "https://www.sindbjergvingaard.dk",
+  "adress": "Grå Stensvej 2, 7970 Redsted M",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/sindbjerg-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/sindbjerg-vingaard-atelier-annelis-gdk1082580"
+  ],
+  "anmarkning": "Gör även fruktvin",
+  "osm": "n9315684367"
+ },
+ {
+  "namn": "Skærsøgaard Vin",
+  "ort": "Almind (Dons, Kolding)",
+  "landskap": "Jylland",
+  "webb": "https://dansk-vin.dk/",
+  "adress": "Nørresøvej 12, Dons, 6051 Almind",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/skaersoegaard-vin/",
+   "https://www.visitdenmark.dk/danmark/explore/skaersoegaard-vin-prisvindende-vingaard-naer-kolding-gdk1119977"
+  ],
+  "osm": "n9207580196"
+ },
+ {
+  "namn": "Svennesmølle Vingård",
+  "ort": "Mommark (Sydals)",
+  "landskap": "Jylland",
+  "webb": "https://svennesmoellevingaard.com/",
+  "adress": "Svennesmølle 36, Mommark, 6470 Sydals",
+  "provning": "okand",
+  "kallor": [
+   "https://vinvej.dk/svennesmoelle-vingaard/"
+  ],
+  "anmarkning": "Ny vingård: första skörd 2026, vin till salu tidigast sommaren 2027; provning planerad",
+  "lat": 54.921399,
+  "lon": 10.040313,
+  "lage": "ort"
+ },
+ {
+  "namn": "Todbjerg Vingård",
+  "ort": "Todbjerg",
+  "landskap": "Jylland",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://danishwine.com/jyske-vingaarde/"
+  ],
+  "anmarkning": "Endast nämnd i DanishWines Jyllandsguide",
+  "osm": "n9276013492"
+ },
+ {
+  "namn": "Vennebjerg Vingaard",
+  "ort": "Hjørring (Lønstrup)",
+  "landskap": "Jylland",
+  "webb": "",
+  "adress": "Vennebjergvej 282, 9800 Hjørring",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/vennebjerg-vingaard-gdk1153569"
+  ],
+  "anmarkning": "Rundvisning efter avtal; ingen fungerande webblänk (bara \"Facebook\")",
+  "lat": 57.452515,
+  "lon": 9.832548,
+  "lage": "adress",
+  "osm": "n10742453450"
+ },
+ {
+  "namn": "Vester Vedsted Vingård",
+  "ort": "Ribe",
+  "landskap": "Jylland",
+  "webb": "https://vvvingaard.dk/",
+  "adress": "Vester Vedsted Vej 64, 6760 Ribe",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/vester-vedsted-vingaard-gdk1150033",
+   "https://danishwine.com/vester-vedsted-vingaard/"
+  ],
+  "anmarkning": "Även bryggeri, destilleri och restaurang",
+  "osm": "n13070930078"
+ },
+ {
+  "namn": "Vingården Alderslyst",
+  "ort": "Hjallerup",
+  "landskap": "Jylland",
+  "webb": "https://www.facebook.com/alderslystvingaard/",
+  "adress": "Melvadvej 14, 9320 Hjallerup",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/vingaarden-alderslyst-ved-hjallerup-gdk600905"
+  ],
+  "anmarkning": "Endast Facebook; besök efter förbokning",
+  "lat": 57.197558,
+  "lon": 10.207139,
+  "lage": "adress",
+  "osm": "n9335903278"
+ },
+ {
+  "namn": "Årø Vingård",
+  "ort": "Årø (Haderslev)",
+  "landskap": "Jylland",
+  "webb": "https://www.aaro-vin.dk/",
+  "adress": "Aarø 210, 6100 Haderslev",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/aaben-vinsmagning-med-rundtur-paa-aaroe-vingaard-gdk1119114",
+   "https://www.visitdenmark.dk/danmark/explore/aaroe-vingaard-gdk1084851"
+  ],
+  "osm": "n4506602227"
+ },
+ {
+  "namn": "Hideaway Vingård",
+  "ort": "Fejø",
+  "landskap": "Lolland-Falster",
+  "webb": "https://hideawayvingaard.dk/",
+  "adress": "Storemosevej 18, 4944 Fejø",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/hideaway/",
+   "https://www.visitdenmark.dk/danmark/explore/rundvisning-paa-hideaway-vingaard-gdk1135962"
+  ],
+  "anmarkning": "Säsongsöppet; rundvisning kl. 15 på öppetdagar",
+  "osm": "n7734967284"
+ },
+ {
+  "namn": "Holmegaard Vin og Glamping",
+  "ort": "Dannemare",
+  "landskap": "Lolland-Falster",
+  "webb": "https://www.holmegaardwine.dk/",
+  "adress": "Øster Skovbyvej 20, 4983 Dannemare",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/holmegaard-vin-og-glamping/",
+   "https://www.visitdenmark.dk/danmark/explore/holmegaard-vin-gdk1148430"
+  ],
+  "anmarkning": "Vinvej placerar den under Sjælland, men Dannemare ligger på Lolland",
+  "osm": "n12834756696"
+ },
+ {
+  "namn": "Lilleøvin",
+  "ort": "Lilleø (Askø)",
+  "landskap": "Lolland-Falster",
+  "webb": "https://www.lilleovin.dk/",
+  "adress": "Lilleøvej 27, 4942 Askø",
+  "provning": "okand",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/lilleoevin-gdk1148038"
+  ],
+  "lat": 54.910568,
+  "lon": 11.484123,
+  "lage": "adress"
+ },
+ {
+  "namn": "St. Riddersborg",
+  "ort": "Nakskov",
+  "landskap": "Lolland-Falster",
+  "webb": "https://www.facebook.com/profile.php?id=61566320283763",
+  "adress": "Bogøvej 10, 4900 Nakskov",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/st-riddersborg-vingaard-gdk1148429"
+  ],
+  "anmarkning": "Endast Facebook/Instagram; provning efter avtal",
+  "lat": 54.803479,
+  "lon": 11.042167,
+  "lage": "adress"
+ },
+ {
+  "namn": "Østergaard Vinmageri",
+  "ort": "Stokkemarke",
+  "landskap": "Lolland-Falster",
+  "webb": "https://www.facebook.com/oestergaardvinmageri",
+  "adress": "Vestre Landevej 198, 4952 Stokkemarke",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/oestergaard-vinmageri/",
+   "https://www.visitdenmark.dk/danmark/explore/oestergaard-vinmageri-gdk1114780"
+  ],
+  "anmarkning": "Endast Facebook; gör även fruktvin",
+  "lat": 54.833188,
+  "lon": 11.378503,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hjertebjerg Vingård",
+  "ort": "Stege",
+  "landskap": "Møn",
+  "webb": "https://hjertebjergvingaard.dk/",
+  "adress": "Klintevej 229, 4880 Stege",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/hjertebjerg-vingaard/"
+  ],
+  "lat": 54.996145,
+  "lon": 12.38795,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kalum Winery",
+  "ort": "Stege",
+  "landskap": "Møn",
+  "webb": "https://kalumwinery.com/",
+  "adress": "Basnæsvej 29, 4780 Stege",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/kalum-winery-gdk1151166"
+  ],
+  "anmarkning": "Tidigare namn Brut de Møn; besök främst sommartid",
+  "lat": 54.949913,
+  "lon": 12.131819,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vingården Møn",
+  "ort": "",
+  "landskap": "Møn",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://vinavl.dk/pressemeddelelse-vinskue-2025"
+  ],
+  "anmarkning": "Endast känd från Dansk Vinskue (erhverv); kan vara samma som annan Møn-vingård – kontrollera"
+ },
+ {
+  "namn": "Agerbo Vingaard",
+  "ort": "Havnsø",
+  "landskap": "Sjælland",
+  "webb": "https://www.agerbogaard.dk",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://www.agerbogaard.dk/",
+   "https://www.visitdenmark.dk/danmark/explore/agerbo-vingaard-gdk1133813"
+  ],
+  "anmarkning": "Vintertid öppet lör–sön 12–16; även honung",
+  "osm": "n8786158407"
+ },
+ {
+  "namn": "Annisse Vingaard",
+  "ort": "Helsinge",
+  "landskap": "Sjælland",
+  "webb": "https://www.annisse-vingaard.dk/",
+  "adress": "Præstevej 89, 3200 Helsinge",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/annisse-vingaard/"
+  ],
+  "osm": "n9206477329"
+ },
+ {
+  "namn": "Barfod Vin",
+  "ort": "Kalundborg (Røsnæs)",
+  "landskap": "Sjælland",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://danishwine.com/barfod-vin/"
+  ],
+  "anmarkning": "Ingen webb hittad (barfodvin.dk svarar inte)",
+  "osm": "n8796768275"
+ },
+ {
+  "namn": "Beckervine",
+  "ort": "Birkerød",
+  "landskap": "Sjælland",
+  "webb": "https://beckervine.dk/",
+  "adress": "Tingbækvej 5, Birkerød",
+  "provning": "ja",
+  "kallor": [
+   "https://beckervine.dk/"
+  ],
+  "anmarkning": "Provning bara på öppna vinmarksdagar; webbens nyheter från 2024 – kontrollera aktualitet; postnummer ej angivet",
+  "lat": 55.842413,
+  "lon": 12.392634,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domain Aalsgaard",
+  "ort": "Ålsgårde",
+  "landskap": "Sjælland",
+  "webb": "https://www.domainaalsgaard.dk/",
+  "adress": "Ålsgårde Stationsvej 13, 3140 Ålsgårde",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/domain-aalsgaard/"
+  ],
+  "osm": "n9218522881"
+ },
+ {
+  "namn": "Dyrehøj Vingaard",
+  "ort": "Kalundborg (Røsnæs)",
+  "landskap": "Sjælland",
+  "webb": "https://www.dyrehoj.com/",
+  "adress": "Røsnæsvej 254, 4400 Kalundborg",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/dyrehoej-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/dyrehoej-vingaard-gaardbutik-og-dansk-vin-ved-kalundborg-gdk811666"
+  ],
+  "osm": "n10792404287"
+ },
+ {
+  "namn": "Elverdams Vingård",
+  "ort": "Kirke Hyllinge",
+  "landskap": "Sjælland",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.vinbot.dk/guides/danmarks-vingaarde-guide"
+  ],
+  "anmarkning": "Endast nämnd i sökutdrag från vinbot.dk (sidan kunde inte läsas); ej verifierad – kan saknas/vara stängd",
+  "lat": 55.706755,
+  "lon": 11.898543,
+  "lage": "ort"
+ },
+ {
+  "namn": "Frederiksborg Vin",
+  "ort": "Hillerød",
+  "landskap": "Sjælland",
+  "webb": "https://fbvin.dk/",
+  "adress": "Harløsevej 164, 3400 Hillerød",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/frederiksborg-vin/",
+   "https://danishwine.com/frederiksborg-vin/"
+  ],
+  "osm": "n9208011269"
+ },
+ {
+  "namn": "Garbolund",
+  "ort": "Helsinge (Gl. Annisse)",
+  "landskap": "Sjælland",
+  "webb": "https://www.garbolund.dk",
+  "adress": "Helsingevej 7, Gl. Annisse, 3200 Helsinge",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/garbolund-en-vingaard-med-roedder-i-natur-og-naervaer-gdk674588",
+   "https://danishwine.com/garbolund-naturvin/"
+  ],
+  "anmarkning": "Naturvin; erbjuder även övernattning (tält/tipi)",
+  "osm": "n9169309011"
+ },
+ {
+  "namn": "Gilleleje Wine",
+  "ort": "Gilleleje",
+  "landskap": "Sjælland",
+  "webb": "https://gillelejevin.dk/",
+  "adress": "Almevej 75, 3250 Gilleleje",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/gilleleje-wine/",
+   "https://www.visitdenmark.dk/danmark/explore/gilleleje-wine-kvalitetsvine-i-hjertet-af-gilleleje-gdk1156262"
+  ],
+  "anmarkning": "Vinvej anger www.gillelejewine.com, VisitDenmark gillelejevin.dk – kontrollera vilken domän som gäller",
+  "osm": "n9556248802"
+ },
+ {
+  "namn": "Gyldengaard",
+  "ort": "Vig",
+  "landskap": "Sjælland",
+  "webb": "https://gyldengaard.dk/",
+  "adress": "Nykøbing-Slagelsevej 40, 4560 Vig",
+  "provning": "okand",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/gyldengaard-gdk1158492"
+  ],
+  "anmarkning": "Ekologisk, ca 2 240 stockar",
+  "osm": "n14276917133"
+ },
+ {
+  "namn": "Høbjerggård",
+  "ort": "Helsinge",
+  "landskap": "Sjælland",
+  "webb": "https://hoebjerggaard.dk/",
+  "adress": "Skovdiget 6, 3200 Helsinge",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/hoebjerggaard-vin-med-sjael-midt-i-nordsjaelland-gdk1143288"
+  ],
+  "osm": "n10824017603"
+ },
+ {
+  "namn": "Kelleris Vingaard",
+  "ort": "Kvistgård",
+  "landskap": "Sjælland",
+  "webb": "https://www.kellerisvingaard.dk/",
+  "adress": "Kellerisvej 78, 3490 Kvistgård",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/kelleris-vingaard/"
+  ],
+  "osm": "n10832041166"
+ },
+ {
+  "namn": "Kollerødgård",
+  "ort": "Græsted",
+  "landskap": "Sjælland",
+  "webb": "https://www.kolleroedgaard.dk/",
+  "adress": "Smidstrupvej 104, 3230 Græsted",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/kolleroedgaard-vin-og-is-ved-kysten-gdk1083345"
+  ],
+  "anmarkning": "Även glass; säsongsöppet",
+  "lat": 56.102257,
+  "lon": 12.24342,
+  "lage": "adress"
+ },
+ {
+  "namn": "LangeLinie Vin",
+  "ort": "Frederikssund",
+  "landskap": "Sjælland",
+  "webb": "https://www.langelinievin.dk/",
+  "adress": "Langelinievej 12, 3600 Frederikssund",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/langelinie-vin/",
+   "https://www.visitdenmark.dk/danmark/explore/langelinie-vin-vingaard-og-vinsmagning-ved-frederikssund-gdk1140314"
+  ],
+  "osm": "n9159362399"
+ },
+ {
+  "namn": "Njord",
+  "ort": "Tølløse",
+  "landskap": "Sjælland",
+  "webb": "https://njordvingaard.dk/",
+  "adress": "Sophienholmvej 57, 4340 Tølløse",
+  "provning": "ja",
+  "kallor": [
+   "https://danishwine.com/njord-vingaard/"
+  ],
+  "anmarkning": "Pinot Noir Précoce; DanishWine anger Holbæk-området",
+  "osm": "n12818230103"
+ },
+ {
+  "namn": "Nordlund Vingård",
+  "ort": "Hvidovre",
+  "landskap": "Sjælland",
+  "webb": "https://nordlundvingaard.dk/",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://nordlundvingaard.dk/",
+   "https://danishwine.com/nordlund-vingaard/"
+  ],
+  "anmarkning": "DanishWine skriver att 2024 var sista skördeår – kontrollera om vinproduktionen upphört (verkar nu fokusera på event)",
+  "osm": "n3799555024"
+ },
+ {
+  "namn": "Poly Vin",
+  "ort": "Halsnæs",
+  "landskap": "Sjælland",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitnorthzealand.com/north-zealand/experiences/food-drink/wineries-in-north-zealand-danish-wine-tastings-and-farm-shops"
+  ],
+  "anmarkning": "Listad bland vingårdar med provning i Nordsjælland, men inga detaljer",
+  "lat": 55.973779,
+  "lon": 11.929683,
+  "lage": "ort"
+ },
+ {
+  "namn": "Præstø Vingård",
+  "ort": "Præstø",
+  "landskap": "Sjælland",
+  "webb": "https://www.praestoevingaard.dk",
+  "adress": "Jungshovedvej 2, 4720 Præstø",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/praestoe-vingaard/"
+  ],
+  "osm": "n13016394602"
+ },
+ {
+  "namn": "Ros·VIN·kilde",
+  "ort": "Svogerslev (Roskilde)",
+  "landskap": "Sjælland",
+  "webb": "",
+  "adress": "Hesselbjerggaard, via Buesøvej 12",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/ros-vin-kilde/"
+  ],
+  "anmarkning": "Mycket ny: planterad 2024/25, första skörd väntas hösten 2026 – ingen egen vin ännu; ingen webbplats",
+  "lat": 55.636178,
+  "lon": 12.015116,
+  "lage": "ort"
+ },
+ {
+  "namn": "Rørmosegård Vin",
+  "ort": "Rørvig",
+  "landskap": "Sjælland",
+  "webb": "https://www.rørmosegård.dk",
+  "adress": "Søndervangsvej 55, 4581 Rørvig",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/roermosegaard-vin-gdk1112237"
+  ],
+  "anmarkning": "Besök efter avtal; gör även fruktvin och hedvin",
+  "osm": "n8786158415"
+ },
+ {
+  "namn": "Røsnæs Vingård",
+  "ort": "Kalundborg (Røsnæs)",
+  "landskap": "Sjælland",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://danishwine.com/weekend-pa-vinruten-2-dages-koreplan-mellem-sjaellandske-vingarde/"
+  ],
+  "anmarkning": "Nämns av Politiken/DanishWine som minsta vingården på Røsnæs; domänen roesnaesvingaard.dk visar nu kasinospam (kapad/utgången)",
+  "lat": 55.683379,
+  "lon": 11.099362,
+  "lage": "ort"
+ },
+ {
+  "namn": "STUB Vingaard",
+  "ort": "Kalundborg (Røsnæs)",
+  "landskap": "Sjælland",
+  "webb": "https://www.stubwines.com/",
+  "adress": "Skambækvej 14, 4400 Kalundborg",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/stub-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/stub-vingaard-dansk-vingaard-ved-kalundborg-gdk1122404"
+  ],
+  "anmarkning": "Vinvej anger stubvingaard.dk, VisitDenmark stubwines.com; vintornet säsongsöppet påsk–v.42",
+  "osm": "n10723233343"
+ },
+ {
+  "namn": "Sønderstrand Vin",
+  "ort": "Kalundborg",
+  "landskap": "Sjælland",
+  "webb": "https://www.soenderstrandvin.dk",
+  "adress": "Sønderstrandsvej 54, 4400 Kalundborg",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/soenderstrand-vin/"
+  ],
+  "osm": "n12802897044"
+ },
+ {
+  "namn": "Tuemosegård Vin",
+  "ort": "Haslev",
+  "landskap": "Sjælland",
+  "webb": "https://www.tuemosegaard.dk/",
+  "adress": "Broksøvej 80, 4690 Haslev",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/tuemosegaard-vin-gdk1113221"
+  ],
+  "anmarkning": "Rundvisning efter avtal, gårdbutik",
+  "osm": "n8912428371"
+ },
+ {
+  "namn": "Tusen Vin",
+  "ort": "Holbæk (Tuse Næs)",
+  "landskap": "Sjælland",
+  "webb": "https://www.tusenvin.dk",
+  "adress": "Bognæsvej 35, 4300 Holbæk",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/tusen-vin/",
+   "https://www.visitdenmark.dk/danmark/explore/tusen-vin-vingaard-og-vinsmagning-i-holbaek-gdk1133019"
+  ],
+  "osm": "n10801530730"
+ },
+ {
+  "namn": "Vejrhøj Vingård",
+  "ort": "Fårevejle",
+  "landskap": "Sjælland",
+  "webb": "https://www.vejrhoj.dk",
+  "adress": "Vejrhøjvej 9, 4540 Fårevejle",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/vejrhoej-vingaard-gdk1079721",
+   "https://www.visitodsherred.dk/danmark/sjaelland/odsherred/spis/vin"
+  ],
+  "osm": "w485329104"
+ },
+ {
+  "namn": "Vesterhave Vingaard",
+  "ort": "Karrebæksminde",
+  "landskap": "Sjælland",
+  "webb": "https://www.vesterhave-vingaard.dk",
+  "adress": "Vesterhavevej 204, 4736 Karrebæksminde",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/vesterhave-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/vesterhave-vingaard-gdk1077811"
+  ],
+  "osm": "n8911678147"
+ },
+ {
+  "namn": "Vexebo Vin",
+  "ort": "Fredensborg",
+  "landskap": "Sjælland",
+  "webb": "https://www.vexebovin.dk/",
+  "adress": "Veksebovej 9, 3480 Fredensborg",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/vexebo-vin/"
+  ],
+  "anmarkning": "Gör även cider",
+  "lat": 55.981846,
+  "lon": 12.427565,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ørby Vingaard",
+  "ort": "Helsinge (Ørby)",
+  "landskap": "Sjælland",
+  "webb": "https://www.oerbyvingaard.dk",
+  "adress": "Maglebjergvej 16, Ørby, 3200 Helsinge",
+  "provning": "ja",
+  "kallor": [
+   "https://vinvej.dk/oerby-vingaard/",
+   "https://www.visitdenmark.dk/danmark/explore/oerby-vingaard-dansk-vin-og-vinsmagning-i-nordsjaelland-gdk1077889"
+  ],
+  "osm": "n9216513788"
+ },
+ {
+  "namn": "Ørnberg Vin",
+  "ort": "Sjællands Odde",
+  "landskap": "Sjælland",
+  "webb": "https://www.oernbergvin.dk",
+  "adress": "Drusbjergvej 2, 4583 Sjællands Odde",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitdenmark.dk/danmark/explore/oernberg-vin-gdk917851",
+   "https://oernbergvin.understory.io/en/experience/398617a4f5c629adc200e9fad8234ebb",
+   "https://danishwine.com/ornberg-vin/"
+  ],
+  "osm": "n9660412391"
+ }
+]

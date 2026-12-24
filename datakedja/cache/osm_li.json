@@ -1,0 +1,65 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:21:03Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 6522722543,
+  "lat": 47.2137031,
+  "lon": 9.5221224,
+  "tags": {
+    "addr:city": "Eschen",
+    "addr:housenumber": "1",
+    "addr:postcode": "9492",
+    "addr:street": "Alemannenstrasse",
+    "craft": "winery",
+    "name": "Destillerie Steinauer"
+  }
+},
+{
+  "type": "way",
+  "id": 979553879,
+  "center": {
+    "lat": 47.2178225,
+    "lon": 9.5182718
+  },
+  "tags": {
+    "addr:city": "Eschen",
+    "addr:country": "LI",
+    "addr:housenumber": "16",
+    "addr:postcode": "9492",
+    "addr:street": "Gastelun",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Weingut Castellum",
+    "operator": "Hubert Gstöhl",
+    "website": "https://castellum.li/"
+  }
+},
+{
+  "type": "way",
+  "id": 984438215,
+  "center": {
+    "lat": 47.2066446,
+    "lon": 9.5481957
+  },
+  "tags": {
+    "addr:city": "Schaanwald",
+    "addr:country": "LI",
+    "addr:housenumber": "5",
+    "addr:postcode": "9486",
+    "addr:street": "Vorarlberger-Strasse",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Harry Zech Weinbau"
+  }
+}
+
+  ]
+}

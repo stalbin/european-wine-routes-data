@@ -1,0 +1,606 @@
+{
+ "https://froekaervingaard.dk/": {
+  "status": "ok",
+  "ord": 266,
+  "provning": "vinsmagning",
+  "utdrag": "rbi butikken og se vinene. vil du gerne have en vinsmagning, sa¥ skriv eller ring, sa¥ aftaler vi det."
+ },
+ "https://engstrupvin.dk/": {
+  "status": "ok",
+  "ord": 573
+ },
+ "http://svendborgvingaard.dk/": {
+  "status": "ok",
+  "ord": 194,
+  "provning": "vinsmagning",
+  "utdrag": "0 emner vine vinsmagning om os kontakt vælg en side",
+  "provningssida": "http://svendborgvingaard.dk/vingaardsbesoeg",
+  "bokning": "bestil"
+ },
+ "https://andersenwinery.dk/": {
+  "status": "ok",
+  "ord": 466,
+  "provning": "tasting",
+  "utdrag": "nch oak barrels to industrial machinery – and finish with a tasting of our beautiful nordic sparkling wines. no booking needed,",
+  "bokning": "booking"
+ },
+ "https://dalvin.nu/": {
+  "status": "ok",
+  "ord": 396
+ },
+ "https://gillelejevin.dk/": {
+  "status": "ok",
+  "ord": 1126
+ },
+ "http://www.alderslystvingaard.dk/": {
+  "status": "ok",
+  "ord": 24,
+  "provning": "vinsmagning",
+  "utdrag": "alderslyst vingaard | vinsmagning & rundvisning"
+ },
+ "http://www.a7.dk/": {
+  "status": "ok",
+  "ord": 219,
+  "provning": "rundvisninger pa vingarden",
+  "utdrag": "rundvisning hver sommer har vi rundvisninger pa vingarden - her vil du blive vist rundt pa vingarden af vinbonden, hø",
+  "provningssida": "https://a7.dk/besøg-os/rundvisning",
+  "pris": "op i vinbutikken inden start, for at købe en billet. pris: 149 kr. varighed: ca. 1 t"
+ },
+ "https://aertebjerg-vin.dk/": {
+  "status": "ok",
+  "ord": 463
+ },
+ "http://www.ukrudtshajen.dk/r%C3%B8rmoseg%C3%A5rd%20VIN.htm": {
+  "status": "ok",
+  "ord": 245,
+  "provning": "vinsmagning",
+  "utdrag": "er du rørmosegard vin vingardsbesøg / vinsmagning links: danske vingarde dansk",
+  "provningssida": "http://www.ukrudtshajen.dk/rørmosegård_vin.%20vinsmagning.htm",
+  "bokning": "bestil",
+  "pris": "toder. varighed ca. 1,5 time. pris: 200 kr./person"
+ },
+ "http://christianelundvin.dk/": {
+  "status": "ok",
+  "ord": 44
+ },
+ "https://klitgaardvin.dk/": {
+  "status": "ok",
+  "ord": 185,
+  "provning": "vinsmagning",
+  "utdrag": "klitgaard vin | dansk vin fra fyn – vinsmagning"
+ },
+ "https://domainaalsgaard.dk/": {
+  "status": "ok",
+  "ord": 77
+ },
+ "https://kalumwinery.com/": {
+  "status": "ok",
+  "ord": 975,
+  "provning": "tastings",
+  "utdrag": "dy, we look forward to welcoming you for vineyard walks and tastings....in the meantime, please sign up for our newsletter – you"
+ },
+ "https://hideawayvingaard.dk/": {
+  "status": "ok",
+  "ord": 699,
+  "provning": "vinsmagning",
+  "utdrag": "traktørstedet 299 kr. (inkl. moms) rundvisning & vinsmagning 199 kr. (inkl. moms) ophold i rondo hytten 1.9",
+  "provningssida": "https://hideawayvingaard.dk/rundvisning/"
+ },
+ "https://bystokkebye.com/": {
+  "status": "ok",
+  "ord": 430,
+  "provning": "wine tasting",
+  "utdrag": "kebye tours & tastings - experience a vineyard tour and wine tasting at stokkebye vineyard. learn how both stokkebye's sparkling",
+  "bokning": "book now"
+ },
+ "https://da.aeroe-vin.com/": {
+  "status": "ok",
+  "ord": 702,
+  "provning": "rundvisninger i vingarden",
+  "utdrag": "or gæster i weekenderne uden for sæsonen. der tilbydes ogsa rundvisninger i vingarden, men disse skal reserveres via e-mail. hvis i gerne vil bes",
+  "bokning": "reserver",
+  "pris": ", med eller uden sma hjemmelavede delikatesser. pris: fra 75 dkk reservationer anm"
+ },
+ "https://helnaesvinmark.dk/": {
+  "status": "ok",
+  "ord": 415,
+  "provning": "vinsmagning",
+  "utdrag": "til at vende tilbage til ferierne i italien vores services vinsmagning og -kursus deltag i spa¦ndende vinsmagninger og la¦r om vin"
+ },
+ "https://dyrehoj-vingaard.dk/": {
+  "status": "ok",
+  "ord": 741
+ },
+ "https://hoebjerggaard.dk/": {
+  "status": "ok",
+  "ord": 340,
+  "provning": "vinsmagning",
+  "utdrag": "i byder dig velkommen indenfor med mulighed for at prøve en vinsmagning, fa en guidet tur i vineriet og opleve vinmarkerne pa nærme"
+ },
+ "https://grippingslund.dk/": {
+  "status": "ok",
+  "ord": 357
+ },
+ "https://hjertebjergvingaard.dk/": {
+  "status": "ok",
+  "ord": 753,
+  "provning": "vinsmagning",
+  "utdrag": "her smagning og rundvisninger har du lyst til at komme pa¥ vinsmagning og fa¥ en guided rundvisning pa¥ ga¥rden? ma nske bobler (",
+  "pris": "en) er alle pa¥ menuen. varighed: 1,5 - 2 timer. pris: 150 kr. pr person. til"
+ },
+ "https://graanakke.dk/": {
+  "status": "ok",
+  "ord": 522
+ },
+ "https://beckervine.dk/": {
+  "status": "ok",
+  "ord": 65
+ },
+ "https://frederiksdal.com/dk": {
+  "status": "ok",
+  "ord": 269
+ },
+ "https://havrebjergvin.dk/": {
+  "status": "ok",
+  "ord": 320,
+  "provning": "rundvisning",
+  "utdrag": "else vi holder abningsdag den 29. august 2026 fra 13-16 med rundvisning 13.30 abent efter aftale efter 29. august 2026 – ring gerne"
+ },
+ "https://glenholm.dk/": {
+  "status": "ok",
+  "ord": 356,
+  "provning": "vinsmagning",
+  "utdrag": "rundvisninger. nyd et glas vin til frokosten eller prøv en vinsmagning i baren. fordyb dig i butikkens mange vine, og drue- speci",
+  "provningssida": "https://glenholm.dk/besoeg/",
+  "bokning": "bestil"
+ },
+ "https://agger-vin.dk/agger-vin/vores-vin/": {
+  "status": "ok",
+  "ord": 783,
+  "provning": "vinsmagningsevent",
+  "utdrag": "nt til ”best national producer, denmark” af verdens største vinsmagningsevent, austrian wine challenge, som hvert ar finder sted i wien,"
+ },
+ "https://froerupvingaard.dk/": {
+  "status": "ok",
+  "ord": 456,
+  "provning": "vinsmagning",
+  "utdrag": "tale og ved evt. bestilling af guidede ture i vinmarken med vinsmagning, hvor der kan bestilles let anretning af tapas samt evt. os",
+  "bokning": "bestil"
+ },
+ "https://gyldengaard.dk/": {
+  "status": "ok",
+  "ord": 183
+ },
+ "https://dansk-vin.dk/": {
+  "status": "ok",
+  "ord": 969,
+  "provning": "vinsmagning",
+  "utdrag": "f vinen. der er flere forskellige muligheder for besøg og vinsmagning – bade for private og grupper. læs mere under “besøg vingar"
+ },
+ "https://glentebjerg.dk/": {
+  "status": "ok",
+  "ord": 159,
+  "provning": "rundvisning i vinmark",
+  "utdrag": "(se kort ) vi tilbyder rundvisning i vinmark og vineri, vinsmagning og salg af vores vin. skriv eller ri"
+ },
+ "https://loevensteinvin.dk/": {
+  "status": "ok",
+  "ord": 758,
+  "provning": "rundvisning pa vingarden",
+  "utdrag": "og smag øens vin kom og smag vores lækre vine, og tag en rundvisning pa vingarden med familie, venner eller bare dig selv. anne og torben tag"
+ },
+ "https://justenborg.com/": {
+  "status": "ok",
+  "ord": 931
+ },
+ "https://lepetitvinbar.dk": {
+  "status": "ok",
+  "ord": 11
+ },
+ "https://koruplund.dk/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://ribehoejvingaard.dk/": {
+  "status": "ok",
+  "ord": 659
+ },
+ "https://madviking.dk/": {
+  "status": "ok",
+  "ord": 514
+ },
+ "https://haslevvingaard.dk/": {
+  "status": "ok",
+  "ord": 1218,
+  "provning": "vinsmagninger",
+  "utdrag": "icon-x \"luk (esc)\" vinsmagninger vinter vis alle q",
+  "provningssida": "https://www.haslevvingaard.dk/collections/events/products/vinsmagning-haslev-vingard-stor-aften",
+  "pris": "ksdal vintage 500 ml. 14% alc. normalpris 169,00 kr salgspris 126,75"
+ },
+ "https://guldbaekvingaard.dk/": {
+  "status": "ok",
+  "ord": 430,
+  "provning": "vinsmagning",
+  "utdrag": "vingarden oplevelser pa vingarden book en vinsmagning, kom til et arrangement eller hold jeres eget selskab pa vi",
+  "provningssida": "https://guldbaekvingaard.dk/besoeg-os/#wine-tastings",
+  "bokning": "bestil",
+  "pris": "ed 1–2 timer vin og mad tre vine og en let frokost pris 350 kr. pr. person næs"
+ },
+ "https://rosewinery.dk/": {
+  "status": "ok",
+  "ord": 779
+ },
+ "https://skaervadhus.dk/": {
+  "status": "ok",
+  "ord": 69
+ },
+ "https://njordvingaard.dk/": {
+  "status": "ok",
+  "ord": 421
+ },
+ "https://lindely-vin.dk/": {
+  "status": "ok",
+  "ord": 452,
+  "provning": "vinsmagning",
+  "utdrag": "vingard ved kolding & vinsmagning i kolding | lindely vingard vores vine gardbutikken rundvis",
+  "provningssida": "https://lindely-vin.dk/vinsmagning/",
+  "bokning": "booking"
+ },
+ "https://skelsoe.com/": {
+  "status": "ok",
+  "ord": 312
+ },
+ "https://lyngbywinery.dk/": {
+  "status": "ok",
+  "ord": 64
+ },
+ "https://solbjerggaard-vin.dk/": {
+  "status": "ok",
+  "ord": 153
+ },
+ "https://holtensminde.dk/": {
+  "status": "ok",
+  "ord": 1493
+ },
+ "https://nagelsbjergvin.dk/": {
+  "status": "ok",
+  "ord": 69
+ },
+ "https://tuemosegaard.dk/": {
+  "status": "ok",
+  "ord": 451
+ },
+ "https://nkvingaard.dk/": {
+  "status": "ok",
+  "ord": 557,
+  "provning": "vinsmagning",
+  "utdrag": "vingarden vores vision vores ravarer køb vin vinsmagning aktiviteter forhandlere kontakt click to open the",
+  "provningssida": "https://nkvingaard.dk/vinsmagning/"
+ },
+ "https://vinavl.com/": {
+  "status": "ok",
+  "ord": 120,
+  "provning": "rundvisninger",
+  "utdrag": "degaardens vinavl rundvisninger og prøvesmagning af 5 vine fra vingarden med pølse og brød",
+  "pris": "arden med pølse og brød alle onsdage og lørdage 13-15 pris 250kr/pers. grupper pa 2-"
+ },
+ "https://svennesmoellevingaard.com/": {
+  "status": "ok",
+  "ord": 157
+ },
+ "https://nygaardsminde.dk/": {
+  "status": "ok",
+  "ord": 703,
+  "provning": "vinsmagning",
+  "utdrag": "oplev det sker pa nygardsminde vingard vinsmagning rundvisning i vinmarkerne gruppebesøg bryllup parkg",
+  "provningssida": "https://nygaardsminde.dk/vingaarden/vinsmagning-for-virksomheder-grupper-og-private/",
+  "bokning": "booking"
+ },
+ "https://vestergaardvin.dk/": {
+  "status": "ok",
+  "ord": 772
+ },
+ "https://www.facebook.com/oestergaardvinmageri": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100008277699327": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61566320283763": {
+  "status": "andras"
+ },
+ "https://samsovin.com/": {
+  "status": "ok",
+  "ord": 201
+ },
+ "https://tangsvingård.dk/": {
+  "status": "ok",
+  "ord": 215,
+  "provning": "vinsmagning",
+  "utdrag": "firmarrangementer, frokost, brunch, øl og vinsmagning · tangs vingard v/ kjeld tang"
+ },
+ "https://praestoevingaard.dk/": {
+  "status": "ok",
+  "ord": 5755,
+  "provning": "rundvisning",
+  "utdrag": "k sted og vildt gode vine carsten booker du en rundvisning pa præstø vingard, bliver du taget med pa tur i vinmarken."
+ },
+ "https://www.agerbogaard.dk/": {
+  "status": "ok",
+  "ord": 1448,
+  "provning": "vinsmagning",
+  "utdrag": "agerbo vingaard a vin, vinsmagning og honning ved havnsa",
+  "bokning": "bestil"
+ },
+ "https://stenbakkevin.dk/": {
+  "status": "ok",
+  "ord": 6541
+ },
+ "https://vejrhoj.dk/": {
+  "status": "ok",
+  "ord": 868,
+  "provning": "vinsmagninger",
+  "utdrag": "i sommerhalvaret (fra 1.3 til 31.10). vi arrangerer ogsa vinsmagninger og guidede ture rundt i markerne . vejrhøj vingard ve",
+  "provningssida": "https://vejrhoj.dk/smagninger-og-arrangementer/"
+ },
+ "https://www.fjordgaard.dk/": {
+  "status": "ok",
+  "ord": 114,
+  "provning": "rundvisninger",
+  "utdrag": "besøg os vi holder rundvisninger og smagninger for grupper efter aftale."
+ },
+ "https://www.coldhandwinery.dk/": {
+  "status": "ok",
+  "ord": 859,
+  "provning": "vinsmagning",
+  "utdrag": "rnes dage 2026 det sker en “vild” aften 2027 brunch vinsmagning glamping selskaber firma arrangement gardbutikken",
+  "provningssida": "https://www.coldhandwinery.dk/aabne-smagninger/",
+  "pris": "af 5-6 vine snacks kaffe & sødt rundvisning i vineriet 350 dkk /person varighed ci",
+  "bokning": "booking"
+ },
+ "https://oerbyvingaard.dk/": {
+  "status": "ok",
+  "ord": 839,
+  "provning": "vinsmagning",
+  "utdrag": "r at booke. vinsmagning pa ørby vingard inkl. tapas dette arran",
+  "provningssida": "https://oerbyvingaard.dk/event/vinsmagning-paa-oerby-vingaard-inkl-tapas/",
+  "bokning": "bestil"
+ },
+ "https://www.frederiksborg-vin.dk/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://vinfrafyn.dk/": {
+  "status": "ok",
+  "ord": 645,
+  "provning": "vinsmagning",
+  "utdrag": "book vores vine book vinsmagning gardbutikken events om os kontakt os abningstid",
+  "provningssida": "https://vinfrafyn.dk/book-vinsmagning-af-dansk-vin-kimesbjerggaard-vingaard/",
+  "bokning": "booking"
+ },
+ "https://www.hylkegaard.dk/": {
+  "status": "ok",
+  "ord": 301
+ },
+ "https://www.drudgaard.dk": {
+  "status": "ok",
+  "ord": 179
+ },
+ "https://www.kolleroedgaard.dk/": {
+  "status": "ok",
+  "ord": 563
+ },
+ "https://www.hebbelstrupvingaard.dk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://oddekystvineri.dk/": {
+  "status": "ok",
+  "ord": 456,
+  "provning": "vinsmagning",
+  "utdrag": "ved danmarks smukkeste fjord forside vinsmagning autocamper pa vingarden om oddekystvineri køb vin kontakt",
+  "provningssida": "https://www.oddekystvineri.dk/DK/Vinsmagning.aspx",
+  "bokning": "bestil"
+ },
+ "https://www.lilleovin.dk/": {
+  "status": "ok",
+  "ord": 467
+ },
+ "https://www.annisse-vingaard.dk/": {
+  "status": "ok",
+  "ord": 488,
+  "provning": "vinsmagning",
+  "utdrag": "velkommen om annisse vingard vinsmagning vin produktion i marken kælderen produkter salg, vine",
+  "provningssida": "https://www.annisse-vingaard.dk/vinsmagning.aspx",
+  "pris": "ris pa mellem kr. 125,- og 200,- pr. person. mindstepris er 1.200 kr. baseret pa smagnin",
+  "bokning": "booking"
+ },
+ "https://www.lerbjergskov.dk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.saxtrup.dk/": {
+  "status": "ok",
+  "ord": 207
+ },
+ "https://vesterhave-vingaard.dk/": {
+  "status": "ok",
+  "ord": 1628,
+  "provning": "vinsmagning",
+  "utdrag": "vesterhave vingaard | prisvindende dansk vingard & vinsmagning",
+  "provningssida": "https://vesterhave-vingaard.dk/besoeg/#vinsmagning",
+  "bokning": "bestil",
+  "pris": "vi druerne, sa... 29. januar 2027 19:00 - 21:30 499 kr / person begræns"
+ },
+ "https://www.holmegaardwine.dk/": {
+  "status": "ok",
+  "ord": 411,
+  "provning": "vinsmagning",
+  "utdrag": "hjem vores vine glamping rundvisning og vinsmagning kontakt vis mere menu",
+  "provningssida": "https://www.holmegaardwine.dk/rundvisning-og-vinsmagning/",
+  "bokning": "booking",
+  "pris": "iser og tilvalg pris for rundvisning og vinsmagning 150 kr. pr. person. tapas"
+ },
+ "https://www.kellerisvingaard.dk/": {
+  "status": "ok",
+  "ord": 178
+ },
+ "https://www.hyldeblomstvin.dk/": {
+  "status": "ok",
+  "ord": 321
+ },
+ "https://www.naarupskov.dk/": {
+  "status": "ok",
+  "ord": 136
+ },
+ "https://www.sindbjergvingaard.dk/": {
+  "status": "ok",
+  "ord": 311,
+  "provning": "vinsmagninger",
+  "utdrag": "annelis: om malerier ring pa¥ 30249336 obs! ikke flere vinsmagninger og rundvisninger i vinmarken i 2026 rosa vin ra dvin aronia"
+ },
+ "https://www.naesbydale.dk/k": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.soenderstrandvin.dk/": {
+  "status": "ok",
+  "ord": 64
+ },
+ "https://www.norogfjord.dk/": {
+  "status": "ok",
+  "ord": 578
+ },
+ "https://www.garbolund.dk/": {
+  "status": "ok",
+  "ord": 938,
+  "provning": "vinsmagning",
+  "utdrag": "abningstider pa garbolund events rundvisning & vinsmagning fredagsbar pa garbolund høsttid jul pa garbolund ga",
+  "provningssida": "https://www.garbolund.dk/events/rundvisning-vinsmagning/"
+ },
+ "https://www.brahesdal.dk/": {
+  "status": "ok",
+  "ord": 159,
+  "provning": "vinsmagning",
+  "utdrag": "900. om os prisliste shop velkommen til brahesdal vingarden vinsmagning og rundvisning vores seneste smiley fra fødevarestyrelsen",
+  "provningssida": "https://brahesdal.dk/vinsmagning-og-rundvisning-paa-vingaarden/",
+  "pris": "max 50 deltagere. følgende priser er gældende: 100 kr. pr person. dog min"
+ },
+ "https://www.modavi.dk/": {
+  "status": "ok",
+  "ord": 13
+ },
+ "https://www.stubwines.com/": {
+  "status": "ok",
+  "ord": 942
+ },
+ "https://www.aaro-vin.dk/": {
+  "status": "ok",
+  "ord": 380,
+  "provning": "vinsmagning",
+  "utdrag": "bestil vinsmagning",
+  "provningssida": "https://www.aaro-vin.dk/bestil-vinsmagning",
+  "bokning": "bestil"
+ },
+ "https://www.tirsbaekgods.dk/vineri/": {
+  "status": "ok",
+  "ord": 154
+ },
+ "https://www.tusenvin.dk/": {
+  "status": "ok",
+  "ord": 847
+ },
+ "https://www.tornemark.vin/": {
+  "status": "ok",
+  "ord": 631,
+  "provning": "smagning",
+  "utdrag": "inspiration cidersmagning dkk 395 pr. person en ska n smagning af 4 forskellige cidere. der serveres let tapas og friskb"
+ },
+ "https://www.skaaruporevin.dk": {
+  "status": "ok",
+  "ord": 214,
+  "provning": "vinsmagning",
+  "utdrag": "e hvornar under abningstider læs mere vinsmagning og markvandring efter aftale, arrangerer vi guidede ture",
+  "provningssida": "https://skaaruporevin.dk/vinsmagning-og-markvandring/",
+  "bokning": "booking"
+ },
+ "https://www.vexebovin.dk/": {
+  "status": "ok",
+  "ord": 82
+ },
+ "https://www.oernbergvin.dk/": {
+  "status": "ok",
+  "ord": 54,
+  "provningssida": "https://www.oernbergvin.dk/events/",
+  "provning": "rundvisning i vingarden",
+  "utdrag": "' 75cl) rundvisning & smagning en rundvisning i vingarden starter typisk i vingarden med ørnberg vins historie, sorte",
+  "bokning": "reserver",
+  "pris": "smagning af 3-4 vine. turen varer ca. 1 1⁄2 time og koster 250 dkk pr. person. husk, a"
+ },
+ "https://www.langelinievin.dk/": {
+  "status": "ok",
+  "ord": 158,
+  "provningssida": "https://www.langelinievin.dk/rundvisninger-og-vinsmagninger",
+  "provning": "vinsmagninger",
+  "utdrag": "kontakt rundvisninger & vinsmagninger rundvisning med vinsmagning vi arrangerer rundv",
+  "bokning": "bestil"
+ },
+ "https://www.vesterulslevvin.dk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.nyballe.dk/": {
+  "status": "ok",
+  "ord": 555,
+  "provning": "vinsmagning",
+  "utdrag": "vingard, domaine nyballe – vingard med vinsmagning og salg af vin.",
+  "provningssida": "https://www.nyballe.dk/vinsmagning/",
+  "bokning": "bestil",
+  "pris": "maltid) ⏳ varighed: ca. 3 timer 💰 pris: 👥 5-12 personer: 350 dkk per person 📍 best"
+ },
+ "https://www.østerskovvineri.dk/": {
+  "status": "ok",
+  "ord": 337,
+  "provning": "vinsmagninger",
+  "utdrag": "kommen til at kontakte os. vi har ogsa abnet for booking af vinsmagninger for grupper (gerne 15-20) men hold dig ikke tilbage, kontak",
+  "bokning": "booking"
+ },
+ "https://xn--marysvinogbf-5jb.dk/": {
+  "status": "ok",
+  "ord": 3784
+ },
+ "https://www.sneumvingaard.com/vineri/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vvvingaard.dk/": {
+  "status": "ok",
+  "ord": 954,
+  "provning": "rundvisninger",
+  "utdrag": "side book bord produktionerne vin / wine bryghus destilleri rundvisninger / guided tours restaurant book bord frokost aften - gourme",
+  "provningssida": "https://www.vvvingaard.dk/19034283/rundvisninger-guided-tours",
+  "pris": "talk. - - - rundvisning i vinmarken og vineriet : 95 kr. pr. pers guided"
+ },
+ "https://www.vincenter.dk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.staevingaard.dk/": {
+  "status": "ok",
+  "ord": 572,
+  "provning": "rundvisninger",
+  "utdrag": "om stae vingaard vingarden vinmarken vineri vine/spiritus rundvisninger butik galleri stae vingaard",
+  "provningssida": "https://www.staevingaard.dk/rundvisninger/"
+ },
+ "https://www.vh-gabriel.dk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tranekaervin.dk": {
+  "status": "ok",
+  "ord": 25
+ },
+ "https://www.godset.dk/vin/": {
+  "status": "sparrad"
+ }
+}

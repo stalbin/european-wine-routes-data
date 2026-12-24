@@ -1,0 +1,629 @@
+{
+ "https://cramarasova.ro/": {
+  "status": "ok",
+  "ord": 784
+ },
+ "https://budureasca.ro/": {
+  "status": "ok",
+  "ord": 2359,
+  "provningssida": "https://budureasca.ro/pages/degustari",
+  "provning": "degustare",
+  "utdrag": "e de vin cutii speciale daruieste o degustare accesorii un pahar. o poveste. o experienta."
+ },
+ "https://domeniileblaga.ro/": {
+  "status": "ok",
+  "ord": 954,
+  "provningssida": "https://domeniileblaga.ro/degustare/",
+  "provning": "degustari de vinuri",
+  "utdrag": "eisaj incantator. oferim vizite ghidate in vie si in crama, degustari de vinuri si mese pentru grupuri. va pregatim, cu placere, o oferta",
+  "bokning": "rezerv"
+ },
+ "https://cramadarie.ro/": {
+  "status": "ok",
+  "ord": 298,
+  "provning": "degustare",
+  "utdrag": "tari viziteaza-ne jurnal contact vinuri rezervati o degustare ro en this is some te",
+  "provningssida": "https://www.cramadarie.ro/experiences/tastings",
+  "bokning": "rezerv"
+ },
+ "http://www.domeniiletohani.com/": {
+  "status": "ok",
+  "ord": 329,
+  "provning": "degustari de vin",
+  "utdrag": "tururi de crama si degustari de vin",
+  "provningssida": "https://tohaniromania.com/pages/degustari",
+  "bokning": "rezerv"
+ },
+ "http://www.vinuridemacin.ro/": {
+  "status": "ok",
+  "ord": 15
+ },
+ "https://grammawines.ro/": {
+  "status": "ok",
+  "ord": 687
+ },
+ "http://www.recaswine.ro/": {
+  "status": "ok",
+  "ord": 533
+ },
+ "https://aureliavisinescu.com/": {
+  "status": "ok",
+  "ord": 664
+ },
+ "https://teravin.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.alira.ro/": {
+  "status": "ok",
+  "ord": 1221
+ },
+ "https://www.caiidelaletea.com/": {
+  "status": "ok",
+  "ord": 82
+ },
+ "https://www.avincis.ro/": {
+  "status": "ok",
+  "ord": 174,
+  "provning": "degustare",
+  "utdrag": "vila dobrusa viziteaza domeniul degustare de vinuri contact",
+  "provningssida": "https://www.avincis.ro/degustare-de-vinuri.htm",
+  "bokning": "rezerv"
+ },
+ "https://www.ballageza.com/": {
+  "status": "ok",
+  "ord": 703
+ },
+ "https://www.cotewines.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.casabunescu.ro/": {
+  "status": "ok",
+  "ord": 291
+ },
+ "https://www.closdescolombes.eu/": {
+  "status": "ok",
+  "ord": 399
+ },
+ "https://www.brutler.com/": {
+  "status": "ok",
+  "ord": 117
+ },
+ "https://www.cotnari.ro/": {
+  "status": "ok",
+  "ord": 1093,
+  "provningssida": "https://www.cotnari.ro/degustare/",
+  "provning": "degustare",
+  "utdrag": "degustare - vinul de cotnari, cel mai bun vin romanesc"
+ },
+ "https://www.cramaandronic.ro/": {
+  "status": "ok",
+  "ord": 244
+ },
+ "https://www.buciumiasi.ro/": {
+  "status": "ok",
+  "ord": 644
+ },
+ "https://casarotarescu.ro/": {
+  "status": "ok",
+  "ord": 524
+ },
+ "https://www.cramabauer.com/": {
+  "status": "ok",
+  "ord": 29
+ },
+ "https://www.carastelecwinery.com/": {
+  "status": "ok",
+  "ord": 203
+ },
+ "https://www.1000dechipuri.ro/": {
+  "status": "ok",
+  "ord": 734,
+  "provning": "degustari de vin",
+  "utdrag": "ebar 11 iunie hotel caro cazare si evenimente degustari de vin 0 was successfully added to you",
+  "provningssida": "https://1000dechipuri.ro/degustari/"
+ },
+ "https://www.casaisarescu.ro/": {
+  "status": "ok",
+  "ord": 442
+ },
+ "https://www.corcova.ro/": {
+  "status": "ok",
+  "ord": 600,
+  "provningssida": "https://corcova.ro/vizita-si-degustare-la-crama/",
+  "provning": "degustare",
+  "utdrag": "ne si un platou rece, iar timpul alocat unui tur de crama + degustare este de 1:30 ore. rezerva o vizita vezi tarife degustare vi",
+  "bokning": "rezerv",
+  "pris": "fe: tur crama si degustare 3 vinuri (2 corcova + 1 reserve) 75 ron/pers 15 € /pax tur"
+ },
+ "https://www.catleyawines.com/": {
+  "status": "ok",
+  "ord": 759
+ },
+ "https://www.cramabratu.ro/": {
+  "status": "ok",
+  "ord": 2473,
+  "provning": "degustare",
+  "utdrag": "area autentica a vinurilor crama bratu! rezerva o degustare alege pachetul de degustare dupa bunul tau plac.",
+  "provningssida": "https://cramabratu.ro/contact/",
+  "bokning": "rezerv"
+ },
+ "https://www.cramagirboiu.ro/": {
+  "status": "ok",
+  "ord": 1412,
+  "provning": "degustare",
+  "utdrag": "close vizite open vizite degustare basic programeaza degustare standar"
+ },
+ "https://www.banulcraiovei.ro/": {
+  "status": "ok",
+  "ord": 475
+ },
+ "https://www.7artswinery.com/": {
+  "status": "ok",
+  "ord": 657
+ },
+ "https://www.cramabasilescu.ro/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.cramahermeziu.ro/": {
+  "status": "ok",
+  "ord": 2010
+ },
+ "https://www.crama-ceptura.eu/": {
+  "status": "ok",
+  "ord": 294
+ },
+ "https://www.cramalasalina.ro/": {
+  "status": "ok",
+  "ord": 808
+ },
+ "https://www.cramatrantu.ro/contact/": {
+  "status": "ok",
+  "ord": 259
+ },
+ "https://www.cramahamangia.ro/": {
+  "status": "ok",
+  "ord": 192
+ },
+ "https://www.cramaratesti.ro/": {
+  "status": "ok",
+  "ord": 363
+ },
+ "https://www.cramavravara.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.crama-aramic.ro/": {
+  "status": "ok",
+  "ord": 443
+ },
+ "https://www.cramatatasifiul.ro/": {
+  "status": "ok",
+  "ord": 776
+ },
+ "https://www.cramateodor.ro/": {
+  "status": "ok",
+  "ord": 610,
+  "provningssida": "https://www.cramateodor.ro/vizitare-degustare/",
+  "provning": "degustare",
+  "utdrag": "vizitare & degustare - crama teodor"
+ },
+ "https://www.cramagabai.ro/": {
+  "status": "ok",
+  "ord": 647,
+  "provningssida": "https://cramagabai.ro/degustare-vinuri-dobrogene/",
+  "provning": "degustare",
+  "utdrag": "crama noastra “family boutique” magazin gabai programare degustare name email address phone message trimit",
+  "pris": "in crama noastra “family boutique”. degustare crama gabai 150 lei /pers vizita in vie",
+  "bokning": "rezerv"
+ },
+ "https://www.cramatelna.ro/": {
+  "status": "ok",
+  "ord": 1859
+ },
+ "https://www.cramelecotnari.ro/": {
+  "status": "ok",
+  "ord": 874
+ },
+ "https://www.dealuldorului.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cramaliuta.ro/": {
+  "status": "ok",
+  "ord": 546
+ },
+ "https://www.cramaferdi.ro/": {
+  "status": "ok",
+  "ord": 242
+ },
+ "https://www.davino.ro/": {
+  "status": "ok",
+  "ord": 66
+ },
+ "https://www.crama-cepari.ro/": {
+  "status": "ok",
+  "ord": 447
+ },
+ "https://www.domeniile-averesti.ro/": {
+  "status": "ok",
+  "ord": 488
+ },
+ "https://www.cramapandora.ro/": {
+  "status": "ok",
+  "ord": 1011,
+  "provningssida": "https://cramapandora.ro/vizite-si-degustari/#degustare-esentiala",
+  "provning": "degustare",
+  "utdrag": "stea gamelor de vinuri pandora. rezerva tur degustare esentiala ...daca esti doar curios 90 ron / participant",
+  "bokning": "rezerv"
+ },
+ "https://www.cramasarba.ro/": {
+  "status": "ok",
+  "ord": 452
+ },
+ "https://www.bolgiu.ro/": {
+  "status": "ok",
+  "ord": 591,
+  "provning": "degustari de vin",
+  "utdrag": "contacteaza-ne poftiti de pasiti in cramele bolgiu pentru degustari de vin sau pentru povesti despre soiuri si podgorii, taninuri si f"
+ },
+ "https://www.crameleminis.ro/": {
+  "status": "ok",
+  "ord": 192
+ },
+ "https://www.domainedumetrier.com/": {
+  "status": "ok",
+  "ord": 463
+ },
+ "https://www.cramaizvor.ro/": {
+  "status": "ok",
+  "ord": 121
+ },
+ "https://www.domeniilesera.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domeniileostrov.ro/": {
+  "status": "ok",
+  "ord": 1463
+ },
+ "https://www.dextra.ro/": {
+  "status": "ok",
+  "ord": 941
+ },
+ "https://www.dealulgolestilor.ro/": {
+  "status": "ok",
+  "ord": 652
+ },
+ "https://www.dfr-wines.com/": {
+  "status": "ok",
+  "ord": 710
+ },
+ "https://www.cramelerecas.ro/": {
+  "status": "ok",
+  "ord": 533
+ },
+ "https://www.domeniileprincematei.com/": {
+  "status": "ok",
+  "ord": 50
+ },
+ "https://www.domeniul-dragasi.ro/": {
+  "status": "ok",
+  "ord": 204
+ },
+ "https://www.elitewine.ro/": {
+  "status": "ok",
+  "ord": 978
+ },
+ "https://www.dorvena.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domeniileadamclisi.com/": {
+  "status": "ok",
+  "ord": 603
+ },
+ "https://www.domeniilepanciu.ro/": {
+  "status": "ok",
+  "ord": 799
+ },
+ "https://www.cramaunu.ro/": {
+  "status": "ok",
+  "ord": 523
+ },
+ "https://www.domeniulvladoi.ro/": {
+  "status": "fel",
+  "fel": "HTTP 522"
+ },
+ "https://www.fortsilvan.ro/": {
+  "status": "ok",
+  "ord": 107
+ },
+ "https://www.galiceamare.com/": {
+  "status": "ok",
+  "ord": 5
+ },
+ "https://www.domeniileboieru.ro/": {
+  "status": "ok",
+  "ord": 9
+ },
+ "https://www.hotel-hostel-aiud.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cramavatrarosia.com/": {
+  "status": "ok",
+  "ord": 243
+ },
+ "https://www.domeniilecaraman.ro/": {
+  "status": "ok",
+  "ord": 436
+ },
+ "https://www.iconicdrinks.shop/": {
+  "status": "ok",
+  "ord": 367
+ },
+ "https://www.lacertawinery.ro/": {
+  "status": "ok",
+  "ord": 1222,
+  "provning": "degustare",
+  "utdrag": "pachete vinuri viziteaza pachete de degustare rezerva o vizita daruieste pers",
+  "provningssida": "https://lacertawinery.ro/pages/pachete-de-degustare",
+  "bokning": "rezerv"
+ },
+ "https://www.domeniilemitroi.ro/": {
+  "status": "ok",
+  "ord": 1371,
+  "provning": "degustari de vin",
+  "utdrag": "experiente mai mult decat o crama. sala de degustare degustari de vin o oportunitate de a descoperi portofoliul cramei, caracteri",
+  "bokning": "rezerv"
+ },
+ "https://www.lasapata.com/": {
+  "status": "ok",
+  "ord": 207
+ },
+ "https://www.domeniulstrehan.ro/": {
+  "status": "ok",
+  "ord": 1289
+ },
+ "https://www.lebada-neagra.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dradara.ro/": {
+  "status": "ok",
+  "ord": 242
+ },
+ "https://www.hetei.ro/": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://www.jidvei.ro/": {
+  "status": "ok",
+  "ord": 583
+ },
+ "https://www.domeniulbogdan.ro/": {
+  "status": "ok",
+  "ord": 696
+ },
+ "https://www.gramofonwine.ro/": {
+  "status": "ok",
+  "ord": 780
+ },
+ "https://www.domeniile-urlati.ro/": {
+  "status": "ok",
+  "ord": 73
+ },
+ "https://www.maximarc.ro/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.lechburg.com/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.lamigdali.ro/": {
+  "status": "ok",
+  "ord": 47
+ },
+ "https://www.recaswine.ro": {
+  "status": "ok",
+  "ord": 533
+ },
+ "https://www.domeniulcoroanei.com/": {
+  "status": "ok",
+  "ord": 612
+ },
+ "https://www.negrini.ro/": {
+  "status": "ok",
+  "ord": 880
+ },
+ "https://www.jardinehills.ro/": {
+  "status": "ok",
+  "ord": 849,
+  "provning": "wine tasting",
+  "utdrag": "many paths winding through the vineyards. we can recommend wine tasting, as there are about 10 local wineries within a 30 minute dr"
+ },
+ "https://www.grandvia.ro/": {
+  "status": "ok",
+  "ord": 473
+ },
+ "https://www.liliac.com/": {
+  "status": "ok",
+  "ord": 376,
+  "provning": "degustare",
+  "utdrag": "enoturism prezentare pachete rezerva o degustare oameni hello@liliac.com +40 786 278",
+  "provningssida": "https://liliac.com/degustare-prezentare",
+  "bokning": "rezerv"
+ },
+ "https://www.familiadarabont.ro/": {
+  "status": "ok",
+  "ord": 1105
+ },
+ "https://www.nachbil.ro/": {
+  "status": "ok",
+  "ord": 968,
+  "provning": "degustari de vin",
+  "utdrag": "despre noi vinurile noastre degustari de vin si vizite viticultura ecologica galerie contact ro",
+  "provningssida": "https://www.nachbil.ro/degustari-de-vin-si-vizite"
+ },
+ "https://www.cramaviisoara.ro/": {
+  "status": "ok",
+  "ord": 512
+ },
+ "https://www.sparleni.ro/": {
+  "status": "ok",
+  "ord": 984
+ },
+ "https://www.stokerwines.com/": {
+  "status": "ok",
+  "ord": 86
+ },
+ "https://www.jelnatransilvania.ro/": {
+  "status": "ok",
+  "ord": 231
+ },
+ "https://www.gorgandin.ro/": {
+  "status": "ok",
+  "ord": 676
+ },
+ "https://www.pivnitasavu.com/": {
+  "status": "ok",
+  "ord": 1812,
+  "provning": "degustare",
+  "utdrag": "cu vinurile noastre, de la 50 la 300 de lei. rezerva o degustare 0741 393 143 · office@pivnitasavu.com",
+  "provningssida": "https://pivnitasavu.com/pages/the-experiences",
+  "bokning": "rezerv"
+ },
+ "https://www.podgoriasilvania.ro/": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://www.transylvaniavinum.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.marcea.ro/": {
+  "status": "ok",
+  "ord": 1879
+ },
+ "https://www.takacspince.ro/": {
+  "status": "ok",
+  "ord": 976
+ },
+ "https://www.serve.ro/": {
+  "status": "ok",
+  "ord": 1303
+ },
+ "https://www.viileculpiului.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.valens.ro/": {
+  "status": "ok",
+  "ord": 1573,
+  "provning": "degustari de vinuri",
+  "utdrag": "evenimente la crama crama & degustari de vinuri cazare la crama organizare evenimente private",
+  "provningssida": "https://www.valens.ro/degustari.html",
+  "bokning": "rezerv",
+  "pris": "pachet degustare 7 vinuri - cu masa inclusa pret: 220 lei/pers"
+ },
+ "https://www.viahusi.ro/": {
+  "status": "sparrad"
+ },
+ "https://www.mosiadomneasca.ro/": {
+  "status": "ok",
+  "ord": 878
+ },
+ "https://www.vintruvianestates/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.scdvvbujoru.ro/": {
+  "status": "ok",
+  "ord": 1271
+ },
+ "https://www.tenutaodobesti.com/": {
+  "status": "ok",
+  "ord": 428
+ },
+ "https://www.vvm.ro/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.strunga.com/": {
+  "status": "ok",
+  "ord": 760
+ },
+ "https://www.petrovaselo.com/": {
+  "status": "ok",
+  "ord": 46
+ },
+ "https://www.velowinery.com/": {
+  "status": "ok",
+  "ord": 485
+ },
+ "https://www.stirbey.com/": {
+  "status": "ok",
+  "ord": 433
+ },
+ "https://www.zaig.ro/": {
+  "status": "ok",
+  "ord": 966
+ },
+ "https://www.velvetwinery.ro/": {
+  "status": "ok",
+  "ord": 543
+ },
+ "https://www.venetic.ro/": {
+  "status": "ok",
+  "ord": 556
+ },
+ "https://www.vinarte.ro/": {
+  "status": "ok",
+  "ord": 404
+ },
+ "https://www.vinc.ro/": {
+  "status": "ok",
+  "ord": 343
+ },
+ "https://www.samburesti.com/": {
+  "status": "ok",
+  "ord": 1182
+ },
+ "https://www.villazamer.com/": {
+  "status": "ok",
+  "ord": 372
+ },
+ "https://www.vinuridemasa.ro/": {
+  "status": "ok",
+  "ord": 73
+ },
+ "https://www.viile-metamorfosis.ro/": {
+  "status": "ok",
+  "ord": 1002
+ },
+ "https://www.villavinea.com/": {
+  "status": "ok",
+  "ord": 464,
+  "provning": "degustare",
+  "utdrag": "ma pachete degustare, vizita la crama si cazare pachete degustare in afara cramei evenimente podgoria echipa",
+  "provningssida": "https://villavinea.com/index.php/2024/07/01/office-home-wine-tasting-degustare-de-vinuri-in-locatie-proprie-2/"
+ },
+ "https://www.thesauruswines.ro/": {
+  "status": "ok",
+  "ord": 630,
+  "provning": "degustari de vin",
+  "utdrag": "experiente degustari de vin la crama thesaurus, degustarile de vin devin o ex"
+ },
+ "https://www.woywoda.ro/": {
+  "status": "ok",
+  "ord": 861,
+  "provning": "degustare",
+  "utdrag": "tru mestesugul viticol. informatii istorie vinuri cazare si degustare noutati si evenimente contact © woywoda turism 2025 | toate",
+  "provningssida": "https://woywoda.ro/degustare-si-cazare/",
+  "bokning": "rezerv"
+ }
+}

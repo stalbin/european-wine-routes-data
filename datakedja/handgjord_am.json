@@ -1,0 +1,427 @@
+[
+ {
+  "namn": "ArmAs",
+  "ort": "",
+  "region": "Aragatsotn",
+  "land": "AM",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/armas-wine-factory"
+  ],
+  "anmarkning": "Öppet mån-sön 10-16; provning, även med lunch",
+  "lat": 40.261538,
+  "lon": 44.144877,
+  "lage": "namn"
+ },
+ {
+  "namn": "Armenia Wine",
+  "ort": "Sasunik",
+  "region": "Aragatsotn",
+  "land": "AM",
+  "webb": "https://armeniawine.am/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/armenia-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet mån-fre 09-18; förbokning; vinmuseum (winemuseum.am) på samma plats enligt NatGeo",
+  "lat": 40.244459,
+  "lon": 44.338478,
+  "lage": "namn"
+ },
+ {
+  "namn": "Van Ardi",
+  "ort": "Ashtarak",
+  "region": "Aragatsotn",
+  "land": "AM",
+  "webb": "https://vanardi.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/van-ardi-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet tis-fre 10-16, lör-sön 11-16; förbokning; finns i OSM",
+  "osm": "w1453279427"
+ },
+ {
+  "namn": "Voskevaz Winery",
+  "ort": "Voskevaz",
+  "region": "Aragatsotn",
+  "land": "AM",
+  "webb": "https://voskevaz.am/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/voskevaz-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet mån-sön 09-18; förbokning; finns i OSM",
+  "lat": 40.26997,
+  "lon": 44.293664,
+  "lage": "namn"
+ },
+ {
+  "namn": "Givany Winery",
+  "ort": "",
+  "region": "Ararat",
+  "land": "AM",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Endast Instagram enligt källan"
+ },
+ {
+  "namn": "Tushpa Wine Cellar",
+  "ort": "Taperakan",
+  "region": "Ararat",
+  "land": "AM",
+  "webb": "https://tushpawines.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://tushpawines.com/",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Provning dagligen 10-18 efter bokning; finns i OSM som \"Tushpa Wine Cellars\"",
+  "lat": 39.922521,
+  "lon": 44.595912,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vedi Alco",
+  "ort": "Ginevet",
+  "region": "Ararat",
+  "land": "AM",
+  "webb": "https://vedi-alco.am/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "lat": 40.181459,
+  "lon": 44.51406,
+  "lage": "namn"
+ },
+ {
+  "namn": "Alluria Wines",
+  "ort": "",
+  "region": "Armavir",
+  "land": "AM",
+  "webb": "http://www.alluria.wine/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/alluria-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet mån-sön 10-19; tur och provning; finns i OSM",
+  "osm": "n12119888120"
+ },
+ {
+  "namn": "Karas Wines",
+  "ort": "",
+  "region": "Armavir",
+  "land": "AM",
+  "webb": "https://karaswines.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Tur med vingårdsrunda och provningsrum; finns i OSM som \"KARAS WINERY\"",
+  "lat": 39.997696,
+  "lon": 44.493741,
+  "lage": "namn"
+ },
+ {
+  "namn": "Voskeni Wines",
+  "ort": "",
+  "region": "Armavir",
+  "land": "AM",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/voskeni-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet mån-sön 11-22; provning med frukost/lunch; förbokning; restaurang"
+ },
+ {
+  "namn": "Manukyan Wine and Brandy Factory",
+  "ort": "",
+  "region": "Kotayk",
+  "land": "AM",
+  "webb": "https://manukyanbrandy.am/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/manukyan-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet mån-sön 09-16:30"
+ },
+ {
+  "namn": "Hovaz Wine Rooms",
+  "ort": "Dilijan",
+  "region": "Tavush",
+  "land": "AM",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/hovaz-wine-rooms",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Provningshall; öppet mån-sön 13-22",
+  "lat": 40.744706,
+  "lon": 44.87212,
+  "lage": "namn"
+ },
+ {
+  "namn": "Ijevan Wine-Brandy Factory",
+  "ort": "Ijevan",
+  "region": "Tavush",
+  "land": "AM",
+  "webb": "https://www.ijevangroup.am/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/ijevan-wine-brandy-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet mån-sön 10-18; förbokning",
+  "lat": 40.863375,
+  "lon": 45.13121,
+  "lage": "namn"
+ },
+ {
+  "namn": "AR Areni",
+  "ort": "Areni",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://www.facebook.com/ArAreniRestaurant",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://absolutearmenia.com/areni-things-to-do/"
+  ],
+  "anmarkning": "Restaurang med liten vinkällare vid byns infart; dagligen 9-20",
+  "lat": 39.728227,
+  "lon": 45.187714,
+  "lage": "namn"
+ },
+ {
+  "namn": "Areni Wine Factory",
+  "ort": "Areni",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://www.facebook.com/wineareni",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://absolutearmenia.com/areni-things-to-do/"
+  ],
+  "anmarkning": "Dagligen 9-21, boka 24 h i förväg; butik; i samma byggnad som Hin Areni enligt Jancis Robinson",
+  "lat": 39.727224,
+  "lon": 45.188313,
+  "lage": "ort"
+ },
+ {
+  "namn": "Arpa Parnas",
+  "ort": "",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/arpa-parnas-wine-factory"
+  ],
+  "anmarkning": "Vid Arpafloden; restaurang; öppet mån-sön 10:30-18:00; förbokning"
+ },
+ {
+  "namn": "Arpi Wine Factory",
+  "ort": "Arpi",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/arpi-wine-factory"
+  ],
+  "anmarkning": "Provningshall; öppet mån-sön 10-17",
+  "lat": 39.73896,
+  "lon": 45.266955,
+  "lage": "ort"
+ },
+ {
+  "namn": "Getnatoun",
+  "ort": "",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://absolutearmenia.com/areni-things-to-do/"
+  ],
+  "anmarkning": "Ingår i Vayots Dzor Wine Route enligt källan; inga detaljer"
+ },
+ {
+  "namn": "Hin Areni Winery",
+  "ort": "Areni",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://hinareniwine.am/",
+  "adress": "Areni, Vayots Dzor",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hinareniwine.am/",
+   "https://hyurservice.com/en/attractions-activities-armenia/hin-areni-wine-factory",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Provningsrum vid motorvägen i Areni samt ett andra vid Areni-1-grottan (från 2024); vinbutik; bokning mån-lör",
+  "lat": 39.727224,
+  "lon": 45.188313,
+  "lage": "adress"
+ },
+ {
+  "namn": "Krya Wines",
+  "ort": "",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.advantour.com/armenia/wine/wine-tasting-locations.htm"
+  ]
+ },
+ {
+  "namn": "Momik Wines",
+  "ort": "Areni",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://www.facebook.com/MomikWines",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://absolutearmenia.com/areni-things-to-do/",
+   "https://www.advantour.com/armenia/wine/wine-tasting-locations.htm"
+  ],
+  "anmarkning": "Dagligen 11-19, boka 24 h i förväg; Momik Wine Cube; måltider (advantour); finns i OSM som \"Momik Winery\"",
+  "lat": 39.727224,
+  "lon": 45.188313,
+  "lage": "ort"
+ },
+ {
+  "namn": "Noa",
+  "ort": "Aghavnadzor",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://noawine.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "lat": 40.581542,
+  "lon": 44.696427,
+  "lage": "ort"
+ },
+ {
+  "namn": "Old Bridge Winery",
+  "ort": "Yeghegnadzor",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://www.oldbridgewinery.com/",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://absolutearmenia.com/areni-things-to-do/",
+   "https://www.advantour.com/armenia/wine/wine-tasting-locations.htm"
+  ],
+  "anmarkning": "Dagligen 8-22, boka 24 h i förväg; kafé och B&B (absolutearmenia); finns i OSM",
+  "osm": "n5926559985"
+ },
+ {
+  "namn": "Trinity Canyon Vineyards",
+  "ort": "Aghavnadzor",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://trinitycv.com/",
+  "adress": "115 1st Street, Aghavnadzor, Vayots Dzor",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://trinitycv.com/",
+   "https://absolutearmenia.com/areni-things-to-do/",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "Öppet 11-19, stängt måndagar (egen webb); absolutearmenia: dagligen 11-19, boka 24 h i förväg",
+  "lat": 40.581542,
+  "lon": 44.696427,
+  "lage": "ort"
+ },
+ {
+  "namn": "Yacoubian-Hobbs",
+  "ort": "",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://yacoubianhobbs.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://yacoubianhobbs.com/"
+  ]
+ },
+ {
+  "namn": "Zorah Wines",
+  "ort": "Rind",
+  "region": "Vayots Dzor",
+  "land": "AM",
+  "webb": "https://zorahwines.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://zorahwines.com/",
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "anmarkning": "NatGeo nämner provning; egen webb anger inga besöksuppgifter",
+  "lat": 39.760308,
+  "lon": 45.178388,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gevorkian Winery",
+  "ort": "Yerevan",
+  "region": "Yerevan",
+  "land": "AM",
+  "webb": "https://gevorkianwinery.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.nationalgeographic.com/travel/article/paid-content-armenia-best-wineries"
+  ],
+  "lat": 40.177711,
+  "lon": 44.512623,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mijnaberd Alco",
+  "ort": "Yerevan",
+  "region": "Yerevan",
+  "land": "AM",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hyurservice.com/en/attractions-activities-armenia/mijnaberd-alco-wine-distillate-factory"
+  ],
+  "anmarkning": "Vin- och destillatfabrik; öppet mån-fre 11-17, lör 11-13",
+  "lat": 40.177711,
+  "lon": 44.512623,
+  "lage": "ort"
+ }
+]

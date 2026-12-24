@@ -1,0 +1,2631 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:18:05Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1025998763,
+  "lat": 38.1629534,
+  "lon": 20.5902783,
+  "tags": {
+    "craft": "winery",
+    "name:el": "Ορεάλιος Γη",
+    "name:en": "Orealios Gaea",
+    "shop": "alcohol",
+    "tasting": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1803217447,
+  "lat": 39.8648964,
+  "lon": 22.5317974,
+  "tags": {
+    "craft": "winery",
+    "name": "Dougos Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 2367366192,
+  "lat": 38.1243965,
+  "lon": 23.8905898,
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Κοκκοτού"
+  }
+},
+{
+  "type": "node",
+  "id": 2981152094,
+  "lat": 37.6640754,
+  "lon": 21.6339169,
+  "tags": {
+    "craft": "winery",
+    "name": "Olympia Land and Vinery"
+  }
+},
+{
+  "type": "node",
+  "id": 3088955330,
+  "lat": 39.7769478,
+  "lon": 21.1804137,
+  "tags": {
+    "craft": "winery",
+    "name": "Katogi Averof Hotel & Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3278231861,
+  "lat": 37.9597172,
+  "lon": 23.8565875,
+  "tags": {
+    "craft": "winery",
+    "name": "Πατητήρι Ζαχαίος",
+    "operator": "Ζαχαίος"
+  }
+},
+{
+  "type": "node",
+  "id": 3278231862,
+  "lat": 37.9568655,
+  "lon": 23.8578291,
+  "tags": {
+    "craft": "winery",
+    "name": "Πατητήρι",
+    "operator": "Π. Δάβαρης"
+  }
+},
+{
+  "type": "node",
+  "id": 3555835243,
+  "lat": 36.2270567,
+  "lon": 27.8546516,
+  "tags": {
+    "craft": "winery",
+    "drive_through": "no",
+    "name": "Embonas Wine Cellar",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 3555835534,
+  "lat": 36.2276110,
+  "lon": 27.8547706,
+  "tags": {
+    "craft": "winery",
+    "name": "Kounaki",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 3595395959,
+  "lat": 37.1830638,
+  "lon": 26.8241773,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4245280089,
+  "lat": 35.1844999,
+  "lon": 25.2086253,
+  "tags": {
+    "addr:city": "Alagni",
+    "addr:postcode": "70300",
+    "craft": "winery",
+    "email": "visit@lyrarakis.com",
+    "name": "Lyrarakis Winery",
+    "name:el": "Οινοποιείο Λυραράκη",
+    "name:en": "Lyrarakis Winery",
+    "opening_hours": "Apr-Oct Mo-Su 11:30-18:30; Nov-Mar off \"by appointment\"; PH off",
+    "phone": "+30 698 105 0681;+30 2810 289814",
+    "tourism": "wine_cellar",
+    "website": "https://www.lyrarakis.com/",
+    "wikidata": "Q142577080"
+  }
+},
+{
+  "type": "node",
+  "id": 4282115838,
+  "lat": 35.4598915,
+  "lon": 23.7759690,
+  "tags": {
+    "addr:city": "Anoskeli",
+    "addr:postcode": "73002",
+    "craft": "winery",
+    "description": "Olive oil mill and Winery with wine tasting facility.",
+    "email": "info@anoskeli.gr",
+    "fax": "+30 282 403 1709",
+    "name": "Anoskeli винодельня",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+30 282 408 3127",
+    "website": "https://anoskeli.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4394449111,
+  "lat": 37.8074246,
+  "lon": 23.9844436,
+  "tags": {
+    "craft": "winery",
+    "name": "Παπανικολάου"
+  }
+},
+{
+  "type": "node",
+  "id": 4418910291,
+  "lat": 36.3713448,
+  "lon": 25.4393532,
+  "tags": {
+    "addr:city": "Σαντορίνη",
+    "addr:country": "GR",
+    "addr:place": "Πύργος Καλλίστης",
+    "addr:postcode": "84700",
+    "contact:email": "hatzidakishospitality@gmail.com",
+    "contact:phone": "+30 698 110 7180",
+    "contact:website": "http://hatzidakiswines.gr",
+    "craft": "winery",
+    "name": "Hatzidakis",
+    "name:el": "Οινοποιείο Χατζηδάκη"
+  }
+},
+{
+  "type": "node",
+  "id": 4846597259,
+  "lat": 38.0224055,
+  "lon": 23.8004000,
+  "tags": {
+    "check_date": "2026-12-17",
+    "craft": "winery",
+    "level": "0",
+    "name": "ToKelari",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 4899018739,
+  "lat": 35.2358597,
+  "lon": 25.1913595,
+  "tags": {
+    "addr:city": "Κουνάβοι",
+    "addr:postcode": "70100",
+    "craft": "winery",
+    "name": "Stilianou Winery",
+    "note": "coordinates 35.235893 25.191380 You need a car to go there. Once you have found the village, just follow the road signs to the winery.",
+    "opening_hours": "May-Oct 11:00-18:00; Nov-Apr 10:00-15:00",
+    "operator": "Family business",
+    "phone": "+30693 643 0368",
+    "website": "https://stilianouwines.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4899048163,
+  "lat": 35.1982824,
+  "lon": 25.1810325,
+  "tags": {
+    "addr:city": "Choudetsi",
+    "addr:postcode": "70100",
+    "craft": "winery",
+    "email": "info@tamiolakiswines.gr",
+    "name": "Rhous Tamiolakis Winery",
+    "opening_hours": "Mo-Fr 10:00-16:00; Sa-Su \"on request\"",
+    "phone": "+30 2810 742083"
+  }
+},
+{
+  "type": "node",
+  "id": 4899077119,
+  "lat": 35.2160507,
+  "lon": 25.1945322,
+  "tags": {
+    "addr:city": "Peza",
+    "addr:postcode": "70100",
+    "craft": "winery",
+    "email": "info@minoswines.gr",
+    "name": "MINOS CRETAN WINES SA – Miliarakis Winery",
+    "phone": "+30 2810 741213",
+    "website": "http://www.minoswines.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 4899089669,
+  "lat": 35.1809218,
+  "lon": 25.1966578,
+  "tags": {
+    "addr:city": "Meleses",
+    "addr:postcode": "70300",
+    "craft": "winery",
+    "email": "info@paterianakis.gr",
+    "name": "Domaine Paterianakis",
+    "note": "Organic wines",
+    "operator": "Family business",
+    "phone": "+30 2810 226674",
+    "website": "https://www.paterianakis.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4970761721,
+  "lat": 36.4713206,
+  "lon": 25.3943101,
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Σιγάλα",
+    "name:de": "Domäne Sigalas Weingut",
+    "name:el": "Κτήμα Σιγάλα",
+    "name:en": "Domaine Sigalas Winery",
+    "website": "https://www.sigalas-wine.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4987805109,
+  "lat": 37.6207418,
+  "lon": 26.1426818,
+  "tags": {
+    "addr:city": "Evdilos",
+    "addr:street": "Pigi",
+    "craft": "winery",
+    "description": "Winery and agro-tourism business offering accommodation, meals, cookery classes and retreats. Wine available for sale by the bottle.",
+    "email": "ikarianwine@gmail.com",
+    "name": "Ikarian Wine",
+    "operator": "Georgios Karimalis",
+    "website": "https://www.ikarianwine.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 5405129274,
+  "lat": 41.2443593,
+  "lon": 23.3983024,
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Μελίδου"
+  }
+},
+{
+  "type": "node",
+  "id": 6225728402,
+  "lat": 35.2045535,
+  "lon": 25.1928812,
+  "tags": {
+    "addr:city": "Καλλονή",
+    "addr:postcode": "70100",
+    "addr:street": "Ηράκλειο - Αρκαλοχώρι",
+    "craft": "winery",
+    "description": "Boutique winery ",
+    "email": "Info@digenakis.gr",
+    "name": "Digenakis",
+    "name:el": "Διγενάκης",
+    "phone": "+302810233999"
+  }
+},
+{
+  "type": "node",
+  "id": 6636540285,
+  "lat": 38.4394998,
+  "lon": 23.6421581,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Avantis Estate Ltd winery",
+    "name:ru": "Винодельня",
+    "name:uk": "Виноробня",
+    "shop": "alcohol",
+    "website": "http://www.avantisestate.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 6697452086,
+  "lat": 36.3705486,
+  "lon": 25.4250595,
+  "tags": {
+    "addr:city": "Σαντορίνη",
+    "addr:country": "GR",
+    "addr:postcode": "84700",
+    "contact:email": "santorini.winery@boutari.gr",
+    "contact:phone": "+30 210 2817106",
+    "contact:website": "https://boutari.gr",
+    "craft": "winery",
+    "name": "Boutari",
+    "name:el": "Οινοποιείο Μπουτάρη"
+  }
+},
+{
+  "type": "node",
+  "id": 6697459885,
+  "lat": 36.3758860,
+  "lon": 25.4311586,
+  "tags": {
+    "craft": "winery",
+    "email": "info@gavalaswines.gr",
+    "internet_access": "no",
+    "name": "Gavalas Winery",
+    "phone": "+30 22860 82552",
+    "website": "https://www.gavalaswines.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 6709971795,
+  "lat": 36.3824606,
+  "lon": 25.4315263,
+  "tags": {
+    "contact:instagram": "venetsanoswinerysantorini",
+    "contact:website": "https://venetsanoswinery.com/",
+    "craft": "winery",
+    "name": "Venetsanos winery",
+    "name:el": "Βενετσάνος",
+    "name:en": "Venetsanos winery",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 7195274295,
+  "lat": 38.2837660,
+  "lon": 21.7683742,
+  "tags": {
+    "addr:city": "Proastio",
+    "addr:housenumber": "264",
+    "addr:postcode": "26442",
+    "addr:street": "Αχιλλέως",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "ΠΑΡΠΑΡΟΥΣΗΣ ΟΙΝΟΠΟΙΙΑ",
+    "name:el": "ΠΑΡΠΑΡΟΥΣΗΣ ΟΙΝΟΠΟΙΙΑ",
+    "name:en": "Parparoussis Winery",
+    "phone": "+30 261 042 0334",
+    "shop": "wine",
+    "website": "https://www.parparoussis.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7195372418,
+  "lat": 36.8577871,
+  "lon": 22.6980144,
+  "tags": {
+    "craft": "winery",
+    "name": "Lacovino Winery",
+    "website": "https://lacovino.gr/?lang=en"
+  }
+},
+{
+  "type": "node",
+  "id": 7195372422,
+  "lat": 38.2205786,
+  "lon": 22.0843732,
+  "tags": {
+    "craft": "winery",
+    "name": "Rouvalis Winery",
+    "website": "https://www.rouvaliswinery.gr/en/"
+  }
+},
+{
+  "type": "node",
+  "id": 7195372423,
+  "lat": 38.2937594,
+  "lon": 22.0086855,
+  "tags": {
+    "craft": "winery",
+    "name": "Rira Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7195372442,
+  "lat": 38.2605650,
+  "lon": 22.0616777,
+  "tags": {
+    "craft": "winery",
+    "name": "Cavino",
+    "website": "https://www.cavino.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7195451432,
+  "lat": 37.8224796,
+  "lon": 22.6618886,
+  "tags": {
+    "addr:housenumber": "23",
+    "addr:street": "Christopoulou",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "ΜΗΤΡΑΒΕΛΑΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+    "name:el": "ΜΗΤΡΑΒΕΛΑΣ ΚΩΝΣΤΑΝΤΙΝΟΣ",
+    "name:en": "Mitravelas Konstantinos",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 7195855544,
+  "lat": 37.8067820,
+  "lon": 22.7069632,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "A & G PAPAIOANNOU WINERY",
+    "shop": "wine",
+    "website": "https://www.papaioannouwines.gr/index.php/en/"
+  }
+},
+{
+  "type": "node",
+  "id": 7774124683,
+  "lat": 37.1229905,
+  "lon": 25.2442069,
+  "tags": {
+    "amenity": "restaurant",
+    "craft": "winery",
+    "name": "Οινοποιείο Μωραΐτη",
+    "name:el": "Οινοποιείο Μωραΐτη",
+    "name:en": "Moraitis Winery",
+    "website": "https://www.moraitiswines.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7899014778,
+  "lat": 37.6215564,
+  "lon": 22.7181193,
+  "tags": {
+    "addr:city": "Άργος",
+    "addr:housenumber": "47",
+    "addr:postcode": "21232",
+    "addr:street": "Κωνσταντίνου Κανάρη",
+    "craft": "winery",
+    "email": "info@papantonis.gr",
+    "name": "Οινοποιΐα Παπαντώνης",
+    "name:el": "Οινοποιΐα Παπαντώνης",
+    "name:en": "Papantonis Winery",
+    "phone": "+30 27510 23620",
+    "website": "https://www.papantonis.gr/",
+    "wikimedia_commons": "File:Papantonis winery bar area.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 8186365989,
+  "lat": 37.8059802,
+  "lon": 22.7016305,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 8364178722,
+  "lat": 37.7944655,
+  "lon": 26.6875402,
+  "tags": {
+    "craft": "winery",
+    "name": "Ένωση Οινοποιητικών Συνεταιρισμών Σάμου",
+    "name:el": "Ένωση Οινοποιητικών Συνεταιρισμών Σάμου",
+    "name:en": "United Winemaking Agricultural Cooperative of Samos",
+    "short_name": "ΕΟΣΣ",
+    "short_name:en": "UWCS",
+    "website": "https://www.samoswine.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 8427127298,
+  "lat": 38.1971718,
+  "lon": 21.7707942,
+  "tags": {
+    "addr:city": "Patras, Greece",
+    "addr:postcode": "26500",
+    "addr:street": "Petroto Patras",
+    "craft": "winery",
+    "email": "achaia@clauss.gr",
+    "fax": "+30 2610 325051",
+    "name": "Achaia Claus",
+    "operator:website": "https://www.achaiaclauss.gr/?lang=de",
+    "outdoor_seating": "yes",
+    "parking": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+30 2610 580100",
+    "smoking:outside": "yes",
+    "website": "https://www.achaiaclauss.gr",
+    "wikidata": "Q1369444"
+  }
+},
+{
+  "type": "node",
+  "id": 8536984227,
+  "lat": 39.2477880,
+  "lon": 26.2725160,
+  "tags": {
+    "craft": "winery",
+    "description:el": "Το τοπικό ούζο Κρόνος",
+    "description:en": "The local ouzo Kronos",
+    "name": "Βιοτεχνία Ούζο Κρόνος"
+  }
+},
+{
+  "type": "node",
+  "id": 8666011589,
+  "lat": 40.5475516,
+  "lon": 23.0260349,
+  "tags": {
+    "addr:city": "Θέρμη",
+    "addr:housenumber": "4",
+    "addr:postcode": "57001",
+    "addr:street": "Καπετάν Χάψα",
+    "craft": "winery",
+    "int_name": "Kapetan Chapsa",
+    "name": "KABA TANOYPHC",
+    "name:en": "Kava Tanouris",
+    "opening_hours": "Mo-Fr 08:30-22:00, Sa 08:30-21:00",
+    "phone": "+30 231 046 2418",
+    "website": "http://tanouris.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 8805335013,
+  "lat": 38.2452347,
+  "lon": 21.7367937,
+  "tags": {
+    "craft": "winery",
+    "name": "ΤΣΟΥΚΑΛΑ ΠΑΝΑΓΙΩΤΑ"
+  }
+},
+{
+  "type": "node",
+  "id": 8944805285,
+  "lat": 36.2281871,
+  "lon": 27.8581874,
+  "tags": {
+    "craft": "winery",
+    "name": "Alexandris wineyards"
+  }
+},
+{
+  "type": "node",
+  "id": 8976677136,
+  "lat": 37.0749262,
+  "lon": 25.2444316,
+  "tags": {
+    "addr:city": "Asteras Paros",
+    "addr:postcode": "84400",
+    "craft": "winery",
+    "name": "Κτήμα Ρούσσος",
+    "name:el": "Κτήμα Ρούσσος",
+    "name:en": "Ktima Roussos",
+    "phone": "+30 22840 51798",
+    "website": "http://www.ktimaroussos.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 8996518637,
+  "lat": 37.5112625,
+  "lon": 22.3728553,
+  "tags": {
+    "craft": "winery",
+    "name": "Villagio Enoteca"
+  }
+},
+{
+  "type": "node",
+  "id": 9026838035,
+  "lat": 39.7543250,
+  "lon": 20.6557681,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 9108365868,
+  "lat": 37.2987078,
+  "lon": 26.5575654,
+  "tags": {
+    "craft": "winery",
+    "name": "Πάτοινος",
+    "name:el": "Πάτοινος",
+    "name:en": "Patoinos",
+    "phone": "+30 694 581 4398",
+    "website": "https://patoinos.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9264799513,
+  "lat": 37.6398764,
+  "lon": 22.7303185,
+  "tags": {
+    "addr:city": "Άργος",
+    "addr:housenumber": "11",
+    "addr:postcode": "21231",
+    "addr:street": "Μπουμπουλίνας",
+    "craft": "winery",
+    "name": "Οινοποιία Δασακλή",
+    "name:el": "Οινοποιία Δασακλή",
+    "name:en": "Dasaklis Winery",
+    "website": "https://www.facebook.com/Dasakliswinery/"
+  }
+},
+{
+  "type": "node",
+  "id": 9473674210,
+  "lat": 38.0319774,
+  "lon": 23.7603895,
+  "tags": {
+    "craft": "winery",
+    "name": "Νυχτέρι",
+    "opening_hours": "Mo, We, Sa 10:00-15:00; Tu, Th, Fr 10:00-14:00, 17:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 9671710517,
+  "lat": 39.4645415,
+  "lon": 19.8821773,
+  "tags": {
+    "craft": "winery",
+    "description:en": "The smallest vineyard of Corfu",
+    "name:en": "Livadotis Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 9797265812,
+  "lat": 40.6593420,
+  "lon": 22.0714574,
+  "tags": {
+    "addr:city": "Γιαννακοχώρι",
+    "addr:postcode": "59200",
+    "craft": "winery",
+    "name": "Κτήμα Κυρ-Γιάννη",
+    "name:el": "Κτήμα Κυρ-Γιάννη",
+    "name:en": "Kir-Yianni Winery",
+    "website": "https://kiryianni.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 9797265813,
+  "lat": 40.6523202,
+  "lon": 22.0773690,
+  "tags": {
+    "craft": "winery",
+    "name": "Ktima Founti"
+  }
+},
+{
+  "type": "node",
+  "id": 9860611341,
+  "lat": 37.6612790,
+  "lon": 22.7111139,
+  "tags": {
+    "craft": "winery",
+    "email": "info@douroswinery.gr",
+    "name": "Δούρος Αντώνης",
+    "name:el": "Δούρος Αντώνης",
+    "name:en": "Douros Winery",
+    "opening_hours": "Mo-Sa 08:00-16:00",
+    "phone": "+30 27510 22334",
+    "website": "https://douroswinery.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 9860611343,
+  "lat": 37.6617862,
+  "lon": 22.7112097,
+  "tags": {
+    "craft": "winery",
+    "email": "info@danaonwines.gr",
+    "name": "ΔΑΝΑΩΝ ΓΗ",
+    "name:el": "ΔΑΝΑΩΝ ΓΗ",
+    "name:en": "Danaon Wines",
+    "operator": "Δούρος Δημήτριος",
+    "phone": "+30 27510 24908",
+    "website": "http://danaonwines.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 9914028773,
+  "lat": 38.7431105,
+  "lon": 20.6662696,
+  "tags": {
+    "addr:city": "Πλατύστομα",
+    "addr:postcode": "31080",
+    "craft": "winery",
+    "name": "Σύφλογο Οινοποιείο"
+  }
+},
+{
+  "type": "node",
+  "id": 10010470624,
+  "lat": 39.9731114,
+  "lon": 23.9136425,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 10556482133,
+  "lat": 38.4061373,
+  "lon": 23.5443741,
+  "tags": {
+    "addr:city": "Ριτσώνα",
+    "addr:postcode": "34100",
+    "addr:street": "Ριτσώνα - Βαθύ",
+    "craft": "winery",
+    "name": "Ktima Sabani - Domaine Sabanis",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "operator": "Γιάννης Σαμπάνης",
+    "phone": "+30 693 221 2476",
+    "website": "https://www.sabanis.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 10601029631,
+  "lat": 40.9340293,
+  "lon": 22.4649763,
+  "tags": {
+    "addr:city": "Φιλυριά",
+    "addr:housenumber": "0",
+    "addr:postcode": "613 00",
+    "addr:street": "Νέας Πέλλας - Γουμένισσας",
+    "addr:unit": "km",
+    "craft": "winery",
+    "name": "Domaine Tatsis",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "Tatsis Stergios",
+    "phone": "+30 2343 043060",
+    "website": "https://ktimatatsis.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 10870253664,
+  "lat": 37.8824341,
+  "lon": 23.9281963,
+  "tags": {
+    "addr:city": "Μαρκόπουλο Αττικής",
+    "addr:postcode": "19003",
+    "addr:street": "Γεωργ. Ι. Μοθενιτη",
+    "craft": "winery",
+    "name": "Συνιδιοκτησία ή Αναγκαστικός Συνεταιρισμός «ΜΑΡΚΟ» Μαρκοπούλου"
+  }
+},
+{
+  "type": "node",
+  "id": 12043188441,
+  "lat": 40.6689426,
+  "lon": 22.0595693,
+  "tags": {
+    "addr:city": "Γιαννακοχώρι",
+    "addr:postcode": "59200",
+    "craft": "winery",
+    "name": "Κτήμα Κελεσίδη",
+    "name:el": "Κτήμα Κελεσίδη",
+    "website": "https://www.ktimakelesidi.gr/el/index.htm"
+  }
+},
+{
+  "type": "node",
+  "id": 12059529790,
+  "lat": 38.0767449,
+  "lon": 20.7106555,
+  "tags": {
+    "craft": "winery",
+    "name": "Petrakopolous"
+  }
+},
+{
+  "type": "node",
+  "id": 12064534346,
+  "lat": 38.1052475,
+  "lon": 20.5359779,
+  "tags": {
+    "craft": "winery",
+    "name": "Sarris Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 12064577722,
+  "lat": 38.1133308,
+  "lon": 20.5784152,
+  "tags": {
+    "craft": "winery",
+    "name": "Divino"
+  }
+},
+{
+  "type": "node",
+  "id": 12118423976,
+  "lat": 39.4021397,
+  "lon": 20.0677742,
+  "tags": {
+    "contact:email": "info@pontiglio.gr",
+    "contact:facebook": "https://www.facebook.com/people/Pontiglio-Winery/100063552971116/",
+    "contact:instagram": "https://www.instagram.com/pontiglio__winery",
+    "contact:phone": "+302662022866",
+    "contact:website": "https://pontiglio.gr",
+    "craft": "winery",
+    "int_name": "Pontiglio Winery",
+    "name": "Pontiglio Winery",
+    "name:en": "Pontiglio Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 12251278056,
+  "lat": 35.3696342,
+  "lon": 24.2120693,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 12251379223,
+  "lat": 35.2089372,
+  "lon": 25.0358320,
+  "tags": {
+    "addr:street": "Σίβα Δήμου Παλιανής",
+    "craft": "winery",
+    "name": "Silva Daskalaki winery",
+    "phone": "+30 2810 792021",
+    "website": "https://www.silvawines.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 12375958746,
+  "lat": 36.3841080,
+  "lon": 25.4633285,
+  "tags": {
+    "contact:email": "info@canavaroussos.gr",
+    "contact:phone": "+30 22860 31349",
+    "craft": "winery",
+    "name": "Canava Roussos",
+    "website": "https://www.canavaroussos.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 12379475007,
+  "lat": 37.9799736,
+  "lon": 23.7280606,
+  "tags": {
+    "amenity": "restaurant",
+    "craft": "winery",
+    "name": "\"Η\" Ήπειρος"
+  }
+},
+{
+  "type": "node",
+  "id": 12491882101,
+  "lat": 41.1163361,
+  "lon": 24.2442672,
+  "tags": {
+    "addr:street": "Δοξάτο - Αδριανή",
+    "craft": "winery",
+    "name": "Oenogenesis",
+    "phone": "+302521301048",
+    "website": "https://oenogenesis.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 12616036977,
+  "lat": 38.0159645,
+  "lon": 23.7582309,
+  "tags": {
+    "addr:city": "Γαλάτσι",
+    "addr:housenumber": "7",
+    "addr:place": "Πλατεία Κύπρου",
+    "addr:postcode": "11147",
+    "craft": "winery",
+    "name": "Στέλβιν"
+  }
+},
+{
+  "type": "node",
+  "id": 12875832439,
+  "lat": 39.6308000,
+  "lon": 21.6320908,
+  "tags": {
+    "craft": "winery",
+    "name": "Meteoro Winery & Distillery",
+    "opening_hours": "Mo-Su 12:00-18:00",
+    "phone": "+302431086662",
+    "website": "http://www.meteorowinery.gr"
+  }
+},
+{
+  "type": "node",
+  "id": 12972926370,
+  "lat": 37.7694691,
+  "lon": 26.7268704,
+  "tags": {
+    "craft": "winery",
+    "email": "info@vakakiswines.gr",
+    "name": "Οινοποιείο Βακάκη",
+    "name:en": "Vakakis Winery",
+    "operator": "Βακάκης Νίκος",
+    "phone": "+30 2273079282",
+    "website": "https://vakakiswines.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 13045249431,
+  "lat": 39.6244829,
+  "lon": 20.3787254,
+  "tags": {
+    "craft": "winery",
+    "name": "Markatselis Winery",
+    "phone": "+30 2664 029791"
+  }
+},
+{
+  "type": "node",
+  "id": 13184862655,
+  "lat": 37.9259779,
+  "lon": 22.9036014,
+  "tags": {
+    "addr:city": "Κόρινθος",
+    "addr:place": "Κουτουμάτσα",
+    "addr:postcode": "20100",
+    "alt_name": "Οινοποιείο Γιαννίκου",
+    "craft": "winery",
+    "name": "Giannikos Winery",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "website": "https://www.giannikoswinery.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13322961332,
+  "lat": 40.7341755,
+  "lon": 21.7391565,
+  "tags": {
+    "craft": "winery",
+    "email": "contact@vegoritis.com",
+    "name": "Βεγορίτις",
+    "name:el": "Βεγορίτις",
+    "name:en": "Vegoritis",
+    "opening_hours": "Mo-Sa 10:00-16:00",
+    "phone": "+30 2386061120",
+    "website": "https://vegoritis.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13613309251,
+  "lat": 39.3664361,
+  "lon": 22.9408130,
+  "tags": {
+    "addr:housenumber": "35Α",
+    "addr:street": "Κουντουριώτου",
+    "craft": "winery",
+    "name": "Γλόμπος Οινοποιητική ΙΚΕ",
+    "opening_hours": "Mo-Fr 09:00-14:30, 17:30-21:30; Sa 09:00-14:30, 17:30-21:00",
+    "phone": "+30 2421 029639",
+    "website": "https://globoswinery.gr/"
+  }
+},
+{
+  "type": "node",
+  "id": 13807170615,
+  "lat": 36.9410085,
+  "lon": 22.5111446,
+  "tags": {
+    "contact:website": "https://www.estatetheodorakakos.gr/",
+    "craft": "winery",
+    "name": "Κτήμα Θεοδωρακάκου",
+    "name:en": "Theodorakakos Estate"
+  }
+},
+{
+  "type": "node",
+  "id": 14087652220,
+  "lat": 36.4765156,
+  "lon": 25.4086694,
+  "tags": {
+    "craft": "winery",
+    "name": "OENO P"
+  }
+},
+{
+  "type": "node",
+  "id": 14111413901,
+  "lat": 40.6625048,
+  "lon": 22.0979359,
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Χρυσοχόου",
+    "name:en": "Estate Chrisohoou"
+  }
+},
+{
+  "type": "node",
+  "id": 14129035416,
+  "lat": 41.1376559,
+  "lon": 24.2700110,
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Μανωλεσάκη Γέννημα Ψυχής",
+    "opening_hours": "Mo-Fr 09:00 -16:00",
+    "phone": "+30 2521 082010",
+    "website": "https://manolesakis.gr/xenagiseis/"
+  }
+},
+{
+  "type": "node",
+  "id": 14372645720,
+  "lat": 38.0113871,
+  "lon": 23.7093801,
+  "tags": {
+    "contact:phone": "+302105723349",
+    "craft": "winery",
+    "name": "Μαραβίτσας"
+  }
+},
+{
+  "type": "way",
+  "id": 114578931,
+  "center": {
+    "lat": 39.8686159,
+    "lon": 25.0583492
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Limnos Wines Co-Op"
+  }
+},
+{
+  "type": "way",
+  "id": 131619859,
+  "center": {
+    "lat": 37.6768125,
+    "lon": 21.3097893
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Κτήμα Μερκούρη",
+    "name:el": "Κτήμα Μερκούρη",
+    "name:en": "Mercouri Estate Winery",
+    "shop": "alcohol",
+    "website": "http://www.mercouri.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 157506603,
+  "center": {
+    "lat": 36.4149423,
+    "lon": 28.2118055
+  },
+  "tags": {
+    "addr:city": "Rodos",
+    "addr:postcode": "85100",
+    "addr:street": "Λεωφόρος Ρόδου - Λίνδου",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "C.A.I.R. winery",
+    "retsina": "yes",
+    "shop": "wine",
+    "sparkling_wine": "yes",
+    "tasting": "yes",
+    "tourism": "winery",
+    "website": "https://cair.gr/",
+    "wine": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 224859366,
+  "center": {
+    "lat": 39.7545860,
+    "lon": 20.6540997
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Γκλιναβος",
+    "name:el": "Κτήμα Γκλιναβος",
+    "name:en": "Glinavos"
+  }
+},
+{
+  "type": "way",
+  "id": 226907937,
+  "center": {
+    "lat": 36.3562888,
+    "lon": 28.0541252
+  },
+  "tags": {
+    "building": "retail",
+    "name": "Triantafilou Winery",
+    "shop": "alcohol",
+    "tasting": "yes",
+    "tourism": "winery",
+    "wine": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 232531851,
+  "center": {
+    "lat": 35.3493915,
+    "lon": 24.2030878
+  },
+  "tags": {
+    "building": "manufacture",
+    "craft": "winery",
+    "name": "Dourakis Winery",
+    "website": "https://dourakiswinery.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 239889101,
+  "center": {
+    "lat": 36.2279557,
+    "lon": 27.8567273
+  },
+  "tags": {
+    "building": "retail",
+    "craft": "winery",
+    "name": "Kounaki Wines",
+    "shop": "alcohol",
+    "tasting": "yes",
+    "wine": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 263461967,
+  "center": {
+    "lat": 40.0688926,
+    "lon": 23.8060946
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 280266831,
+  "center": {
+    "lat": 38.1963535,
+    "lon": 21.7723851
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Αχάια Κλάους",
+    "name:el": "Αχάια Κλάους",
+    "name:en": "Achaia Clauss",
+    "note": "area estimated from aerial",
+    "tourism": "attraction",
+    "website": "http://www.clauss.gr",
+    "wikipedia": "el:Αχάια Κλάους"
+  }
+},
+{
+  "type": "way",
+  "id": 292772878,
+  "center": {
+    "lat": 38.1383767,
+    "lon": 22.2356741
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Τετράμυθος Οινοποιείο",
+    "name:el": "Τετράμυθος Οινοποιείο",
+    "name:en": "Tetramythos Winery",
+    "shop": "alcohol",
+    "source": "bing",
+    "website": "https://www.tetramythoswines.com/en/"
+  }
+},
+{
+  "type": "way",
+  "id": 298593874,
+  "center": {
+    "lat": 40.5266295,
+    "lon": 21.1673403
+  },
+  "tags": {
+    "addr:city": "Κορομηλιά Καστοριάς",
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Οινοποιείο - Κτήμα Μάγγελ",
+    "phone": "+30 24670 27220",
+    "website": "https://maggel.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 303728761,
+  "center": {
+    "lat": 40.3741426,
+    "lon": 23.1617791
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Petralona Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405119852,
+  "center": {
+    "lat": 36.8919647,
+    "lon": 22.9981579
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 410242228,
+  "center": {
+    "lat": 37.5822290,
+    "lon": 22.3957338
+  },
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Boutari Winery",
+    "shop": "wine",
+    "website": "https://www.boutari.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 439747745,
+  "center": {
+    "lat": 35.1000395,
+    "lon": 25.1171928
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 446645808,
+  "center": {
+    "lat": 39.2294809,
+    "lon": 23.2247723
+  },
+  "tags": {
+    "addr:city": "Αργαλαστή",
+    "addr:postcode": "37006",
+    "addr:street": "Κτήμα Μηλέα",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Οινοποιείο Καριπίδη",
+    "name:el": "Οινοποιείο Καριπίδη",
+    "name:en": "Karipidi Winery",
+    "phone": "+306946790039",
+    "shop": "alcohol",
+    "website": "http://www.ktimamilea.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 446824784,
+  "center": {
+    "lat": 40.6592372,
+    "lon": 21.7065353
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Karanika Winery",
+    "name:el": "Κτήμα Καρανίκα",
+    "operator": "https://www.facebook.com/laurens.hartman",
+    "phone": "+30 694 532 6267",
+    "website": "https://www.karanika.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 447782144,
+  "center": {
+    "lat": 37.7051493,
+    "lon": 21.5543362
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 447782147,
+  "center": {
+    "lat": 37.7052294,
+    "lon": 21.5546462
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Brintziki winery"
+  }
+},
+{
+  "type": "way",
+  "id": 478816543,
+  "center": {
+    "lat": 36.8728790,
+    "lon": 27.1886819
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2023-07-20",
+    "craft": "winery",
+    "name": "ΧΑΝΤΖΗΕΜΜΑΝΟΥΗΛ"
+  }
+},
+{
+  "type": "way",
+  "id": 478816633,
+  "center": {
+    "lat": 36.8695740,
+    "lon": 27.1889396
+  },
+  "tags": {
+    "check_date": "2025-10-24",
+    "craft": "winery",
+    "name": "ΤΡΙΑΝΤΑΦΥΛΛΟΠΟΥΛΟΣ"
+  }
+},
+{
+  "type": "way",
+  "id": 484917343,
+  "center": {
+    "lat": 37.4295046,
+    "lon": 22.4896155
+  },
+  "tags": {
+    "addr:city": "Ρίζες Αρκαδίας",
+    "addr:postcode": "220 12",
+    "addr:street": "Ρίζες - Άγιος Πέτρος",
+    "craft": "winery",
+    "name": "Κτήμα Τσέλεπου",
+    "name:el": "Κτήμα Τσέλεπου",
+    "name:en": "Tselepos Winery",
+    "phone": "+30 2710 544440"
+  }
+},
+{
+  "type": "way",
+  "id": 484917353,
+  "center": {
+    "lat": 37.4294381,
+    "lon": 22.4900581
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 484917354,
+  "center": {
+    "lat": 37.4290452,
+    "lon": 22.4895184
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 484917355,
+  "center": {
+    "lat": 37.4295214,
+    "lon": 22.4892749
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Κτήμα Τσέλεπου",
+    "name:el": "Κτήμα Τσέλεπου",
+    "name:en": "Tselepos Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 484917356,
+  "center": {
+    "lat": 37.4292858,
+    "lon": 22.4895477
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 491742034,
+  "center": {
+    "lat": 37.8071606,
+    "lon": 22.6945907
+  },
+  "tags": {
+    "addr:city": "Αρχαία Νεμέα",
+    "addr:postcode": "20500",
+    "area": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "email": "info@palivos.gr",
+    "industrial": "winery",
+    "landuse": "industrial",
+    "name": "Κτήμα Παλυβού",
+    "name:el": "Κτήμα Παλυβού",
+    "name:en": "Palivou Estate Winery",
+    "phone": "+302746024190",
+    "shop": "alcohol",
+    "website": "https://palivos.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 491742649,
+  "center": {
+    "lat": 37.8263733,
+    "lon": 22.6611636
+  },
+  "tags": {
+    "addr:city": "Νεμεα",
+    "addr:housenumber": "8",
+    "addr:postcode": "20500",
+    "addr:street": "Πινδου",
+    "area": "yes",
+    "contact:email": "info@barafakawines.gr",
+    "contact:phone": "+302746022484",
+    "contact:website": "https://www.barafakaswinery.gr/",
+    "craft": "winery",
+    "industrial": "winery",
+    "landuse": "industrial",
+    "name": "Κτήμα Μπαραφακα",
+    "name:el": "Κτήμα Μπαραφακα",
+    "name:en": "Barafakas Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 491744581,
+  "center": {
+    "lat": 37.8069184,
+    "lon": 22.5984726
+  },
+  "tags": {
+    "addr:city": "Λεόντιο",
+    "addr:postcode": "20500",
+    "craft": "winery",
+    "email": "info@ktimarapti.gr",
+    "industrial": "winery",
+    "landuse": "industrial",
+    "name": "Κτήμα Ραπτί",
+    "name:el": "Κτήμα Ραπτί",
+    "name:en": "Raptis Estate Winery",
+    "phone": "+302746061700",
+    "website": "https://ktimarapti.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 504404104,
+  "center": {
+    "lat": 36.6809426,
+    "lon": 25.1005477
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Οινοποιείο Μάναλη",
+    "name:el": "Οινοποιείο Μάναλη",
+    "name:en": "Manalis Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 511207686,
+  "center": {
+    "lat": 35.5019868,
+    "lon": 23.7909825
+  },
+  "tags": {
+    "addr:city": "Pontikiana",
+    "building": "yes",
+    "craft": "winery",
+    "email": "karavitakiswines@hotmail.com",
+    "name": "Karavitakis Winery",
+    "name:el": "Αμπελώνες Καραβιτάκη",
+    "opening_hours": "Mo-Sa 10:00-18:30",
+    "operator": "Family business",
+    "website": "https://karavitakiswines.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 513608369,
+  "center": {
+    "lat": 35.1767050,
+    "lon": 25.2084360
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Λυραράκης"
+  }
+},
+{
+  "type": "way",
+  "id": 516853920,
+  "center": {
+    "lat": 39.2206301,
+    "lon": 23.2281296
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Κτήμα Καμάρα"
+  }
+},
+{
+  "type": "way",
+  "id": 516853921,
+  "center": {
+    "lat": 39.2213700,
+    "lon": 23.2271488
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Οινοποιείο Πατιστή"
+  }
+},
+{
+  "type": "way",
+  "id": 568736131,
+  "center": {
+    "lat": 35.2329190,
+    "lon": 25.1838718
+  },
+  "tags": {
+    "addr:city": "Kounavoi",
+    "addr:postcode": "70100",
+    "craft": "winery",
+    "email": "info@titakis.gr",
+    "landuse": "industrial",
+    "name": "Titakis Winery",
+    "operator": "family winery",
+    "phone": "+30 281 074 3630",
+    "website": "https://titakis.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 568736132,
+  "center": {
+    "lat": 35.2330721,
+    "lon": 25.1847023
+  },
+  "tags": {
+    "addr:city": "Kounavoi",
+    "addr:postcode": "70100",
+    "contact:website": "http://www.mediterrawines.gr/",
+    "craft": "winery",
+    "email": "export@mediterrawines.gr",
+    "landuse": "industrial",
+    "name": "Mediterra Winery (Creta Olympias S.A.)",
+    "phone": "+30 2810 741431"
+  }
+},
+{
+  "type": "way",
+  "id": 610855075,
+  "center": {
+    "lat": 40.3695989,
+    "lon": 23.0468606
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Tsantalis"
+  }
+},
+{
+  "type": "way",
+  "id": 667751210,
+  "center": {
+    "lat": 35.2149881,
+    "lon": 25.0496818
+  },
+  "tags": {
+    "addr:city": "Δαφνές",
+    "addr:postcode": "70011",
+    "craft": "winery",
+    "name": "Δουλουφάκης Οινοποιείο",
+    "phone": "+30 281 079 2017"
+  }
+},
+{
+  "type": "way",
+  "id": 747791299,
+  "center": {
+    "lat": 39.7543404,
+    "lon": 20.6403205
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Ζοίνος"
+  }
+},
+{
+  "type": "way",
+  "id": 760924853,
+  "center": {
+    "lat": 38.2193283,
+    "lon": 23.3198049
+  },
+  "tags": {
+    "addr:city": "Erythres",
+    "addr:postcode": "19008",
+    "addr:street": "Αγροτών & Πεσόντων",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Λαποτρύπι",
+    "name:el": "Λαποτρύπι",
+    "name:en": "Lapotrypi",
+    "opening_hours": "09:00-15:00"
+  }
+},
+{
+  "type": "way",
+  "id": 770849231,
+  "center": {
+    "lat": 37.8715376,
+    "lon": 22.6805839
+  },
+  "tags": {
+    "addr:city": "Koutsi Nemea",
+    "addr:postcode": "20500",
+    "addr:street": "Στιμάγκα - Νεμέα",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Semeli Estate",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 770849854,
+  "center": {
+    "lat": 37.8561066,
+    "lon": 22.6708839
+  },
+  "tags": {
+    "addr:city": "Koutsi",
+    "addr:postcode": "20500",
+    "addr:street": "Στιμάγκα - Νεμέα",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Gaia Winery",
+    "shop": "alcohol",
+    "website": "https://gaia-wines.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 770850457,
+  "center": {
+    "lat": 37.8371289,
+    "lon": 22.6500129
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "email": "info@zacharias.com.gr",
+    "name": "Zacharias Winery",
+    "name:el": "Οινοποιείο Ζαχαριά",
+    "name:en": "Zacharias Winery",
+    "phone": "+302746022667",
+    "shop": "wine",
+    "website": "https://www.zacharias.com.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 770850527,
+  "center": {
+    "lat": 37.8376526,
+    "lon": 22.6512351
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "email": "info@koutsodimos.com",
+    "name": "Οινοποιία Κουτσοδήμου",
+    "name:el": "Οινοποιία Κουτσοδήμου",
+    "name:en": "Koutsodimos Winery",
+    "phone": "+302746023253",
+    "shop": "wine",
+    "website": "https://www.koutsodimos.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 770850748,
+  "center": {
+    "lat": 37.8364204,
+    "lon": 22.6529626
+  },
+  "tags": {
+    "addr:city": "Nemea",
+    "addr:postcode": "20500",
+    "addr:street": "Νεμέα - Στυμφαλία",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 770851344,
+  "center": {
+    "lat": 37.8328759,
+    "lon": 22.6542221
+  },
+  "tags": {
+    "addr:city": "Nemea",
+    "addr:housenumber": "130",
+    "addr:postcode": "20500",
+    "addr:street": "Efstathios Papakonstantinou",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Cooperative Winery",
+    "phone": "+302746022210",
+    "shop": "wine",
+    "website": "http://nemeawines.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 770852663,
+  "center": {
+    "lat": 37.8355373,
+    "lon": 22.6526473
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "email": "kompoloi@otenet.gr",
+    "name": "Ieropoulos Family Winery",
+    "phone": "+302746020800",
+    "shop": "wine",
+    "website": "https://www.f-iero.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 770853265,
+  "center": {
+    "lat": 37.8299298,
+    "lon": 22.6543321
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@vassilioudomaine.gr",
+    "name": "Nemeion Estate Winery",
+    "opening_hours": "Mo-Fr 09:00-17:00, Sa-Su 10:00-16:00",
+    "phone": "+302106626870",
+    "website": "https://vassilioudomaine.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 770854229,
+  "center": {
+    "lat": 37.8096274,
+    "lon": 22.6652250
+  },
+  "tags": {
+    "addr:city": "Νεμέα",
+    "addr:housenumber": "83",
+    "addr:postcode": "20500",
+    "addr:street": "Ελευθερίου Βενιζέλου",
+    "building": "yes",
+    "contact:phone": "+30 2746020455",
+    "contact:website": "https://bairaktariswines.gr/",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Κτήμα Μπαϊρακτάρη",
+    "name:el": "Κτήμα Μπαϊρακτάρη",
+    "name:en": "Bairaktaris Winery",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 770855792,
+  "center": {
+    "lat": 37.6886006,
+    "lon": 22.6540704
+  },
+  "tags": {
+    "addr:city": "Malandreni",
+    "addr:postcode": "21200",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Skouras Winery",
+    "shop": "wine",
+    "website": "https://www.skouras.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 770859033,
+  "center": {
+    "lat": 38.2335444,
+    "lon": 22.1019420
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kintonis Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 770860582,
+  "center": {
+    "lat": 37.8897049,
+    "lon": 22.5629937
+  },
+  "tags": {
+    "addr:housenumber": "171",
+    "addr:street": "Επαρ.Οδ. Νεμέας - Στυμφαλίας",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Κτήμα Πυργάκη",
+    "name:el": "Κτήμα Πυργάκη",
+    "name:en": "Pirgaki's Estate Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 770860584,
+  "center": {
+    "lat": 37.8891909,
+    "lon": 22.5617744
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "ΚΤΗΜΑ ΣΤΡΟΦΙΛΙΑ",
+    "operator": "Strofilia Winery",
+    "shop": "wine",
+    "website": "https://www.strofiliawines.gr/en"
+  }
+},
+{
+  "type": "way",
+  "id": 770861160,
+  "center": {
+    "lat": 37.5789565,
+    "lon": 22.3913298
+  },
+  "tags": {
+    "addr:city": "Milia Tripoleos",
+    "addr:street": "Τρίπολη - Παλαιόπυργος",
+    "building": "yes",
+    "craft": "winery",
+    "name": "ΟΙΝΟΠΟΙΕΙΟ ΤΡΟΥΠΗ",
+    "name:el": "ΟΙΝΟΠΟΙΕΙΟ ΤΡΟΥΠΗ",
+    "name:en": "Troupis Winery",
+    "phone": "+302710 411 434",
+    "website": "http://troupiswinery.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 770862272,
+  "center": {
+    "lat": 37.0692282,
+    "lon": 21.6976440
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Nestor Winery",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://nestorwines.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 770862839,
+  "center": {
+    "lat": 37.0821888,
+    "lon": 21.6903470
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "ΚΤΗΜΑ ΠΑΝΑΓΙΩΤΟΠΟΥΛΟΣ",
+    "name:el": "ΚΤΗΜΑ ΠΑΝΑΓΙΩΤΟΠΟΥΛΟΣ",
+    "name:en": "Panagiotopoulos winery",
+    "website": "https://panagiotopouloswines.com"
+  }
+},
+{
+  "type": "way",
+  "id": 770866522,
+  "center": {
+    "lat": 37.8075807,
+    "lon": 22.5983639
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Κτήμα Ραπτί",
+    "name:el": "Κτήμα Ραπτί",
+    "name:en": "Raptis Estate Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 770867987,
+  "center": {
+    "lat": 36.7116846,
+    "lon": 22.9438927
+  },
+  "tags": {
+    "addr:postcode": "23070",
+    "addr:street": "Μολάοι - Νεάπολη",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "ΟΙΝΟΠΟΙΗΤΙΚΗ ΜΟΝΕΜΒΑΣΙΑΣ",
+    "name:el": "ΟΙΝΟΠΟΙΗΤΙΚΗ ΜΟΝΕΜΒΑΣΙΑΣ",
+    "name:en": "Monemvasia Winery",
+    "phone": "+3027320 53096",
+    "shop": "wine",
+    "website": "http://malvasiawines.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 770871845,
+  "center": {
+    "lat": 37.8004897,
+    "lon": 22.6637665
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Κτημα Λαντιδη",
+    "name:el": "Κτημα Λαντιδη",
+    "name:en": "Lantides Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 770873916,
+  "center": {
+    "lat": 37.8138816,
+    "lon": 22.7660090
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Lafazanis Winery",
+    "shop": "wine",
+    "website": "https://lafazanis.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 770874453,
+  "center": {
+    "lat": 37.8263666,
+    "lon": 22.6611730
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Barafakas Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 770874713,
+  "center": {
+    "lat": 37.8801687,
+    "lon": 22.5587250
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Bizios Estate Winery",
+    "shop": "wine",
+    "website": "https://www.biziosestate.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 772510705,
+  "center": {
+    "lat": 37.7965881,
+    "lon": 20.8379564
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 772510706,
+  "center": {
+    "lat": 37.7964506,
+    "lon": 20.8378048
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Callinico winery"
+  }
+},
+{
+  "type": "way",
+  "id": 772510707,
+  "center": {
+    "lat": 37.7962223,
+    "lon": 20.8378963
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 781528260,
+  "center": {
+    "lat": 37.8019005,
+    "lon": 22.7985567
+  },
+  "tags": {
+    "addr:city": "Αγ. Βασίλειος, Κόρινθος",
+    "building": "yes",
+    "craft": "winery",
+    "int_name": "Ktima Manolaki",
+    "name": "Μανωλάκης",
+    "phone": "+302741097237",
+    "website": "https://ktimamanolaki.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 809954000,
+  "center": {
+    "lat": 35.0432231,
+    "lon": 25.2398734
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Οινοποιείο Στραταριδάκης",
+    "name:el": "Οινοποιείο Στραταριδάκης",
+    "name:en": "Strataridakis bros Winery",
+    "operator": "Κωστης και Μανώλης Στραταριδάκης"
+  }
+},
+{
+  "type": "way",
+  "id": 824500489,
+  "center": {
+    "lat": 37.0629527,
+    "lon": 21.6574978
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@domainedereskos.gr",
+    "name": "Οινοποιία Δερέσκου",
+    "name:el": "Οινοποιία Δερέσκου",
+    "name:en": "Domaine Dereskos SA",
+    "phone": "+30 6977 474 484",
+    "website": "https://www.domainedereskos.gr"
+  }
+},
+{
+  "type": "way",
+  "id": 830808168,
+  "center": {
+    "lat": 38.0060392,
+    "lon": 23.8459747
+  },
+  "tags": {
+    "addr:city": "Γλυκά Νερά",
+    "addr:country": "GR",
+    "addr:housenumber": "20",
+    "addr:postcode": "15354",
+    "addr:street": "Λαυρίου",
+    "building": "retail",
+    "craft": "winery",
+    "name": "Νικολακόπουλος Οινοποιία",
+    "operator": "ΝΙΚΟΛΑΚΟΠΟΥΛΟΣ, ΑΝΑΣΤΑΣΙΟΣ Γ., & ΣΙΑ Ο.Ε.",
+    "operator:el": "ΝΙΚΟΛΑΚΟΠΟΥΛΟΣ, ΑΝΑΣΤΑΣΙΟΣ Γ., & ΣΙΑ Ο.Ε.",
+    "operator:en": "Nikolakopoulos, Anastassios G., & Co. O.E."
+  }
+},
+{
+  "type": "way",
+  "id": 860790262,
+  "center": {
+    "lat": 40.9157163,
+    "lon": 25.5012504
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tsantalis Maroneia Winery",
+    "name:el": "Οινοποιείο Τσάνταλη",
+    "opening_hours:covid19": "restricted"
+  }
+},
+{
+  "type": "way",
+  "id": 876590461,
+  "center": {
+    "lat": 40.4828903,
+    "lon": 22.9725512
+  },
+  "tags": {
+    "alt_name": "Ktima Florian",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine Florian",
+    "phone": "+30 2392064978",
+    "website": "https://www.domaineflorian.com"
+  }
+},
+{
+  "type": "way",
+  "id": 918357275,
+  "center": {
+    "lat": 40.4506891,
+    "lon": 22.9246150
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Κτήμα Γεροβασιλείου",
+    "name:el": "Κτήμα Γεροβασιλείου",
+    "name:en": "Ktima Gerovassiliou",
+    "website": "https://www.gerovassiliou.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1021127025,
+  "center": {
+    "lat": 40.6948256,
+    "lon": 21.7071506
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@alpha-estate.com",
+    "name": "ΚΤΗΜΑ ΑΛΦΑ",
+    "name:el": "ΚΤΗΜΑ ΑΛΦΑ",
+    "name:en": "ALPHA ESTATE",
+    "phone": "+30 2386 020111",
+    "website": "https://alpha-estate.com/arxiki"
+  }
+},
+{
+  "type": "way",
+  "id": 1021131460,
+  "center": {
+    "lat": 40.6955133,
+    "lon": 21.7084131
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1021131461,
+  "center": {
+    "lat": 40.6956207,
+    "lon": 21.7081788
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1086455576,
+  "center": {
+    "lat": 38.8668415,
+    "lon": 22.9737189
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vriniotis Winery",
+    "source": "bing",
+    "website": "https://www.vriniotiswinery.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1136542004,
+  "center": {
+    "lat": 36.3882730,
+    "lon": 25.4636219
+  },
+  "tags": {
+    "addr:city": "Εξω Γωνιά",
+    "addr:postcode": "84700",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Άρωμα Αυλής",
+    "phone": "+302286033395",
+    "website": "https://artemiskaramolegos-winery.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1171298542,
+  "center": {
+    "lat": 35.4493808,
+    "lon": 23.8871822
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "operator": "Manousakis Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1272159319,
+  "center": {
+    "lat": 40.2647733,
+    "lon": 22.0497847
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Κτήμα Ζανδέ"
+  }
+},
+{
+  "type": "way",
+  "id": 1375573640,
+  "center": {
+    "lat": 40.2617831,
+    "lon": 22.0470502
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Κτήμα Βογιατζή"
+  }
+},
+{
+  "type": "way",
+  "id": 1378874734,
+  "center": {
+    "lat": 38.1852396,
+    "lon": 21.9898462
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Οινοποιείο Καρανικόλας",
+    "website": "https://www.karanikolaswines.gr/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1454908907,
+  "center": {
+    "lat": 39.7769528,
+    "lon": 21.1804933
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1454908908,
+  "center": {
+    "lat": 39.7770199,
+    "lon": 21.1809447
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1465530955,
+  "center": {
+    "lat": 35.1221330,
+    "lon": 25.3021748
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Οινοποιείο"
+  }
+},
+{
+  "type": "way",
+  "id": 1488096423,
+  "center": {
+    "lat": 37.5767122,
+    "lon": 25.1997269
+  },
+  "tags": {
+    "addr:city": "Τήνος",
+    "addr:postcode": "84200",
+    "addr:street": "Στενή",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vaptistis",
+    "phone": "+30 22830 42155",
+    "website": "https://vaptistiswinery.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1545042915,
+  "center": {
+    "lat": 39.3453147,
+    "lon": 21.7578172
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winery Monsieur Nicolas - G .Karamitros"
+  }
+},
+{
+  "type": "way",
+  "id": 1545176951,
+  "center": {
+    "lat": 39.3424122,
+    "lon": 21.7609547
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Οινοποιείο Άρης Καλαμάτας",
+    "name:en": "Aris Kalamatas Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1552115248,
+  "center": {
+    "lat": 37.7067623,
+    "lon": 22.6434675
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1552346862,
+  "center": {
+    "lat": 37.7275727,
+    "lon": 22.6356630
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1552947714,
+  "center": {
+    "lat": 41.1290662,
+    "lon": 24.2784345
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "NICO LAZARIDI",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "phone": "+30 2521 082049",
+    "website": "http://www.chateau-lazaridi.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1552947715,
+  "center": {
+    "lat": 41.1308513,
+    "lon": 24.2595558
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Κτήμα Κώστα Λαζαρίδη",
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa-Su 10:30-17:30",
+    "phone": "+30 2521 082231",
+    "website": "http://www.domaine-lazaridi.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1561815114,
+  "center": {
+    "lat": 39.9274504,
+    "lon": 25.1725119
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Galaris",
+    "website": "https://garaliswinery.gr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1563678294,
+  "center": {
+    "lat": 37.8867055,
+    "lon": 23.9267115
+  },
+  "tags": {
+    "addr:housenumber": "20",
+    "addr:street": "Αναπαύσεως",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Greek Wine Cellars D. Kourtakis S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 1563814655,
+  "center": {
+    "lat": 35.2353332,
+    "lon": 24.3814755
+  },
+  "tags": {
+    "addr:city": "Rethimno",
+    "addr:country": "GR",
+    "addr:place": "Kali Sikia",
+    "addr:postcode": "74060",
+    "building": "commercial",
+    "craft": "winery",
+    "email": "info@zoumberakis.gr",
+    "name": "Zoumberakis Vineyards",
+    "nohousenumber": "yes",
+    "phone": "+30 28320 51075",
+    "website": "https://zoumberakis.gr/de/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1571017442,
+  "center": {
+    "lat": 38.4024178,
+    "lon": 23.7509411
+  },
+  "tags": {
+    "addr:city": "Ερέτρια",
+    "addr:place": "Μαλακώντας",
+    "addr:postcode": "34008",
+    "addr:street": "Χαλκίδας - Αλιβερίου",
+    "building": "industrial",
+    "contact:email": "info@lykoswines.gr",
+    "contact:phone": "+30 2229068222",
+    "contact:website": "https://lykoswines.gr/",
+    "craft": "winery",
+    "name": "Lykos"
+  }
+},
+{
+  "type": "way",
+  "id": 1582311210,
+  "center": {
+    "lat": 37.6406372,
+    "lon": 22.6911250
+  },
+  "tags": {
+    "building": "farm",
+    "craft": "winery",
+    "name": "Akova Wines"
+  }
+}
+
+  ]
+}

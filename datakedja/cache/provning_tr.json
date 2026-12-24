@@ -1,0 +1,146 @@
+{
+ "http://www.corvus.com.tr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://doseluna.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://lermonos.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://lermonos.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://pamukkalewinery.com": {
+  "status": "ok",
+  "ord": 13
+ },
+ "https://www.antioche.com.tr/": {
+  "status": "ok",
+  "ord": 42
+ },
+ "https://www.doluca.com/": {
+  "status": "ok",
+  "ord": 19
+ },
+ "https://www.ellez.com.tr/index.php": {
+  "status": "ok",
+  "ord": 106
+ },
+ "https://www.kupsarap.com/": {
+  "status": "ok",
+  "ord": 357
+ },
+ "https://www.kuzubag.com/": {
+  "status": "ok",
+  "ord": 269
+ },
+ "https://camlibag.com.tr/": {
+  "status": "ok",
+  "ord": 371,
+  "provning": "sarap tadımı",
+  "utdrag": "sarap tadımı, yalnızca bir icecek tuketmekten ote bir sanattır. dogru te"
+ },
+ "https://www.turasan.com.tr/": {
+  "status": "ok",
+  "ord": 715
+ },
+ "https://www.umurbeyvineyards.com/": {
+  "status": "ok",
+  "ord": 32
+ },
+ "https://chamlija.com/": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://www.vinkarawines.com/anasayfa/": {
+  "status": "ok",
+  "ord": 615
+ },
+ "https://www.vinolus.com.tr/": {
+  "status": "ok",
+  "ord": 13
+ },
+ "http://ikidenizarasi.com": {
+  "status": "ok",
+  "ord": 13
+ },
+ "https://arcadiavineyards.com/": {
+  "status": "ok",
+  "ord": 389
+ },
+ "https://www.sahinwinery.com/": {
+  "status": "sparrad"
+ },
+ "https://barbarewines.com/": {
+  "status": "ok",
+  "ord": 59
+ },
+ "https://saranta.com.tr/": {
+  "status": "ok",
+  "ord": 16
+ },
+ "http://urlice.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://gulor.com.tr/": {
+  "status": "ok",
+  "ord": 236
+ },
+ "https://yedibilgeler.com/": {
+  "status": "ok",
+  "ord": 151
+ },
+ "http://www.mozaiksarapcilik.com/": {
+  "status": "ok",
+  "ord": 33
+ },
+ "http://www.perdixwines.com": {
+  "status": "ok",
+  "ord": 72
+ },
+ "http://cakirsarapcilik.com": {
+  "status": "ok",
+  "ord": 70
+ },
+ "http://www.urlasarapcilik.com.tr/": {
+  "status": "ok",
+  "ord": 1049,
+  "provning": "tasting room",
+  "utdrag": "nd the seasons as it does to the work of many hands. in our tasting room, we invite you to discover how our wines are made and how e",
+  "bokning": "rezerv"
+ },
+ "http://www.mmgsarapcilik.com/": {
+  "status": "ok",
+  "ord": 1184
+ },
+ "https://www.usca.com.tr/": {
+  "status": "ok",
+  "ord": 238,
+  "provningssida": "https://www.usca.com.tr/tadim/",
+  "provning": "sarap tadımı",
+  "utdrag": "ın ve yapının nasıl degistigini birlikte izliyoruz. klasik sarap tadımı bir beyaz, bir pembe ve iki kırmızıyla temel serimizi tanı",
+  "bokning": "rezerv"
+ },
+ "https://staterasarapcilik.com": {
+  "status": "ok",
+  "ord": 3476
+ },
+ "https://yanikulke.com/": {
+  "status": "ok",
+  "ord": 328,
+  "provning": "sarap tadımında",
+  "utdrag": "u peynir ve sarap kombinasyonları en iyi sarap onerileri: sarap tadımında bilmeniz gerekenler en iyi sarap onerileri: sarap tadımında",
+  "provningssida": "https://www.yanikulke.com/en-iyi-sarap-onerileri-sarap-tadimi/",
+  "bokning": "rezerv"
+ },
+ "https://portacaeli.com.tr/": {
+  "status": "ok",
+  "ord": 433
+ }
+}

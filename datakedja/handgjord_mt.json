@@ -1,0 +1,175 @@
+[
+ {
+  "namn": "Bacchus Winery",
+  "ort": "Fontana",
+  "region": "Gozo",
+  "land": "MT",
+  "webb": "",
+  "adress": "Triq l-Isptar San Ġiljan, Fontana, Gozo FNT 9011",
+  "lat": 36.039847,
+  "lon": 14.238765,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50"
+  ],
+  "anmarkning": "winesofmalta lists Mon–Fri 8:00–17:00; no website."
+ },
+ {
+  "namn": "Ta' Mena Estate",
+  "ort": "Xewkija",
+  "region": "Gozo",
+  "land": "MT",
+  "webb": "https://tamena-gozo.com/",
+  "adress": "Triq l-Industrija, Xewkija Industrial Estate, Gozo",
+  "lat": 36.036225,
+  "lon": 14.254793,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://tamena-gozo.com/"
+  ],
+  "anmarkning": "Address/coordinates per winesofmalta (winery, Xewkija Industrial Estate); Mon–Fri 9:00–16:00. Estate also linked to Xagħra/Marsalforn area; tasting details not readable on own site (JS)."
+ },
+ {
+  "namn": "Tal-Massar Winery",
+  "ort": "Għarb",
+  "region": "Gozo",
+  "land": "MT",
+  "webb": "",
+  "adress": "Tal-Massar Vineyards, Trejqa tas-Sisien, l-Għarb, Gozo",
+  "lat": 36.063072,
+  "lon": 14.204307,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://winesofmalta.gov.mt/"
+  ],
+  "anmarkning": "Open Tue and Sat 17:15–19:30 (winesofmalta). Website listed (tal-massarwinery.business.site) returns 404."
+ },
+ {
+  "namn": "Emmanuel Delicata Winemaker",
+  "ort": "Paola",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "https://www.delicata.com/",
+  "adress": "The Winery on the Waterfront, Paola PLA 2143",
+  "lat": 35.881757,
+  "lon": 14.503832,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://winesofmalta.gov.mt/",
+   "https://www.delicata.com/wine-tasting-in-english/",
+   "https://www.delicata.com/about/contact-us/"
+  ],
+  "anmarkning": "Seated wine-tasting sessions in the tasting vault on scheduled dates, 60–90 min, €28 p.p., reservation required; winesofmalta: by appointment. Coordinates from winesofmalta.gov.mt."
+ },
+ {
+  "namn": "Maria Rosa Wine Estate",
+  "ort": "Attard",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "https://mariarosawineestate.com/",
+  "adress": "Sqaq il-Ħofra, Attard ATD 9081",
+  "lat": 35.891623,
+  "lon": 14.45466,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://mariarosawineestate.com/"
+  ],
+  "anmarkning": "Viewings by appointment; also an events venue. winesofmalta lists Mon–Fri 10:00–18:00."
+ },
+ {
+  "namn": "Markus Divinus (Zafrana Boutique Winery)",
+  "ort": "Dingli",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "https://www.markusdivinus.com/",
+  "adress": "Sqaq Ta' Żagħfrana, Dingli",
+  "lat": 35.862483,
+  "lon": 14.38643,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://www.markusdivinus.com/"
+  ],
+  "anmarkning": "Tasting experiences at the boutique winery in Dingli; by appointment."
+ },
+ {
+  "namn": "Marsovin Winery",
+  "ort": "Marsa",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "https://marsovinwinery.com/",
+  "adress": "The Winery, Wills Street, Marsa PLA 2234",
+  "lat": 35.877298,
+  "lon": 14.50293,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://marsovinwinery.com/",
+   "https://marsovinwinery.com/contact/"
+  ],
+  "anmarkning": "Own site: Wills Street, Marsa PLA 2234; winesofmalta.gov.mt: Renfrew Street, Paola, open Tue–Fri 8:00–17:00. Online shop; no tour information found on own site."
+ },
+ {
+  "namn": "Meridiana Wine Estate",
+  "ort": "Ta' Qali",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "http://meridiana.com.mt/",
+  "adress": "Ta' Qali ATD 4000",
+  "lat": 35.900527,
+  "lon": 14.418429,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "http://meridiana.com.mt/"
+  ],
+  "anmarkning": "Daily winery tours & wine tasting, reservations required; Mon–Fri 9:00–17:00 (Sat on request), closed Sundays and public holidays. Online booking form under maintenance – book by e-mail/phone.",
+  "osm": "w401797078"
+ },
+ {
+  "namn": "San Niklaw Estate",
+  "ort": "Żejtun",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "https://www.sanniklawestates.com/",
+  "adress": "16, Triq Xrobb l-Għaġin, Żejtun",
+  "lat": 35.848792,
+  "lon": 14.547513,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://www.sanniklawestates.com/"
+  ],
+  "anmarkning": "Visits on request ('Request a visit'); winesofmalta lists Mon–Fri 9:00–16:00."
+ },
+ {
+  "namn": "Ta' Betta Wine Estates",
+  "ort": "Siġġiewi",
+  "region": "Malta",
+  "land": "MT",
+  "webb": "https://tabetta.com/",
+  "adress": "Taż-Żiri off Triq Blat il-Qamar, Girgenti l/o Siġġiewi SGW 4051",
+  "lat": 35.855353,
+  "lon": 14.422079,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofmalta.gov.mt/wp-json/wp/v2/winery?per_page=50",
+   "https://www.tabetta.com/"
+  ],
+  "anmarkning": "Small tasting room with limited capacity overlooking a terrace; by appointment only."
+ }
+]

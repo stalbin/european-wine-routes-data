@@ -1,0 +1,2194 @@
+[
+ {
+  "namn": "B&B Bij de Wijngaard",
+  "ort": "Havelte",
+  "region": "Drenthe",
+  "land": "NL",
+  "webb": "http://www.bnbbijdewijngaard.nl",
+  "adress": "Slagdijk 1, 7971 RL Havelte",
+  "lat": 52.75478,
+  "lon": 6.223002,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.drenthe.nl/locaties/79789142/b-b-bij-de-wijngaard"
+  ],
+  "anmarkning": "B&B bij wijngaard; terras van de wijngaard voor gasten."
+ },
+ {
+  "namn": "Wij'n Gaard",
+  "ort": "Tiendeveen",
+  "region": "Drenthe",
+  "land": "NL",
+  "webb": "https://www.natuurlijknoorden.nl/bezoek-drenthe/streekproducten/wijn-gaard-op-tiendeveen/",
+  "adress": "Berkenweg 32, 7937 TE Tiendeveen",
+  "lat": 52.77022,
+  "lon": 6.525572,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.drenthe.nl/locaties/354498832/wij-n-gaard"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Wijngaard De Druiventuin (B&B)",
+  "ort": "Dalerveen",
+  "region": "Drenthe",
+  "land": "NL",
+  "webb": "http://www.wijngaarddedruiventuin.nl",
+  "adress": "Hoofdstraat 138, 7755 NN Dalerveen",
+  "lat": 52.695291,
+  "lon": 6.809039,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.drenthe.nl/locaties/1917641804/b-b-de-druiventuin"
+  ],
+  "anmarkning": "B&B met wijngaard."
+ },
+ {
+  "namn": "Wijngoed Drenthe",
+  "ort": "Ruinerwold",
+  "region": "Drenthe",
+  "land": "NL",
+  "webb": "https://www.wijngoeddrenthe.nl",
+  "adress": "Dokter Larijweg 94A, 7961 NP Ruinerwold",
+  "lat": 52.737643,
+  "lon": 6.27306,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.drenthe.nl/locaties/2814916068/wijngoed-drenthe"
+  ],
+  "anmarkning": "Jonge wijngaard (sinds 2023) bij vakantiepark De Toffe Peer; in het seizoen rondleidingen met proeverij (reserveren); proeverij in het restaurant van het park."
+ },
+ {
+  "namn": "Wijnhoeve Runa",
+  "ort": "Ruinen",
+  "region": "Drenthe",
+  "land": "NL",
+  "webb": "",
+  "adress": "Armweide 20, 7963 RT Ruinen",
+  "lat": 52.768061,
+  "lon": 6.327414,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.drenthe.nl/locaties/1214405602/wijnhoeve-runa-1"
+  ],
+  "anmarkning": "Rondleiding met wijnproeverij op afspraak (€15 p.p., incl. stokbrood en brie); bellen voor afspraak."
+ },
+ {
+  "namn": "De Wilde Wijngaard",
+  "ort": "Lelystad",
+  "region": "Flevoland",
+  "land": "NL",
+  "webb": "http://www.dewildewijngaard.nl",
+  "adress": "Elandweg 84, 8219 PJ Lelystad",
+  "lat": 52.540508,
+  "lon": 5.573253,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitflevoland.nl/nl/locaties/3594987314/de-wilde-wijngaard"
+  ],
+  "anmarkning": "Biologische wijngaard sinds 2016; wijnen proeven mogelijk."
+ },
+ {
+  "namn": "Stadswijngaard Hof van Almere",
+  "ort": "Almere",
+  "region": "Flevoland",
+  "land": "NL",
+  "webb": "https://www.hofvanalmere.nl",
+  "adress": "Kemphaanweg 2, 1358 AB Almere",
+  "lat": 52.335216,
+  "lon": 5.275224,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitflevoland.nl/nl/locaties/3300179824/stadswijngaard-hof-van-almere"
+  ],
+  "anmarkning": "Nabij stadslandgoed De Kemphaan."
+ },
+ {
+  "namn": "Wijngaard El Placer",
+  "ort": "Lelystad",
+  "region": "Flevoland",
+  "land": "NL",
+  "webb": "http://www.wijngaardelplacer.nl",
+  "adress": "Groene Velden 140, 8211 BD Lelystad",
+  "lat": 52.534472,
+  "lon": 5.496399,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitflevoland.nl/nl/locaties/521703471/wijngaard-el-placer"
+  ],
+  "anmarkning": "Wijnproeverijen en workshops wijn maken; ook grappa en likeur."
+ },
+ {
+  "namn": "Wijngoed Noordpol",
+  "ort": "Dronten",
+  "region": "Flevoland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Van der Plasschelaan 12, 8251 PG Dronten",
+  "lat": 52.543883,
+  "lon": 5.730632,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitflevoland.nl/nl/locaties/1650101943/wijngoed-noordpol"
+  ],
+  "anmarkning": "Wijngaard sinds 2024 binnen 17 ha boomgaard; eigen wijnmaken incl. mousserend."
+ },
+ {
+  "namn": "Wijngoed Wilgenhorst",
+  "ort": "Zeewolde",
+  "region": "Flevoland",
+  "land": "NL",
+  "webb": "https://www.wijngoedwilgenhorst.nl/",
+  "adress": "Helling 1, 3898 CA Zeewolde",
+  "lat": 52.353527,
+  "lon": 5.523128,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitflevoland.nl/nl/locaties/4103737206/wijngoed-wilgenhorst",
+   "https://www.visitflevoland.nl/nl/locaties/590248347/fietspauzepunt-wijngoed-wilgenhorst",
+   "https://www.visitflevoland.nl/nl/blogs/brenda-schaaper/wijngoed-wilgenhorst"
+  ],
+  "anmarkning": "Rondleiding en wijnproeverij (op afspraak); proeflokaal en wijnkelder; horeca vr 12:00–17:00, za 10:00–17:00; boerderijwinkel (wijn); fietspauzepunt."
+ },
+ {
+  "namn": "De Thaborhoeve",
+  "ort": "Tirns",
+  "region": "Friesland",
+  "land": "NL",
+  "webb": "https://www.thaborhoeve.nl/",
+  "adress": "Thaborwei 10, 8632 WG Tirns",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/78044943",
+   "https://www.thaborhoeve.nl/",
+   "https://www.thaborhoeve.nl/c-7589793/contact/",
+   "https://www.thaborhoeve.nl/c-7676315/de-wijngaard/"
+  ],
+  "anmarkning": "Wijnboerderij bij Sneek; in de zomer wijngaarddiners en proeverijen; locatieverhuur.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 53.053125,
+  "lon": 5.635891,
+  "lage": "adress"
+ },
+ {
+  "namn": "Betuws Wijndomein",
+  "ort": "Erichem",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://betuwswijndomein.nl/",
+  "adress": "Burensewal 7, 4117 GC Erichem",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/betuws-wijndomein/",
+   "https://betuwswijndomein.nl/",
+   "https://betuwswijndomein.nl/contact"
+  ],
+  "anmarkning": "Betuwe, BOB Rivierenland. Tours met wijnproeverij en borrelplank (reserveren); wijngaardwinkel wo–za 12:00–17:00, ma–di op afspraak. Uitinderegio vermeldt Burensewal 5, eigen site Burensewal 7.",
+  "lat": 51.890294,
+  "lon": 5.329236,
+  "lage": "adress"
+ },
+ {
+  "namn": "De Fiere Wijnakker",
+  "ort": "Zutphen",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.defierewijnakker.nl/",
+  "adress": "Vierakkersestraatweg 8, 7207 DH Zutphen",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/Wijnroute-Bronckhorst-Zutphen",
+   "https://www.defierewijnakker.nl/contact/",
+   "https://www.defierewijnakker.nl/arrangementen/"
+  ],
+  "anmarkning": "Achterhoek. Rondleiding met proeverij van 3 wijnen en kaas (1–1,5 uur), lunch op afspraak; bezoek op afspraak; vakantiewoning.",
+  "osm": "n2739193234"
+ },
+ {
+  "namn": "Domein Hof te Dieren",
+  "ort": "Dieren",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://domeinhoftedieren.nl/",
+  "adress": "Arnhemsestraatweg 16, 6953 AX Dieren",
+  "lat": 52.037613,
+  "lon": 6.096802,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.openstreetmap.org/way/59407637",
+   "https://www.regioarnhem.com/nl/locaties/694417660/domein-hof-te-dieren-wijngaard",
+   "https://domeinhoftedieren.nl/",
+   "https://domeinhoftedieren.nl/contact/"
+  ],
+  "anmarkning": "Ommuurde biologische wijngaard (ruim 2 ha). Rondleidingen en proeverijen (groepen vanaf 15); wijnterras, Salon du Vin en winkel april–okt bijna dagelijks 13:00–17:00. Coördinaten uit regioarnhem.com.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2856244008"
+ },
+ {
+  "namn": "Erve Zonnehoeve",
+  "ort": "Vorden",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.ervezonnehoeve.nl/",
+  "adress": "Bleuminkmaatweg 1, 7251 MS Vorden",
+  "lat": 52.072407,
+  "lon": 6.389362,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/Wijnroute-Bronckhorst-Zutphen"
+  ],
+  "anmarkning": "Achterhoek. Wijnproeverij en rondleiding elke zaterdag 15:30, mei–sep ook do 15:30 en vr 20:00; reserveren niet verplicht. Proeflokaal, B&B en minicamping."
+ },
+ {
+  "namn": "Het Nederlands Wijnbouwcentrum",
+  "ort": "Groesbeek",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.nederlandswijnbouwcentrum.nl",
+  "adress": "Bredeweg 2, 6562 DE Groesbeek",
+  "lat": 51.768377,
+  "lon": 5.935624,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/11276096/het-nederlands-wijnbouwcentrum"
+  ],
+  "anmarkning": "Rijk van Nijmegen. Terras met uitzicht op de wijngaard (koffie, lunch, borrelplanken met eigen wijnen); rondleidingen met proeverij, wijngaarddiners; open wo–vr 10:00–18:00 (zie site). Op terrein van De Colonjes."
+ },
+ {
+  "namn": "Wagenings Wijngoed",
+  "ort": "Wageningen",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wageningswijngoed.nl/",
+  "adress": "Geertjesweg 55, 6704 PC Wageningen",
+  "lat": 51.977562,
+  "lon": 5.696817,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/relation/14099886",
+   "https://www.regioarnhem.com/nl/locaties/594657325/wagenings-wijngoed",
+   "https://wageningswijngoed.nl/",
+   "https://wageningswijngoed.nl/contact/"
+  ],
+  "anmarkning": "Wijngaard op de Wageningse Berg (stichting). Proeverijen, rondleidingen, picknicken, oogstfeest; za 13:30–17:30 in het seizoen; gesloten tot 15 mei 2027. Coördinaten uit regioarnhem.com.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)"
+ },
+ {
+  "namn": "Wijnboerderij 't Heekenbroek",
+  "ort": "Drempt",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://heekenbroek.nl/",
+  "adress": "Tellingstraat 7, Drempt",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://achterhoek.nl/Wijnroute-Keppel-Zelhem-Doetinchem",
+   "https://achterhoek.nl/wijngaarden",
+   "https://achterhoek.nl/storage/files/5e664c195b5a1f7bc71e631ef24a48c9.pdf"
+  ],
+  "anmarkning": "Achterhoek, BOB Rivierenland. Terras bij de wijngaard (pauzeplek fietsroute); wijnwinkel; B&B; eigen wijnkelders. Adres uit Achterhoek-smaakkaart (2019, PDF); website toont 'coming soon'.",
+  "lat": 52.020399,
+  "lon": 6.194447,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijndomein Auansati",
+  "ort": "Kerk-Avezaath",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.wijndomein-auansati.nl/",
+  "adress": "Noordereind 18, 4012 BT Kerk-Avezaath",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijndomein-auansati/",
+   "https://wijndomein-auansati.nl/",
+   "https://wijndomein-auansati.nl/activiteiten"
+  ],
+  "anmarkning": "Betuwe, 0,5 ha. Maandelijkse open proeverijen, groepsproeverijen; proeflokaal met terras; bezoek vr–zo meestal op afspraak; open dagen.",
+  "lat": 51.912242,
+  "lon": 5.378991,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijndomein Buytenwaerde",
+  "ort": "Vuren",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijndomeinbuytenwaerde.nl/",
+  "adress": "Waaldijk 147, 4214 LE Vuren",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijndomein-buytenwaerde/",
+   "https://wijndomeinbuytenwaerde.nl/",
+   "https://wijndomeinbuytenwaerde.nl/contact/"
+  ],
+  "anmarkning": "Rivierenland. Proeven en wijnkelder bezoeken, 'Frans café'; rondleiding met tafel in wijngaard/café (vanaf 2 personen, boeken).",
+  "lat": 51.829975,
+  "lon": 5.076238,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijndomein Doddendael",
+  "ort": "Ewijk",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Binnenweg 2, 6644 KD Ewijk",
+  "lat": 51.874216,
+  "lon": 5.747504,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/1540575979/wijndomein-doddendael"
+  ],
+  "anmarkning": "Rijk van Nijmegen. 1,6 ha bij Slot Doddendael; mousserende wijn. In lente en zomer op zondag lunch, proeverijen of picknick op het terras."
+ },
+ {
+  "namn": "Wijndomein Erve Wisselink",
+  "ort": "Eibergen",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.erve-wisselink.nl/",
+  "adress": "Winterswijkseweg 22, 7152 CX Eibergen",
+  "lat": 52.071643,
+  "lon": 6.66352,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/Wijnroute-Oost-Gelre"
+  ],
+  "anmarkning": "Achterhoek. Wijnhuis met horeca en terras; rondleiding en wijnproeverij jaarrond mogelijk; eigen wijnmakerij; camping en groepsaccommodatie."
+ },
+ {
+  "namn": "Wijndomein Oude Waalstroom",
+  "ort": "Hurwenen",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijndomeinoudewaalstroom.nl/",
+  "adress": "Jannestraat 1a, 5327 KR Hurwenen",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijndomein-oude-waalstroom-2/",
+   "https://wijndomeinoudewaalstroom.nl/contact/"
+  ],
+  "anmarkning": "Bommelerwaard. Natuurwijn, biologisch (SKAL). Winkel zaterdag 13:00–17:00, anders op afspraak.",
+  "osm": "n2769458799"
+ },
+ {
+  "namn": "Wijngaard 't Bruil",
+  "ort": "Hengelo (Gld)",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Koningsweg 1, 7255 KR Hengelo (Gld)",
+  "lat": 52.061146,
+  "lon": 6.28234,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/6439046030"
+  ],
+  "anmarkning": "Achterhoek. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n6439046030"
+ },
+ {
+  "namn": "Wijngaard Aan de Breede Beek",
+  "ort": "Nijkerk",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://aandebreedebeek.nl/",
+  "adress": "Slichtenhorsterweg 69, 3862 NP Nijkerk",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.openstreetmap.org/way/74979268",
+   "https://aandebreedebeek.nl/",
+   "https://aandebreedebeek.nl/bezoek.html",
+   "https://aandebreedebeek.nl/contact.html",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "Gelderse Vallei; 2,5 ha. Rondleiding met wijnproeverij (reserveren via webwinkel); WijnTerras elke tweede zondag van de maand 14:00–17:00 (geen reservering); AanschuifProeverij 13:00–15:00.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.20282,
+  "lon": 5.506219,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Heuvel",
+  "ort": "Dodewaard",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.wijngaarddeheuvel.nl/",
+  "adress": "Kerkstraat 13, 6669 DA Dodewaard",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijngaard-de-heuvel/",
+   "https://www.wijngaarddeheuvel.nl/contact/"
+  ],
+  "anmarkning": "Betuwe. Ook winkel voor wijn- en biermaakbenodigdheden (ma–vr 17:00–19:00, za 10:00–14:00).",
+  "lat": 51.911957,
+  "lon": 5.665693,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Kleine Heerlijkheid",
+  "ort": "Horssen",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Aspert 1, 6631 KS Horssen",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijngaard-de-kleine-heerlijkheid/"
+  ],
+  "anmarkning": "Land van Maas en Waal.",
+  "lat": 51.844922,
+  "lon": 5.634066,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Nieuwe Fontein",
+  "ort": "Culemborg",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.denieuwefontein.nl/",
+  "adress": "Lekdijk, Culemborg",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijngaard-de-nieuwe-fontein/"
+  ],
+  "anmarkning": "Betuwe; geen huisnummer vermeld.",
+  "lat": 51.957987,
+  "lon": 5.271511,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Oogsthoek",
+  "ort": "Zelhem",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Nijmansedijk 9a, Zelhem",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/692648240",
+   "https://achterhoek.nl/Wijnroute-Keppel-Zelhem-Doetinchem",
+   "https://achterhoek.nl/storage/files/5e664c195b5a1f7bc71e631ef24a48c9.pdf"
+  ],
+  "anmarkning": "Achterhoek; 0,35 ha bij Landgoed Slangenburg. Adres uit Achterhoek-smaakkaart (2019); website wijngaarddeoogsthoek.nl gaf geen inhoud.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 51.990605,
+  "lon": 6.369063,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Plack",
+  "ort": "Groesbeek",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.wijngaarddeplack.nl",
+  "adress": "Ketelstraat 36, 6562 LH Groesbeek",
+  "lat": 51.774311,
+  "lon": 5.974203,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/4156120877/wijngaard-de-plack"
+  ],
+  "anmarkning": "Rijk van Nijmegen. Wijnproeverijen met rondleiding; boerenterras met lunch; streekwinkel; overnachten. April–oktober doorgaans wo–zo open."
+ },
+ {
+  "namn": "Wijngaard De Reeborghesch",
+  "ort": "Winterswijk-Kotten",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.dereeborghesch.nl/",
+  "adress": "Sikkinkweg 2, 7107 BD Winterswijk-Kotten",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/Wijnroute-Winterswijk",
+   "https://dereeborghesch.nl/contact",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "Achterhoek, BOB Achterhoek-Winterswijk. Ook vakantiewoning.",
+  "lat": 51.933535,
+  "lon": 6.768441,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Rijsakker",
+  "ort": "Rumpt",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Raadsteeg 12, 4156 AN Rumpt",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijngaard-de-rijsakker/"
+  ],
+  "anmarkning": "Rivierenland.",
+  "lat": 51.888251,
+  "lon": 5.17103,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Teunishof",
+  "ort": "Culemborg",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://deteunishof.nl/",
+  "adress": "Appelboom 3, 4101 VE Culemborg",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijngaard-de-teunishof/",
+   "https://www.uitinderegio.nl/locatie/teunishof/"
+  ],
+  "anmarkning": "Betuwe.",
+  "lat": 51.957301,
+  "lon": 5.241243,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Zessprong",
+  "ort": "Joppe",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijngaarddezessprong.nl/",
+  "adress": "Elzerdijk 1, 7215 LD Joppe",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/1336677004",
+   "https://wijngaarddezessprong.nl/",
+   "https://wijngaarddezessprong.nl/contact"
+  ],
+  "anmarkning": "Rondleidingen met aansluitend proeverij; open do 15:00–17:30, wo/vr–zo 13:00–17:30 (ma/di gesloten) en op afspraak; streekproducten.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.196955,
+  "lon": 6.248197,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Duetinghem 838",
+  "ort": "Doetinchem",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Westermaatweg 7, Doetinchem",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/Wijnroute-Keppel-Zelhem-Doetinchem",
+   "https://achterhoek.nl/storage/files/5e664c195b5a1f7bc71e631ef24a48c9.pdf"
+  ],
+  "anmarkning": "Achterhoek; sinds 2006, aan de Oude IJssel bij tuinderij De Wedeo. Rondleiding door de wijngaard of wijnproeverij. Adres uit Achterhoek-smaakkaart (2019); website wijngaarddoetinchem.nl gaf geen inhoud.",
+  "lat": 51.974546,
+  "lon": 6.260618,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Hesselink",
+  "ort": "Winterswijk-Henxel",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.wijngaardhesselink.nl/",
+  "adress": "Vredenseweg 168, 7113 AE Winterswijk-Henxel",
+  "lat": 51.989961,
+  "lon": 6.769992,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/wijngaard-hesselink"
+  ],
+  "anmarkning": "Achterhoek, BOB Achterhoek-Winterswijk. Terras (koffie, wijn) mei–sep dagelijks 10:30–18:00; rondleiding met proeverij mei–sep donderdag 15:00 (€11,50 p.p.); groepen jaarrond op afspraak; wijnverkoop dagelijks.",
+  "osm": "n2798759656"
+ },
+ {
+  "namn": "Wijngaard Het Hamerstuk",
+  "ort": "Nijmegen-Lent",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://hethamerstuk.nl/",
+  "adress": "Pelseland 7, 6663 KG Nijmegen",
+  "lat": 51.875996,
+  "lon": 5.872205,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/891942083/wijngaard-het-hamerstuk"
+  ],
+  "anmarkning": "Wijngaard en cidermakerij in Lent; flessen afhalen op afspraak."
+ },
+ {
+  "namn": "Wijngaard Keulenhof",
+  "ort": "Elst",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.keulenhof.nl",
+  "adress": "Mussenbergstraat 5, 6661 NN Elst",
+  "lat": 51.917191,
+  "lon": 5.807336,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/2991802441/wijngaard-keulenhof"
+  ],
+  "anmarkning": "Betuwe/Over-Betuwe. Proeven op zaterdag- en zondagmiddag (za 13:00–17:00); rondleiding met proeverij op inschrijving."
+ },
+ {
+  "namn": "Wijngaard Schepershof",
+  "ort": "Groenlo",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://schepershof.nl/",
+  "adress": "Slatmansweg 6/A, 7141 LD Groenlo",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/Wijnroute-Oost-Gelre",
+   "https://schepershof.nl/",
+   "https://schepershof.nl/contact",
+   "https://schepershof.nl/rondleiding"
+  ],
+  "anmarkning": "Achterhoek. Wijngaard, siertuin, brocante en vakantiewoning; wijnverkoop alleen op afspraak (sinds 2023 geen vaste openingstijden).",
+  "lat": 52.029478,
+  "lon": 6.608884,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Telgt",
+  "ort": "Ermelo",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijngaardtelgt.nl/",
+  "adress": "Telgterweg 221, 3853 NJ Ermelo",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/1198076806",
+   "https://wijngaardtelgt.nl/",
+   "https://wijngaardtelgt.nl/contact"
+  ],
+  "anmarkning": "Veluwe. Rondleidingen, excursies, wijnproeverijen en arrangementen.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.295914,
+  "lon": 5.594912,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Um d'n Olden Smid",
+  "ort": "Velswijk",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.wijngaardumdenoldensmid.nl/",
+  "adress": "Keijenborgseweg 31, 7021 LW Velswijk",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/499635146",
+   "https://wijngaardumdenoldensmid.nl/contact",
+   "https://achterhoek.nl/Wijnroute-Keppel-Zelhem-Doetinchem"
+  ],
+  "anmarkning": "Achterhoek. Wijnproeverij met rondleiding (arrangement); theetuin en B&B. Gesloten wegens verbouwing tot ca. juli 2027; verkoop dan alleen op afspraak.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.021987,
+  "lon": 6.293627,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Van Ditshuizen",
+  "ort": "Groesbeek",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Knapheideweg 76, 6562 DV Groesbeek",
+  "lat": 51.753888,
+  "lon": 5.936134,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/2677347447/wijngaard-van-ditshuizen"
+  ],
+  "anmarkning": "Rijk van Nijmegen."
+ },
+ {
+  "namn": "Wijngaard Zuid-Veluwe",
+  "ort": "Ede",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Laan der Verenigde Naties 150, 6716 JE Ede",
+  "lat": 52.015712,
+  "lon": 5.648144,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://veluwe.nl/locatie/wijngaard-zuid-veluwe/",
+   "https://www.openstreetmap.org/way/1033297189"
+  ],
+  "anmarkning": "Ca. 2.100 ranken op geluidswal bij Pathé Ede, bijna volledig biologisch. Coördinaten uit veluwe.nl.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)"
+ },
+ {
+  "namn": "Wijngoed Avitera",
+  "ort": "Azewijn",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/59075307",
+   "https://achterhoek.nl/Langs-drie-wijngaarden",
+   "https://achterhoek.nl/wijngaarden"
+  ],
+  "anmarkning": "Achterhoek (Montferland); naast wijngaard en camping De Gulden Akker. Adres niet gevonden.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 51.887178,
+  "lon": 6.29802,
+  "lage": "namn"
+ },
+ {
+  "namn": "Wijngoed Camman",
+  "ort": "Beltrum",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijngoedcamman.nl/",
+  "adress": "Spilmansdijk 9, 7156 NV Beltrum",
+  "lat": 52.071807,
+  "lon": 6.599144,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/wijngaard-camman"
+  ],
+  "anmarkning": "Achterhoek."
+ },
+ {
+  "namn": "Wijngoed Kranenburg",
+  "ort": "Vorden",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://www.wijngoedkranenburg.nl/",
+  "adress": "Kostedeweg 2, 7251 MZ Vorden",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/Wijnroute-Bronckhorst-Zutphen",
+   "https://www.openstreetmap.org/way/257960824",
+   "https://www.wijngoedkranenburg.nl/",
+   "https://www.wijngoedkranenburg.nl/contact/"
+  ],
+  "anmarkning": "Achterhoek. Proeflokaal; open op zaterdag (behalve jan/feb), in de zomer ook donderdag; 15:30 rondleiding met proeverij van 4 wijnen (€15 p.p., reserveren niet nodig); groepen vanaf 14 op afspraak. Adres (huisnummer/postcode) uit OpenStreetMap.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "w257960824"
+ },
+ {
+  "namn": "Wijngoed Mariëndaal",
+  "ort": "Arnhem/Oosterbeek",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijngoedmariendaal.nl/",
+  "adress": "Mariendaal, 6861 WN Oosterbeek",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/1023916311",
+   "https://wijngoedmariendaal.nl/",
+   "https://wijngoedmariendaal.nl/contact/",
+   "https://wijngoedmariendaal.nl/arrangementen/"
+  ],
+  "anmarkning": "Rondleiding met proeverij in voorjaar, zomer en begin herfst (€19,85 p.p., minimaal 5 personen). Website noemt bezoekadres 'Mariendaal 6861 WN Arnhem' (postcode 6861 = Oosterbeek).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 51.995463,
+  "lon": 5.863447,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngoed Montferland",
+  "ort": "Gendringen",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.wijngoedmontferland.nl/",
+  "adress": "Munsterweg 4, 7081 HJ Gendringen",
+  "lat": 51.861228,
+  "lon": 6.349911,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/wijngoed-montferland"
+  ],
+  "anmarkning": "Achterhoek, BOB Rivierenland. Rondleiding met proeverij elke zaterdag 15:00 (aanmelden); terras; winkel wo–za 13:00–18:00.",
+  "osm": "w270933124"
+ },
+ {
+  "namn": "Wijngoed de Hennepe",
+  "ort": "Aalten",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.wijngoeddehennepe.nl/",
+  "adress": "Romienendiek 3, 7122 PA Aalten",
+  "lat": 51.938174,
+  "lon": 6.563447,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/wijngoed-de-hennepe"
+  ],
+  "anmarkning": "Achterhoek. Rondleiding met proeverij juli–augustus elke woensdag 15:00 (€8,50 p.p. incl. 3 glazen), vooraf aanmelden; groepen op afspraak. Wijnverkoop aan huis.",
+  "osm": "n2811937215"
+ },
+ {
+  "namn": "Wijnhoeve De Colonjes",
+  "ort": "Groesbeek",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.wijnhoevedecolonjes.nl",
+  "adress": "Bredeweg 2, 6562 DM Groesbeek",
+  "lat": 51.766383,
+  "lon": 5.935086,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitnijmegen.com/locaties/1888225328/wijnhoeve-de-colonjes",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "Rijk van Nijmegen. Biologisch, 13 ha. Proeverijen en rondleidingen jaarrond voor groepen. Zelfde adres als Nederlands Wijnbouwcentrum."
+ },
+ {
+  "namn": "Wijnhoeve Kunneman",
+  "ort": "Geesteren (Gld)",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "http://www.wijnhoevekunneman.nl/",
+  "adress": "Altena's Dijk 3, 7274 GN Geesteren",
+  "lat": 52.152952,
+  "lon": 6.510093,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://achterhoek.nl/filters?categoryid=24&place=&filterids=",
+   "https://achterhoek.nl/wijnhoeve-kunneman"
+  ],
+  "anmarkning": "Achterhoek. Wekelijkse wijnproeverij (3 wijnen met kaasplankje); groepen vanaf 8 personen op afspraak."
+ },
+ {
+  "namn": "Wijnhoeve Middeldorp",
+  "ort": "Nijkerk",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "https://wijnhoevemiddeldorp.nl",
+  "adress": "Appelsestraat 38, 3862 PH Nijkerk",
+  "lat": 52.189022,
+  "lon": 5.545724,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/2719454461"
+  ],
+  "anmarkning": "Gelderse Vallei/Veluwe. Website gaf geen inhoud. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2719454461"
+ },
+ {
+  "namn": "Wijnmakerij De Wijkgaard",
+  "ort": "Meteren",
+  "region": "Gelderland",
+  "land": "NL",
+  "webb": "",
+  "adress": "Dorpsstraat 30, 4194 TD Meteren",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.uitinderegio.nl/locatie/wijnmakerij-de-wijkgaard/"
+  ],
+  "anmarkning": "Rivierenland.",
+  "lat": 51.864992,
+  "lon": 5.282051,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Château de Peszon",
+  "ort": "Meedhuizen",
+  "region": "Groningen",
+  "land": "NL",
+  "webb": "",
+  "adress": "Schaapbulterweg 35, 9937 TL Meedhuizen",
+  "lat": 53.281848,
+  "lon": 6.918847,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitgroningen.nl/nl/locaties/2535938178/wijngaard-chateau-de-peszon"
+  ],
+  "anmarkning": "Kleinschalig; boerderijwinkel met honing en druivenstekken; zie website voor openingstijden."
+ },
+ {
+  "namn": "Wijngaard Hof van 't Hogeland",
+  "ort": "Mensingeweer",
+  "region": "Groningen",
+  "land": "NL",
+  "webb": "https://wijnalbum.nl/Nederland/hofvanhogeland.htm",
+  "adress": "Groot Maarslag 12, 9961 TB Mensingeweer",
+  "lat": 53.33715,
+  "lon": 6.452996,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitgroningen.nl/nl/locaties/597954464/wijngaard-hof-van-t-hogeland"
+  ],
+  "anmarkning": "Op afspraak te bezoeken.",
+  "osm": "n2812727084"
+ },
+ {
+  "namn": "Wijngaard Petrusberg",
+  "ort": "Sint Odiliënberg",
+  "region": "Limburg",
+  "land": "NL",
+  "webb": "https://wijngaardpetrusberg.nl/",
+  "adress": "Reutjesweg 47, 6077 NA Sint Odiliënberg",
+  "lat": 51.137874,
+  "lon": 6.007454,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/7814767473",
+   "https://wijngaardpetrusberg.nl/"
+  ],
+  "anmarkning": "Midden-Limburg. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n7814767473"
+ },
+ {
+  "namn": "Wijngoed Thorn",
+  "ort": "Thorn",
+  "region": "Limburg",
+  "land": "NL",
+  "webb": "https://wijngoed-thorn.nl/",
+  "adress": "Bogenstraat 12A, 6017 AV Thorn",
+  "lat": 51.161945,
+  "lon": 5.842256,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/2147466281",
+   "https://wijngoed-thorn.nl/",
+   "https://wijngoed-thorn.nl/contact/",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "Midden-Limburg, BOB Maasvallei Limburg; ca. 6,5 ha. Proeflokaal in het witte stadje; openingstijden en feestdagensluiting op website. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2147466281"
+ },
+ {
+  "namn": "Zaerums Genieten",
+  "ort": "Sevenum",
+  "region": "Limburg",
+  "land": "NL",
+  "webb": "https://zaerumsgenieten.nl/",
+  "adress": "Renkensstraat 3, 5975 NK Sevenum",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitnoordlimburg.nl/nl/kom-op-wijnsafari-bij-zaerums-genieten-sevenum-0",
+   "https://zaerumsgenieten.nl/",
+   "https://zaerumsgenieten.nl/contact/"
+  ],
+  "anmarkning": "Noord-Limburg (Peel). Wijnsafari: rondleiding door wijngaarden en wijnmakerij met proeverij van 4 wijnen uit het vat; workshops; overnachten tussen de wijngaarden; bezoek op afspraak.",
+  "lat": 51.412178,
+  "lon": 6.019341,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zorgwijngaard Vinea Cura",
+  "ort": "Helden",
+  "region": "Limburg",
+  "land": "NL",
+  "webb": "",
+  "adress": "Baarloseweg 8A, 5988 NL Helden",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.hartvanlimburg.nl/nl/locatie/vinea-cura"
+  ],
+  "anmarkning": "Noord-Limburg. Zorgwijngaard; terras waar met een glas wijn genoten kan worden; geopend dagelijks 11:00–17:00 (volgens VVV Hart van Limburg).",
+  "lat": 51.327664,
+  "lon": 6.006989,
+  "lage": "adress"
+ },
+ {
+  "namn": "De Kreitsberg",
+  "ort": "Zeeland (NB)",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://www.dekreitsberg.nl/nl/",
+  "adress": "Kreitsberg 14a, 5411 RH Zeeland",
+  "lat": 51.711493,
+  "lon": 5.677457,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/595715734/de-kreitsberg-1"
+  ],
+  "anmarkning": "Wijngaard 'De Maashorst' (1,2 ha) bij accommodatie aan de rand van De Maashorst; wijnproeverijen voor individuen en groepen."
+ },
+ {
+  "namn": "Domein Buitendijks",
+  "ort": "Raamsdonk",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "http://www.domeinbuitendijks.nl",
+  "adress": "Zijlweg 2, 4944 AV Raamsdonk",
+  "lat": 51.705809,
+  "lon": 4.920695,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/3077833129/domein-buitendijks"
+  ],
+  "anmarkning": "Wijngaard met (vergader)locatie; wijnlokaal elke zaterdag 14:00–16:00 open voor verkoop."
+ },
+ {
+  "namn": "Duyngaard Wijnen",
+  "ort": "Elshout",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://duyngaardwijnen.nl/",
+  "adress": "Naulandseweg 46, 5154 PB Elshout",
+  "lat": 51.69593,
+  "lon": 5.123713,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/locaties/603048054/duyngaard-wijnen"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Kornsche Wijngaard",
+  "ort": "Dussen",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "",
+  "adress": "Kornsche Buitenkade 1, 4271 LN Dussen",
+  "lat": 51.749477,
+  "lon": 4.954494,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/locaties/2897870653/kornsche-wijngaard"
+  ],
+  "anmarkning": "Kleinschalig; op afspraak; verkoop in stalletje aan huis."
+ },
+ {
+  "namn": "Landgoed Heenwerf",
+  "ort": "Kruisland",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://heenwerf.nl",
+  "adress": "Kruislandsedijk 38, 4756 SG Kruisland",
+  "lat": 51.589732,
+  "lon": 4.37775,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/3155348033/landgoed-heenwerf"
+  ],
+  "anmarkning": "Mousserende wijn volgens méthode traditionnelle; wijnproeverijen, wijngaarddiner, druivenpluk."
+ },
+ {
+  "namn": "WIJN&ZO / Hoeve Hesselmans",
+  "ort": "Esbeek",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "http://www.wijnenzo.nl/",
+  "adress": "Dunsedijk 1b, 5085 ND Esbeek",
+  "lat": 51.448575,
+  "lon": 5.142232,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/2561167987/wijn-zo"
+  ],
+  "anmarkning": "Twee wijngaarden (Lêêg Veld, Zandstee); volgens VisitBrabant (meestal op afspraak) toegankelijk."
+ },
+ {
+  "namn": "Wijn- en Aspergeboerderij De Santspuy",
+  "ort": "Etten-Leur",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://www.desantspuy.nl/",
+  "adress": "Zandspui 45, 4873 LZ Etten-Leur",
+  "lat": 51.552432,
+  "lon": 4.678857,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/1734331638/wijn-en-aspergeboerderij-de-santspuy-1"
+  ],
+  "anmarkning": "Rondleidingen en proeverijen het hele jaar; kas wordt in het aspergeseizoen restaurantje; terras; boerderijwinkel za 13:00–17:00 of op afspraak."
+ },
+ {
+  "namn": "Wijndomein Sint-Catharinadal",
+  "ort": "Oosterhout",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://sintcatharinadal.nl/",
+  "adress": "Kloosterdreef 3, 4901 PH Oosterhout",
+  "lat": 51.64179,
+  "lon": 4.875451,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/2146773786/sint-catharinadal-1",
+   "https://www.bartsboekje.com/wijngaarden-van-nederland/"
+  ],
+  "anmarkning": "Kloosterwijngaard (priorij); kloosterwinkel; rondleidingen (zie website); wijn ook geschonken in nabijgelegen wijnhuis De Blauwe Camer. Grootste wijngaard van Noord-Brabant."
+ },
+ {
+  "namn": "Wijngaard Dassemus",
+  "ort": "Chaam",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://dassemus.nl/",
+  "adress": "Dassemussestraat 5, 4861 TG Chaam",
+  "lat": 51.514819,
+  "lon": 4.849236,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/176559527/wijngaard-dassemus"
+  ],
+  "anmarkning": "Biologische wijngaard 6 ha; volgens VisitBrabant (meestal op afspraak) toegankelijk."
+ },
+ {
+  "namn": "Wijngaard De Daalgaard",
+  "ort": "Sint Agatha",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://daalgaard.nl/",
+  "adress": "Kuilen 18A, 5435 XS Sint Agatha",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://daalgaard.nl/contact.htm",
+   "https://daalgaard.nl/rondleiding.htm"
+  ],
+  "anmarkning": "Ca. 1 ha. Rondleiding met proeverij van 3 wijnen voor groepen mei–sep op afspraak (2026: €12,50 p.p.); geen vaste openingstijden, meestal op vrijdag aanwezig voor verkoop.",
+  "lat": 51.713988,
+  "lon": 5.910464,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wijngaard De Linie",
+  "ort": "Made",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://delinie.nl",
+  "adress": "Esdoornlaan 42, 4921 DV Made",
+  "lat": 51.674572,
+  "lon": 4.805761,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/734280529/wijngaard-de-linie-1"
+  ],
+  "anmarkning": "Rondleidingen, proeverijen en evenementen in de wijngaard."
+ },
+ {
+  "namn": "Wijngaard Domaine Les Damianes",
+  "ort": "Sint-Oedenrode",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "http://www.derooisewijnboer.com",
+  "adress": "Damianenweg 7, 5491 TJ Sint-Oedenrode",
+  "lat": 51.593773,
+  "lon": 5.466111,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/3167891821/wijngaard-domaine-les-damianes"
+  ],
+  "anmarkning": "Wijngaard te bezichtigen van mei tot de oogst."
+ },
+ {
+  "namn": "Wijngaard Hof van Baarle",
+  "ort": "Baarle-Nassau",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://hofvanbaarle.nl/",
+  "adress": "Boschoven 26, 5111 XG Baarle-Nassau",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hofvanbaarle.nl/",
+   "https://hofvanbaarle.nl/contact/",
+   "https://hofvanbaarle.nl/wijngaard",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "2,5 ha. Rondleiding & proeverij; terras met uitzicht op de wijngaard (borrel, lunch, eigen wijnen); arrangementen in hoogseizoen (mei–sep) op afspraak.",
+  "osm": "n13082167701"
+ },
+ {
+  "namn": "Wijngoed Wolf",
+  "ort": "Sint-Michielsgestel",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://wijngoedwolf.nl/",
+  "adress": "Wolfsdreef 1, 5271 TW Sint-Michielsgestel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://wijngoedwolf.nl/",
+   "https://wijngoedwolf.nl/contact/",
+   "https://www.bartsboekje.com/wijngaarden-van-nederland/"
+  ],
+  "anmarkning": "Biodynamisch, ca. 6 ha. Rondleidingen en proeverijen (op verzoek); open vr–za 11:00–17:00, ma–do op afspraak, zo gesloten; gastenverblijf.",
+  "osm": "n2760779052"
+ },
+ {
+  "namn": "Wijngoed Zurrick",
+  "ort": "Soerendonk",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "",
+  "adress": "Zitterd 28B, 6027 NP Soerendonk",
+  "lat": 51.297146,
+  "lon": 5.574178,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://www.visitbrabant.com/nl/locaties/3906889979/wijngoed-zurrick-soerendonk"
+  ],
+  "anmarkning": "Aangeplant 2017; rondleiding/proeven op afspraak."
+ },
+ {
+  "namn": "Winery & Herbs",
+  "ort": "Schijndel",
+  "region": "Noord-Brabant",
+  "land": "NL",
+  "webb": "https://www.wineryandherbs.nl/",
+  "adress": "Boxtelseweg 23, 5481 VE Schijndel",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitbrabant.com/nl/tips/7-x-wijngaarden-bezoeken-in-noord-brabant",
+   "https://wineryandherbs.nl/",
+   "https://www.wineryandherbs.nl/contact/"
+  ],
+  "anmarkning": "Kampeer-wijnboerderij; wijngaard in labyrintvorm; rondleidingen, wijnproeverijen en workshops (op afspraak); wijn proeven op het terras; streekwinkel; terras/winkel open in kampeerseizoen (2027: 19 maart–24 oktober).",
+  "lat": 51.604719,
+  "lon": 5.410831,
+  "lage": "adress"
+ },
+ {
+  "namn": "De Amsteltuin",
+  "ort": "Amstelveen",
+  "region": "Noord-Holland",
+  "land": "NL",
+  "webb": "https://amsteltuin.nl/",
+  "adress": "Langs de Akker 5, 1186 DA Amstelveen",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/180186941",
+   "https://amsteltuin.nl/",
+   "https://amsteltuin.nl/contact/",
+   "https://amsteltuin.nl/wijnwinkel-in-t-weekend-open/"
+  ],
+  "anmarkning": "Wijngaard met evenementenlocatie en dagbesteding; proeverijen, lunch/diner tussen de wijnranken op reservering; wijnwinkel in het weekend open.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.290603,
+  "lon": 4.881803,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijndomein De Koen",
+  "ort": "Zuid-Scharwoude",
+  "region": "Noord-Holland",
+  "land": "NL",
+  "webb": "https://wijndomeindekoen.nl/",
+  "adress": "Westelijke Randweg 30, 1722 PZ Zuid-Scharwoude",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wijndomeindekoen.nl/",
+   "https://wijndomeindekoen.nl/contact/",
+   "https://wijndomeindekoen.nl/bezoek-de-koen/",
+   "https://www.bartsboekje.com/wijngaarden-van-nederland/"
+  ],
+  "anmarkning": "Langedijk (voormalig Rijk der Duizend Eilanden), 2 ha. Open vr en za 10:00–17:00; rondleidingen en proeverijen; High Wine met rondleiding op afspraak (za/zo 15:00–18:00).",
+  "lat": 52.687919,
+  "lon": 4.803446,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard De Kroon van Texel",
+  "ort": "Den Burg (Texel)",
+  "region": "Noord-Holland",
+  "land": "NL",
+  "webb": "https://www.wijngaarddekroonvantexel.nl/nl",
+  "adress": "Rozendijk 32, 1791 PE Den Burg",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/109293604",
+   "https://www.wijngaarddekroonvantexel.nl/nl"
+  ],
+  "anmarkning": "8.500 stokken; rondleidingen; wijnverkoop do–za 11:00–16:00.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 53.060121,
+  "lon": 4.764494,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Zonnestraal",
+  "ort": "Hilversum",
+  "region": "Noord-Holland",
+  "land": "NL",
+  "webb": "https://wijngaard-zonnestraal.nl/",
+  "adress": "Rading 105, 1213 RM Loosdrecht",
+  "lat": 52.19907,
+  "lon": 5.14587,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.openstreetmap.org/way/439386134",
+   "https://wijngaard-zonnestraal.nl/",
+   "https://wijngaard-zonnestraal.nl/contact/",
+   "https://wijngaard-zonnestraal.nl/agenda/"
+  ],
+  "anmarkning": "Op Landgoed Zonnestraal (Hilversum/Loosdrecht). Wijnproeverijen, picknicks, First Friday Pizza & Wijn (mrt–okt); buitenplaats met wijnbar/buitenkeuken. Coördinaten uit JSON-LD op eigen website.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)"
+ },
+ {
+  "namn": "Wijntuin Ronja",
+  "ort": "Beverwijk",
+  "region": "Noord-Holland",
+  "land": "NL",
+  "webb": "https://wijntuinronja.nl/",
+  "adress": "Pad van Altruda 2, 1948 PJ Beverwijk",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/1313317585",
+   "https://wijntuinronja.nl/"
+  ],
+  "anmarkning": "Coöperatieve wijntuin op Landgoed Rorik; workshops, proeverijen, meewerkdagen, oogstfeest; rondleiding/proeverij vooraf afspreken.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.474821,
+  "lon": 4.694976,
+  "lage": "adress"
+ },
+ {
+  "namn": "De Reestlandhoeve",
+  "ort": "Balkbrug",
+  "region": "Overijssel",
+  "land": "NL",
+  "webb": "https://reestlandhoeve.nl/",
+  "adress": "Hoofdweg 21, 7707 RB Balkbrug",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://reestlandhoeve.nl/",
+   "https://reestlandhoeve.nl/contact/",
+   "https://reestlandhoeve.nl/bezoek-ons/",
+   "https://www.nederlandsewijngids.nl/nederlandse-wijn-nederlandse-wijngaarden/"
+  ],
+  "anmarkning": "Rondleiding met wijnproeverij (reserveren); Wijnbarn (lunch/borrel, diners) en wijnterras; wijnwinkel; zorghoeve.",
+  "osm": "n2707045260"
+ },
+ {
+  "namn": "De Wijnmakers",
+  "ort": "Geesteren (Ov)",
+  "region": "Overijssel",
+  "land": "NL",
+  "webb": "https://www.dewijnmakers.nl/",
+  "adress": "Vinckenweg 83, 7678 TA Geesteren",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.dewijnmakers.nl/",
+   "https://www.dewijnmakers.nl/contact/",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "Twente; 12,3 ha. Wijnproeverij met wandeling door de wijngaard za en zo 14:00 (reserveren), andere dagen op afspraak vanaf 6 personen; restaurant Vinck; wijnwinkel dagelijks geopend.",
+  "lat": 52.434191,
+  "lon": 6.675724,
+  "lage": "adress"
+ },
+ {
+  "namn": "Erve Zandvoort",
+  "ort": "Holten",
+  "region": "Overijssel",
+  "land": "NL",
+  "webb": "https://www.ervezandvoort.nl/",
+  "adress": "Zandvoortspad 1, 7451 PD Holten",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/1452601128",
+   "https://ervezandvoort.nl/"
+  ],
+  "anmarkning": "Salland. Rondleidingen met wijnproeverij (reserveren), wijncursussen, wijnverkoop.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 52.277853,
+  "lon": 6.421733,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Bi'j de Regge",
+  "ort": "Wierden",
+  "region": "Overijssel",
+  "land": "NL",
+  "webb": "",
+  "adress": "Kloosterhoeksweg 15, 7642 LZ Wierden",
+  "lat": 52.321839,
+  "lon": 6.567181,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/897242270"
+  ],
+  "anmarkning": "Twente. OSM verwijst naar Facebook-evenement 'open dag' (De Wijnmakers). Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n897242270"
+ },
+ {
+  "namn": "Wijngaard Hof van Twente",
+  "ort": "Bentelo",
+  "region": "Overijssel",
+  "land": "NL",
+  "webb": "https://twentewijn.nl/",
+  "adress": "Suetersweg 2a, 7497 MZ Bentelo",
+  "lat": 52.228372,
+  "lon": 6.689913,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.openstreetmap.org/node/2779684712",
+   "https://twentewijn.nl/",
+   "https://twentewijn.nl/contact/",
+   "https://twentewijn.nl/openingstijden/"
+  ],
+  "anmarkning": "Twente (BOB Twente). Wekelijkse rondleiding met wijnproeverij (za), maandelijkse High Wine; proeven in Wijnserre en op Wijnterras; open ma–vr 10:00–17:00, za 10:00–18:00 of op afspraak. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2779684712"
+ },
+ {
+  "namn": "Tussen Rug en Rijn",
+  "ort": "Elst (Ut)",
+  "region": "Utrecht",
+  "land": "NL",
+  "webb": "http://tussenrugenrijn.nl/",
+  "adress": "Rijksstraatweg 12, 3921 AJ Elst",
+  "lat": 51.985944,
+  "lon": 5.489616,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/2783348891"
+  ],
+  "anmarkning": "Website gaf geen inhoud. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2783348891"
+ },
+ {
+  "namn": "Wijngaard Hoog Beek en Royen",
+  "ort": "Zeist",
+  "region": "Utrecht",
+  "land": "NL",
+  "webb": "http://wijngaardzeist.nl/",
+  "adress": "Driebergseweg 1, 3708 JA Zeist",
+  "lat": 52.0798,
+  "lon": 5.24198,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitutrechtregion.com/nl/locaties/17807331/wijngaard-hoog-beek-en-royen"
+  ],
+  "anmarkning": "Op landgoed van Het Utrechts Landschap; proeverij en rondleiding mogelijk."
+ },
+ {
+  "namn": "Wijnhuis Bolgerijen",
+  "ort": "Vianen",
+  "region": "Utrecht",
+  "land": "NL",
+  "webb": "https://wijnhuisbolgerijen.nl/",
+  "adress": "Merwedekade, 4131 NZ Vianen",
+  "lat": 51.966796,
+  "lon": 5.069965,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitutrechtregion.com/nl/locaties/2769479347/wijnhuis-bolgerijen"
+  ],
+  "anmarkning": "Rondleiding met proeverij voor groepen van 8–12 personen (1,5–2 uur), op afspraak."
+ },
+ {
+  "namn": "Boonman's Winery",
+  "ort": "Nieuwdorp",
+  "region": "Zeeland",
+  "land": "NL",
+  "webb": "",
+  "adress": "4455 VR Nieuwdorp",
+  "lat": 51.469669,
+  "lon": 3.751494,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.zeeland.com/nl-nl/visit/11901_en/boonman-winery",
+   "https://www.zeeland.com/nl-nl/visit/764_en/boonmans-winery"
+  ],
+  "anmarkning": "Zeeland.com heeft twee pagina's (Boonman Winery / Boonmans Winery) met iets verschillende coördinaten (51.4718, 3.7506); straat niet leesbaar."
+ },
+ {
+  "namn": "Wijndomein De Boe",
+  "ort": "Koudekerke",
+  "region": "Zeeland",
+  "land": "NL",
+  "webb": "https://wijndomeindeboe.nl/",
+  "adress": "Jacoba van Beierenweg 2, 4371 RK Koudekerke",
+  "lat": 51.472305,
+  "lon": 3.565365,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.openstreetmap.org/node/2820686203",
+   "https://wijndomeindeboe.nl/",
+   "https://wijndomeindeboe.nl/contact/",
+   "https://wijndomeindeboe.nl/rondleidingen/"
+  ],
+  "anmarkning": "Walcheren. Rondleiding met proeverij (boeken); wijnen proeven op het terras; proeflokaal; webshop. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2820686203"
+ },
+ {
+  "namn": "Wijndomein Sabbinge (De Zeeuwse Boer)",
+  "ort": "Wolphaartsdijk",
+  "region": "Zeeland",
+  "land": "NL",
+  "webb": "https://dezeeuwseboer.nl/onze-merken/wijndomein-sabbinge/",
+  "adress": "Bokkeweg 6, 4471 RL Wolphaartsdijk",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.zeeland.com/nl-nl/live-work/leven-in-zeeland/wijngaarden-in-zeeland",
+   "https://dezeeuwseboer.nl/onze-merken/wijndomein-sabbinge/",
+   "https://dezeeuwseboer.nl/contact/",
+   "https://dezeeuwseboer.nl/bezoek-de-boerderij/"
+  ],
+  "anmarkning": "Wijndomein op boerenbedrijf (ook Zeeuwse Kip/Hert); nieuws vermeldt rondleiding en proeverij voor groepen; afhalen vr 15:00–19:00, za 10:00–13:00.",
+  "lat": 51.523559,
+  "lon": 3.792402,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngoed Zilte Trots",
+  "ort": "Yerseke",
+  "region": "Zeeland",
+  "land": "NL",
+  "webb": "http://www.ziltetrots.nl/",
+  "adress": "Grintweg 55, 4401 ND Yerseke",
+  "lat": 51.475334,
+  "lon": 4.040059,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.zeeland.com/nl-nl/visit/11931_en/wijngoed-zilte-trots-vineyard",
+   "https://www.openstreetmap.org/node/2867523337"
+  ],
+  "anmarkning": "Straat uit OpenStreetMap; coördinaten uit zeeland.com.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "osm": "n2867523337"
+ },
+ {
+  "namn": "Wijnhoeve De Kleine Schorre",
+  "ort": "Dreischor",
+  "region": "Zeeland",
+  "land": "NL",
+  "webb": "https://www.dekleineschorre.nl/",
+  "adress": "Zuiddijk 4, 4315 PA Dreischor",
+  "lat": 51.684212,
+  "lon": 3.968961,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.zeeland.com/nl-nl/visit/3360_en/wijnhoeve-de-kleine-schorre",
+   "https://www.zeeland.com/nl-nl/live-work/leven-in-zeeland/wijngaarden-in-zeeland",
+   "https://www.dekleineschorre.nl/",
+   "https://www.dekleineschorre.nl/contact",
+   "https://www.dekleineschorre.nl/bezoek-de-wijnhoeve"
+  ],
+  "anmarkning": "BOB Schouwen-Duiveland; ca. 12–14 ha. Rondleiding/wijnproeverij; Proeflokaal De Kleine Schorre met terras (ontbijt, lunch); wijn- en streekwinkel ma–za 9:00–17:30. Coördinaten uit zeeland.com.",
+  "osm": "w432770337"
+ },
+ {
+  "namn": "Domein De Vier Ambachten",
+  "ort": "Simonshaven",
+  "region": "Zuid-Holland",
+  "land": "NL",
+  "webb": "https://www.domein-de-vier-ambachten.nl/",
+  "adress": "Biertsedijk Oost 8, 3212 LX Simonshaven",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/way/1458468711",
+   "https://domein-de-vier-ambachten.nl/",
+   "https://domein-de-vier-ambachten.nl/contact-opnemen",
+   "https://nl.wikipedia.org/wiki/Wijnbouw_in_Nederland"
+  ],
+  "anmarkning": "Voorne-Putten; ca. 3 ha. Rondleidingen en wijnproeverijen, thema-avonden/eten in de wijngaard; overnachten; zorgdomein.",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)",
+  "lat": 51.845785,
+  "lon": 4.283068,
+  "lage": "adress"
+ },
+ {
+  "namn": "Smaak van Bilderhof",
+  "ort": "Dordrecht",
+  "region": "Zuid-Holland",
+  "land": "NL",
+  "webb": "https://www.smaakvanbilderhof.nl/",
+  "adress": "Zuidendijk 302, 3329 LD Dordrecht",
+  "lat": 51.789096,
+  "lon": 4.728156,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.openstreetmap.org/node/2753482331",
+   "https://smaakvanbilderhof.nl/",
+   "https://smaakvanbilderhof.nl/contact/",
+   "https://smaakvanbilderhof.nl/wijnproeverij/"
+  ],
+  "anmarkning": "Dordtse wijnen uit eigen wijngaarden; proeverijen (ook zomerproeverij) en rondleidingen. Coördinaten: OpenStreetMap (ODbL).",
+  "licens": "ODbL (OpenStreetMap-data, för OSM-uppgifter)"
+ },
+ {
+  "namn": "Apostelhoeve",
+  "ort": "Maastricht",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.apostelhoeve.nl",
+  "adress": "Susserweg 201, 6213 NE Maastricht",
+  "lat": 50.829413,
+  "lon": 5.664277,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/apostelhoeve/430162/",
+   "https://www.apostelhoeve.nl/"
+  ],
+  "anmarkning": "openingstijden: De wijnverkoop vindt plaats van maandag t/m zaterdag van 09.00–17.00 uur. Op zon- en feestdagen is Wijndomein de Apostelhoeve gesloten. | webbplatsen nämner \"rondleidingen\""
+ },
+ {
+  "namn": "Domaine Salamander",
+  "ort": "Eys",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.domaine-salamander.nl",
+  "adress": "Eyserheide 2, 6287 NC Eys",
+  "lat": 50.839193,
+  "lon": 5.931759,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/domaine-salamander/91560/"
+  ],
+  "anmarkning": "openingstijden: Raadpleeg de website of neem contact op."
+ },
+ {
+  "namn": "Domein Aldenborgh",
+  "ort": "Eys",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.aldenborgh.nl",
+  "adress": "Sint Agathastraat  3, 6287 AJ Eys",
+  "lat": 50.827802,
+  "lon": 5.936115,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/domein-aldenborgh/92235/"
+  ],
+  "anmarkning": "openingstijden: Raadpleeg de website voor meer informatie."
+ },
+ {
+  "namn": "Domein De Wijngaardsberg",
+  "ort": "Ulestraten",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.dewijngaardsberg.nl",
+  "adress": "Wijngaardsberg 2, 6235 ND  Ulestraten",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/domein-de-wijngaardsberg/379976/",
+   "https://dewijngaardsberg.nl/"
+  ],
+  "anmarkning": "bokning/afspraak nämns | webbplatsen nämner \"rondleidingen\" (bokning/afspraak)",
+  "lat": 50.895648,
+  "lon": 5.774913,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domein Holset",
+  "ort": "Lemiers",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.domeinholset.nl",
+  "adress": "Holset 34-36, 6295 NC Lemiers",
+  "lat": 50.775247,
+  "lon": 5.988619,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/domein-holset/60692/"
+  ],
+  "anmarkning": "openingstijden: Wijnwinkel, proeflokaal en terras dagelijks geopend van 11.00 tot 17.00 uur. Je bent altijd welkom voor bubbels & bites! | Rondleiding & proeverij: woensdag, vrijdag, zaterdag & zondag | Proeverij: dagelijks | Kijk op de website voor het actuele aanbod en reserveren | Oplaadpunt voor e-bike | Een op | bokning/afspraak nämns"
+ },
+ {
+  "namn": "Dorpswijngaard Halte St. Gerlach",
+  "ort": "Valkenburg",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.halte-sg.nl",
+  "adress": "Van Caldenborghsweg 2, 6301 JK Valkenburg",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/dorpswijngaard-halte-st-gerlach/384625/"
+  ],
+  "anmarkning": "webbplatsen kunde inte läsas (robots)",
+  "lat": 50.873504,
+  "lon": 5.79636,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hubertus en Cunibertus Wijngaard",
+  "ort": "Wahlwiller",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "",
+  "adress": "Bornbergerweg 1, 6286 BE Wahlwiller",
+  "lat": 50.813596,
+  "lon": 5.933239,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/hubertus-en-cunibertus-wijngaard/92041/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Leerwijngaard Entre Les Collines",
+  "ort": "",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.entre-les-collines.nl",
+  "adress": "",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/leerwijngaard-entre-les-collines/384624/"
+  ],
+  "anmarkning": "openingstijden: Alleen toegankelijk voor ELC leden"
+ },
+ {
+  "namn": "Sterreheim Wijnlandgoed",
+  "ort": "Schinnen",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "https://sterreheim.nl/",
+  "adress": "Thull 2, 6365 AC Schinnen",
+  "lat": 50.940345,
+  "lon": 5.898973,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/sterreheim-wijnlandgoed/430991/"
+  ],
+  "anmarkning": "openingstijden: Tijdens het winterseizoen is Sterreheim Wijnlandgoed iedere zaterdag van 11.00 tot 18.00 uur geopend."
+ },
+ {
+  "namn": "Vinteur",
+  "ort": "Maastricht",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.vinteur.nl",
+  "adress": "Heerder Groenweg 14, 6224 JM Maastricht",
+  "lat": 50.84779,
+  "lon": 5.715624,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/vinteur/89586/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Wijndomein D'Hunes",
+  "ort": "Sint-Geertruid ",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijndomeindhunes.nl",
+  "adress": "Dorpstraat 18D, 6265 AL Sint-Geertruid",
+  "lat": 50.796508,
+  "lon": 5.767054,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijndomein-dhunes/429651/"
+  ],
+  "anmarkning": "openingstijden: Geopend op vrijdag t/m zondag van 10.30-18.30 uur."
+ },
+ {
+  "namn": "Wijndomein Guillaume",
+  "ort": "Slenaken",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "https://wijndomeinguillaume.nl/",
+  "adress": "Hoogcruts 27, 6277 NP Slenaken",
+  "lat": 50.775958,
+  "lon": 5.845913,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijndomein-guillaume/430600/"
+  ],
+  "anmarkning": "openingstijden: Het wijndomein is dagelijks voor proeverijen geopend tussen 11.00 en 17.00u."
+ },
+ {
+  "namn": "Wijndomein Riesenberg - Locatie Petite Alsace",
+  "ort": "",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.riesenberg.nl",
+  "adress": "",
+  "lat": 50.816049,
+  "lon": 5.737267,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijndomein-riesenberg---locatie-petite-alsace/464675/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Wijndomein St. Martinus",
+  "ort": "Bergdorpje Vijlen",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijngaardmartinus.nl",
+  "adress": "Rott 21a, 6294 NL Bergdorpje Vijlen",
+  "lat": 50.788641,
+  "lon": 5.951244,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijndomein-st-martinus/9588/"
+  ],
+  "anmarkning": "openingstijden: Proeflokaal april t/m oktober: | Maandag en dinsdag: gesloten. | Woensdag t/m zondag: 12.00–18.00 uur | Proeflokaal November t/m maart: | Maandag t/m donderdag: gesloten. | Vrijdag t/m zondag: 12.00–17.00 uur | De wijnwinkel is het hele jaar door, 7 dagen per week, geopend van 10.00 tot 17.00 uur, m"
+ },
+ {
+  "namn": "Wijndomein Stokhem",
+  "ort": "Valkenburg",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijndomeinstokhem.nl",
+  "adress": "Kruisstraat 4, 6301 PC Valkenburg",
+  "lat": 50.839122,
+  "lon": 5.831583,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijndomein-stokhem/99523/"
+  ],
+  "anmarkning": "openingstijden: Wijndomein Stokhem is op vrijdag- en zaterdagmiddag van 14.00 tot 17.00 uur geopend voor verkoop en proeverijen. | Op afspraak kunnen ook op andere dagen rondleidingen voor grotere groepen worden georganiseerd. | bokning/afspraak nämns",
+  "osm": "n13594601001"
+ },
+ {
+  "namn": "Wijndomein Watersley",
+  "ort": "",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijndomeinwatersley.nl",
+  "adress": "",
+  "lat": 50.978608,
+  "lon": 5.878532,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijndomein-watersley/433721/",
+   "https://www.wijndomeinwatersley.nl/"
+  ],
+  "anmarkning": "webbplatsen nämner \"rondleiding\""
+ },
+ {
+  "namn": "Wijngaard Asberg",
+  "ort": "Noorbeek",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijndomeinheerenhuys.nl",
+  "adress": "Pley 1, 6255 AG Noorbeek",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-asberg/98688/",
+   "https://www.wijndomeinheerenhuys.nl/"
+  ],
+  "anmarkning": "openingstijden: Neem contact op betreffende de openingstijden. | bokning/afspraak nämns | webbplatsen nämner \"rondleiding\" (bokning/afspraak)",
+  "lat": 50.768724,
+  "lon": 5.809453,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Bergenhoezeberg",
+  "ort": "Noorbeek",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "",
+  "adress": "Bergenhuizen 17a, 6255 NJ Noorbeek",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-bergenhoezeberg/98689/"
+  ],
+  "anmarkning": "",
+  "lat": 50.768799,
+  "lon": 5.812129,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wijngaard Fort Sanderbout",
+  "ort": "Sittard",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijngaardfortsanderbout.nl",
+  "adress": "De Gats, 6131 HN Sittard",
+  "lat": 50.996937,
+  "lon": 5.874674,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-fort-sanderbout/433718/",
+   "https://www.wijngaardfortsanderbout.nl/"
+  ],
+  "anmarkning": "webbplatsen nämner \"rondleiding\""
+ },
+ {
+  "namn": "Wijngaard Grasbroek",
+  "ort": "Guttecoven",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "",
+  "adress": "Rijstraat, 6141 BJ Guttecoven",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-grasbroek/429538/"
+  ],
+  "anmarkning": "",
+  "lat": 51.017452,
+  "lon": 5.815853,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard Kunrader Vallei",
+  "ort": "Voerendaal",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "https://www.facebook.com/Wijngaard-Kunrader-Vallei-102718211561950",
+  "adress": "Karsstraat 25, 6367 PH Voerendaal",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-kunrader-vallei/98767/"
+  ],
+  "anmarkning": "openingstijden: Rondleidingen, proeverijen en arrangementen zijn voor groepen op aanvraag te organiseren.",
+  "lat": 50.872259,
+  "lon": 5.913756,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wijngaard Mheerelindje",
+  "ort": "Noorbeek",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "https://mergelsberg.nl/",
+  "adress": "Vroelenstraat 5, 6255 AL Noorbeek",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-mheerelindje-/98684/",
+   "https://www.mergelsberg.nl/proeverijen"
+  ],
+  "anmarkning": "openingstijden: Neem contact op betreffende de openingstijden. | webbplatsen nämner \"proeverijen\"",
+  "lat": 50.769157,
+  "lon": 5.81388,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngaard de Deelgaarderberg",
+  "ort": "Maria Hoop ",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijngaarddedeelgaarderberg.nl",
+  "adress": "Diergaarderstraat West 4, 6105 CK Maria Hoop",
+  "lat": 51.083674,
+  "lon": 5.964574,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-de-deelgaarderberg/9565/"
+  ],
+  "anmarkning": "openingstijden: Excursies inclusief proeverij kun je uitsluitend via de website of telefonisch boeken. De excursies zijn beschikbaar voor groepen van minimaal vijf en maximaal veertig personen. | Daarnaast is het vanaf dit jaar mogelijk om te picknicken in de wijngaard. Kijk op de website voor de beschikbare data e | bokning/afspraak nämns"
+ },
+ {
+  "namn": "Wijngoed Fromberg",
+  "ort": "Ubachsberg",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.fromberg.nl",
+  "adress": "Breedenweg 1, 6367 JN Ubachsberg",
+  "lat": 50.854186,
+  "lon": 5.952404,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.fromberg.nl/beleef-wijngoed-fromberg/",
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngaard-fromberg/98806/",
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngoed-fromberg/9311/"
+  ],
+  "anmarkning": "webbplatsen nämner \"rondleidingen\""
+ },
+ {
+  "namn": "Wijngoed Lenoire",
+  "ort": "Berg en Terblijt",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijngoed-lenoire.nl",
+  "adress": "Rijksweg 2, 6325 PE Berg en Terblijt",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngoed-lenoire/384621/"
+  ],
+  "anmarkning": "openingstijden: Rondleidingen en proeverijen op aanvraag vanaf 12 personen (of een minimum startbedrag van €270). | bokning/afspraak nämns",
+  "lat": 50.85865,
+  "lon": 5.757173,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wijngoed Raar Saint Remi",
+  "ort": "Meerssen",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.raarsaintremi.nl",
+  "adress": "Raar 49-B, 6231 RP Meerssen",
+  "lat": 50.887062,
+  "lon": 5.782159,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngoed-raar-saint-remi/495522/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Wijngoed Wanenberg",
+  "ort": "",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "https://www.facebook.com/notrereine/",
+  "adress": "",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngoed-wanenberg/397360/"
+  ],
+  "anmarkning": "openingstijden: Bezoek de website voor openingstijden en bezoek mogelijkheden | bokning/afspraak nämns"
+ },
+ {
+  "namn": "Wijngoed Weerterhof",
+  "ort": "Meers",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijngoedweerterhof.nl",
+  "adress": "Op de Weerdt 3, 6181 PA Meers",
+  "lat": 50.963245,
+  "lon": 5.730011,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wijngoed-weerterhof/433722/"
+  ],
+  "anmarkning": "openingstijden: Proeflokaal en wijnterras: | Elke zondag (bij goed weer) geopend van 1 april t/m eind oktober, van 11.00 tot 18.00 uur. | Wijnproeverij met bezoek aan de wijnkelder is op reservering mogelijk voor groepen vanaf 10 personen, vanaf € 19,50 per persoon. | Aankoop van wijn is mogelijk na telefonische af"
+ },
+ {
+  "namn": "Wittemer Wijngaard Wahlwiller",
+  "ort": "Wahlwiller",
+  "region": "Zuid-Limburg",
+  "land": "NL",
+  "webb": "http://www.wijngoedwahlwiller.nl",
+  "adress": "Bornbergerweg 1, 6286 BE Wahlwiller",
+  "lat": 50.813026,
+  "lon": 5.929742,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/wittemer-wijngaard-wahlwiller/9336/",
+   "https://www.wijngoedwahlwiller.nl/"
+  ],
+  "anmarkning": "webbplatsen nämner \"rondleidingen\""
+ }
+]

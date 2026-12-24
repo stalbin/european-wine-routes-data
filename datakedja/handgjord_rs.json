@@ -1,0 +1,1274 @@
+[
+ {
+  "namn": "Acumincum Winery",
+  "ort": "Stari Slankamen",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarija-acumincum.com/",
+  "adress": "Доситеја Обрадовића, Stari Slankamen",
+  "lat": 45.143929,
+  "lon": 20.256397,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-acumincum/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday 10:00 a.m. – 06:00 p.m.; Announcement is mandatory."
+ },
+ {
+  "namn": "Akademia Modele Ltd.",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.215331,
+  "lon": 19.619511,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/akademia-modele-d-o-o/"
+  ]
+ },
+ {
+  "namn": "Antonijević Family Winery",
+  "ort": "Ledinci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Fruškogorska, Ledinci",
+  "lat": 45.215346,
+  "lon": 19.806963,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/porodicna-vinarija-antonijevic/"
+  ],
+  "anmarkning": "Opening hours: Monday – Friday: 09:30 a.m.- 06:00 p.m., Saturday: 09:30 a.m.- 03:00 p.m. Closed on Sundays. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Aven Winery",
+  "ort": "Inđija",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijaaven.rs/",
+  "adress": "Петра Кочића, Inđija",
+  "lat": 45.040463,
+  "lon": 20.093013,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-aven/"
+  ]
+ },
+ {
+  "namn": "Ačanski Wine Cellar",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.podrum-acanski.com/",
+  "adress": "119, Banoštor",
+  "lat": 45.2155,
+  "lon": 19.617497,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-acanski/"
+  ],
+  "anmarkning": "Opening hours: Monday o Saturday 09:00 a.m. – 05:00 p.m., Sundays are only fro the announced groups. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Bajilo Wine Cellar",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijabajilo.rs/",
+  "adress": "Patrijarha Rajačića, Sremski Karlovci",
+  "lat": 45.203116,
+  "lon": 19.932847,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-bajilo/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 09:00 a.m. – 07:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Belo Brdo Winery",
+  "ort": "Čerević",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.belobrdo.com/",
+  "lat": 45.210485,
+  "lon": 19.69127,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-belo-brdo/"
+  ],
+  "anmarkning": "Opening hours: Monday-Saturday 09:00 a.m. – 04:00 p.m., closed on Sundays. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Deurić Winery",
+  "ort": "Mala Remeta",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijadeuric.com/",
+  "adress": "Ekonomija Salas, Mala Remeta",
+  "lat": 45.096474,
+  "lon": 19.741599,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-deuric/"
+  ],
+  "anmarkning": "Opening hours: Monday to Friday from 08:00 a.m. to 06:00 p.m., Saturday to Sunday from 10:00 a.m. to 08:00 p.m. Announcements are mandatory for group visits. A small school of wine is held on weekends and it requires mandatory announcement."
+ },
+ {
+  "namn": "Dulka Winery Ltd.",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijadulka.rs/",
+  "adress": "Карловачког мира, Sremski Karlovci",
+  "lat": 45.198146,
+  "lon": 19.939508,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-dulka-d-o-o/"
+  ],
+  "anmarkning": "Opening hours of the production plant in Poštanska Street 8: Monday to Sunday 08:00 a.m. – 07:00 p.m."
+ },
+ {
+  "namn": "Dumo Winery",
+  "ort": "Rakovac",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijadumo.rs/",
+  "adress": "Salaksije, Rakovac",
+  "lat": 45.20156,
+  "lon": 19.778729,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-dumo/"
+  ]
+ },
+ {
+  "namn": "Erdevik Winery",
+  "ort": "Erdevik",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.erdevikestate.com/",
+  "lat": 45.134028,
+  "lon": 19.392424,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-erdevik/"
+  ],
+  "anmarkning": "Opening hours of the restaurant: Thursday to Sunday from 12:00 a.m. to 08:00 p.m. Announcement is mandatory.",
+  "osm": "r12721567"
+ },
+ {
+  "namn": "Fruškogorski vinogradi Winery",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.quetwine.com/",
+  "lat": 45.21406,
+  "lon": 19.616221,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/fruskogorski-vinogradi/"
+  ]
+ },
+ {
+  "namn": "Gaston Wine Winery",
+  "ort": "Neštin",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.227918,
+  "lon": 19.449959,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-gaston-wine/"
+  ]
+ },
+ {
+  "namn": "General Agricultural Co-operative Benišek-Veselinović",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.2025,
+  "lon": 19.935301,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/opsta-zemljoradnicka-zadruga-benisek-veselinovic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 09:00 a.m. – 09:00 p.m. Announcement is mandatory for groups."
+ },
+ {
+  "namn": "Ilić-Nijemčević Winery",
+  "ort": "Ilinci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarija-in.rs/",
+  "lat": 45.159023,
+  "lon": 19.291486,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-ilic-nijemcevic/"
+  ]
+ },
+ {
+  "namn": "Imperator Organic Winery",
+  "ort": "Rakovac",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.179403,
+  "lon": 19.772082,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/organska-vinarija-imperator/"
+  ],
+  "anmarkning": "Opening hours: Monday to Friday 08:00 a.m. – 04:00 p.m., Saturdays and Sundays 09:00 a.m. – 05:00 p.m. (the announcement for group visits is mandatory at least one day in advance)"
+ },
+ {
+  "namn": "KM Winery",
+  "ort": "Irig",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijakm.rs/",
+  "lat": 45.125068,
+  "lon": 19.843165,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-km/"
+  ],
+  "anmarkning": "Working hours: during summer 09:00am – 05:00pm (wine purchase only)"
+ },
+ {
+  "namn": "Kiš Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijakis.com/",
+  "lat": 45.196293,
+  "lon": 19.941601,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-kis/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 09:00 a.m. – 07:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Komazec Winery",
+  "ort": "Inđija",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Jovana Popovića, Inđija",
+  "lat": 45.035815,
+  "lon": 20.088283,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-komazec/"
+  ]
+ },
+ {
+  "namn": "Komuna Winery",
+  "ort": "Rivica",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijakomuna.com/",
+  "lat": 45.054765,
+  "lon": 19.824421,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-komuna/"
+  ],
+  "anmarkning": "Opening hours: Saturday to Sunday from 12:00 a.m. to 06:00 p.m.",
+  "osm": "n12394333557"
+ },
+ {
+  "namn": "Kovačević Winery",
+  "ort": "Irig",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijakovacevic.com/",
+  "adress": "Krstašice",
+  "lat": 45.132293,
+  "lon": 19.839642,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-kovacevic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 08:00 a.m. to 11:00 p.m. The announcement and booking for weekend is desirable."
+ },
+ {
+  "namn": "Krstašica Winery",
+  "ort": "Irig",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.krstacica.com/",
+  "lat": 45.128918,
+  "lon": 19.838635,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-krstasica/"
+  ],
+  "anmarkning": "Opening hours: Monday to Friday from 07:00 a.m. to 03:00 p.m. Announcement is mandatory on weekends."
+ },
+ {
+  "namn": "Kurjak Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Жарка Зрењанина, Sremski Karlovci",
+  "lat": 45.200734,
+  "lon": 19.93032,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-kurjak/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 08:00 a.m. – 08:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "MK Kosović Family Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Карловачког мира, Sremski Karlovci",
+  "lat": 45.196551,
+  "lon": 19.941258,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/porodicna-vinarija-mk-kosovic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 09:00 a.m. – 09:00 p.m. Announcement is mandatory for group visits two days in advance."
+ },
+ {
+  "namn": "Macura Produkt Wine Production",
+  "ort": "Stari Slankamen",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.141481,
+  "lon": 20.258559,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/proizvodnja-vina-macura-produkt/"
+  ]
+ },
+ {
+  "namn": "Mačkov Podrum Winery",
+  "ort": "Irig",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.mackovpodrum.co.rs/",
+  "adress": "Irig, Vojvodina",
+  "lat": 45.094761,
+  "lon": 19.865427,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-mackov-podrum/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 08:00 a.m. to 06:00 p.m. Announcement is mandatory for organised groups."
+ },
+ {
+  "namn": "Miljević Winery",
+  "ort": "Ledinci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "http://www.podrum-miljevic.co.rs/",
+  "adress": "Sime Šolaje, Ledinci",
+  "lat": 45.188698,
+  "lon": 19.806671,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-miljevic/"
+  ]
+ },
+ {
+  "namn": "Molovin Winery",
+  "ort": "Šid",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Zlatka Šnajdera, Šid",
+  "lat": 45.121927,
+  "lon": 19.242305,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-molovin/"
+  ]
+ },
+ {
+  "namn": "Mrđanin Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarija-mrdjanin.rs/",
+  "adress": "Jovana Grosa, Sremski Karlovci",
+  "lat": 45.201883,
+  "lon": 19.930018,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-mrdanin/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 09:00 a.m. – 07:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Museum of Beekeeping - Wine House Živanović",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.museumzivanovic.com/",
+  "lat": 45.199129,
+  "lon": 19.940395,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/muzej-pcelarstva-vinska-kuca-zivanovic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 09:00 a.m. – 04:00 p.m."
+ },
+ {
+  "namn": "Odrovački Winery",
+  "ort": "Rivica",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Маршала Тита, Rivica",
+  "lat": 45.088496,
+  "lon": 19.834925,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-odrovacki/"
+  ]
+ },
+ {
+  "namn": "Patkov vinograd Winery",
+  "ort": "Krčedin",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.136487,
+  "lon": 20.130827,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-patkov-vinograd/"
+  ]
+ },
+ {
+  "namn": "Petrović Wine Cellar",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Карловачког мира, Sremski Karlovci",
+  "lat": 45.1973,
+  "lon": 19.940355,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-petrovic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from 08:00 a.m. – 08:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Probus Wine Cellar",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Карловачког мира, Sremski Karlovci",
+  "lat": 45.197297,
+  "lon": 19.940352,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-probus/"
+  ]
+ },
+ {
+  "namn": "Salaxia Winery",
+  "ort": "Rakovac",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.187011,
+  "lon": 19.772403,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-salaxia/"
+  ],
+  "anmarkning": "Opening hours: Monday to Friday 08:00 a.m. – 04:00 p.m., Saturdays and Sundays 09:00 a.m. – 05:00 p.m. (the announcement for group visits is mandatory at least one day in advance)"
+ },
+ {
+  "namn": "Salaš Farmstead - Wine House Brestovački",
+  "ort": "Erdevik",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Jezero Moharač, Moharač, Erdevik",
+  "lat": 45.128594,
+  "lon": 19.437194,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/salas-vinarija-brestovacki/"
+  ],
+  "anmarkning": "Opening hours: Wednesday to Sunday from 10:00 a.m. to 10:00 p.m.; Monday and Tuesday closed"
+ },
+ {
+  "namn": "Spasić Manufacture",
+  "ort": "Novi Slankamen",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.manufakturaspasic.com/",
+  "adress": "Јована Дучића, Novi Slankamen",
+  "lat": 45.128749,
+  "lon": 20.246043,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/manufaktura-spasic/"
+  ]
+ },
+ {
+  "namn": "Stojanović Winery",
+  "ort": "Slankamenački Vinogradi",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijastojanovic.rs/",
+  "lat": 45.170476,
+  "lon": 20.195047,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-stojanovic/"
+  ]
+ },
+ {
+  "namn": "Stojković Wine Cellar",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.dvasunca.com/",
+  "adress": "Nikole Pašića, Banoštor",
+  "lat": 45.2113,
+  "lon": 19.614633,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-stojkovic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Saturday 09:00 a.m. – 04:00 p.m. Visits on Sundays are possible only for previously agreed groups."
+ },
+ {
+  "namn": "Tadić Winery",
+  "ort": "Neradin",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.11849,
+  "lon": 19.895301,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-tadic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday from o 08:00 a.m. to 04:00 p.m. Announcement is mandatory for organised groups."
+ },
+ {
+  "namn": "Tanasković Winery",
+  "ort": "Krušedol Prnjavor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Lazara Tošića, Krušedol Prnjavor",
+  "lat": 45.119993,
+  "lon": 19.931818,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-tanaskovic/"
+  ],
+  "anmarkning": "Working hours: 9:00am – 9:00 pm (every day, for wine purchase)"
+ },
+ {
+  "namn": "Tri međe i oblak Winery",
+  "ort": "Neštin",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.trimedjeioblak.com/",
+  "lat": 45.224253,
+  "lon": 19.445233,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-tri-mede-i-oblak/"
+  ],
+  "osm": "w1342991160"
+ },
+ {
+  "namn": "Trivanović Winery",
+  "ort": "Šid",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijatrivanovic.rs/",
+  "adress": "Бранка Ерића, Šid",
+  "lat": 45.113719,
+  "lon": 19.22617,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinariju-trivanovic/"
+  ]
+ },
+ {
+  "namn": "Veritas Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Stražilovački put, Sremski Karlovci",
+  "lat": 45.183007,
+  "lon": 19.936868,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-veritas/"
+  ],
+  "anmarkning": "Working hours: weekdays 07:00am – 03:00pm (wine purchase only), Friday – Sunday 11:00am – 05:00pm Appointments for groups are mandatory."
+ },
+ {
+  "namn": "Verkat Winery",
+  "ort": "Čerević",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "http://vinarijaverkat.com",
+  "adress": "Jovana, Grčića Milenka, Čerević",
+  "lat": 45.220063,
+  "lon": 19.662132,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-verkat/"
+  ],
+  "anmarkning": "Opening hours: Wednesday to Sunday 12:00 a.m. – 06:00 a.m.; in winter 10:00 a.m. – 04:00 p.m.; closed on Mondays and Tuesdays"
+ },
+ {
+  "namn": "Vinarium Winery",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Crkvena, Banoštor",
+  "lat": 45.210722,
+  "lon": 19.616058,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-vinarium/"
+  ]
+ },
+ {
+  "namn": "Vindulo Vineyards and Winery",
+  "ort": "Kać",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vindulo.com/home.html/",
+  "lat": 45.456211,
+  "lon": 19.910695,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinogradi-i-vinarija-vindulo/"
+  ],
+  "anmarkning": "Opening hours: Monday to Saturday 08:00 a.m. – 06:00 p.m., closed on Sundays (announcement for group visits is mandatory seven days in advance)."
+ },
+ {
+  "namn": "Vinogradi Urošević Winery",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinogradiurosevic.rs/",
+  "adress": "Nikole Pašića, Banoštor",
+  "lat": 45.211695,
+  "lon": 19.613082,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-vinogradi-urosevic/"
+  ],
+  "anmarkning": "Opening hours: Monday to Sunday 09:00 a.m. – 06:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Vinum Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinum.rs/",
+  "lat": 45.197702,
+  "lon": 19.93999,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinariju-vinum/"
+  ],
+  "anmarkning": "Opening hours: Monday and Tuesday from 07:00 a.m. – 03:00 p.m.; Wednesday to Sunday from 10:00 a.m. – 06:00 p.m. Announcement is mandatory for group visits."
+ },
+ {
+  "namn": "Vojnović Winery",
+  "ort": "Begeč",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "lat": 45.241403,
+  "lon": 19.620452,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-vojnovic/"
+  ]
+ },
+ {
+  "namn": "Wine Cellar Danguba Winery",
+  "ort": "Šid",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.vinarijapodrumdanguba.rs/",
+  "lat": 45.136752,
+  "lon": 19.230944,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-podrum-danguba/"
+  ]
+ },
+ {
+  "namn": "Đurđić Winery",
+  "ort": "Sremski Karlovci",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://www.djurdjic.rs/",
+  "adress": "Дока, Sremski Karlovci",
+  "lat": 45.203997,
+  "lon": 19.916134,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-durdic/"
+  ],
+  "anmarkning": "Opening hours: Wednesday to Friday from 10:00 a.m. – 06:00 p.m., Saturdays and Sundays from 12:00 p.m. – 08:00 p.m., Mondays and Tuesdays are non-working days."
+ },
+ {
+  "namn": "Šijački Winery",
+  "ort": "Banoštor",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "adress": "Svetozara Markovića, Banoštor 21312",
+  "lat": 45.211386,
+  "lon": 19.606089,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinarija-sijacki/"
+  ],
+  "anmarkning": "Opening hours: Monday to Saturday 09:00 a.m. – 05:00 p.m., closed on Sundays. The groups that wish teambuilding activities, walking to the vineyard or a full day of stay need to announce themselves two days in advance."
+ },
+ {
+  "namn": "Šukac Cellar",
+  "ort": "Sremska Kamenica",
+  "region": "Fruška Gora",
+  "land": "RS",
+  "webb": "https://podrumsukac.rs/",
+  "adress": "Karađorđeva, Sremska Kamenica",
+  "lat": 45.223591,
+  "lon": 19.841305,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/podrum-sukac/"
+  ],
+  "anmarkning": "Opening hours: Monday – Friday 08:00 a.m. – 05:00 p.m., Saturday 08:00 a.m. – 03:00 p.m., Sunday non working day."
+ },
+ {
+  "namn": "Francuska vinarija",
+  "ort": "Rogljevo",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "webb": "https://www.francuskavinarija.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "I Rogljevačke pivnice",
+  "lat": 44.123566,
+  "lon": 22.565596,
+  "lage": "ort"
+ },
+ {
+  "namn": "Krajinska vinarska zadruga Rogljevo",
+  "ort": "Rogljevo",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "lat": 44.123566,
+  "lon": 22.565596,
+  "lage": "ort"
+ },
+ {
+  "namn": "Podrum Dajić",
+  "ort": "Mihajlovac",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "adress": "19322 Mihajlovac",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Planerade försäljning/provning enligt toon.org.rs",
+  "lat": 44.370215,
+  "lon": 22.49424,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarija Clevora",
+  "ort": "Mihajlovac",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "lat": 44.370215,
+  "lon": 22.49424,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Ivanović",
+  "ort": "Smedovac",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Källare från 1861 i Smedovačke pivnice; provningssal",
+  "lat": 44.122568,
+  "lon": 22.543897,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Janucić",
+  "ort": "Veljkovo",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "webb": "https://www.janucic.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Inbjuder besökare enligt toon.org.rs",
+  "lat": 44.125112,
+  "lon": 22.59752,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Krajina",
+  "ort": "Rajac",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Vin lagras i Rajačke pivnice",
+  "lat": 43.797212,
+  "lon": 20.422983,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Manastira Bukovo",
+  "ort": "Bukovo",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "adress": "Bukovo 18, 19300 Negotin",
+  "lat": 44.215706,
+  "lon": 22.493085,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/manastira-bukovo-winery-wine-shop/139636"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Vinarija Matalj",
+  "ort": "Negotin",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "webb": "https://www.mataljvinarija.rs/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Erbjuder: besök i källaren, provning av tre viner, tilltugg",
+  "lat": 44.212563,
+  "lon": 22.492072,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vinarija Poljoprivredne škole \"Rajko Bosnić\" Bukovo",
+  "ort": "Bukovo",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "webb": "https://www.bukovo.edu.rs/",
+  "adress": "Bukovski put bb, 19300 Negotin",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Visning av skolans källare med provning",
+  "lat": 43.848421,
+  "lon": 22.047692,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Radulović",
+  "ort": "Crnomasnica",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "anmarkning": "Del av vineriet används för provning; källarbesök möjligt",
+  "lat": 44.065271,
+  "lon": 22.546257,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Tanića pimnice",
+  "ort": "Tamnič",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "lat": 44.101576,
+  "lon": 22.507513,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Vimmid",
+  "ort": "Vidrovac",
+  "region": "Negotin/Timok",
+  "land": "RS",
+  "webb": "https://www.vimmid.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://toon.org.rs/en/wineries"
+  ],
+  "lat": 44.267211,
+  "lon": 22.491192,
+  "lage": "ort"
+ },
+ {
+  "namn": "Craft Kabach Winery",
+  "ort": "Temerin",
+  "region": "Novi Sad (Bačka)",
+  "land": "RS",
+  "adress": "Népfront utca, Temerin",
+  "lat": 45.401242,
+  "lon": 19.889217,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/craft-kabach-winery/"
+  ],
+  "anmarkning": "Opening hours: Monday to Friday 08:00 a.m. – 04:00 p.m., Saturday 08:00 a.m. – 12:00 p.m., closed on Sundays"
+ },
+ {
+  "namn": "Nikolich Neuzinsky Vineyards and Winery",
+  "ort": "Novi Sad",
+  "region": "Novi Sad (Bačka)",
+  "land": "RS",
+  "adress": "Puškinova, Novi Sad",
+  "lat": 45.245575,
+  "lon": 19.831555,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://novisad.travel/en/wineries/vinogradi-i-vinarija-nikolic-neuzinski/"
+  ]
+ },
+ {
+  "namn": "DiBonis Winery",
+  "ort": "Subotica",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "adress": "Segedinski put 124, Subotica",
+  "lat": 46.10313,
+  "lon": 19.71237,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/dibonis-winery/"
+  ],
+  "osm": "n13972302385"
+ },
+ {
+  "namn": "Klinocki Wine",
+  "ort": "Bajmok",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "webb": "https://klinockiwine.rs/",
+  "adress": "Subotička 52, Bajmok",
+  "lat": 45.974164,
+  "lon": 19.444943,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/klinocki-wine/"
+  ]
+ },
+ {
+  "namn": "Maurer Winery",
+  "ort": "Šupljak",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "webb": "https://maurer.rs/",
+  "adress": "Kaštelj put 4/B, Šupljak",
+  "lat": 46.118749,
+  "lon": 19.80825,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/maurer-winery/"
+  ],
+  "osm": "n11236559608"
+ },
+ {
+  "namn": "Petra Winery",
+  "ort": "Palić",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "webb": "https://www.vinarijapetra.com/",
+  "adress": "Petra, Novosadski put, Palić",
+  "lat": 46.076066,
+  "lon": 19.767681,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/petra-vinery/"
+  ],
+  "osm": "n7608748495"
+ },
+ {
+  "namn": "Reljić Winery",
+  "ort": "Palić",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "webb": "https://www.vinarijareljic.com/",
+  "adress": "Kanjiški put 66, Palić",
+  "lat": 46.09073,
+  "lon": 19.772998,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/reljic-winery/"
+  ]
+ },
+ {
+  "namn": "Tonković Winery",
+  "ort": "Bački Vinogradi",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "webb": "https://www.vinarijatonkovic.com/",
+  "adress": "Bački Vinogradi bb, Bački Vinogradi",
+  "lat": 46.12458,
+  "lon": 19.836708,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/tonkovic-winery/"
+  ]
+ },
+ {
+  "namn": "Zvonko Bogdan Winery",
+  "ort": "Palić",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "webb": "https://www.vinarijazvonkobogdan.com/",
+  "adress": "Kanjiški put 45, Palić",
+  "lat": 46.091058,
+  "lon": 19.778992,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//wineries/zvonko-bogdan-winery/"
+  ],
+  "osm": "n9864577917"
+ },
+ {
+  "namn": "Čuvardić Wine Salaš",
+  "ort": "Kelebija",
+  "region": "Subotica/Palić",
+  "land": "RS",
+  "adress": "Put Edvarda Kardelja 139, Kelebija",
+  "lat": 46.159372,
+  "lon": 19.568639,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitsubotica.rs/en/turisticka-ponuda//national-cuisine/cuvardic-wine-salas/"
+  ],
+  "anmarkning": "listad under både vinerier och nationell mat (salaš) på visitsubotica.rs"
+ },
+ {
+  "namn": "Aranđelović 1920",
+  "ort": "Prokuplje",
+  "region": "Toplica",
+  "land": "RS",
+  "adress": "Radoja Domanovića 18, 18400 Prokuplje",
+  "lat": 43.222128,
+  "lon": 21.586333,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/arandjelovic-1920-winery-wine-shop/147869"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Kuća Vina Rab",
+  "ort": "Vršac",
+  "region": "Vršac",
+  "land": "RS",
+  "adress": "Trg Svetog Teodora Vršačkog 11, 26300 Vršac",
+  "lat": 45.120464,
+  "lon": 21.29518,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/kuca-vina-rab-winery-wine-shop/65531"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Vinarija Drašković",
+  "ort": "Vršac",
+  "region": "Vršac",
+  "land": "RS",
+  "adress": "Mesićki put bb, 26300 Vršac",
+  "lat": 45.104221,
+  "lon": 21.318499,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/draskovic-winery/145860"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Vršački vinogradi",
+  "ort": "Vršac",
+  "region": "Vršac",
+  "land": "RS",
+  "adress": "Svetosavski trg 1, 26300 Vršac",
+  "lat": 45.119707,
+  "lon": 21.298476,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/vrsacki-vinogradi-winery-wine-shop/21867"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Vinarija Trifun",
+  "ort": "Kragujevac",
+  "region": "Šumadija",
+  "land": "RS",
+  "adress": "Kralja Aleksandra I Karađorđevića 160, 34000 Kragujevac",
+  "lat": 44.014893,
+  "lon": 20.907951,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/trifun-winery-wine-shop/32998"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "PIK Oplenac",
+  "ort": "Topola",
+  "region": "Šumadija/Oplenac",
+  "land": "RS",
+  "adress": "Bulevar kralja Aleksandra 57, 34310 Topola",
+  "lat": 44.253423,
+  "lon": 20.685866,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/pik-oplenac-winery-wine-shop/85141"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Vinarija Piano",
+  "ort": "Jagodina",
+  "region": "Šumadija/Pomoravlje",
+  "land": "RS",
+  "adress": "Bagrdanska bb, 35000 Jagodina",
+  "lat": 43.991338,
+  "lon": 21.236787,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/piano-winery-wine-shop/131501"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ },
+ {
+  "namn": "Vinarija Mitrović",
+  "ort": "Aleksandrovac",
+  "region": "Župa",
+  "land": "RS",
+  "adress": "29. novembra 64, 37230 Aleksandrovac",
+  "lat": 43.458722,
+  "lon": 21.048266,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.planplus.rs/en/mitrovic-winery-wine-shop/23995"
+  ],
+  "anmarkning": "Listad som \"Winery & Wine Shop\" i katalogen planplus.rs; besöksinfo saknas"
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "https://castellum.li/": {
+  "status": "ok",
+  "ord": 256
+ },
+ "https://www.weinbau-hoop.li/": {
+  "status": "ok",
+  "ord": 528
+ },
+ "https://www.hz-weinbau.li/": {
+  "status": "ok",
+  "ord": 542
+ },
+ "https://www.hofkellerei.li/": {
+  "status": "ok",
+  "ord": 1308,
+  "provning": "vinothek",
+  "utdrag": "vinothek wien",
+  "provningssida": "https://www.hofkellerei.li/de/vinothek-bar.html"
+ }
+}

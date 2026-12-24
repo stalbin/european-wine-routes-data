@@ -1,0 +1,17 @@
+{
+ "https://www.ganjasharab.com": {
+  "status": "ok",
+  "ord": 695
+ },
+ "http://www.shargulduzu.com": {
+  "status": "sparrad"
+ },
+ "http://www.absheron-sharab.az": {
+  "status": "ok",
+  "ord": 722
+ },
+ "http://www.xan.az": {
+  "status": "ok",
+  "ord": 210
+ }
+}

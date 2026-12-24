@@ -1,0 +1,78 @@
+{
+ "https://monasterywinery.com/": {
+  "status": "ok",
+  "ord": 697,
+  "provning": "wine tasting",
+  "utdrag": "monastery winery | wine tasting & winery tours near lake ohrid",
+  "provningssida": "https://monasterywinery.com/experiences/winery-tour-and-wine-tasting/",
+  "bokning": "book now",
+  "pris": "max: 30 persons  price per person: 55 euro"
+ },
+ "https://chateaukamnik.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://mironvinarija.mk": {
+  "status": "ok",
+  "ord": 972,
+  "provning": "tastings",
+  "utdrag": "winery wines tastings our story reviews visit order book a tastin",
+  "bokning": "reservation"
+ },
+ "https://www.stobiwinery.mk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lazarwinery.mk/": {
+  "status": "ok",
+  "ord": 801
+ },
+ "https://www.imakovino.com.mk/": {
+  "status": "ok",
+  "ord": 324,
+  "provning": "wine tastings",
+  "utdrag": "kling wine dw collection brandy collection brix – wine tastings restaurant news & events contact",
+  "provningssida": "https://imakovino.com.mk/brix-wine-tastings/",
+  "bokning": "reservation"
+ },
+ "https://www.zaharchev.mk/": {
+  "status": "ok",
+  "ord": 323,
+  "provning": "wine tasting",
+  "utdrag": "zaharchev winery and distillery | wine tasting in kavadarci | zaharchev winery and distillery, kosovska, k",
+  "provningssida": "https://www.zaharchev.mk/reservations",
+  "bokning": "reservation",
+  "pris": "tasting in the winery not available price: 25 euro per person minimu"
+ },
+ "https://mk.gdtikveswinery.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://wineryqueenmaria.com/mk": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://venec.mk": {
+  "status": "ok",
+  "ord": 663
+ },
+ "https://www.movino.mk": {
+  "status": "ok",
+  "ord": 27
+ },
+ "http://www.winerypivka.com.mk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tikves.com.mk": {
+  "status": "ok",
+  "ord": 590
+ },
+ "http://www.popovakula.com.mk/": {
+  "status": "ok",
+  "ord": 722,
+  "provningssida": "https://popovakula.com.mk/tasting/",
+  "provning": "дегустации",
+  "utdrag": "дегустации – попова кула"
+ }
+}

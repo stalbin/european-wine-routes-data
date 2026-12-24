@@ -1,0 +1,2794 @@
+[
+ {
+  "namn": "Crama Sorai",
+  "land": "RO",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-sorai-538.html"
+  ]
+ },
+ {
+  "namn": "Domeniile Dascalu",
+  "land": "RO",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-dascalu-537.html"
+  ]
+ },
+ {
+  "namn": "Agape Arta & Natura",
+  "ort": "Loc Silagiu",
+  "region": "Banat",
+  "land": "RO",
+  "adress": "Loc Silagiu, nr. 50, jud. Timiș",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/agape-arta-si-natura-450.html"
+  ],
+  "anmarkning": "Tel: +40 732 423 357"
+ },
+ {
+  "namn": "Crama Aramic",
+  "ort": "Silagiu",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.crama-aramic.ro/",
+  "adress": "Silagiu, jud. Timiș",
+  "lat": 45.363450571,
+  "lon": 21.380406385,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-aramic-banat-silagiu-339.html"
+  ],
+  "anmarkning": "Tel: +40 744 306 727"
+ },
+ {
+  "namn": "Crama Carastelec",
+  "ort": "Carastelec",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.carastelecwinery.com/",
+  "adress": "Sat Carastelec, 604, jud. Sălaj",
+  "lat": 47.3085833,
+  "lon": 22.6858333,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vinca-salaj-carastelec-166.html"
+  ],
+  "anmarkning": "Tel: +40 772 130 157"
+ },
+ {
+  "namn": "Crama Dealul Dorului",
+  "ort": "Buziaş",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.dealuldorului.ro/",
+  "adress": "Ferma 3, Loc. Buziaş, Jud. Timiş",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dealul-dorului-211.html"
+  ],
+  "anmarkning": "Tel: +40 744 617 981",
+  "lat": 45.759453,
+  "lon": 21.220191,
+  "lage": "namn"
+ },
+ {
+  "namn": "Crama Petro Vaselo",
+  "ort": "Petrovaselo",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.petrovaselo.com/",
+  "adress": "Loc. Petrovaselo, Nr. 231, Jud. Timiș",
+  "lat": 45.8278722,
+  "lon": 21.5783836,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/petro-vaselo-crama-bendis-ovas-11.html",
+   "https://revino.ro/turism-viticol/crame/crama-pertro-vaselo-recas-degustari-vin-turism-viticol-enoturism-romania.html"
+  ],
+  "anmarkning": "Tel: +40 726 398703; revino.ro turism viticol: "
+ },
+ {
+  "namn": "Crama Thesaurus",
+  "ort": "Buziaș",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.thesauruswines.ro/",
+  "adress": "Str. Semenicului, Nr. 100, Loc. Buziaș, Jud. Timiș",
+  "lat": 45.63297,
+  "lon": 21.627471,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/moica-thesaurus-210.html",
+   "https://revino.ro/turism-viticol/crame/thesaurus-wines-silagiu-buzias-timisoara-crama-degustare-vin.html"
+  ],
+  "anmarkning": "Tel: +40 725 964 334; revino.ro turism viticol: cazare",
+  "osm": "w1445371101"
+ },
+ {
+  "namn": "Crama Valeaeden",
+  "ort": "Tirol",
+  "region": "Banat",
+  "land": "RO",
+  "adress": "Sat Tirol 327, comuna Doclin, Jud. Caraș Severin",
+  "lat": 45.331786449760195,
+  "lon": 21.60378014717999,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-valeaeden-514.html"
+  ],
+  "anmarkning": "Tel: +40 355422994"
+ },
+ {
+  "namn": "Crama Varvara",
+  "ort": "Silagiu",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.cramavravara.ro/",
+  "adress": "Loc. Silagiu, nr. 66, Jud. Timiș",
+  "lat": 45.61045814351023,
+  "lon": 21.619616529667294,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-varvara-521.html"
+  ],
+  "osm": "w1479169953"
+ },
+ {
+  "namn": "Crama Villa Zamer",
+  "ort": "Hala de depozitare",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.villazamer.com/",
+  "adress": "Hala de depozitare, FS, FN,",
+  "lat": 45.24169,
+  "lon": 21.408897,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-terra-natura-183.html"
+  ],
+  "anmarkning": "Tel: +40 744 691 256"
+ },
+ {
+  "namn": "Cramele Recas",
+  "ort": "Recaș",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.cramelerecas.ro/",
+  "adress": "Complex de Vinificație CP1, Recaș, Jud. Timiș, 307340",
+  "lat": 45.826998,
+  "lon": 21.5273451,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/cramele-recas-uberland-sole-selene-8.html"
+  ],
+  "anmarkning": "Tel: +40 256 330 100",
+  "osm": "n9789558307"
+ },
+ {
+  "namn": "Domeniile Sera",
+  "ort": "Buziaș",
+  "region": "Banat",
+  "land": "RO",
+  "webb": "https://www.domeniilesera.ro/",
+  "adress": "Str. Principală, nr. 2, Buziaș, jud. Timiș",
+  "lat": 45.646071,
+  "lon": 21.61614,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-sera-376.html"
+  ]
+ },
+ {
+  "namn": "Domeniile Sescu",
+  "ort": "Herneacova",
+  "region": "Banat",
+  "land": "RO",
+  "adress": "Loc. Herneacova, Jud. Timi",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-sescu-509.html"
+  ],
+  "lat": 45.857279,
+  "lon": 21.516085,
+  "lage": "ort"
+ },
+ {
+  "namn": "Casa Ochean",
+  "ort": "Cîrligele",
+  "region": "Cotești",
+  "land": "RO",
+  "webb": "https://www.casaochean.ro/",
+  "adress": "Jud. Vrancea, Com.Cîrligele, Str. Focșani, Nr. 129",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-ochean-crama-carligele-vrancea-309.html"
+  ]
+ },
+ {
+  "namn": "Crama Girboiu",
+  "ort": "Dragosloveni",
+  "region": "Cotești",
+  "land": "RO",
+  "webb": "https://www.cramagirboiu.ro/",
+  "adress": "Str. Dealul Cramelor, Sat Dragosloveni, Com. Dumbrăveni, Jud. Vrancea",
+  "lat": 45.5619522,
+  "lon": 27.075131,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-girboiu-livia-44.html"
+  ]
+ },
+ {
+  "namn": "Crama Pandora",
+  "ort": "Cotești",
+  "region": "Cotești",
+  "land": "RO",
+  "webb": "https://www.cramapandora.ro/",
+  "adress": "Str. Echității, nr. 10, Comuna Cotești, Jud. Vrancea",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-pandora-cotesti-488.html"
+  ],
+  "lat": 45.655037,
+  "lon": 27.071675,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Tata si Fiul",
+  "ort": "Focșani",
+  "region": "Cotești",
+  "land": "RO",
+  "webb": "https://www.cramatatasifiul.ro/",
+  "adress": "Str. Calea Moldovei, Nr. 35, Loc. Focșani, Jud. Vrancea",
+  "lat": 45.701631,
+  "lon": 27.202315,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-tata-si-fiul-72.html"
+  ]
+ },
+ {
+  "namn": "Crama Unu",
+  "ort": "Cârligele",
+  "region": "Cotești",
+  "land": "RO",
+  "webb": "https://www.cramaunu.ro/",
+  "adress": "Str. Moldovenilor, nr. 60, Sat Cârligele, Com. Cârligele, Jud. Vrancea",
+  "lat": 45.685298,
+  "lon": 27.070492,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/daniels-wine-crama-carligele-unu-398.html"
+  ],
+  "anmarkning": "Tel: +40 746 851 252"
+ },
+ {
+  "namn": "Crama Valahă Cotești",
+  "region": "Cotești",
+  "land": "RO",
+  "webb": "https://www.cotesti.ro/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-cotesti-crama-vrancea-214.html"
+  ]
+ },
+ {
+  "namn": "Casa de Vinuri Cotnari",
+  "ort": "Cotnari",
+  "region": "Cotnari",
+  "land": "RO",
+  "webb": "https://www.cramelecotnari.ro/",
+  "adress": "Str. Vlădoianu Nr. 1, Cîrjoaia, Com. Cotnari, Jud. Iași",
+  "lat": 47.3462817,
+  "lon": 26.9369913,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-de-vinuri-cotnari-82.html"
+  ],
+  "anmarkning": "Tel: +40 724 323 161",
+  "osm": "n8258411444"
+ },
+ {
+  "namn": "Crama Cotnari",
+  "ort": "Cotnari",
+  "region": "Cotnari",
+  "land": "RO",
+  "webb": "https://www.cotnari.ro/",
+  "adress": "Loc. Cotnari, Com. Cotnari, Jud. Iaşi",
+  "lat": 47.350763,
+  "lon": 26.955235,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-cotnari-vin-91.html"
+  ],
+  "anmarkning": "Tel: +40 724 323 161"
+ },
+ {
+  "namn": "Podgoria Silvania",
+  "ort": "Simleul Șilvaniei",
+  "region": "Cotnari",
+  "land": "RO",
+  "webb": "https://www.podgoriasilvania.ro/",
+  "adress": "Str. Partizanilor, Nr. 45, Loc. Simleul Șilvaniei, Jud. Salaj",
+  "lat": 47.231114,
+  "lon": 22.787922,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/podgoria-silvania-248.html"
+  ]
+ },
+ {
+  "namn": "Crama Andronic",
+  "ort": "Arad",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.cramaandronic.ro/",
+  "adress": "Strada Poetului, Nr. 105-107, Arad, Județul Arad",
+  "lat": 46.301547,
+  "lon": 21.689033,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-andronic-406.html"
+  ],
+  "anmarkning": "Tel: +40 744 320 418"
+ },
+ {
+  "namn": "Crama Ardud",
+  "ort": "Ardud",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Oraș Ardud, Str. Mustului, Nr. 5, 447020, Jud. Satu Mare",
+  "lat": 47.651501,
+  "lon": 22.905595,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-ardud-446.html"
+  ],
+  "anmarkning": "Tel: +40 746 173 981"
+ },
+ {
+  "namn": "Crama Balla Geza",
+  "ort": "Păuliș",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.ballageza.com/",
+  "adress": "Loc. Păuliș, Nr. 583, jud. Arad, 317230",
+  "lat": 46.2085,
+  "lon": 21.998667,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/oenoturism-wine-princess-crama-47.html"
+  ]
+ },
+ {
+  "namn": "Crama Corbuț",
+  "ort": "Diosig",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Strada Viilor, Nr. 20, Loc. Diosig, Jud. Bihor",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-corbut-510.html"
+  ],
+  "lat": 47.306779,
+  "lon": 21.995341,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Daiconi",
+  "ort": "Miniş",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Localitatea Miniş, nr. 49, Judeţul Arad",
+  "lat": 46.132413,
+  "lon": 21.598395,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-daiconi-minis-239.html"
+  ],
+  "osm": "n9945672275"
+ },
+ {
+  "namn": "Crama Dextra",
+  "ort": "Sâniob",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.dextra.ro/",
+  "adress": "Sâniob, nr. 545, Jud. Bihor",
+  "lat": 47.2660842506848,
+  "lon": 22.133338776726305,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dextra-522.html"
+  ]
+ },
+ {
+  "namn": "Crama Dobra",
+  "ort": "Dobra",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Loc. Dobra, Jud. Satu Mare",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dobra-romania-267.html"
+  ],
+  "lat": 46.581424,
+  "lon": 24.237349,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Dorvena",
+  "ort": "Pâncota",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.dorvena.ro/",
+  "adress": "Str. Eroilor, nr.9, Pâncota, Jud. Arad",
+  "lat": 46.329639,
+  "lon": 21.693835,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dorvena-vignadoro-419.html"
+  ]
+ },
+ {
+  "namn": "Crama Dradara",
+  "ort": "Mocrea",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.dradara.ro/",
+  "adress": "Loc. Mocrea, nr. 208 BIS, Jud. Arad",
+  "lat": 46.3822715,
+  "lon": 21.8362666,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dradara-minis-maderat-451.html"
+  ],
+  "anmarkning": "Tel: +40 733 106 107"
+ },
+ {
+  "namn": "Crama Familia Hetei",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.hetei.ro/",
+  "lat": 47.548056,
+  "lon": 22.840833,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/familia-hetei-crama--58.html"
+  ],
+  "anmarkning": "Tel: +40 745 682 738"
+ },
+ {
+  "namn": "Crama Fort Silvan",
+  "ort": "Camăr",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.fortsilvan.ro/",
+  "adress": "Loc. Camăr, Jud. Sălaj",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-fort-silvan-crisana-327.html"
+  ],
+  "lat": 47.298429,
+  "lon": 22.620302,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Izvor",
+  "ort": "Baia",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.cramaizvor.ro/",
+  "adress": "Sat Baia, nr. 188/A, Comuna Vărădia de Mureș, Jud. Arad",
+  "lat": 46.12031,
+  "lon": 21.3709,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-izvor-476.html"
+  ],
+  "anmarkning": "Tel: +40 773 891 938"
+ },
+ {
+  "namn": "Crama Maximarc",
+  "ort": "Măderat",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.maximarc.ro/",
+  "adress": "Sat Măderat, Pâncota, Jud. Arad",
+  "lat": 46.296111,
+  "lon": 21.697056,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-maximarc-crisana-maderat-arad-404.html"
+  ]
+ },
+ {
+  "namn": "Crama Milo",
+  "ort": "Covăsânț",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Com. Covăsânț, nr. 222, jud. Arad",
+  "lat": 46.207575,
+  "lon": 21.617891,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-milo-484.html"
+  ]
+ },
+ {
+  "namn": "Crama Nachbil",
+  "ort": "Beltiug",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.nachbil.ro/",
+  "adress": "Beltiug, Str. Pieții, Nr. 428, Jud. Satu Mare, 447040",
+  "lat": 47.5426205,
+  "lon": 22.8428376,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/nachbil-crama-crame-romania-34.html"
+  ]
+ },
+ {
+  "namn": "Crama Nastase",
+  "ort": "Halmeu",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Com. Halmeu, Jud. Satu Mare",
+  "lat": 48.020137,
+  "lon": 23.096166,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-nastase-473.html"
+  ],
+  "anmarkning": "Tel: +40 744 816 269"
+ },
+ {
+  "namn": "Crama Ratesti",
+  "ort": "Rătești",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.cramaratesti.ro/",
+  "lat": 47.589212,
+  "lon": 22.882889,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-ratești-233.html"
+  ],
+  "anmarkning": "Kontor: Loc. Ardud , Str. Bucureşti, Nr. 152, Jud. Satu-Mare"
+ },
+ {
+  "namn": "Crama Teodor",
+  "ort": "Beltiug",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.cramateodor.ro/",
+  "adress": "Sat. Rătești nr. 333, Com. Beltiug, Jud. Satu Mare",
+  "lat": 47.604146,
+  "lon": 22.879463,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-teodor-418.html"
+  ]
+ },
+ {
+  "namn": "Cramele Bekesi",
+  "ort": "Vaida",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.woywoda.ro/",
+  "adress": "Sat Vaida, nr. 24, Com. Roșiori, Jud. Bihor",
+  "lat": 47.2533515,
+  "lon": 21.9900688,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/cramele-bekesi-445.html"
+  ]
+ },
+ {
+  "namn": "Cramele Lipova",
+  "ort": "Lipova",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Loc. Lipova, Jud. Arad",
+  "lat": 46.08963,
+  "lon": 21.69203,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/cramele-lipova-483.html"
+  ]
+ },
+ {
+  "namn": "Cramele Minis",
+  "ort": "Şiria FN",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.crameleminis.ro/",
+  "adress": "Comuna Şiria FN, Jud. Arad",
+  "lat": 46.26688,
+  "lon": 21.6391,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/cramele-minis-199.html"
+  ]
+ },
+ {
+  "namn": "Domaine Hellburg",
+  "ort": "Covăsânț",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Covăsânț, Jud. Arad",
+  "lat": 46.220695,
+  "lon": 21.628269,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domaine-hellburg-crama-crisana-482.html"
+  ],
+  "anmarkning": "Tel: +40 727 398 252"
+ },
+ {
+  "namn": "Elite Wine",
+  "ort": "ă/sediu",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.elitewine.ro/",
+  "adress": "ă/sediu",
+  "lat": 46.292679,
+  "lon": 21.687086,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/elite-wine-roberto-198.html"
+  ],
+  "osm": "w1477846081"
+ },
+ {
+  "namn": "Familia Darabont",
+  "ort": "Biharia",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.familiadarabont.ro/",
+  "adress": "Strada Gării, Biharia, Jud. Bihor",
+  "lat": 47.15344,
+  "lon": 21.934007,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/familia-darabont-479.html"
+  ]
+ },
+ {
+  "namn": "HB Wines",
+  "region": "Crișana",
+  "land": "RO",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/hb-wines-minis-crisana-550.html"
+  ]
+ },
+ {
+  "namn": "Pivnitele Birauas",
+  "ort": "jud. Arad",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Ghioroc 31C, jud. Arad",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/pivnitele-birauas-180.html"
+  ],
+  "anmarkning": "Källan anger grova koordinater 46.08, 21.35",
+  "lat": 46.194859,
+  "lon": 21.302177,
+  "lage": "ort"
+ },
+ {
+  "namn": "Pivnitele Paven",
+  "ort": "Mâsca",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Nr. 321 A, Loc. Mâsca, Com. Siria, Jud. Arad",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/pivnitele-paven-crama-200.html"
+  ],
+  "anmarkning": "Tel: +40 745 615 606",
+  "lat": 46.29669,
+  "lon": 21.671465,
+  "lage": "ort"
+ },
+ {
+  "namn": "SCDVV Minis",
+  "region": "Crișana",
+  "land": "RO",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/statiunea-de-cercetare-dezvoltare-pentru-viticultura-si-vinificatie-243.html"
+  ]
+ },
+ {
+  "namn": "Vinăria Jugrestan",
+  "ort": "Carei",
+  "region": "Crișana",
+  "land": "RO",
+  "adress": "Grădina Viilor nr. 235, Loc. Carei, Jud. Satu Mare",
+  "lat": 47.39375,
+  "lon": 22.27058,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/vinaria-jugrestan-crama-462.html"
+  ],
+  "osm": "n10595020096"
+ },
+ {
+  "namn": "Weingut Edgar Brutler",
+  "ort": "Beltiug",
+  "region": "Crișana",
+  "land": "RO",
+  "webb": "https://www.brutler.com/",
+  "adress": "Str. Pieții, nr. 547, Loc. Beltiug, Jud. Satu Mare",
+  "lat": 47.54719,
+  "lon": 22.84401,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/weingut-edgar-brutler-493.html"
+  ]
+ },
+ {
+  "namn": "Ann Wine",
+  "ort": "Drăgănești",
+  "region": "Dealu Bujorului",
+  "land": "RO",
+  "adress": "Str. Principală nr. 150, Drăgănești, jud. Galați",
+  "lat": 45.7816098,
+  "lon": 27.4619733,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/ann-wine-480.html"
+  ]
+ },
+ {
+  "namn": "Crama Bratu",
+  "ort": "Odaia Manolache",
+  "region": "Dealu Bujorului",
+  "land": "RO",
+  "webb": "https://www.cramabratu.ro/",
+  "adress": "Strada Fermelor FN, Sat Odaia Manolache, Jud. Galați",
+  "lat": 45.55766,
+  "lon": 28.00538,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-bratu-518.html"
+  ],
+  "anmarkning": "Tel: +40 743 216 363"
+ },
+ {
+  "namn": "Crama Dealu Bujorului",
+  "ort": "Targu Bujor",
+  "region": "Dealu Bujorului",
+  "land": "RO",
+  "webb": "https://www.scdvvbujoru.ro/",
+  "adress": "Str. General Eremia Grigorescu nr. 65, Oraș Targu Bujor, Jud. Galați",
+  "lat": 45.866,
+  "lon": 27.914,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/scdvv-bujoru-dealu-bujorului-375.html"
+  ],
+  "anmarkning": "Tel: +40 752 232 235"
+ },
+ {
+  "namn": "1000 de Chipuri",
+  "ort": "Urlați",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.1000dechipuri.ro/",
+  "adress": "Str. Valea Bobului, nr. 20, Oraș Urlați, Jud. Prahova",
+  "lat": 45.000923,
+  "lon": 26.142627,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-1000-de-chipuri-215.html",
+   "https://revino.ro/turism-viticol/crame/1000-de-chipuri-crama-cazare-dealu-mare.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare, restaurant"
+ },
+ {
+  "namn": "Alexandrion Group",
+  "ort": "Azuga",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.iconicdrinks.shop/",
+  "adress": "Str. Independenței, Nr. 24, Azuga, Jud. Prahova",
+  "lat": 44.961192,
+  "lon": 26.0099793,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/the-iconic-estate-49.html"
+  ]
+ },
+ {
+  "namn": "Aurelia Visinescu - Domeniile Sahateni",
+  "ort": "Săhăteni",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.aureliavisinescu.com/",
+  "adress": "Loc. Săhăteni, Jud. Buzău, 127535",
+  "lat": 45.0389908,
+  "lon": 26.4804149,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/sahateni-aurelia-visinescu-crama-10.html",
+   "https://revino.ro/turism-viticol/crame/crama-aurelia-visinescu-domeniile-sahateni-3-fete-negre.html"
+  ],
+  "anmarkning": "Tel: +40 731034959; revino.ro turism viticol: ",
+  "osm": "n12168916050"
+ },
+ {
+  "namn": "Casa de Vinuri Pietroasa",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.pietroasa.ro/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-de-vinuri-pietroasa-crama-63.html"
+  ],
+  "anmarkning": "Tel: +40 31 100 22 84; Kontor: Str. Dudesti Pantelimon Nr. 42, Sector 3, Bucureşti"
+ },
+ {
+  "namn": "Crama Basilescu",
+  "ort": "Urlați",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.cramabasilescu.ro/",
+  "adress": "Str. Valea Nucetului, Nr. 23, Urlați, Jud. Prahova",
+  "lat": 44.9972331,
+  "lon": 26.2486381,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-basilescu-wine-vin-crame-wineries-romania-9.html",
+   "https://revino.ro/turism-viticol/crame/crama-basilescu-dealu-mare-urlati-turism-viticol-romania-enoturism-degustare-vin-calatorie-oenoturism-cazare.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare"
+ },
+ {
+  "namn": "Crama Budureasca",
+  "ort": "Gura Vadului",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.budureasca.ro/",
+  "adress": "Com. Gura Vadului, Nr. 474, Jud. Prahova, 107300",
+  "lat": 45.0389301,
+  "lon": 26.4091969,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/budureasca-winery-crama-romania-wine-vin-33.html"
+  ],
+  "osm": "w361683564"
+ },
+ {
+  "namn": "Crama Ceptura",
+  "ort": "Ceptura",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.crama-ceptura.eu/",
+  "adress": "Comuna Ceptura, Nr. 699, jud. Prahova",
+  "lat": 45.0108118,
+  "lon": 26.3236046,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-ceptura-65.html"
+  ],
+  "anmarkning": "Tel: +40 372 771 038"
+ },
+ {
+  "namn": "Crama Dagon",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.dagon.ro/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dagon-vin-287.html"
+  ],
+  "anmarkning": "Kontor: Str. Mihai Eminescu, Nr. 37, Sector 1, Bucureşti"
+ },
+ {
+  "namn": "Crama Davino",
+  "ort": "Ceptura",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.davino.ro/",
+  "adress": "Sat Ceptura de Jos, Nr. 59, Com. Ceptura, Jud. Prahova",
+  "lat": 44.995012,
+  "lon": 26.3391686,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/davino-crame-romania-faurar-iacob-24.html"
+  ]
+ },
+ {
+  "namn": "Crama Ferdi",
+  "ort": "Vâlcănești",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.cramaferdi.ro/",
+  "adress": "Comuna Vâlcănești, Județul Prahova",
+  "lat": 45.1165,
+  "lon": 25.94145,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-ferdi-457.html",
+   "https://revino.ro/turism-viticol/crame/crama-ferdi-prahova-pitigaia.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare"
+ },
+ {
+  "namn": "Crama Lacerta",
+  "ort": "Fințețti",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.lacertawinery.ro/",
+  "lat": 45.0725205,
+  "lon": 26.4684868,
+  "adress": "Sat Fințețti, nr. 434, Jud. Buzău",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/winery-lacerta-crama-romania-26.html",
+   "https://revino.ro/turism-viticol/crame/crama-lacerta-dealu-mare-buzau-turism-viticol-turism-viticol.html"
+  ],
+  "anmarkning": "Tel: +40 721 234 599; revino.ro turism viticol: cazare",
+  "osm": "w361680257"
+ },
+ {
+  "namn": "Crama Mierla Alba",
+  "ort": "Gura Vadului",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "adress": "Comuna Gura Vadului nr. 456, Jud. Prahova",
+  "lat": 45.041501,
+  "lon": 26.417232,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-mierla-alba-valahorum-485.html"
+  ],
+  "anmarkning": "Tel: +40 744 273 882"
+ },
+ {
+  "namn": "Crama Rovit",
+  "ort": "Valea Călugărească",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "adress": "Valea Călugărească, nr. 117, Jud. Prahova",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-rovit-valea-calugareasca-391.html"
+  ],
+  "lat": 44.961226,
+  "lon": 26.150038,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Serve",
+  "ort": "Ceptura",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.serve.ro/",
+  "adress": "Comuna Ceptura, Nr. 125 C, Jud. Prahova",
+  "lat": 45.0169023,
+  "lon": 26.3402522,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/serve-winery-crama-terra-romana-vinul-cavalerului-cuvee-charlotte-amaury-7.html"
+  ]
+ },
+ {
+  "namn": "Crama Viile Metamorfosis",
+  "ort": "Ungureni",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.viile-metamorfosis.ro/",
+  "adress": "Sat Ungureni, Comuna Vadu Săpat, Jud. Prahova",
+  "lat": 45.021987,
+  "lon": 26.391651,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/vitis-metamorfosis-crama-42.html"
+  ],
+  "anmarkning": "Tel: +40 724 306 668"
+ },
+ {
+  "namn": "Crama Visum",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "lat": 44.98297289529179,
+  "lon": 26.2017464702588,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-visum-548.html"
+  ]
+ },
+ {
+  "namn": "Crama de Matei",
+  "ort": "Zorești",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.domeniileprincematei.com/",
+  "adress": "Strada 5, nr. 4, Sat Zorești, Comuna Vernești, Județul Buzău",
+  "lat": 45.19710562376976,
+  "lon": 26.68864675703333,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-prince-matei-499.html"
+  ]
+ },
+ {
+  "namn": "Crama de Piatra",
+  "ort": "Vadu Săpat",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "adress": "Comuna Vadu Săpat, nr. 300, Județul Prahova",
+  "lat": 45.042827,
+  "lon": 26.387473,
+  "provning": "okand",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-de-piatra-dealu-mare-459.html"
+  ]
+ },
+ {
+  "namn": "Cramele Bolgiu",
+  "ort": "Urlați",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.bolgiu.ro/",
+  "adress": "Str. Narciselor, Nr. 7, Loc. Urlați, Jud. Prahova",
+  "lat": 44.989684,
+  "lon": 26.241061,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-casa-bolgiu-311.html"
+  ]
+ },
+ {
+  "namn": "Domaine Vinarte - Castel Bolovanu",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.vinarte.ro/",
+  "lat": 45.172821,
+  "lon": 26.704623,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vinarte-bolovanu-187.html",
+   "https://www.crameromania.ro/crame/vinarte-crame-romania-12.html"
+  ],
+  "anmarkning": "Tel: +40 7; Tel: +40 7"
+ },
+ {
+  "namn": "Domeniile Anastasia",
+  "ort": "Strejnicu",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "adress": "Sat Strejnicu, Nr. 383 C, Com. Tirgsorul Vechi, Jud. Prahova",
+  "lat": 44.9124753,
+  "lon": 25.9489101,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-anastasia-crama-vin-78.html"
+  ],
+  "anmarkning": "Tel: +4"
+ },
+ {
+  "namn": "Domeniile Blaga",
+  "ort": "Fințești",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.domeniileblaga.ro/",
+  "adress": "Sat Fințești, nr. 435, Comuna Năeni, Jud. Buzău, România",
+  "lat": 45.0803089193073,
+  "lon": 26.461257934570323,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-blaga-crama-dealu-mare-312.html"
+  ],
+  "anmarkning": "Tel: +40 724 277 010",
+  "osm": "n9796568784"
+ },
+ {
+  "namn": "Domeniile Franco-Române",
+  "ort": "Săhăteni",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.dfr-wines.com/",
+  "adress": "Str. Școlii, nr. 143, Săhăteni, Jud. Buzău",
+  "lat": 45.0454269,
+  "lon": 26.5086299,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-franco-romane-80.html"
+  ],
+  "osm": "w1209833022"
+ },
+ {
+  "namn": "Domeniile Urlati",
+  "ort": "Urlați",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.domeniile-urlati.ro/",
+  "adress": "Str. Valea Urloi, Urlați, Jud. Prahova",
+  "lat": 45.008828,
+  "lon": 26.285309,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-dealu-mare-urlati-crama-94.html"
+  ]
+ },
+ {
+  "namn": "Domeniile Zoresti",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.zoresti.ro/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-zoresti-crama-269.html"
+  ]
+ },
+ {
+  "namn": "Domeniile la Migdali",
+  "ort": "Gura Vadului",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.lamigdali.ro/",
+  "adress": "Com.Gura Vadului, Sat Tohani, Județul Prahova",
+  "lat": 45.062195,
+  "lon": 26.394618,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-la-migdali-dealu-mare-440.html"
+  ]
+ },
+ {
+  "namn": "Domeniul Aristitei",
+  "ort": "Aleea Viilor",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "adress": "Aleea Viilor, nr. 4, Valea Călugărească, Jud. Prahova",
+  "lat": 44.96987,
+  "lon": 26.185436,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-aristitei-dealu-mare-vin-487.html"
+  ]
+ },
+ {
+  "namn": "Domeniul Kelaru",
+  "ort": "Valea Călugărească",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.casabunescu.ro/",
+  "adress": "Str. Cerbului, nr. 42, Loc. Valea Călugărească, Jud. Prahova",
+  "lat": 44.972075,
+  "lon": 26.174516,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-bunescu-kelaru-349.html"
+  ],
+  "anmarkning": "Tel: +40 745 544 050"
+ },
+ {
+  "namn": "Domeniul Strehan",
+  "ort": "Mizil",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.domeniulstrehan.ro/",
+  "adress": "Str. Budureasca, nr.6, Mizil, CP105800, Jud.Prahova",
+  "lat": 45.050027,
+  "lon": 26.42423,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-strehan-crama-536.html"
+  ],
+  "anmarkning": "Tel: +40744643587"
+ },
+ {
+  "namn": "Gramofon Wine",
+  "ort": "Mocești",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.gramofonwine.ro/",
+  "adress": "Sat Mocești, nr. 215, Com. Iordacheanu, Jud. Prahova",
+  "lat": 45.0531683,
+  "lon": 26.246971,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/gramofon-wine-crama-dealumare-357.html"
+  ],
+  "anmarkning": "Tel: +40 763 684 199"
+ },
+ {
+  "namn": "Jardine Hills",
+  "ort": "Valea Scheilor",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.jardinehills.ro/",
+  "adress": "DJ102R, Valea Scheilor 107116, Prahova, Romania",
+  "lat": 45.0785,
+  "lon": 26.397817,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://revino.ro/turism-viticol/crame/jardine-hills-cazare-dealu-mare-drumul-vinului.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare, degustări"
+ },
+ {
+  "namn": "Licorna Winehouse",
+  "ort": "Gura Vadului",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "adress": "Gura Vadului, Mizil, Prahova",
+  "lat": 45.048009,
+  "lon": 26.395549,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-harabagiu-licorna-winehouse-serafim-62.html"
+  ],
+  "osm": "n14431102412"
+ },
+ {
+  "namn": "Stoker Wine",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.stokerwines.com/",
+  "lat": 45.0163714,
+  "lon": 26.327318,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-stoker-wines-6.html"
+  ]
+ },
+ {
+  "namn": "Tohani Romania",
+  "ort": "Tohani",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://tohaniromania.com/",
+  "adress": "Sat Tohani, Comuna Gura Vadului, Jud. Prahova",
+  "lat": 45.0460106,
+  "lon": 26.4300967,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-tohani-crama-43.html"
+  ],
+  "osm": "w373851516"
+ },
+ {
+  "namn": "Velvet Winery",
+  "ort": "Gura Vadului",
+  "region": "Dealu Mare",
+  "land": "RO",
+  "webb": "https://www.velvetwinery.ro/",
+  "adress": "Com. Gura Vadului, nr. 78, Sat Tohani, Județul Prahova",
+  "lat": 45.0460106,
+  "lon": 26.4300967,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/velvet-winery-crama-dealu-mare-335.html"
+  ]
+ },
+ {
+  "namn": "Casa Rotarescu",
+  "ort": "Ceptura de Jos",
+  "region": "Dealurile Munteniei",
+  "land": "RO",
+  "webb": "https://casarotarescu.ro/",
+  "adress": "Str. Principală, nr. 415, Sat Ceptura de Jos, Comuna Ceptura, Jud. Prahova",
+  "lat": 45.019084,
+  "lon": 26.32428,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-rotarescu-crama-523.html"
+  ]
+ },
+ {
+  "namn": "Casa de Vinuri Ștefănești - Crama Marcea",
+  "ort": "Stefănești",
+  "region": "Dealurile Munteniei",
+  "land": "RO",
+  "webb": "https://www.marcea.ro/",
+  "adress": "Drum de Exploatare Marcea, nr. 1, Loc. Stefănești, Jud. Argeș",
+  "lat": 44.886044,
+  "lon": 24.963972,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-de-vinuri-ȘtefaneȘti-232.html"
+  ]
+ },
+ {
+  "namn": "Crama Dealul Golestilor / Parinte Wine",
+  "ort": "Viișoara",
+  "region": "Dealurile Munteniei",
+  "land": "RO",
+  "webb": "https://www.dealulgolestilor.ro/",
+  "adress": "Strada Goleasca 45, Sat Viișoara",
+  "lat": 44.8580242,
+  "lon": 24.9665511,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-dealul-golestilor-parinte-wine-598.html"
+  ],
+  "anmarkning": "Tel: 0790800120"
+ },
+ {
+  "namn": "Domeniile Lebada Neagra",
+  "region": "Dealurile Munteniei",
+  "land": "RO",
+  "webb": "https://www.lebada-neagra.com/",
+  "lat": 45.056534,
+  "lon": 24.323795,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-lebada-neagra-481.html"
+  ]
+ },
+ {
+  "namn": "Caii de la Letea",
+  "ort": "Niculițel",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.caiidelaletea.com/",
+  "adress": "DN 22, Niculițel, 827165, Judțul Tulcea",
+  "lat": 45.190826,
+  "lon": 28.527531,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/viticola-sarica-niculitel-crama-298.html"
+  ]
+ },
+ {
+  "namn": "Crama Alira",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.alira.ro/",
+  "lat": 44.175338,
+  "lon": 27.832254,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/alira-crama-winero-tribun-lauri-32.html"
+  ],
+  "anmarkning": "Tel: +40; Kontor: Strada Ronda, Nr. 2B, Sector 2, București"
+ },
+ {
+  "namn": "Crama Clos des Colombes",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.closdescolombes.eu/",
+  "lat": 43.89497,
+  "lon": 28.5952318,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-clos-des-colombes-winery-romania-67.html"
+  ],
+  "osm": "w509939392"
+ },
+ {
+  "namn": "Crama Darie",
+  "ort": "Topalu",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.cramadarie.ro/",
+  "adress": "Str. Dunării, nr. 494 B, Loc.Topalu, Jud. Constanţa",
+  "lat": 44.54071,
+  "lon": 28.056108,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-darie-189.html"
+  ],
+  "osm": "w509948134"
+ },
+ {
+  "namn": "Crama Delta Dunarii - la Sapata",
+  "ort": "Somova",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.lasapata.com/",
+  "adress": "Loc. Somova, Jud. Tulcea",
+  "lat": 45.185803,
+  "lon": 28.643696,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-delta-dunarii-la-sapata-66.html"
+  ],
+  "osm": "n10304842473"
+ },
+ {
+  "namn": "Crama Francu",
+  "region": "Dobrogea",
+  "land": "RO",
+  "lat": 44.103174,
+  "lon": 27.95326,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vifrana-francu-74.html"
+  ]
+ },
+ {
+  "namn": "Crama Hamangia",
+  "ort": "Baia",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.cramahamangia.ro/",
+  "adress": "Str. 1 Decembrie, nr.112, loc. Baia, jud. Tulcea",
+  "lat": 44.7214618,
+  "lon": 28.662408200000073,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-hamangia-babadag-dobrogea-414.html"
+  ],
+  "anmarkning": "Tel: +40 763 661 539"
+ },
+ {
+  "namn": "Crama Histria",
+  "ort": "Cogealac",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.vintruvianestates/",
+  "adress": "Strada Gării, nr. 1, Cogealac, Jud. Constanța",
+  "lat": 44.549513,
+  "lon": 28.567422,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-hsitria-324.html"
+  ]
+ },
+ {
+  "namn": "Crama Liuta",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.cramaliuta.ro/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-verde-310.html"
+  ],
+  "lat": 45.178358,
+  "lon": 28.804353,
+  "lage": "namn"
+ },
+ {
+  "namn": "Crama Viisoara",
+  "ort": "Viișoara",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.cramaviisoara.ro/",
+  "adress": "Sat Viișoara, Jud. Constanța",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-viisoara-dobrogea-363.html"
+  ],
+  "lat": 44.077814,
+  "lon": 28.178257,
+  "lage": "namn"
+ },
+ {
+  "namn": "Domeniile Adamclisi",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.domeniileadamclisi.com/",
+  "lat": 44.092172,
+  "lon": 27.961153,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-adamclisi-crama-dobrogea-289.html"
+  ]
+ },
+ {
+  "namn": "Domeniile Ostrov",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.domeniileostrov.ro/",
+  "lat": 44.0822212,
+  "lon": 27.5691511,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-ostrov-crama-76.html"
+  ]
+ },
+ {
+  "namn": "Domeniul Bogdan",
+  "ort": "Peștera",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.domeniulbogdan.ro/",
+  "adress": "Sat Peștera, jud Constanța",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-bogdan-dobrogea-primordial-biodinamic-340.html"
+  ],
+  "anmarkning": "Tel: +40 21 795 59 66",
+  "lat": 45.731011,
+  "lon": 25.737958,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vinuri de Macin",
+  "region": "Dobrogea",
+  "land": "RO",
+  "webb": "https://www.vinuridemacin.ro/",
+  "lat": 45.241974,
+  "lon": 28.15531,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-alcovin-macin-dombrogea-64.html"
+  ],
+  "anmarkning": "Tel: +40 730 018 168",
+  "osm": "n3221785014"
+ },
+ {
+  "namn": "Casa Isărescu",
+  "ort": "Drăgăşani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.casaisarescu.ro/",
+  "adress": "Strada Dealul Olt, loc. Drăgăşani, jud. Vâlcea",
+  "lat": 44.668836,
+  "lon": 24.2470314,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-isarescu-5.html"
+  ]
+ },
+ {
+  "namn": "Casa de Vinuri Iordache",
+  "ort": "Drăgășani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "adress": "Str. Dealul viilor, Nr. 9, Loc. Drăgășani, Jud. Vâlcea",
+  "lat": 44.669361,
+  "lon": 24.24684,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-vinuri-iordache-crama-45.html"
+  ]
+ },
+ {
+  "namn": "Casa de Vinuri Negrini",
+  "ort": "Drăgăşani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.negrini.ro/",
+  "adress": "Str. Avram Iancu, Nr. 101, Loc. Drăgăşani, Jud. Vâlcea",
+  "lat": 44.6434525,
+  "lon": 24.2529369,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/negrini-casa-vinuri-2.html"
+  ],
+  "anmarkning": "Tel: +40 727 225 682"
+ },
+ {
+  "namn": "Crama Avincis",
+  "ort": "Drăgășani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.avincis.ro/",
+  "adress": "Str. Valea Caselor nr. 1A, Drăgășani, Jud. Vâlcea, 245700",
+  "lat": 44.6387654,
+  "lon": 24.2091012,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/avincis-crame-romania-domnul-de-roua-avincis-4.html",
+   "https://revino.ro/turism-viticol/crame/avincis-vila-dobrusa-crama-restaurant-hotel-cazare-vin-vizite-degustari-evenimente-dragasani-cramposie.html"
+  ],
+  "anmarkning": "Tel: +40 751 199 415; revino.ro turism viticol: cazare, restaurant",
+  "osm": "n9040488867"
+ },
+ {
+  "namn": "Crama Bauer",
+  "ort": "Drăgășani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.cramabauer.com/",
+  "adress": "Str. Dealul Olt, Nr. 10, Localitatea Drăgășani, Jud. Vâlcea",
+  "lat": 44.688301,
+  "lon": 24.239566,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-bauer-winery-oliver-28.html",
+   "https://revino.ro/turism-viticol/crame/crama-bauer-oliver-dragasani-degustare-vin-turism-viticol-enoturism-romania.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: "
+ },
+ {
+  "namn": "Crama Cepari",
+  "ort": "Cepari",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.crama-cepari.ro/",
+  "adress": "Sat Cepari, Com. Cârlogani, Jud. Olt",
+  "lat": 44.501429,
+  "lon": 24.162595,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-cepari-vin-romanesc-dragasani-148.html"
+  ],
+  "anmarkning": "Tel: +40 349 417 782"
+ },
+ {
+  "namn": "Crama Ferma Magureni",
+  "ort": "Com Gusoeni",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.vinuriecologice.ro/",
+  "adress": "Com Gusoeni, jud. Valcea",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/ferma-magureni-crama-dragasani-299.html"
+  ]
+ },
+ {
+  "namn": "Crama Olterra",
+  "ort": "Sat. Colibași",
+  "region": "Drăgășani",
+  "land": "RO",
+  "adress": "Str. Zorelelor 1, Sat. Colibași, Strejești, Jud. Olt",
+  "lat": 44.536587,
+  "lon": 24.266428,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-olterra-vintruvian-estates-dragasani-77.html"
+  ]
+ },
+ {
+  "namn": "Crama Sparleni",
+  "ort": "Gusoeni",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.sparleni.ro/",
+  "adress": "Comuna Gusoeni, nr.1, jud. Vâlcea (vis-a-vis de primăria Gusoeni)",
+  "lat": 44.714279,
+  "lon": 24.125961,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-sparleni-150.html"
+  ]
+ },
+ {
+  "namn": "Crama Stirbey",
+  "ort": "Drăgăşani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.stirbey.com/",
+  "lat": 44.7029823,
+  "lon": 24.2398352,
+  "adress": "Str. Dealul Olt, Drăgăşani, Jud. Vâlcea",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-stirbey-59.html",
+   "https://revino.ro/turism-viticol/crame/crama-stirbey-vin-degustare-turism-viticol-enoturism-romania-calatorie.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: "
+ },
+ {
+  "namn": "Crama Valens",
+  "ort": "Prundeni",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.valens.ro/",
+  "adress": "Comuna Prundeni, Sat Călina, str. Dealul Viilor",
+  "lat": 44.69785151825446,
+  "lon": 24.237683731322722,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-valens-crama-cazare-dragasani-589.html",
+   "https://revino.ro/turism-viticol/cazare/domeniul-valens-crama-cazare-dragasani.html"
+  ],
+  "anmarkning": "Tel: 0764000028; revino.ro turism viticol: restaurant"
+ },
+ {
+  "namn": "Crama Venetic",
+  "ort": "Călina",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.venetic.ro/",
+  "adress": "Localitatea Călina, Str. Dealul Viilor, Nr. 77, Comuna Prundeni, Jud. Vâlcea",
+  "lat": 44.732030561014454,
+  "lon": 24.240607187695783,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-venetic-dragasani-olt-cazare-547.html"
+  ]
+ },
+ {
+  "namn": "Crama Via Sandu",
+  "ort": "Drăgășani",
+  "region": "Drăgășani",
+  "land": "RO",
+  "adress": "Str. Dealul Olt, Nr. 15, Drăgășani, Jud. Vâlcea",
+  "lat": 44.678251,
+  "lon": 24.257684,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-via-sandu-81.html"
+  ],
+  "anmarkning": "Tel: +40 722 388 239"
+ },
+ {
+  "namn": "Domeniile Samburesti",
+  "ort": "Sâmburesti",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.samburesti.com/",
+  "adress": "Loc. Sâmburesti, Jud. Olt",
+  "lat": 44.7640659,
+  "lon": 24.3032146,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-samburesti-crama-40.html"
+  ]
+ },
+ {
+  "namn": "Domeniul Dragasi",
+  "ort": "Calina",
+  "region": "Drăgășani",
+  "land": "RO",
+  "webb": "https://www.domeniul-dragasi.ro/",
+  "adress": "Str. Dealul Viilor FN, Sat Calina, Comuna Prundeni, Jud. Vâlcea",
+  "lat": 44.695712,
+  "lon": 24.238003,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-dragasi-333.html",
+   "https://revino.ro/turism-viticol/crame/domeniul-dragasi-crama-cazare-dragasani-crama-vinuri-degustari.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare, restaurant"
+ },
+ {
+  "namn": "Domeniile Averesti",
+  "ort": "Averești",
+  "region": "Huși",
+  "land": "RO",
+  "webb": "https://www.domeniile-averesti.ro/",
+  "adress": "Sat Averești, Bunești - Averești, Jud. Vaslui",
+  "lat": 46.788219,
+  "lon": 27.9895116,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/averesti-podgoria-husi-crama-zghihara-48.html"
+  ],
+  "anmarkning": "Tel: +40 235 484 830"
+ },
+ {
+  "namn": "Via Husi",
+  "ort": "Huși",
+  "region": "Huși",
+  "land": "RO",
+  "webb": "https://www.viahusi.ro/",
+  "adress": "Str. Călărași nr. 3, Huși, jud. Vaslui, România",
+  "lat": 46.6735,
+  "lon": 28.0605,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/via-husi-crama-podgorie-554.html"
+  ]
+ },
+ {
+  "namn": "Crama Bucium",
+  "region": "Iași",
+  "land": "RO",
+  "webb": "https://www.buciumiasi.ro/",
+  "lat": 47.122171,
+  "lon": 27.625184,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-bucium-274.html"
+  ]
+ },
+ {
+  "namn": "Crama Gramma",
+  "ort": "Vișan",
+  "region": "Iași",
+  "land": "RO",
+  "webb": "https://www.grammawines.ro/",
+  "adress": "Sat Vișan, Comuna Bârnova, Județul Iași",
+  "lat": 47.0827184,
+  "lon": 27.6232314,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/gramma-crama-winery-35.html"
+  ],
+  "osm": "n11837260560"
+ },
+ {
+  "namn": "Crama Hermeziu",
+  "ort": "Bivolari",
+  "region": "Iași",
+  "land": "RO",
+  "webb": "https://www.cramahermeziu.ro/",
+  "adress": "Loc. Bivolari, jud. Iași",
+  "lat": 47.479688,
+  "lon": 27.440678,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-hermeziu-iasi-moldova-vin-romanesc-303.html"
+  ]
+ },
+ {
+  "namn": "Crama Strunga",
+  "ort": "Strunga",
+  "region": "Iași",
+  "land": "RO",
+  "webb": "https://www.strunga.com/",
+  "adress": "Sat Strunga, Comuna Strunga, Județul Iași, DN28",
+  "lat": 47.11329,
+  "lon": 26.58206,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-strunga-winery-iasi-439.html"
+  ],
+  "anmarkning": "Tel: +40 723 307 855"
+ },
+ {
+  "namn": "Crama Cote",
+  "ort": "Domnesti",
+  "region": "Muntenia",
+  "land": "RO",
+  "webb": "https://www.cotewines.ro/",
+  "adress": "Com. Domnesti, Str. Apusului, nr. 12, Jud. Ilfov",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-cote-438.html"
+  ],
+  "anmarkning": "Tel: +40 742 520 252",
+  "lat": 44.557952,
+  "lon": 28.560737,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dropia Wines",
+  "region": "Muntenia",
+  "land": "RO",
+  "lat": 44.941817,
+  "lon": 27.664713,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/dropia-wines-512.html"
+  ]
+ },
+ {
+  "namn": "Crama Gabai",
+  "ort": "Valu",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.cramagabai.ro/",
+  "adress": "Str. Complexului, nr. 30, loc. Valu lui Traian, jud. Constanța",
+  "lat": 44.174156,
+  "lon": 28.462921,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-gabai-367.html"
+  ]
+ },
+ {
+  "namn": "Crama Rasova",
+  "ort": "Dealul Vifor",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.cramarasova.ro/",
+  "adress": "Dealul Vifor, Parcela 345, Cernavodă, Jud. Constanța",
+  "lat": 44.33762,
+  "lon": 28.021266,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-rasova-dobrogea-341.html",
+   "https://revino.ro/turism-viticol/crame/crama-rasova-dobrogea-cernavoda-degustari-vin-constanta.html"
+  ],
+  "anmarkning": "Tel: +40 720 737 777; revino.ro turism viticol: restaurant",
+  "osm": "w786937687"
+ },
+ {
+  "namn": "Crama Trantu",
+  "ort": "Cernavodă",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.cramatrantu.ro/",
+  "adress": "Str. Cochirleni, Nr. 1, Loc. Cernavodă, Jud. Constanța",
+  "lat": 44.31148,
+  "lon": 28.033016,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-trantu-dobrogea-337.html"
+  ],
+  "osm": "w509960473"
+ },
+ {
+  "namn": "Domaine Dumetrier",
+  "ort": "Rasova",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.domainedumetrier.com/",
+  "adress": "Str. Complex IAS, nr. 39, Rasova, Județul Constanța",
+  "lat": 44.261608,
+  "lon": 27.964393,
+  "provning": "okand",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domaine-dumetrier-vin-crama-506.html"
+  ],
+  "anmarkning": "Tel: +40"
+ },
+ {
+  "namn": "Domeniile Caraman",
+  "ort": "Murfatlar",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.domeniilecaraman.ro/",
+  "adress": "Loc. Murfatlar, Ferma nr. 4, CC 2296/6, Jud. Constanța",
+  "lat": 44.1667,
+  "lon": 28.407574,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-caraman-murfatlar-520.html"
+  ],
+  "anmarkning": "Tel: +40 758 630 630"
+ },
+ {
+  "namn": "Domeniile Mitroi",
+  "ort": "Valu",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.domeniilemitroi.ro/",
+  "adress": "Str. Viei, nr. 21, sat Valu lui Traian, com. Valu lui Traian, Constanța",
+  "lat": 44.1785153,
+  "lon": 28.4298126,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-mitroi-crama-murfatlar-542.html"
+  ],
+  "anmarkning": "Tel: 0729123429"
+ },
+ {
+  "namn": "Familia Vladoi",
+  "ort": "Siminoc",
+  "region": "Murfatlar",
+  "land": "RO",
+  "webb": "https://www.domeniulvladoi.ro/",
+  "adress": "Str. Murfatlar, nr. 14 B, Sat Siminoc, Loc. Murfatlar, Jud. Constanţa",
+  "lat": 44.169403,
+  "lon": 28.352409,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-vladoi-siminoc-103.html"
+  ]
+ },
+ {
+  "namn": "Beciul Domnesc",
+  "ort": "Odobești",
+  "region": "Odobești",
+  "land": "RO",
+  "adress": "Strada Beciul Domnesc nr. 2, Odobești, Jud. Vrancea",
+  "lat": 45.696496,
+  "lon": 27.179389,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/beciul-domnesc-vrancea-39.html"
+  ],
+  "osm": "w1144979449"
+ },
+ {
+  "namn": "Casa de Vinuri Vingex",
+  "ort": "Gura Calitei",
+  "region": "Odobești",
+  "land": "RO",
+  "webb": "https://www.vinuridemasa.ro/",
+  "adress": "Comuna Gura Calitei, Jud. Vrancea",
+  "lat": 45.3557521,
+  "lon": 27.611082,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vingex-casa-de-vinuri-271.html"
+  ]
+ },
+ {
+  "namn": "Crama Sarba - Odobesti",
+  "ort": "Jariştea",
+  "region": "Odobești",
+  "land": "RO",
+  "webb": "https://www.cramasarba.ro/",
+  "adress": "Sat. Vărsătura, Com. Jariştea, Jud. Vrancea",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-sarba-odobesti-195.html"
+  ],
+  "anmarkning": "Tel: +40 723 243 509",
+  "lat": 45.797452,
+  "lon": 27.054514,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Tenuta Odobesti",
+  "region": "Odobești",
+  "land": "RO",
+  "webb": "https://www.tenutaodobesti.com/",
+  "lat": 45.768314,
+  "lon": 27.065484,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-tenuta-odobesti-75.html"
+  ]
+ },
+ {
+  "namn": "Crama Velo",
+  "ort": "Vartescoiu",
+  "region": "Odobești",
+  "land": "RO",
+  "webb": "https://www.velowinery.com/",
+  "adress": "Com. Vartescoiu, Sat Vartescoiu, Jud. Vrancea",
+  "lat": 45.73829226806649,
+  "lon": 27.073185041800333,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-velo-563.html"
+  ]
+ },
+ {
+  "namn": "Crama X+Y",
+  "ort": "Beciu",
+  "region": "Odobești",
+  "land": "RO",
+  "adress": "Sat Beciu, Comuna Vârteșcoiu, Județul Vrancea",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-x+y-511.html"
+  ],
+  "lat": 45.37545,
+  "lon": 26.710728,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Zilberstein",
+  "ort": "Vartescoiu",
+  "region": "Odobești",
+  "land": "RO",
+  "webb": "https://teravin.ro/",
+  "adress": "Comuna Vartescoiu, Judeţul Vrancea",
+  "lat": 45.739081,
+  "lon": 27.073077,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-zilberstein-vin-275.html"
+  ]
+ },
+ {
+  "namn": "Domeniile Stanescu",
+  "ort": "Vârteșcoiu",
+  "region": "Odobești",
+  "land": "RO",
+  "adress": "Strada Mihai Mătăsaru, nr. 65, Localitatea Vârteșcoiu, Județul Vrancea",
+  "lat": 45.72991,
+  "lon": 27.073574,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-stanescu-moldova-cotesti-416.html"
+  ]
+ },
+ {
+  "namn": "7Arts Winery",
+  "ort": "Breasta",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.7artswinery.com/",
+  "adress": "Str. Principală, nr. 4, Comuna Breasta, Judetul Dolj",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/7arts-winery-392.html"
+  ],
+  "anmarkning": "Källan anger grova koordinater 44.35, 23.67",
+  "lat": 44.345535,
+  "lon": 23.672843,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Banul Craiovei",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.banulcraiovei.ro/",
+  "adress": "Str. Fagului, nr 6,",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-banul-craiovei-567.html"
+  ],
+  "anmarkning": "Tel: 0737026689",
+  "lat": 44.465865,
+  "lon": 26.036876,
+  "lage": "adress"
+ },
+ {
+  "namn": "Crama Corcova",
+  "ort": "Corcova",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.corcova.ro/",
+  "adress": "Str. Principală, Nr. 293, Sat Corcova, Jud. Mehedinți, 227125",
+  "lat": 44.698095,
+  "lon": 23.04775,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/corcova-winery-crama-jirov-mehedinti-27.html"
+  ],
+  "anmarkning": "Tel: +40 252 383 541"
+ },
+ {
+  "namn": "Crama Oprisor",
+  "ort": "Oprișor",
+  "region": "Oltenia",
+  "land": "RO",
+  "adress": "Loc. Oprișor, Jud. Mehedinți, 227335",
+  "lat": 44.2955765,
+  "lon": 23.0389083,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-oprisor-38.html"
+  ]
+ },
+ {
+  "namn": "Crama V.inc",
+  "ort": "Şoseaua Gării",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.vinc.ro/",
+  "adress": "Şoseaua Gării, Nr. 2, Motatei Gara, Jud. Dolj",
+  "lat": 44.0296196,
+  "lon": 23.2157987,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-v.inc-260.html"
+  ]
+ },
+ {
+  "namn": "Crama Vinaltus - Viile Almaj",
+  "ort": "Almaj",
+  "region": "Oltenia",
+  "land": "RO",
+  "adress": "Loc. Almaj, Jud. Dolj",
+  "lat": 44.44524909156578,
+  "lon": 23.698264007912023,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vinaltus-viile-almaj-530.html"
+  ],
+  "anmarkning": "Tel: +4"
+ },
+ {
+  "namn": "Domeniile Baniei",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.wine-segarcea.ro/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-baniei-innocentia-358.html"
+  ]
+ },
+ {
+  "namn": "Domeniul Catleya",
+  "ort": "Corcova",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.catleyawines.com/",
+  "adress": "Strada Principală 102, Corcova, Jud. Mehedinţi",
+  "lat": 44.696892911024314,
+  "lon": 23.05053949356079,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-catleya-freamat-120.html",
+   "https://revino.ro/turism-viticol/crame/domeniul-catleya-corcova-mehedinti.html"
+  ],
+  "anmarkning": "Tel: +40 741 281 611; revino.ro turism viticol: cazare, restaurant"
+ },
+ {
+  "namn": "Domeniul Coroanei Segarcea",
+  "ort": "Segarcea",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.domeniulcoroanei.com/",
+  "adress": "Str. Dealul Viilor, nr. 108, Loc. Segarcea, Jud. Dolj",
+  "lat": 44.1035195,
+  "lon": 23.720038,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-coroanei-segarcea-minima-moralia-principesa-margareta-13.html"
+  ],
+  "anmarkning": "Tel: +40 251 210 516",
+  "osm": "w753891547"
+ },
+ {
+  "namn": "Mosia Galicea Mare",
+  "ort": "Galicea Mare",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.galiceamare.com/",
+  "adress": "Str. Craiovei, nr. 141, Galicea Mare, Jud. Dolj",
+  "lat": 44.101596,
+  "lon": 23.340608,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/mosia-galicea-mare-362.html"
+  ]
+ },
+ {
+  "namn": "Vie Vin Vinju Mare",
+  "ort": "Vînju Mare",
+  "region": "Oltenia",
+  "land": "RO",
+  "webb": "https://www.vvm.ro/",
+  "adress": "Str. Unirii, nr. 2, Loc. Vînju Mare, Jud. Mehedinţi",
+  "lat": 44.4194596,
+  "lon": 22.8763223,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vinju-mare-73.html"
+  ]
+ },
+ {
+  "namn": "5 Cinci Coline",
+  "ort": "Panciu",
+  "region": "Panciu",
+  "land": "RO",
+  "webb": "https://www.grandvia.ro/",
+  "adress": "Str. Libertății, Nr. 102, Loc. Panciu, Jud. Vrancea",
+  "lat": 45.915998,
+  "lon": 27.089327,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/5-cinci-coline-407.html"
+  ]
+ },
+ {
+  "namn": "Domeniile Panciu",
+  "ort": "Țifești",
+  "region": "Panciu",
+  "land": "RO",
+  "webb": "https://www.domeniilepanciu.ro/",
+  "adress": "Comuna Țifești, Sat Sârbi, Jud. Vrancea",
+  "lat": 45.8771921,
+  "lon": 27.0606042,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-panciu-crama-vin-sagio-spumante-31.html",
+   "https://revino.ro/turism-viticol/crame/domeniile-panciu-moldova-vrancea-casapanciu-cazare-turismviticol.html"
+  ],
+  "anmarkning": "Tel: +40 728 900 497; revino.ro turism viticol: restaurant"
+ },
+ {
+  "namn": "Mosia Domneasca",
+  "ort": "Straoane",
+  "region": "Panciu",
+  "land": "RO",
+  "webb": "https://www.mosiadomneasca.ro/",
+  "adress": "Com. Straoane, Jud. Vrancea",
+  "lat": 45.56175,
+  "lon": 27.02466,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/mosia-domneasca-panciu-498.html"
+  ]
+ },
+ {
+  "namn": "Casa de Vinuri Zaig",
+  "ort": "Teaca",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.zaig.ro/",
+  "adress": "Loc. Teaca, nr. 93, Jud. Bistrița-Năsăud",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/casa-de-vinuri-zaig-teaca-transilvania-370.html"
+  ],
+  "anmarkning": "Tel: +40 727 225 330; Källan anger grova koordinater 46.92, 24.52",
+  "lat": 46.910552,
+  "lon": 24.506424,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Culpiu",
+  "ort": "Câmpenița",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.viileculpiului.com/",
+  "adress": "Ferma 4, sat Câmpenița, Jud.Mureș",
+  "lat": 46.6493,
+  "lon": 24.45871,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-culpiu-lechinta-transilvania-380.html"
+  ]
+ },
+ {
+  "namn": "Crama Frauendorf",
+  "ort": "Agârbiciu",
+  "region": "Transilvania",
+  "land": "RO",
+  "adress": "Sat Agârbiciu - 557026, FN, Jud. Sibiu",
+  "lat": 46.07492,
+  "lon": 24.2046,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-frauendorf-495.html"
+  ],
+  "anmarkning": "Tel: +40 740 198 626"
+ },
+ {
+  "namn": "Crama Gorgandin",
+  "ort": "Apoldu de Sus",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.gorgandin.ro/",
+  "adress": "Apoldu de Sus",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-gorgandin-sebes-apold-transilvania-384.html"
+  ],
+  "lat": 45.851076,
+  "lon": 23.823797,
+  "lage": "adress"
+ },
+ {
+  "namn": "Crama Jelna",
+  "ort": "Cetate",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.jelnatransilvania.ro/",
+  "adress": "Str. Petrișului, Com. Cetate, Loc. Satu Nou, Jud. Bistrița Năsăud",
+  "lat": 47.109945,
+  "lon": 24.58338,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-jelna-lechinta-transilvania-378.html",
+   "https://revino.ro/turism-viticol/crame/crama-jelna-amprenta-transilvaniei-cazare-degustari-vin-crama.html"
+  ],
+  "anmarkning": "Tel: +40 740 986 056; revino.ro turism viticol: cazare, restaurant"
+ },
+ {
+  "namn": "Crama Lechburg",
+  "ort": "Lechința",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.lechburg.com/",
+  "adress": "Str. Principală, nr. 334, Sat Lechința, Jud. Bistrița Năsăud",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-lechburg-lechinta-transilvania-381.html"
+  ],
+  "anmarkning": "Tel: +40 748 101 674; Källan anger grova koordinater 47.1, 24.21",
+  "lat": 46.473756,
+  "lon": 24.226535,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Liliac",
+  "ort": "Batoş",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.liliac.com/",
+  "adress": "Str.Liliac, Nr. 41A, Sat Batoş, Comuna Batoş, Jud. Mureş",
+  "lat": 46.888589,
+  "lon": 24.671324,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/liliac-crama-amb-36.html",
+   "https://revino.ro/turism-viticol/crame/crama-liliac-lechinta-mures-transilvania.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare"
+ },
+ {
+  "namn": "Crama Maier",
+  "ort": "Aiud",
+  "region": "Transilvania",
+  "land": "RO",
+  "adress": "Strada Transilvaniei, bl. A7, Ap.8, Aiud, Jud. Alba",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-maier-555.html"
+  ],
+  "lat": 46.310947,
+  "lon": 23.718706,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Papp Peter",
+  "ort": "Aiud",
+  "region": "Transilvania",
+  "land": "RO",
+  "adress": "Str. Avram Iancu, Nr. 56, Loc. Aiud, Jud.Alba",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-papp-peter-229.html"
+  ],
+  "anmarkning": "Tel: +40 751 088 643",
+  "lat": 46.310947,
+  "lon": 23.718706,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Takacs",
+  "ort": "Aiud",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.takacspince.ro/",
+  "adress": "Str. Protopop Iosif Pop, Nr. 2, Loc. Aiud, Jud. Alba",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/pivnita-takacs-crama-191.html"
+  ],
+  "anmarkning": "Tel: +40 762 207 490",
+  "lat": 46.310947,
+  "lon": 23.718706,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Telna",
+  "ort": "Ighiu",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.cramatelna.ro/",
+  "adress": "Țelna, nr. 225, Comuna Ighiu, Jud. Alba",
+  "lat": 46.1432292,
+  "lon": 23.5143629,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-telna-61.html"
+  ],
+  "anmarkning": "Tel: +40 743 530 133"
+ },
+ {
+  "namn": "Crama Valea Ascunsa",
+  "ort": "Teaca",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.transylvaniavinum.com/",
+  "adress": "Loc. Teaca, nr. 602A, Jud. Bistrița Năsăud",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-teaca-lechinta-transilvania-372.html"
+  ],
+  "anmarkning": "Källan anger grova koordinater 46.92, 24.52",
+  "lat": 46.910552,
+  "lon": 24.506424,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Vie-Vin Lechința",
+  "ort": "Lechința",
+  "region": "Transilvania",
+  "land": "RO",
+  "adress": "Str. Independenței, nr. 336, Lechința, Jud. Bistrța Năsăud",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vie-vin-lechinta-transilvania-379.html"
+  ],
+  "lat": 46.473756,
+  "lon": 24.226535,
+  "lage": "ort"
+ },
+ {
+  "namn": "Crama Villa Vinea",
+  "ort": "Mica",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.villavinea.com/",
+  "adress": "Sat Mica, Nr. 243, Jud. Mureș",
+  "lat": 46.367194,
+  "lon": 24.410111,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/villa-vinea-castel-vinum-46.html",
+   "https://revino.ro/turism-viticol/crame/crama-villa-vinea-transilvania.html"
+  ],
+  "anmarkning": "revino.ro turism viticol: cazare"
+ },
+ {
+  "namn": "Crama Vinea Apoldia Maior",
+  "ort": "Calea Mănăştur",
+  "region": "Transilvania",
+  "land": "RO",
+  "adress": "Calea Mănăştur, nr. 3-5, Cluj-Napoca, Juc. Cluj",
+  "lat": 45.84189,
+  "lon": 23.84271,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-vinea-apoldia-maior-517.html"
+  ],
+  "anmarkning": "Tel: +40 264 596 384"
+ },
+ {
+  "namn": "Crama la Salina",
+  "ort": "Turda",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.cramalasalina.ro/",
+  "adress": "Dealul Viilor, Nr. 10, Loc. Turda, Jud. Cluj",
+  "lat": 46.593475,
+  "lon": 23.777174,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/crama-la-salina-266.html"
+  ],
+  "anmarkning": "Tel: +40 364 110 464"
+ },
+ {
+  "namn": "Cramele Jidvei",
+  "ort": "Jidvei",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.jidvei.ro/",
+  "adress": "Str. Gării, nr. 45, loc. Jidvei, jud. Alba",
+  "lat": 46.2253935,
+  "lon": 24.0973426,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/jidvei-crama-mysterium-30.html"
+  ],
+  "anmarkning": "Tel: +40 258 881 881"
+ },
+ {
+  "namn": "Domeniile Vatra Roșia",
+  "ort": "Fizeșu Gherlii",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://cramavatrarosia.com/",
+  "adress": "Sat Fizeșu Gherlii, nr.9, jud. Cluj",
+  "lat": 47.01667,
+  "lon": 23.98333,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-vatra-rosia-385.html"
+  ]
+ },
+ {
+  "namn": "Domeniul Apoldium",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.apoldium.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniul-apoldium-519.html"
+  ],
+  "anmarkning": "Tel: +40 746 468 367"
+ },
+ {
+  "namn": "Domeniul Ciumbrud",
+  "ort": "Ciumbrud – Aiud F.N.",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.domeniileboieru.ro/",
+  "adress": "Ciumbrud – Aiud F.N.",
+  "lat": 46.307001,
+  "lon": 23.763767,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/domeniile-boieru-crama-vin-romanesc-cimbrud-79.html"
+  ]
+ },
+ {
+  "namn": "Pinviţele Logos - Crama Plebanos",
+  "ort": "Aiud",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.hotel-hostel-aiud.com/",
+  "adress": "Str. Bethlen Gabor, Nr.1, Loc. Aiud, Jud. Alba",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.crameromania.ro/crame/pinvitele-logos-230.html"
+  ],
+  "anmarkning": "Tel: +40 258 863 668",
+  "lat": 46.310947,
+  "lon": 23.718706,
+  "lage": "ort"
+ },
+ {
+  "namn": "Pivnita Sallai",
+  "ort": "Aiud-Ciumbrud",
+  "region": "Transilvania",
+  "land": "RO",
+  "adress": "Str. Progresului, Nr. 19, Loc. Aiud-Ciumbrud, Jud. Alba",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/pivnita-sallai-crama-284.html"
+  ],
+  "lat": 46.308096,
+  "lon": 23.762224,
+  "lage": "ort"
+ },
+ {
+  "namn": "Pivnita Savu",
+  "ort": "Ciumbrud",
+  "region": "Transilvania",
+  "land": "RO",
+  "webb": "https://www.pivnitasavu.com/",
+  "adress": "Ciumbrud, Str. Arinilor FN, Jud. Alba 515202",
+  "lat": 46.3034778,
+  "lon": 23.7638644,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.crameromania.ro/crame/pivnita-savu-vin-romanesc-crama-265.html"
+  ]
+ }
+]

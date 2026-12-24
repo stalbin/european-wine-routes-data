@@ -1,0 +1,1581 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:33:20Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 567113259,
+  "lat": 48.5980359,
+  "lon": 18.0786184,
+  "tags": {
+    "contact:email": "pivnicatesare@gmail.com",
+    "contact:phone": "+421 905 560 341",
+    "craft": "winery",
+    "name": "Pivnica Tesáre",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa 08:00-12:00",
+    "website": "http://www.vino.tym.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 849853686,
+  "lat": 48.4568030,
+  "lon": 21.6784463,
+  "tags": {
+    "craft": "winery",
+    "name": "Tokaj Macik Winery",
+    "shop": "wine",
+    "tourism": "guest_house",
+    "website": "http://tokajmacik.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 849854311,
+  "lat": 48.4565252,
+  "lon": 21.6800376,
+  "tags": {
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 849854331,
+  "lat": 48.4636207,
+  "lon": 21.6441323,
+  "tags": {
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 2208363406,
+  "lat": 48.3023575,
+  "lon": 17.3544569,
+  "tags": {
+    "addr:city": "Šenkvice",
+    "addr:conscriptionnumber": "1002",
+    "addr:country": "SK",
+    "addr:housenumber": "1002/57",
+    "addr:postcode": "900 81",
+    "addr:street": "Nádražná",
+    "addr:streetnumber": "57",
+    "contact:email": "vino@karpatskaperla.sk",
+    "contact:phone": "+421 33 64 96 855",
+    "craft": "winery",
+    "name": "Karpatská perla",
+    "opening_hours": "Tu-Th 09:00-17:00; Fr 09:00-19:00; Sa 09:00-14:00",
+    "website": "https://www.karpatskaperla.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 2208370925,
+  "lat": 48.3003883,
+  "lon": 17.3506470,
+  "tags": {
+    "addr:city": "Šenkvice",
+    "addr:housenumber": "55",
+    "addr:postcode": "90081",
+    "addr:street": "Nádražná",
+    "contact:email": "vino@carpatediem.sk",
+    "contact:facebook": "https://www.facebook.com/carpatediem/",
+    "contact:instagram": "https://www.instagram.com/carpatediem/",
+    "contact:phone": "+421 903 685 288",
+    "craft": "winery",
+    "name": "CARPATE DIEM",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+    "website": "https://carpatediem.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 3317639513,
+  "lat": 48.3011625,
+  "lon": 17.3435335,
+  "tags": {
+    "craft": "winery",
+    "name": "BOVINEL s.r.o.",
+    "shop": "wine",
+    "website": "https://www.bovinel.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 3681319829,
+  "lat": 48.2006295,
+  "lon": 19.3496111,
+  "tags": {
+    "craft": "winery",
+    "name": "Agro - Movino"
+  }
+},
+{
+  "type": "node",
+  "id": 3918735785,
+  "lat": 49.0813799,
+  "lon": 19.3053985,
+  "tags": {
+    "craft": "winery",
+    "name": "MMsmoothie"
+  }
+},
+{
+  "type": "node",
+  "id": 4859322078,
+  "lat": 48.3686541,
+  "lon": 17.3398054,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinárstvo Ján & René Pretzelmayer",
+    "website": "https://www.pretzelmayer.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 6313094239,
+  "lat": 48.4661916,
+  "lon": 21.6760080,
+  "tags": {
+    "craft": "winery",
+    "email": "odbyt@ostrozovic.sk",
+    "name": "Ostrožovič",
+    "operator": "Ostrožovič spol. s r.o.",
+    "phone": "+421 56 679 3322",
+    "website": "https://www.ostrozovic.sk/",
+    "wine:region": "Tokaj"
+  }
+},
+{
+  "type": "node",
+  "id": 6480179212,
+  "lat": 48.8347743,
+  "lon": 18.2641032,
+  "tags": {
+    "craft": "winery",
+    "name": "Pestovateľská pálenica"
+  }
+},
+{
+  "type": "node",
+  "id": 6606213649,
+  "lat": 48.5597399,
+  "lon": 18.1831597,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinoteka"
+  }
+},
+{
+  "type": "node",
+  "id": 6762120320,
+  "lat": 48.2063350,
+  "lon": 17.1404629,
+  "tags": {
+    "addr:city": "Bratislava",
+    "addr:housenumber": "9536/25",
+    "addr:postcode": "831 06",
+    "addr:street": "Vtáčiková cesta",
+    "craft": "winery",
+    "email": "info@vinohulansky.sk",
+    "name": "Víno Hulanský",
+    "opening_hours": "Fr-Sa 17:00-22:00; Su16:00-21:00",
+    "operator": "HULANSKÝ, s.r.o.",
+    "phone": "+421 948 488 988",
+    "website": "https://www.vinohulansky.sk"
+  }
+},
+{
+  "type": "node",
+  "id": 6835370243,
+  "lat": 48.4682190,
+  "lon": 21.6806581,
+  "tags": {
+    "craft": "winery",
+    "name": "Vdovjak"
+  }
+},
+{
+  "type": "node",
+  "id": 6974241916,
+  "lat": 48.4218318,
+  "lon": 17.5040370,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/RodinneVinarstvoMagula/",
+    "contact:instagram": "https://www.instagram.com/vinomagula/",
+    "craft": "winery",
+    "description": "Natural wine producer. Small family winery making natural wines exclusively from own, organically farmed vineyards.",
+    "email": "vino@vinomagula.sk",
+    "name": "MAGULA rodinné vinárstvo",
+    "name:en": "MAGULA family winery",
+    "operator": "VINO MAGULA, s.r.o.",
+    "phone": "+421 905 645 520",
+    "website": "https://www.vinomagula.sk"
+  }
+},
+{
+  "type": "node",
+  "id": 7446168710,
+  "lat": 48.8260117,
+  "lon": 17.2422907,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/Ovocin%C3%A1r-Hrehor-s-ro-1068534183190737/",
+    "craft": "winery",
+    "email": "uovocinara@uovocinara.sk",
+    "name": "Ovocinár Hrehor",
+    "operator": "Ovocinár Hrehor s.r.o.",
+    "phone": "+421 903 247 615",
+    "website": "https://ovocinarhrehor.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 7798468044,
+  "lat": 48.4568275,
+  "lon": 21.6793585,
+  "tags": {
+    "contact:email": "2003begi@gmail.com",
+    "craft": "winery",
+    "name": "Gazdovská pivnica rodina Begalová",
+    "phone": "+421905319790",
+    "phone:mobile": "+421905428657"
+  }
+},
+{
+  "type": "node",
+  "id": 8318989141,
+  "lat": 48.1855124,
+  "lon": 18.2049126,
+  "tags": {
+    "craft": "winery",
+    "name": "J&P Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 8599011428,
+  "lat": 47.8310658,
+  "lon": 18.8222541,
+  "tags": {
+    "addr:city": "Chľaba",
+    "addr:housenumber": "711",
+    "addr:place": "Chľaba",
+    "addr:postcode": "94365",
+    "contact:facebook": "https://www.facebook.com/vilagiwinery/",
+    "contact:instagram": "https://www.instagram.com/vilagi_winery/",
+    "craft": "winery",
+    "email": "info@vilagiwinery.sk",
+    "name": "Világi Winery",
+    "phone": "+421 908 901 209",
+    "website": "https://www.vilagiwinery.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8757477918,
+  "lat": 48.1661369,
+  "lon": 18.8976994,
+  "tags": {
+    "craft": "winery",
+    "name": "Pivnica u Sľúkov",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 8757477919,
+  "lat": 48.1663869,
+  "lon": 18.8982915,
+  "tags": {
+    "check_date": "2023-08-05",
+    "craft": "winery",
+    "mobile": "+421908808146",
+    "name": "Pivnica u Gunárovcov",
+    "phone": "+421907174350",
+    "source": "survey",
+    "website": "https://vinohradnik.sk/wordpress/?page_id=326",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8757477920,
+  "lat": 48.1661043,
+  "lon": 18.8986575,
+  "tags": {
+    "craft": "winery",
+    "email": "martin.osust@gmail.com",
+    "mobile": "+421915833085",
+    "name": "Pivnica u Ošustov",
+    "source": "survey",
+    "website": "https://vinohradnik.sk/?page_id=370",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8871641287,
+  "lat": 48.3309224,
+  "lon": 17.5992740,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinárstvo Blaho"
+  }
+},
+{
+  "type": "node",
+  "id": 8871641288,
+  "lat": 48.3278851,
+  "lon": 17.5990742,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinárstvo Čapičík"
+  }
+},
+{
+  "type": "node",
+  "id": 8938634018,
+  "lat": 48.2907399,
+  "lon": 17.3553597,
+  "tags": {
+    "addr:city": "Šenkvice",
+    "addr:housenumber": "75",
+    "addr:postcode": "900 81",
+    "addr:street": "Glogovec",
+    "craft": "winery",
+    "name": "Kozara s.r.o.",
+    "phone": "+421 903 433 234",
+    "website": "https://www.kozara.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9251650871,
+  "lat": 48.2663298,
+  "lon": 17.3098351,
+  "tags": {
+    "craft": "winery",
+    "name": "Cintavý & Pisarčík",
+    "opening_hours": "Mo-Fr 16:00-18:00; Sa,Su 10:00-12:00",
+    "shop": "wine",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9587837573,
+  "lat": 48.3452983,
+  "lon": 18.7098108,
+  "tags": {
+    "craft": "winery",
+    "email": "boriskysel@gmail.com",
+    "name": "Vínna pivnica Kyseľ",
+    "phone": "+421907789514",
+    "website": "https://vinaripukanec.sk/vinari/vinna-pivnica-kysel"
+  }
+},
+{
+  "type": "node",
+  "id": 9643429482,
+  "lat": 48.2550279,
+  "lon": 18.3587829,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/VinoTajna/",
+    "contact:instagram": "https://www.instagram.com/vinotajna/",
+    "craft": "winery",
+    "email": "info@vinotajna.sk",
+    "name": "Tajna Vineyards & Winery",
+    "phone": "+421 903 486 356",
+    "website": "https://www.vinotajna.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9666111907,
+  "lat": 48.9783138,
+  "lon": 21.2451631,
+  "tags": {
+    "craft": "winery",
+    "name": "EURO CENTER TRADE, s. r. o.",
+    "website": "https://www.drinks24.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9823478304,
+  "lat": 48.2210183,
+  "lon": 17.1556772,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "food": "yes",
+    "heating": "no",
+    "lit": "yes",
+    "name": "Vinica Tále",
+    "operator": "Račanský vinohradnícky chodník",
+    "seasonal": "yes",
+    "website": "https://www.facebook.com/Račanský-vinohradnícky-chodník-254161585294709"
+  }
+},
+{
+  "type": "node",
+  "id": 9823478306,
+  "lat": 48.2237975,
+  "lon": 17.1620527,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "food": "yes",
+    "heating": "no",
+    "lit": "no",
+    "name": "Vinica Mautnáre",
+    "operator": "Vinárstvo Križanovič",
+    "seasonal": "yes",
+    "website": "https://www.facebook.com/profile.php?id=100057257057429"
+  }
+},
+{
+  "type": "node",
+  "id": 9864830456,
+  "lat": 48.9929412,
+  "lon": 21.2424955,
+  "tags": {
+    "craft": "winery",
+    "level": "-1",
+    "name": "Matyšák Shop",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+421 908 383 132",
+    "website": "https://www.vinomatysak.sk/o-nas/matysak-shop/"
+  }
+},
+{
+  "type": "node",
+  "id": 9919972332,
+  "lat": 48.3834064,
+  "lon": 17.7966848,
+  "tags": {
+    "craft": "winery",
+    "name": "Reva Bojničky, a.s."
+  }
+},
+{
+  "type": "node",
+  "id": 10025956943,
+  "lat": 48.4651275,
+  "lon": 21.6532621,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinárstvo u Koňa",
+    "phone": "+421 905 844 966",
+    "website": "https://www.vinarstvoukona.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10082403951,
+  "lat": 48.8655956,
+  "lon": 18.8599134,
+  "tags": {
+    "check_date": "2026-05-23",
+    "craft": "winery",
+    "name": "Pavlitta"
+  }
+},
+{
+  "type": "node",
+  "id": 10203606435,
+  "lat": 48.2911166,
+  "lon": 17.2684647,
+  "tags": {
+    "craft": "winery",
+    "level": "-1",
+    "name": "Zámocké vinárstvo Pezinok",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+421 337989070",
+    "website": "https://www.zamockevinarstvo.sk/sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10278056656,
+  "lat": 48.2473215,
+  "lon": 17.2100155,
+  "tags": {
+    "addr:city": "Svätý Jur",
+    "addr:housenumber": "3",
+    "addr:postcode": "90021",
+    "addr:street": "Zuby",
+    "contact:facebook": "https://www.facebook.com/vinarstvodubovskygrancic",
+    "contact:instagram": "https://www.instagram.com/vinarstvo_dubovskygrancic/",
+    "craft": "winery",
+    "email": "obchod@dubovskygrancic.sk",
+    "name": "Dubovský & Grančič",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00",
+    "phone": "+421 905 607 379",
+    "website": "https://www.dubovskygrancic.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10872871300,
+  "lat": 48.8168635,
+  "lon": 17.2155440,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/kralicianora",
+    "craft": "winery",
+    "email": "info@kralicianora.sk",
+    "name": "Králičia nora",
+    "phone": "+421 910 691 746"
+  }
+},
+{
+  "type": "node",
+  "id": 10974833935,
+  "lat": 48.7521943,
+  "lon": 21.8991867,
+  "tags": {
+    "craft": "winery",
+    "name": "Víno Levice"
+  }
+},
+{
+  "type": "node",
+  "id": 11012803492,
+  "lat": 48.4295967,
+  "lon": 17.8012210,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 11021462042,
+  "lat": 48.2524943,
+  "lon": 17.2114314,
+  "tags": {
+    "contact:email": "jurskevino@gmail.com",
+    "contact:facebook": "https://www.facebook.com/vinosmelko/",
+    "contact:phone": "+421 902 729 003",
+    "craft": "winery",
+    "name": "Víno Šmelko",
+    "website": "https://www.jurskevino.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11042396934,
+  "lat": 48.3129214,
+  "lon": 18.1103917,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinotéka a pivotéka Pivnička",
+    "phone": "+421948887885",
+    "source": "survey",
+    "website": "https://linktr.ee/nitrapivnicka"
+  }
+},
+{
+  "type": "node",
+  "id": 11182755790,
+  "lat": 48.4226510,
+  "lon": 21.7583141,
+  "tags": {
+    "contact:email": "info@meagrati.sk",
+    "contact:phone": "+421 915 333 707",
+    "craft": "winery",
+    "name": "Mea Grati",
+    "website": "https://www.meagrati.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11302199206,
+  "lat": 48.6899426,
+  "lon": 21.2830180,
+  "tags": {
+    "check_date": "2026-07-16",
+    "craft": "winery",
+    "name": "Sudové víno",
+    "opening_hours": "Mo-Th 14:30-18:00; Fr 12:00-18:00; Sa 09:00-11:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11341493785,
+  "lat": 48.2683338,
+  "lon": 17.2426902,
+  "tags": {
+    "addr:city": "Pezinok",
+    "addr:conscriptionnumber": "5356",
+    "addr:country": "SK",
+    "addr:housenumber": "5356/263",
+    "addr:postcode": "90203",
+    "addr:street": "Myslenická",
+    "addr:streetnumber": "263",
+    "addr:suburb": "Myslenice",
+    "craft": "winery",
+    "name": "Adam Sýkora",
+    "opening_hours": "Tu-Th 09:00-17:00; Fr 09:00-19:00; Sa 09:00-14:00",
+    "operator": "Sykora Fine Wines",
+    "phone": "+421 915 222 118",
+    "ref:minvskaddress": "582625A",
+    "source:addr": "minvskaddress 2023-11",
+    "website": "https://www.sykorafinewines.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11639283202,
+  "lat": 48.1760758,
+  "lon": 17.1201834,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinohradníctvo a vinárstvo Vladár a syn",
+    "website": "https://vinohrady-vladar.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11816730086,
+  "lat": 48.3095424,
+  "lon": 19.0225820,
+  "tags": {
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 11816730087,
+  "lat": 48.3094685,
+  "lon": 19.0228547,
+  "tags": {
+    "addr:housenumber": "66",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100062782584105",
+    "craft": "winery",
+    "email": "darina@vinoodfrancuza.sk",
+    "name": "Víno od Francúza",
+    "phone": "+421 915 693 814",
+    "website": "https://www.vinoodfrancuza.sk/sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11850188092,
+  "lat": 48.5948494,
+  "lon": 18.8523796,
+  "tags": {
+    "craft": "winery",
+    "name": "Tokajík"
+  }
+},
+{
+  "type": "node",
+  "id": 11869962276,
+  "lat": 48.3359622,
+  "lon": 17.3108812,
+  "tags": {
+    "addr:city": "Modra",
+    "addr:housenumber": "68",
+    "addr:postcode": "90001",
+    "addr:street": "Štúrova",
+    "craft": "winery",
+    "name": "Fedor Malík a syn",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00",
+    "phone": "+421 903 587 447",
+    "website": "https://www.fedormalik.sk"
+  }
+},
+{
+  "type": "node",
+  "id": 11931566318,
+  "lat": 48.2934000,
+  "lon": 17.2694309,
+  "tags": {
+    "contact:email": "eduardsatko@gmail.com",
+    "craft": "winery",
+    "name": "Víno Satko",
+    "phone": "+421 905 696 397"
+  }
+},
+{
+  "type": "node",
+  "id": 11937410561,
+  "lat": 48.4006308,
+  "lon": 21.7361149,
+  "tags": {
+    "craft": "winery",
+    "name": "Chateau Viničky",
+    "website": "https://www.vino-tokaj.sk/sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11937432470,
+  "lat": 48.3977321,
+  "lon": 21.7310844,
+  "tags": {
+    "craft": "winery",
+    "name": "Pivnica u Balogha"
+  }
+},
+{
+  "type": "node",
+  "id": 12098450551,
+  "lat": 48.1630359,
+  "lon": 18.1580502,
+  "tags": {
+    "contact:email": "vinarstvo@komjathi.sk",
+    "contact:phone": "+421 903 520 467",
+    "craft": "winery",
+    "name": "Zelený domček Komjathi",
+    "website": "https://komjathi.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12223167760,
+  "lat": 48.2537926,
+  "lon": 18.2819599,
+  "tags": {
+    "craft": "winery",
+    "email": "martin.ondrusek02@gmail.com",
+    "name": "Víno Ondrušek",
+    "phone": "+421 910 956 516",
+    "website": "https://www.facebook.com/vinoondrusek"
+  }
+},
+{
+  "type": "node",
+  "id": 12223167761,
+  "lat": 48.2538456,
+  "lon": 18.2892201,
+  "tags": {
+    "craft": "winery",
+    "name": "Archív Vín"
+  }
+},
+{
+  "type": "node",
+  "id": 12223167762,
+  "lat": 48.2532323,
+  "lon": 18.2880399,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinárstvo Prédium"
+  }
+},
+{
+  "type": "node",
+  "id": 12237788842,
+  "lat": 48.2085706,
+  "lon": 18.9195192,
+  "tags": {
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 12578338248,
+  "lat": 48.1781805,
+  "lon": 17.3458719,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/kralicianora",
+    "craft": "winery",
+    "email": "info@kralicianora.sk",
+    "name": "Králičia nora",
+    "phone": "+421 910 691 746"
+  }
+},
+{
+  "type": "node",
+  "id": 12659512230,
+  "lat": 48.2085373,
+  "lon": 18.9196591,
+  "tags": {
+    "craft": "winery",
+    "name": "Vínna pivnica",
+    "note": "maybe find proper tagging?"
+  }
+},
+{
+  "type": "node",
+  "id": 12714320538,
+  "lat": 48.4059088,
+  "lon": 21.7491451,
+  "tags": {
+    "contact:email": "csoma@tokajgold.sk",
+    "contact:phone": "+421 905 430 545",
+    "craft": "winery",
+    "name": "Tokaj Gold",
+    "website": "https://majerbara.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12830170773,
+  "lat": 47.9925186,
+  "lon": 17.6202713,
+  "tags": {
+    "craft": "winery",
+    "name": "VinoBro & Co."
+  }
+},
+{
+  "type": "node",
+  "id": 12844665003,
+  "lat": 48.7581555,
+  "lon": 21.9203956,
+  "tags": {
+    "craft": "winery",
+    "level": "0",
+    "name": "Koštovka"
+  }
+},
+{
+  "type": "node",
+  "id": 12917536322,
+  "lat": 48.3839952,
+  "lon": 21.7618600,
+  "tags": {
+    "craft": "winery",
+    "email": "info@vecsey.eu",
+    "image": "https://backend.freemap.sk/gallery/pictures/665700/image",
+    "mobile": "+421 915 933 008",
+    "name": "Vécsey chateau",
+    "website": "http://vecsey.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 13074190603,
+  "lat": 48.1924139,
+  "lon": 17.7359681,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/profile.php?id=61553120945234",
+    "craft": "winery",
+    "email": "esterhazygalanta@gmail.com",
+    "internet_access": "wlan",
+    "name": "Esterházy",
+    "opening_hours": "Mo-Th 08:00-22:00; Fr,Sa 08:00-24:00; Su 09:00-22:00",
+    "operator": "ESTERHÁZY GALANTA s.r.o.",
+    "outdoor_seating": "yes",
+    "phone": "+421 904 217 217",
+    "source": "survey",
+    "website": "https://www.esterhazygalanta.sk/vinaren"
+  }
+},
+{
+  "type": "node",
+  "id": 13238855174,
+  "lat": 48.3436099,
+  "lon": 18.7114079,
+  "tags": {
+    "craft": "winery",
+    "fixme": "position",
+    "name": "Vinárstvo Peter Klinko",
+    "website": "https://vinaripukanec.sk/vinari/peter-klinko/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238855178,
+  "lat": 48.3487676,
+  "lon": 18.7127785,
+  "tags": {
+    "craft": "winery",
+    "email": "najpivnica@gmail.com",
+    "name": "Najväčšia vínna pivnica v Pukanci, Ján Rosenberger",
+    "operator": "Ján Rosenberger",
+    "phone": "+421 903 419 770",
+    "website": "https://vinaripukanec.sk/vinari/najvacsia-vinna-pivnica/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238855191,
+  "lat": 48.3461343,
+  "lon": 18.7081464,
+  "tags": {
+    "craft": "winery",
+    "email": "s.krizan1976@gmail.com",
+    "name": "Vinárstvo Križan",
+    "operator": "Stanislav Križan",
+    "phone": "+421905632750",
+    "website": "https://vinaripukanec.sk/vinari/stano-krizan/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238855192,
+  "lat": 48.3438925,
+  "lon": 18.7068401,
+  "tags": {
+    "craft": "winery",
+    "email": "ballon.dano@gmail.com",
+    "fixme": "position",
+    "name": "Vinárstvo Daniel Ballon",
+    "operator": "Daniel Ballon",
+    "website": "https://vinaripukanec.sk/vinari/daniel-ballon/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238855193,
+  "lat": 48.3446894,
+  "lon": 18.7071231,
+  "tags": {
+    "craft": "winery",
+    "email": "andrejkurti@hotmail.sk",
+    "fixme": "position",
+    "name": "Vinárstvo Andrej Kurti",
+    "operator": "Andrej Kurti",
+    "phone": "+421944389277",
+    "website": "https://vinaripukanec.sk/vinari/andrej-kurti/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238855194,
+  "lat": 48.3470296,
+  "lon": 18.7067607,
+  "tags": {
+    "craft": "winery",
+    "email": "jozef.blaho1946@gmail.com",
+    "name": "Vinárstvo Jozef Blaho",
+    "operator": "Jozef Blaho",
+    "phone": "+421904195707",
+    "website": "https://vinaripukanec.sk/vinari/jozef-blaho/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238877001,
+  "lat": 48.3449089,
+  "lon": 18.7071090,
+  "tags": {
+    "craft": "winery",
+    "email": "ladislav.hruskovic@drevenesudy.sk",
+    "name": "Vinárstvo Pivnica pod orechom, Ladislav Hruškovič",
+    "operator": "Ladislav Hruškovič",
+    "phone": "+421 908 683 423",
+    "website": "http://www.drevenesudy.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238877002,
+  "lat": 48.3458838,
+  "lon": 18.7103820,
+  "tags": {
+    "craft": "winery",
+    "email": "chlebo.freelancer@gmail.com",
+    "name": "Víno z Vajrabu, Štefan Chlebo",
+    "operator": "Štefan Chlebo",
+    "phone": "+421949695622",
+    "website": "https://vinaripukanec.sk/vinari/vino-z-vajrabu/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238877003,
+  "lat": 48.3464103,
+  "lon": 18.7050414,
+  "tags": {
+    "craft": "winery",
+    "email": "kalt.winery@gmail.com",
+    "name": "Kalt wine",
+    "website": "https://www.kalt.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13238877030,
+  "lat": 48.3453517,
+  "lon": 18.7104504,
+  "tags": {
+    "craft": "winery",
+    "email": "ivan.foltan@azet.sk",
+    "name": "Villa Graca",
+    "operator": "Ivan Foltán",
+    "phone": "+421 903 833 176",
+    "website": "https://vinaripukanec.sk/vinari/pivnica-villa-graca/"
+  }
+},
+{
+  "type": "node",
+  "id": 13417925441,
+  "lat": 48.5949490,
+  "lon": 18.8435252,
+  "tags": {
+    "addr:housenumber": "13",
+    "addr:street": "Novomeského",
+    "craft": "winery",
+    "name": "Tokaj",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 08:00-12:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13845620412,
+  "lat": 47.8307096,
+  "lon": 18.7324975,
+  "tags": {
+    "craft": "winery",
+    "name": "Pivnica Kövesd Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 13845620413,
+  "lat": 47.8308226,
+  "lon": 18.7321743,
+  "tags": {
+    "craft": "winery",
+    "name": "BM Wine"
+  }
+},
+{
+  "type": "node",
+  "id": 13845620414,
+  "lat": 47.8314271,
+  "lon": 18.7312925,
+  "tags": {
+    "craft": "winery",
+    "name": "Korvin pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 13899692473,
+  "lat": 48.5958751,
+  "lon": 20.6687037,
+  "tags": {
+    "capacity": "50",
+    "name": "Granárium",
+    "tourism": "wine_cellar",
+    "website": "https://www.granarium.sk/vinna-pivnica/"
+  }
+},
+{
+  "type": "node",
+  "id": 13985048001,
+  "lat": 49.2100596,
+  "lon": 18.7662050,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14080158432,
+  "lat": 48.3317007,
+  "lon": 17.3047978,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinotéka Juran"
+  }
+},
+{
+  "type": "node",
+  "id": 14188555419,
+  "lat": 48.0041773,
+  "lon": 18.2980973,
+  "tags": {
+    "craft": "winery",
+    "email": "info@eoswine.sk",
+    "name": "ÉÓS wine Dvory",
+    "opening_hours": "Mo-Fr 07:00-15:00",
+    "phone": "+421 918 673 860",
+    "website": "https://eoswine.sk/"
+  }
+},
+{
+  "type": "node",
+  "id": 14258085426,
+  "lat": 48.2942483,
+  "lon": 17.2132063,
+  "tags": {
+    "addr:city": "Limbach",
+    "addr:housenumber": "38",
+    "addr:postcode": "90091",
+    "addr:street": "Silvánska",
+    "craft": "winery",
+    "name": "Víno Straka",
+    "operator": "Víno Straka",
+    "phone": "+421 911 787 154",
+    "website": "https://www.vinostraka.sk"
+  }
+},
+{
+  "type": "node",
+  "id": 14359749303,
+  "lat": 48.7241730,
+  "lon": 21.2590164,
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/patinokosice/",
+    "craft": "winery",
+    "name": "PATINO",
+    "opening_hours": "Mo off; Tu-Fr 15:00-23:00; Fr 15:00-01:00; Sa 16:00-01:00; Su off"
+  }
+},
+{
+  "type": "way",
+  "id": 23799277,
+  "center": {
+    "lat": 47.8666717,
+    "lon": 18.2087467
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Villa Vino Rača"
+  }
+},
+{
+  "type": "way",
+  "id": 58503660,
+  "center": {
+    "lat": 47.8951268,
+    "lon": 17.7831798
+  },
+  "tags": {
+    "addr:city": "Okoč",
+    "addr:housenumber": "19",
+    "addr:postcode": "930 28",
+    "addr:street": "Vinohradská",
+    "addr:streetnumber": "19",
+    "building": "industrial",
+    "building:levels": "2",
+    "craft": "winery",
+    "import": "budovy201004",
+    "name": "SANVIN",
+    "source": "kapor2"
+  }
+},
+{
+  "type": "way",
+  "id": 59154800,
+  "center": {
+    "lat": 48.1819511,
+    "lon": 17.7249177
+  },
+  "tags": {
+    "addr:city": "Galanta",
+    "addr:conscriptionnumber": "1551",
+    "addr:country": "SK",
+    "addr:housenumber": "1551/31",
+    "addr:postcode": "92401",
+    "addr:street": "Matúškovská cesta",
+    "addr:streetnumber": "31",
+    "addr:suburb": "Galanta",
+    "building": "yes",
+    "craft": "winery",
+    "email": "vinorum@promitor.sk",
+    "import": "budovy201004",
+    "internet_access": "wlan",
+    "name": "Promitor Vinorum",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Promitor s.r.o.",
+    "payment:apple_pay": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:cryptocurrencies": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "payment:visa_electron": "yes",
+    "phone": "+421902955708",
+    "product": "wine;mineral_water;grape_juice",
+    "ref:minvskaddress": "710065883A",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2023-09",
+    "website": "https://promitor-vinorum.sk",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 61253002,
+  "center": {
+    "lat": 48.7012899,
+    "lon": 17.7874049
+  },
+  "tags": {
+    "addr:city": "Čachtice",
+    "addr:conscriptionnumber": "595",
+    "addr:country": "SK",
+    "addr:housenumber": "595/105",
+    "addr:postcode": "91621",
+    "addr:street": "Malinovského",
+    "addr:streetnumber": "105",
+    "building": "yes",
+    "craft": "winery",
+    "import": "budovy201004",
+    "name": "PD Čachtice - podniková predajňa",
+    "ref:minvskaddress": "7101607755",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-06",
+    "website": "https://www.cachtickechotare.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 149567176,
+  "center": {
+    "lat": 48.4558075,
+    "lon": 21.6792477
+  },
+  "tags": {
+    "addr:city": "Malá Tŕňa",
+    "addr:conscriptionnumber": "215",
+    "addr:country": "SK",
+    "addr:housenumber": "215/1",
+    "addr:postcode": "07682",
+    "addr:street": "Medzipivničná",
+    "addr:streetnumber": "1",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tokaj & CO",
+    "ref:minvskaddress": "7100346330",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-12",
+    "website": "https://tokaj.sk"
+  }
+},
+{
+  "type": "way",
+  "id": 167448625,
+  "center": {
+    "lat": 48.4221200,
+    "lon": 18.4070608
+  },
+  "tags": {
+    "addr:city": "Topoľčianky",
+    "addr:housenumber": "31",
+    "addr:street": "Cintorínska",
+    "addr:streetnumber": "31",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Vinárske závody Topoľčianky",
+    "website": "https://www.vinotop.sk"
+  }
+},
+{
+  "type": "way",
+  "id": 232632865,
+  "center": {
+    "lat": 47.9335258,
+    "lon": 18.3934493
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Château Rúbaň",
+    "operator": "Vienna DC, a.s.",
+    "website": "https://www.vinoruban.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 267373873,
+  "center": {
+    "lat": 48.1333050,
+    "lon": 18.7126884
+  },
+  "tags": {
+    "addr:city": "Hontianska Vrbica",
+    "addr:conscriptionnumber": "321",
+    "addr:country": "SK",
+    "addr:housenumber": "321",
+    "addr:place": "Hontianska Vrbica",
+    "addr:postcode": "93555",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Sliačan & Ivanický winery",
+    "ref:minvskaddress": "700155818A",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 313549641,
+  "center": {
+    "lat": 48.8350348,
+    "lon": 17.2583281
+  },
+  "tags": {
+    "addr:city": "Skalica",
+    "addr:conscriptionnumber": "4214",
+    "addr:country": "SK",
+    "addr:housenumber": "4214",
+    "addr:place": "Skalica",
+    "addr:postcode": "90901",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@vinohladky.sk",
+    "name": "Víno Hladký",
+    "operator": "HLAKOV, s.r.o.",
+    "phone": "+421 903 522 762",
+    "ref:minvskaddress": "10620940",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-07",
+    "website": "https://www.vinohladky.sk"
+  }
+},
+{
+  "type": "way",
+  "id": 319312419,
+  "center": {
+    "lat": 48.4538283,
+    "lon": 17.8112891
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "U MEliša",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 419905555,
+  "center": {
+    "lat": 48.3018483,
+    "lon": 17.2573050
+  },
+  "tags": {
+    "building": "yes",
+    "contact:email": "domcek@pavelkavino.sk",
+    "contact:facebook": "https://www.facebook.com/domcekcelestin/",
+    "contact:phone": "+421 904 690 355",
+    "craft": "winery",
+    "name": "Vinohradnícky domček Celestín",
+    "operator": "VPS – Vinohradníctvo PAVELKA A SYN, s.r.o.",
+    "website": "https://www.pavelkavino.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 457233482,
+  "center": {
+    "lat": 47.8026181,
+    "lon": 18.4402590
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinárstvo Vintop Karkó",
+    "source": "Mapbox satellite",
+    "website": "http://www.vintop-karko.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 486236938,
+  "center": {
+    "lat": 48.3891907,
+    "lon": 17.5612425
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Víno Mrva&Stanko",
+    "source": "guess from bing",
+    "website": "https://www.mrvastanko.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 614501143,
+  "center": {
+    "lat": 48.2854150,
+    "lon": 17.7368105
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Hubert J.E.",
+    "website": "https://www.hubertsekt.sk"
+  }
+},
+{
+  "type": "way",
+  "id": 636668352,
+  "center": {
+    "lat": 48.2136608,
+    "lon": 17.1526569
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Villa Vino Rača",
+    "website": "https://www.villavinoraca.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 699137553,
+  "center": {
+    "lat": 48.3058719,
+    "lon": 17.3463594
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "repa winery",
+    "website": "https://www.repawinery.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 834622407,
+  "center": {
+    "lat": 48.1332280,
+    "lon": 19.1176359
+  },
+  "tags": {
+    "addr:city": "Vinica",
+    "addr:conscriptionnumber": "1346",
+    "addr:country": "SK",
+    "addr:housenumber": "1346",
+    "addr:place": "Vinica",
+    "addr:postcode": "99128",
+    "building": "yes",
+    "contact:phone": "+421 907 133 759",
+    "craft": "winery",
+    "name": "Zsigmond",
+    "ref:minvskaddress": "7100919892",
+    "source:addr": "minvskaddress 2023-12",
+    "website": "https://www.zsigmond.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 835495254,
+  "center": {
+    "lat": 48.4227214,
+    "lon": 21.7085384
+  },
+  "tags": {
+    "addr:city": "Bara",
+    "addr:conscriptionnumber": "140",
+    "addr:country": "SK",
+    "addr:housenumber": "140",
+    "addr:place": "Veľká Bara",
+    "addr:postcode": "07632",
+    "building": "yes",
+    "craft": "winery",
+    "email": "recepcia@grandbari.sk",
+    "name": "Chateau GRAND BARI",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+421563337955",
+    "ref:minvskaddress": "7101939515",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-01",
+    "tourism": "hotel",
+    "website": "https://www.grandbari.sk"
+  }
+},
+{
+  "type": "way",
+  "id": 920177008,
+  "center": {
+    "lat": 47.9054663,
+    "lon": 18.4209074
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "source": "kapor2"
+  }
+},
+{
+  "type": "way",
+  "id": 1008200842,
+  "center": {
+    "lat": 48.3901667,
+    "lon": 18.2528808
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1011527406,
+  "center": {
+    "lat": 48.7400212,
+    "lon": 21.8951182
+  },
+  "tags": {
+    "barrier": "fence",
+    "craft": "winery",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Plodoovoč-Contexo s.r.o.",
+    "product": "wine;cooking_oil",
+    "website": "https://www.plodoovoc-contexo.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1357846784,
+  "center": {
+    "lat": 48.2972372,
+    "lon": 18.5744280
+  },
+  "tags": {
+    "addr:city": "Rybník",
+    "addr:conscriptionnumber": "998",
+    "addr:country": "SK",
+    "addr:postcode": "93523",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@frtuswinery.sk",
+    "mobile": "+421 907 190 709",
+    "name": "Frtus winery",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "source": "survey",
+    "website": "https://www.frtuswinery.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1368134745,
+  "center": {
+    "lat": 48.2224972,
+    "lon": 18.6042543
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Víno Levice",
+    "website": "https://vinolevice.sk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1452832097,
+  "center": {
+    "lat": 48.0465230,
+    "lon": 17.3148213
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100052890945502",
+    "contact:instagram": "https://www.instagram.com/bartalboraszat/",
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "BARTAL rodinné vinárstvo a vinotéka Šamorín",
+    "operator": "BARTAL víno s.r.o.",
+    "website": "https://vinobartal.sk/"
+  }
+}
+
+  ]
+}

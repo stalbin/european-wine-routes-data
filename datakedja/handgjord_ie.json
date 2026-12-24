@@ -1,0 +1,82 @@
+[
+ {
+  "namn": "Thomas Walk Vineyard",
+  "ort": "Kinsale",
+  "region": "Cork",
+  "land": "IE",
+  "webb": "https://www.thomaswalk-vineyard.com/home-english/",
+  "lat": 51.776125,
+  "lon": -8.4375,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.gbvg.uk/vineyard/thomas-walk-vineyard",
+   "https://www.irishtimes.com/food/drink/2024/06/09/john-wilson-did-you-know-there-are-more-than-a-dozen-vineyards-in-ireland"
+  ],
+  "anmarkning": "evidence: GBVG: Visit by appointment only; visit by appointment only (GBVG); GBVG updated Sat, 01/01/2022; Irish Times 2024: wine not available for sale"
+ },
+ {
+  "namn": "Lusca Vineyard",
+  "ort": "Dublin",
+  "region": "Dublin",
+  "land": "IE",
+  "webb": "https://lusca.ie/",
+  "lat": 53.5358,
+  "lon": -6.181539,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.gbvg.uk/vineyard/lusca-vineyard"
+  ],
+  "anmarkning": "evidence: GBVG: Visit by appointment only; visit by appointment only (GBVG); GBVG updated Sun, 16/11/2025"
+ },
+ {
+  "namn": "Fairy Trees Winery",
+  "ort": "Dunleer",
+  "region": "Louth",
+  "land": "IE",
+  "webb": "https://www.fairytrees.ie/",
+  "adress": "Willistown, Drumcar Rd, Willistown, Dunleer, A92 X22E",
+  "lat": 53.866781,
+  "lon": -6.36827,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://failteireland.azure-api.net/opendata-api/v2/attractions/csv",
+   "https://www.discoverireland.ie/louth/fairy-trees-winery",
+   "https://www.visitlouth.ie/things-to-do/fairy-trees-winery-guided-tours"
+  ],
+  "anmarkning": "evidence: Fáilte Ireland: Tour (tag), Visit Louth: guided tours; licence Fáilte Ireland open data: CC BY 4.0; tours approx. 2 h, 18+, booking recommended (Visit Louth/winedering); opening hours differ between directories"
+ },
+ {
+  "namn": "Viking Irish Drinks (David Dennison vineyard)",
+  "region": "Waterford",
+  "land": "IE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.irishexaminer.com/news/munster/arid-41922148.html",
+   "https://www.irishexaminer.com/food/arid-41917096.html",
+   "https://www.irishtimes.com/food/drink/2024/06/09/john-wilson-did-you-know-there-are-more-than-a-dozen-vineyards-in-ireland"
+  ],
+  "anmarkning": "evidence: Irish Examiner: vineyard tours, tastings and viticulture courses; no own website or street address found; Agriland: orchard and vineyard tours March-December; organic vineyard, East Waterford"
+ },
+ {
+  "namn": "Wicklow Way Wines (Móinéir)",
+  "ort": "Newtownmountkennedy",
+  "region": "Wicklow",
+  "land": "IE",
+  "webb": "https://www.wicklowwaywines.ie",
+  "adress": "Unit 8, Moneycarroll, Newtown Business and Enterprise Centre, A63 DT61",
+  "lat": 53.085055,
+  "lon": -6.107113,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://failteireland.azure-api.net/opendata-api/v2/attractions/csv",
+   "https://wicklowwaywines.ie/tour-tasting/",
+   "https://www.discoverireland.ie/wicklow/wicklow-way-wines"
+  ],
+  "anmarkning": "evidence: Fáilte Ireland: Tour (tag), own site: tour & tasting, pre-booking required; licence Fáilte Ireland open data: CC BY 4.0; fruit (berry) wines, not grape wine; tours must be pre-booked"
+ }
+]

@@ -1,0 +1,524 @@
+[
+ {
+  "namn": "Bolhrad Wine Factory (Bolgrad, Marelli, Cardial)",
+  "ort": "Bolhrad",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "adress": "Bolhrad, Odesa oblast",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "lat": 45.677914,
+  "lon": 28.61324,
+  "lage": "adress"
+ },
+ {
+  "namn": "Château Lacarin",
+  "ort": "Shabo",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "adress": "Shabo, Bilhorod-Dnistrovskyi rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Provning och vingårdstur med vinmakaren; salong för ca 10 gäster",
+  "lat": 46.128258,
+  "lon": 30.386766,
+  "lage": "adress"
+ },
+ {
+  "namn": "Frumushika-Nova (Palariiev Family Winery)",
+  "ort": "Frumushika-Nova",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "webb": "https://frumushika.com/",
+  "adress": "Frumushika-Nova, Bolhrad rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/",
+   "https://frumushika.com/"
+  ],
+  "anmarkning": "Guidad tur och provning i provningshallen i etnografiska turistcentret; märkesbutik; hotell och restaurang enligt frumushika.com",
+  "lat": 46.294025,
+  "lon": 29.410107,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kolonist",
+  "ort": "Krynychne",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "adress": "Krynychne, Bolhrad rajon, Odesa oblast",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Familjen Plachkov (LLC Veles); provningar nämns i andra källor men ej i huvudkällan",
+  "lat": 45.537269,
+  "lon": 28.666368,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ophiussa Winery",
+  "ort": "Bilhorod-Dnistrovskyi",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "adress": "Bilhorod-Dnistrovskyi, Odesa oblast",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "lat": 46.190982,
+  "lon": 30.345784,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shabo (Wine Culture Center Shabo)",
+  "ort": "Shabo",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "webb": "https://shabo.ua/",
+  "adress": "Shabo, Bilhorod-Dnistrovskyi rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/",
+   "https://shabo.ua/centr-kulturi-vina/"
+  ],
+  "anmarkning": "Utflykt med provning ca 3 h; endast förbokning (shabo.ua); butik och restaurang Shabo Court bredvid",
+  "lat": 46.128258,
+  "lon": 30.386766,
+  "lage": "adress"
+ },
+ {
+  "namn": "V. Petrov (Family Winery of Organic Wines)",
+  "ort": "Strumok",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "adress": "Strumok, Bilhorod-Dnistrovskyi rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Guidade turer och provningar i vingården",
+  "lat": 45.724495,
+  "lon": 29.440688,
+  "lage": "adress"
+ },
+ {
+  "namn": "Villa Tinta",
+  "ort": "Oksamytne",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "webb": "https://villatinta.com.ua/",
+  "adress": "с. Оксамитне, вул. Нова, 1-Б, Bolhrad rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/",
+   "https://villatinta.com.ua/degustaczi%d1%97-enotur/"
+  ],
+  "anmarkning": "Basutflykt med provning 200 UAH; butik på plats; lunch/middag förbokas; del av Road of Wine and Taste of Ukrainian Bessarabia",
+  "lat": 45.635742,
+  "lon": 28.627869,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinaria",
+  "ort": "Izmail",
+  "region": "Bessarabia (Odesa)",
+  "land": "UA",
+  "adress": "Izmail, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Provning 1,5 h med kort källartur; middagsprovning för grupper på beställning",
+  "lat": 45.349523,
+  "lon": 28.838283,
+  "lage": "adress"
+ },
+ {
+  "namn": "Beykush Winery",
+  "ort": "Chornomorka",
+  "region": "Mykolaiv",
+  "land": "UA",
+  "webb": "https://beykush.com/",
+  "adress": "Chornomorka, Ochakiv rajon, Mykolaiv oblast",
+  "lat": 46.5897,
+  "lon": 31.5003,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/",
+   "https://beykush.com/"
+  ],
+  "anmarkning": "Provningar tillfälligt inställda p.g.a. kriget (beykush.com och odesatourism.site); koordinater från beykush.com"
+ },
+ {
+  "namn": "Koblevo",
+  "ort": "Vynohradne",
+  "region": "Mykolaiv",
+  "land": "UA",
+  "webb": "https://www.koblevo.ua/",
+  "adress": "Vynohradne, Berezan rajon, Mykolaiv oblast",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/",
+   "https://www.koblevo.ua/"
+  ],
+  "anmarkning": "Provningstur och märkesbutik",
+  "lat": 46.693759,
+  "lon": 31.216195,
+  "lage": "namn"
+ },
+ {
+  "namn": "Olvia Nouveau (Magalyas Family Winery)",
+  "ort": "Parutyne",
+  "region": "Mykolaiv",
+  "land": "UA",
+  "adress": "Parutyne, Mykolaiv rajon, Mykolaiv oblast",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "lat": 46.704866,
+  "lon": 31.900924,
+  "lage": "adress"
+ },
+ {
+  "namn": "Steppe Wines (Molchanov Family Winery)",
+  "ort": "Slyvyne",
+  "region": "Mykolaiv",
+  "land": "UA",
+  "adress": "Slyvyne, Mykolaiv rajon, Mykolaiv oblast",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Provningsturer; vinfestival",
+  "lat": 47.008163,
+  "lon": 31.851656,
+  "lage": "adress"
+ },
+ {
+  "namn": "Grande Vallée (Vintrest)",
+  "ort": "Velykodolynske",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "Velykodolynske, Odesa rajon, Odesa oblast",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "lat": 46.346716,
+  "lon": 30.575954,
+  "lage": "adress"
+ },
+ {
+  "namn": "Manzul Winehouse",
+  "ort": "Lymanka",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "Lymanka, Odesa rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Provningshall, 8–12 viner med lokala rätter",
+  "lat": 46.373103,
+  "lon": 30.690874,
+  "lage": "adress"
+ },
+ {
+  "namn": "My Wine (Eduard Gorodetsky)",
+  "ort": "Odesa",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "8 Hohol Street, Odesa",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Provning och köp i My Wine Bar",
+  "lat": 46.489076,
+  "lon": 30.735408,
+  "lage": "adress"
+ },
+ {
+  "namn": "Odesa / French Boulevard (Prestige Group, Odesavynprom)",
+  "ort": "Odesa",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "10 French Boulevard, Odesa",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Märkesbutik i historiska källare; provningar 2–3 ggr/vecka, förbokning, minst 6 personer; produktion i Rozivka",
+  "lat": 46.484302,
+  "lon": 30.732288,
+  "lage": "ort"
+ },
+ {
+  "namn": "Odesos Winery",
+  "ort": "Odesa",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "26 Tyraspilska Street, Odesa",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Stadsvineri; rundtur i produktionen och provning av 5–7 viner",
+  "lat": 46.616852,
+  "lon": 30.591266,
+  "lage": "namn"
+ },
+ {
+  "namn": "Shevino (Shevchenko Family Winery)",
+  "ort": "Biliaivka",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "Biliaivka, Odesa rajon, Odesa oblast",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Provningslusthus bland vinstockarna enligt källan",
+  "lat": 46.484425,
+  "lon": 30.212091,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tairov Institute of Viticulture and Winemaking (Tairov Wines)",
+  "ort": "Tairove",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "Tairove, Odesa rajon, Odesa oblast",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "anmarkning": "Statligt forskningsinstitut; museum, källare och provning av 14 viner",
+  "lat": 46.367195,
+  "lon": 30.651262,
+  "lage": "adress"
+ },
+ {
+  "namn": "Winemaking Station (First Winemaking Station)",
+  "ort": "Velykodolynske",
+  "region": "Odesa",
+  "land": "UA",
+  "adress": "Velykodolynske, Odesa rajon, Odesa oblast",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.odesatourism.site/en/tourist-locations/winemaking/"
+  ],
+  "lat": 46.346716,
+  "lon": 30.575954,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Chizay",
+  "ort": "Berehove",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "https://chizay.com/",
+  "adress": "м. Берегове, урочище Чизай, 1",
+  "lat": 48.22596,
+  "lon": 22.64034,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://karpaty.rocks/shato-chyzay-degustaciya-vyna-y-muzey-vynoroba-chyza-beregove",
+   "https://chizay.com/tours/"
+  ],
+  "anmarkning": "Endast förbokning; hela året; turer ca mån–fre 11, 13, 16, lör–sön 11, 13, 15; vinmakarmuseet Chiz; restaurang och minihotell (chizay.com); vinbar i Mukachevo, пров. Куруців 1, dagl. 10–19"
+ },
+ {
+  "namn": "Keltskyi Dvir (Celtic Yard)",
+  "ort": "Mukachevo",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "http://keltic-yard.com",
+  "adress": "м. Мукачево, вул. Підловачна, 12",
+  "lat": 48.45669,
+  "lon": 22.70137,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://karpaty.rocks/degustaciynyy-pidval-keltskyy-dvir-mukachevo"
+  ],
+  "anmarkning": "Agrogård med provningskällare; bokning",
+  "osm": "n3920649052"
+ },
+ {
+  "namn": "Leanka (Seredne wine cellars)",
+  "ort": "Seredne",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "adress": "селище Середнє, вул. Т. Шевченка, 6",
+  "lat": 48.53715,
+  "lon": 22.50546,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karpaty.rocks/degustaciynyy-zal-i-vynni-pidvaly-leanka-serednye",
+   "https://zruchno.travel/Publications/Entry/3003?lang=ua"
+  ],
+  "anmarkning": "Historiska källare, agrofirma Leanka"
+ },
+ {
+  "namn": "Shardone (Kovach winery tasting room)",
+  "ort": "Uzhhorod",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "https://wine-kovach.com/",
+  "adress": "м. Ужгород, вул. А. Волошина, 18-Б",
+  "lat": 48.62313,
+  "lon": 22.29941,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karpaty.rocks/degustaciynyy-vynnyy-zal-shardone-uzhgorod",
+   "https://zruchno.travel/Publications/Entry/3003?lang=ua"
+  ],
+  "anmarkning": "Dagligen 10–21 (enligt vineriets webb); grupper bör boka"
+ },
+ {
+  "namn": "Shosh family cellar",
+  "ort": "Kidosh",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "adress": "с. Кідьош, Берегівський район",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://zruchno.travel/Publications/Entry/3003?lang=ua"
+  ],
+  "lat": 48.214531,
+  "lon": 22.69466,
+  "lage": "ort"
+ },
+ {
+  "namn": "Stakhovsky Wines",
+  "ort": "Muzhiievo",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "https://stakhovskywines.com/",
+  "adress": "Берегівський р-н, с. Мужієво",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://stakhovskywines.com/ua/page/contacts.html"
+  ],
+  "anmarkning": "Provningshall 10–18 efter förbokning",
+  "lat": 48.18027,
+  "lon": 22.705398,
+  "lage": "ort"
+ },
+ {
+  "namn": "Staryi Pidval",
+  "ort": "Berehove",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "https://beregovo-wine.com/ua",
+  "adress": "м. Берегове, вул. Виноградна, 37",
+  "lat": 48.20147,
+  "lon": 22.65554,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karpaty.rocks/vynnyy-degustaciynyy-zal-staryy-pidval-beregove",
+   "https://beregovo-wine.com/ua",
+   "https://zruchno.travel/Publications/Entry/3003?lang=ua"
+  ],
+  "anmarkning": "Familjevineri; utflykt och provning"
+ },
+ {
+  "namn": "Terruar (Terroir)",
+  "ort": "Mukachevo",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "http://terroir.in.ua/",
+  "adress": "м. Мукачево, вул. Червона Гора, 1А",
+  "lat": 48.4663657,
+  "lon": 22.709797,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karpaty.rocks/vynorobnya-terruar-u-pecherah-chervonoyi-gory-mukachevo"
+  ],
+  "anmarkning": "Provning i grottor; gruppris 400–500 UAH/person"
+ },
+ {
+  "namn": "Vynna manufaktura Shtyfko",
+  "ort": "Kliucharky",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "adress": "с. Ключарки, Мукачівський район",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karpaty.rocks/vynna-manufaktura-shtyfko-klyucharky"
+  ],
+  "anmarkning": "Endast förbokning",
+  "lat": 48.439835,
+  "lon": 22.652082,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vynnyi Sad",
+  "ort": "Mukachevo",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "adress": "м. Мукачево",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://zruchno.travel/Publications/Entry/3003?lang=ua"
+  ],
+  "anmarkning": "Vinstuga/winarnia enligt zruchno.travel",
+  "lat": 48.459783,
+  "lon": 22.714281,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zhaivoronok wine cellar",
+  "ort": "Berehove",
+  "region": "Zakarpattia",
+  "land": "UA",
+  "webb": "https://zhayvoronok.net/wine-cellar/",
+  "adress": "м. Берегове, вул. Т. Шевченка, 112",
+  "lat": 48.21282,
+  "lon": 22.6583,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://karpaty.rocks/vynnyy-pidval-i-degustaciynyy-zal-zhayvoronok-beregove",
+   "https://zruchno.travel/Publications/Entry/3003?lang=ua"
+  ],
+  "anmarkning": "Källare i hälsokomplexet Zhaivoronok; provningar dagl. 15 och 18, lör 12 och 15"
+ }
+]

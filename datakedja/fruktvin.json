@@ -1,0 +1,20 @@
+{
+  "_om": "Gårdar som gör vin av bär eller frukt i stället för druvor (visas med märkningen Frukt- och bärvin). exportera_app.py hittar också sådana från webbplatsens text och insamlingens anmärkningar.",
+  "poster": [
+    {
+      "namn": "Hermannin Viinitila Oy",
+      "land": "FI",
+      "skal": "viner av bär (natural and aromatic berries), enligt Staffan 2026-12-23"
+    },
+    {
+      "namn": "Cremon",
+      "land": "LV",
+      "skal": "egna bärviner, inga druvviner (enligt Staffan 2026-12-23)"
+    },
+    {
+      "namn": "Sävenfors Lodge & Vineri (Grythyttan Vin)",
+      "land": "SE",
+      "skal": "egna bärviner, inga druvviner (enligt Staffan 2026-12-23)"
+    }
+  ]
+}

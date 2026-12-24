@@ -1,0 +1,533 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-06-01T08:52:28Z",
+    "timestamp_areas_base": "2026-06-01T08:52:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 393146305,
+  "lat": 52.3602221,
+  "lon": 4.9255723,
+  "tags": {
+    "addr:city": "Amsterdam",
+    "addr:housenumber": "71",
+    "addr:postcode": "1093EJ",
+    "addr:street": "Linnaeusstraat",
+    "craft": "winery",
+    "name": "Rayleigh & Ramsay"
+  }
+},
+{
+  "type": "node",
+  "id": 809948389,
+  "lat": 50.8187673,
+  "lon": 5.6671170,
+  "tags": {
+    "disused": "yes",
+    "ele": "70",
+    "man_made": "adit",
+    "name": "Neercanne, wijnkelder",
+    "ref": "A450",
+    "source": "Ed Stevenhagen",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 897242270,
+  "lat": 52.3218389,
+  "lon": 6.5671810,
+  "tags": {
+    "addr:city": "Wierden",
+    "addr:housenumber": "15",
+    "addr:postcode": "7642LZ",
+    "addr:street": "Kloosterhoeksweg",
+    "craft": "winery",
+    "name": "Wijngaard Bi'j de Regge",
+    "website": "https://www.facebook.com/events/de-wijnmakers/open-dag-wijngaard-bij-de-regge/447615915720780/"
+  }
+},
+{
+  "type": "node",
+  "id": 2147466281,
+  "lat": 51.1619453,
+  "lon": 5.8422560,
+  "tags": {
+    "amenity": "bar",
+    "craft": "winery",
+    "email": "info@wijngoed-thorn.nl",
+    "name": "Wijngoed Thorn",
+    "opening_hours": "Apr-Sep: We-Sa 14:00-16:00; Su 13:00-17:00; Oct-Mar: Th-Sa 14:00-16:00",
+    "phone": "+31 475 561 002",
+    "website": "https://wijngoed-thorn.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2707045260,
+  "lat": 52.6322635,
+  "lon": 6.3284380,
+  "tags": {
+    "addr:city": "Balkbrug",
+    "addr:housenumber": "21",
+    "addr:postcode": "7707RB",
+    "addr:street": "Hoofdweg",
+    "check_date": "2025-10-09",
+    "craft": "winery",
+    "description": "wijngoed en zorghoeve",
+    "name": "Reestlandhoeve",
+    "office": "company",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://reestlandhoeve.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2719454461,
+  "lat": 52.1890219,
+  "lon": 5.5457243,
+  "tags": {
+    "addr:city": "Nijkerk",
+    "addr:housenumber": "38",
+    "addr:postcode": "3862PH",
+    "addr:street": "Appelsestraat",
+    "craft": "winery",
+    "name": "Wijnhoeve Middeldorp",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://wijnhoevemiddeldorp.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2739193234,
+  "lat": 52.1132072,
+  "lon": 6.2271031,
+  "tags": {
+    "addr:city": "Zutphen",
+    "addr:housenumber": "8",
+    "addr:postcode": "7207DH",
+    "addr:street": "Vierakkersestraatweg",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "De Fiere Wijnakker",
+    "shop": "alcohol",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.defierewijnakker.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2744771841,
+  "lat": 51.8569808,
+  "lon": 4.5355776,
+  "tags": {
+    "addr:city": "Barendrecht",
+    "addr:housenumber": "72",
+    "addr:postcode": "2992BE",
+    "addr:street": "Dorpsstraat",
+    "craft": "winery",
+    "name": "Gastrovino",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2760779052,
+  "lat": 51.6585627,
+  "lon": 5.3348099,
+  "tags": {
+    "addr:city": "Sint-Michielsgestel",
+    "addr:housenumber": "1",
+    "addr:postcode": "5271TW",
+    "addr:street": "Wolfsdreef",
+    "craft": "winery",
+    "name": "Wijngoed Wolf",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://wijngoedwolf.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2769458799,
+  "lat": 51.8018630,
+  "lon": 5.2922117,
+  "tags": {
+    "addr:city": "Hurwenen",
+    "addr:housenumber": "1a",
+    "addr:postcode": "5327KR",
+    "addr:street": "Jannestraat",
+    "craft": "winery",
+    "name": "Wijndomein Oude Waalstroom",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "http://www.wijndomeinoudewaalstroom.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2779684712,
+  "lat": 52.2283720,
+  "lon": 6.6899134,
+  "tags": {
+    "addr:city": "Bentelo",
+    "addr:housenumber": "2a",
+    "addr:postcode": "7497MZ",
+    "addr:street": "Suetersweg",
+    "craft": "winery",
+    "name": "Hof van Twente",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://twentewijn.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2783348891,
+  "lat": 51.9859441,
+  "lon": 5.4896163,
+  "tags": {
+    "addr:city": "Elst Ut",
+    "addr:housenumber": "12",
+    "addr:postcode": "3921AJ",
+    "addr:street": "Rijksstraatweg",
+    "craft": "winery",
+    "name": "Tussen Rug en Rijn",
+    "opening_hours": "Sa 10:00-12:00",
+    "shop": "wine",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "http://tussenrugenrijn.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2792273977,
+  "lat": 50.7545953,
+  "lon": 5.8488712,
+  "tags": {
+    "addr:city": "Slenaken",
+    "addr:housenumber": "25",
+    "addr:postcode": "6277NZ",
+    "addr:street": "De Planckweg",
+    "craft": "winery",
+    "name": "Wijndomein De Planck",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "http://www.wijndomeindeplanck.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2798759656,
+  "lat": 51.9894186,
+  "lon": 6.7700549,
+  "tags": {
+    "addr:city": "Winterswijk Henxel",
+    "addr:housenumber": "168",
+    "addr:postcode": "7113AE",
+    "addr:street": "Vredenseweg",
+    "craft": "winery",
+    "name": "Wijngaard Hesselink",
+    "shop": "alcohol",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2811937215,
+  "lat": 51.9381610,
+  "lon": 6.5635594,
+  "tags": {
+    "addr:city": "Aalten",
+    "addr:housenumber": "3A",
+    "addr:postcode": "7122PA",
+    "addr:street": "Romienendiek",
+    "craft": "winery",
+    "name": "Wijngoed de Hennepe",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.wijngoeddehennepe.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2812727084,
+  "lat": 53.3371584,
+  "lon": 6.4529969,
+  "tags": {
+    "addr:city": "Mensingeweer",
+    "addr:housenumber": "12",
+    "addr:postcode": "9961TB",
+    "addr:street": "Groot Maarslag",
+    "contact:facebook": "https://www.facebook.com/grootmaarslag",
+    "craft": "winery",
+    "email": "e.m.middel@gmail.com",
+    "name": "Wijngaard Groot Maarslag",
+    "phone": "+31 6 19248249",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2820686203,
+  "lat": 51.4723048,
+  "lon": 3.5653650,
+  "tags": {
+    "addr:city": "Koudekerke",
+    "addr:housenumber": "2",
+    "addr:postcode": "4371RK",
+    "addr:street": "Jacoba van Beierenweg",
+    "craft": "winery",
+    "name": "Wijndomein De Boe",
+    "opening_hours": "Sa 10:00-12:00,13:00-17:00",
+    "phone": "+31 118 236 090",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.wijndomeindeboe.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2856244008,
+  "lat": 52.0376143,
+  "lon": 6.0968027,
+  "tags": {
+    "addr:city": "Dieren",
+    "addr:housenumber": "16",
+    "addr:postcode": "6953AX",
+    "addr:street": "Arnhemsestraatweg",
+    "craft": "winery",
+    "name": "Wijngaard Hof te Dieren",
+    "shop": "wine",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "tourism": "wine_cellar",
+    "website": "https://www.domeinhoftedieren.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2867523337,
+  "lat": 51.4753420,
+  "lon": 4.0400894,
+  "tags": {
+    "addr:city": "Yerseke",
+    "addr:housenumber": "55",
+    "addr:postcode": "4401ND",
+    "addr:street": "Grintweg",
+    "craft": "winery",
+    "name": "Wijngoed Zilte Trots",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2907378027,
+  "lat": 52.8794203,
+  "lon": 5.4763136,
+  "tags": {
+    "addr:city": "Hemelum",
+    "addr:housenumber": "8",
+    "addr:postcode": "8584WX",
+    "addr:street": "Mientwei",
+    "craft": "winery",
+    "name": "Hâlt Moed Cidery",
+    "source": "BAG",
+    "source:date": "2014-06-09",
+    "website": "https://cider.frl"
+  }
+},
+{
+  "type": "node",
+  "id": 6439046030,
+  "lat": 52.0611458,
+  "lon": 6.2823401,
+  "tags": {
+    "addr:city": "Hengelo (Gld)",
+    "addr:housenumber": "1",
+    "addr:postcode": "7255KR",
+    "addr:street": "Koningsweg",
+    "craft": "winery",
+    "fixme": "survey required",
+    "name": "'t Bruil",
+    "name:prefix": "Wijnboerderij",
+    "source": "BAG",
+    "source:date": "2019-04-30"
+  }
+},
+{
+  "type": "node",
+  "id": 7814767473,
+  "lat": 51.1378739,
+  "lon": 6.0074545,
+  "tags": {
+    "craft": "winery",
+    "name": "Wijngaard Petrusberg"
+  }
+},
+{
+  "type": "node",
+  "id": 12133927524,
+  "lat": 52.5422738,
+  "lon": 5.4916451,
+  "tags": {
+    "craft": "winery",
+    "name": "MinZeven"
+  }
+},
+{
+  "type": "node",
+  "id": 12909578451,
+  "lat": 52.3546236,
+  "lon": 4.9115395,
+  "tags": {
+    "craft": "winery",
+    "name": "Bottleshop"
+  }
+},
+{
+  "type": "node",
+  "id": 13082167701,
+  "lat": 51.4570156,
+  "lon": 4.9416604,
+  "tags": {
+    "addr:housenumber": "26",
+    "addr:street": "Boschoven",
+    "craft": "winery",
+    "name": "Hof van Baarle",
+    "website": "https://hofvanbaarle.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 13594601001,
+  "lat": 50.8344945,
+  "lon": 5.8771189,
+  "tags": {
+    "addr:city": "Wijlre",
+    "addr:housenumber": "4",
+    "addr:postcode": "6321PD",
+    "addr:street": "Dodemanweg",
+    "check_date": "2026-02-24",
+    "craft": "winery",
+    "name": "Wijngaard Wijndomein Stokhem",
+    "website": "https://wijndomeinstokhem.nl/"
+  }
+},
+{
+  "type": "way",
+  "id": 141778906,
+  "center": {
+    "lat": 51.6840738,
+    "lon": 3.9835258
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 141778916,
+  "center": {
+    "lat": 51.6826732,
+    "lon": 3.9843895
+  },
+  "tags": {
+    "contact:phone": "+31 111 401 550",
+    "contact:website": "https://www.dekleineschorre.nl",
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Wijnhoeve De Kleine Schorre"
+  }
+},
+{
+  "type": "way",
+  "id": 141778924,
+  "center": {
+    "lat": 51.6798882,
+    "lon": 3.9846068
+  },
+  "tags": {
+    "contact:phone": "+31 111 401 550",
+    "contact:website": "https://www.dekleineschorre.nl",
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Wijnhoeve De Kleine Schorre"
+  }
+},
+{
+  "type": "way",
+  "id": 257960824,
+  "center": {
+    "lat": 52.1027087,
+    "lon": 6.3506292
+  },
+  "tags": {
+    "addr:city": "Vorden",
+    "addr:housenumber": "2",
+    "addr:postcode": "7251MZ",
+    "addr:street": "Kostedeweg",
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Wijngoed Kranenburg",
+    "ref:bag": "1876100000011068",
+    "source": "BAG",
+    "source:date": "2014-01-22",
+    "start_date": "1905",
+    "website": "https://wijngoedkranenburg.nl"
+  }
+},
+{
+  "type": "way",
+  "id": 270933124,
+  "center": {
+    "lat": 51.8612263,
+    "lon": 6.3509505
+  },
+  "tags": {
+    "building": "yes",
+    "contact:phone": "+31 315 386 280",
+    "contact:website": "https://www.wijngoedmontferland.nl",
+    "craft": "winery",
+    "name": "Wijngoed Montferland",
+    "ref:bag": "1509100000210429",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1951"
+  }
+},
+{
+  "type": "way",
+  "id": 432770337,
+  "center": {
+    "lat": 51.6830504,
+    "lon": 3.9872819
+  },
+  "tags": {
+    "contact:phone": "+31 111 401 550",
+    "contact:website": "https://www.dekleineschorre.nl",
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Wijnhoeve De Kleine Schorre"
+  }
+}
+
+  ]
+}

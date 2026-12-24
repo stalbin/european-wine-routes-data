@@ -1,0 +1,183 @@
+[
+ {
+  "namn": "Miella vyninė",
+  "ort": "Alytus (Alytaus k.)",
+  "region": "Alytaus r. sav.",
+  "land": "LT",
+  "webb": "https://www.miellavynine.lt",
+  "adress": "Kauno g. 48, Alytaus k., Alytaus r.",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "frukt-/bärvin (även druvor, ca 5000 vinstockar); provning för grupper upp till 20.",
+  "lat": 54.396134,
+  "lon": 24.045927,
+  "lage": "ort"
+ },
+ {
+  "namn": "Memel wine (Mėmelio vynas)",
+  "ort": "Pangesai / Priekulė",
+  "region": "Klaipėdos r. sav.",
+  "land": "LT",
+  "webb": "https://www.memeliovynas.lt",
+  "adress": "Pjaulių g. 16, Pangesų k., Klaipėdos r. sav.",
+  "lat": 55.536428,
+  "lon": 21.297745,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/",
+   "https://countryside.lt/sightseeing-places/memel-wine/",
+   "https://countryside.lt/entertainment/wine-degustation/"
+  ],
+  "anmarkning": "frukt-/bärvin; provning för grupper upp till 50 med föranmälan, med ostparning."
+ },
+ {
+  "namn": "Šušvės midus",
+  "ort": "Plinkaigalis",
+  "region": "Kėdainių r. sav.",
+  "land": "LT",
+  "webb": "https://www.susvesmidus.lt",
+  "adress": "Plinkaigalio g. 18, Plinkaigalio k., Kėdainių r.",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "Mjöd (ej druvvin); provningar för turister och grupper; landsbygdslogi.",
+  "lat": 55.412618,
+  "lon": 23.662009,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ilzenbergo dvaro vyninė",
+  "ort": "Ilzenbergas",
+  "region": "Rokiškio r. sav. (Panevėžio apskr.)",
+  "land": "LT",
+  "webb": "https://www.ilzenbergas.lt",
+  "adress": "Ilzenbergo k. 4, Juodupės sen., Rokiškio r.",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "Druvvin; största vingården i Litauen (ca 4 ha); provningar maj–okt enligt schema, övrig tid grupper upp till 40 med bokning; restaurang och logi (upp till 65).",
+  "lat": 56.157085,
+  "lon": 25.52168,
+  "lage": "ort"
+ },
+ {
+  "namn": "Roksala",
+  "ort": "Taručiai",
+  "region": "Rokiškio r. sav. (Panevėžio apskr.)",
+  "land": "LT",
+  "webb": "https://www.roksala.lt",
+  "adress": "Taručių k. 8, Rokiškio r.",
+  "lat": 56.145875,
+  "lon": 25.279419,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/",
+   "https://countryside.lt/sightseeing-places/vyndario-ukis-roksala"
+  ],
+  "anmarkning": "Druvvin från egna druvor samt frukt-/bärvin; provning och visning av vingård, vineri och källare; hotell (upp till 30); kontakta i förväg."
+ },
+ {
+  "namn": "Geri metai",
+  "ort": "Ponasai",
+  "region": "Vilniaus r. sav.",
+  "land": "LT",
+  "webb": "https://shop.gerimetai.lt",
+  "adress": "Kun. Antonijaus Dzekano g. 1, Ponasų k., Sužionių sen., Vilniaus r.",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "frukt-/bärvin (rönnbärsvin); vandring i rönnbärsodling, vineribesök och provning.",
+  "lat": 54.963671,
+  "lon": 25.497973,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gintaro Sino vyninė",
+  "ort": "Juodalaukiai",
+  "region": "Zarasų r. sav. (Utenos apskr.)",
+  "land": "LT",
+  "webb": "https://www.gintarosino.eu",
+  "adress": "Juodalaukių k. 12, Zarasų r.",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "frukt-/bärvin och destillat; provning av tio drycker hålls i restaurangen \"Brut Wine\" i Zarasai; logi i \"Brut Wine Hotel\".",
+  "lat": 55.718681,
+  "lon": 26.213106,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vyno kerai – Zyplių dvaras",
+  "ort": "Tūbeliai (Zyplių dvaras)",
+  "region": "Šakių r. sav. (Marijampolės apskr.)",
+  "land": "LT",
+  "webb": "https://www.vynokerai.lt",
+  "adress": "Beržų g. 3, Tūbelių k., Lukšių sen., Šakių r.",
+  "lat": 54.941409,
+  "lon": 23.193943,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/",
+   "https://countryside.lt/entertainment/the-wine-wizardry/"
+  ],
+  "anmarkning": "Druvvin, vingård vid Zyplių herrgård; provning för större grupper året runt; restaurangen \"Kuchmistrai\" i herrgården serverar vin från vingården (ej vingårdens egen)."
+ },
+ {
+  "namn": "Saulės midus",
+  "ort": "Ginkūnai",
+  "region": "Šiaulių r. sav.",
+  "land": "LT",
+  "webb": "https://www.saulesmidus.lt",
+  "adress": "Švedės g. 53, Ginkūnai, Šiaulių r.",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vynozurnalas.lt/lietuvos-vyndarystes-zemelapis",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "Mjöd (ej druvvin); provning av 6 mjödsorter, upp till 2 h.",
+  "lat": 55.964047,
+  "lon": 23.363028,
+  "lage": "adress"
+ },
+ {
+  "namn": "Česlovo vynas (Vyndario Česlovo sodyba)",
+  "ort": "Virkytai",
+  "region": "Šilutės r. sav. (Klaipėdos apskr.)",
+  "land": "LT",
+  "webb": "http://www.ceslovovynas.lt/",
+  "adress": "Virkytų k. 1, Švėkšnos sen., Šilutės r.",
+  "lat": 55.464235,
+  "lon": 21.542219,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://countryside.lt/sightseeing-places/vyndario-ceslovo-ramoskos-sodyba-uab-ceslovo-vynas/",
+   "https://countryside.lt/entertainment/wine-farm-cognitive-program-the-wine-way/",
+   "https://chilluva.lt/geriausi-lietuviski-vyno-ukiai-ir-kur-juos-rasti/"
+  ],
+  "anmarkning": "frukt-/bärvin; program 30/60/90 min med visning och provning; grupper upp till 30; gårdslogi. Källorna anger både ceslovovynas.lt och ceslovovynai.lt samt koordinaterna 55.473813, 21.532446 för programmet."
+ }
+]

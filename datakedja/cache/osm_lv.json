@@ -1,0 +1,210 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:21:03Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1802165897,
+  "lat": 57.2329401,
+  "lon": 25.0422457,
+  "tags": {
+    "addr:city": "Līgatne",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-4110",
+    "addr:street": "Spriņģu iela",
+    "check_date": "2025-07-20",
+    "craft": "winery",
+    "name": "Līgatnes vīna Darītava",
+    "opening_hours": "10:00-18:00",
+    "ref:LV:addr": "101592105"
+  }
+},
+{
+  "type": "node",
+  "id": 5690062690,
+  "lat": 56.7224349,
+  "lon": 21.5979020,
+  "tags": {
+    "addr:city": "Aizpute",
+    "addr:country": "LV",
+    "addr:district": "Dienvidkurzemes novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-3456",
+    "addr:street": "Skolas iela",
+    "craft": "winery",
+    "email": "info@ekovins.lv",
+    "name": "Aizputes vīna darītava",
+    "phone": "+371 26397949",
+    "ref:LV:addr": "102203410"
+  }
+},
+{
+  "type": "node",
+  "id": 6518154556,
+  "lat": 57.1324387,
+  "lon": 24.8528243,
+  "tags": {
+    "addr:city": "Matiņi",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "33",
+    "addr:postcode": "LV-2150",
+    "addr:street": "Saltavota iela",
+    "addr:subdistrict": "Siguldas pagasts",
+    "craft": "winery",
+    "email": "info@zilver.lv",
+    "name": "Zilver dzērienu darītava",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "ref:LV:addr": "106791771"
+  }
+},
+{
+  "type": "node",
+  "id": 7599403578,
+  "lat": 57.1671679,
+  "lon": 24.8287251,
+  "tags": {
+    "addr:city": "Sigulda",
+    "addr:country": "LV",
+    "addr:district": "Siguldas novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-2150",
+    "addr:street": "Mednieku iela",
+    "craft": "winery",
+    "name": "Cremon",
+    "phone": "+37129111619",
+    "ref:LV:addr": "102113100",
+    "website": "https://krimuldasmuiza.lv/vina-daritava"
+  }
+},
+{
+  "type": "node",
+  "id": 8500956063,
+  "lat": 57.0707656,
+  "lon": 22.2807804,
+  "tags": {
+    "addr:country": "LV",
+    "addr:district": "Kuldīgas novads",
+    "addr:housename": "Ogulāji",
+    "addr:postcode": "LV-3319",
+    "addr:subdistrict": "Rendas pagasts",
+    "craft": "winery",
+    "name": "Vini Curlandia",
+    "phone": "+371 29704932",
+    "ref:LV:addr": "106764898",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 9919380934,
+  "lat": 56.9605921,
+  "lon": 24.1292334,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1001",
+    "addr:street": "Miera iela",
+    "craft": "winery",
+    "name": "Vieta",
+    "opening_hours": "Tu-Th 16:00-20:00; Fr-Sa 16:00-00:00; Su 12:00-18:00",
+    "ref:LV:addr": "101952935",
+    "website": "https://vietabar.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 10271206293,
+  "lat": 57.4851695,
+  "lon": 25.3632969,
+  "tags": {
+    "addr:country": "LV",
+    "addr:district": "Valmieras novads",
+    "addr:housename": "Bilderi",
+    "addr:postcode": "LV-4220",
+    "addr:subdistrict": "Kocēnu pagasts",
+    "craft": "winery",
+    "email": "edbil@inbox.lv",
+    "name": "Matilde",
+    "phone": "+371 26457057",
+    "ref:LV:addr": "101075946",
+    "source": "https://visit.valmiera.lv/objekti/vina-daritava-matilde/",
+    "website": "https://visit.valmiera.lv/objekti/vina-daritava-matilde/"
+  }
+},
+{
+  "type": "node",
+  "id": 11329391709,
+  "lat": 56.5891914,
+  "lon": 21.3703149,
+  "tags": {
+    "addr:city": "Durbe",
+    "addr:country": "LV",
+    "addr:district": "Dienvidkurzemes novads",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-3440",
+    "addr:street": "Aizputes iela",
+    "craft": "winery",
+    "description": "Vīna darītava, degustāciju zāle un viesu māja",
+    "name": "Durbes Veltes darītava",
+    "phone": "+371 29 119 051",
+    "ref:LV:addr": "102204027",
+    "website": "https://durbesveltes.lv/"
+  }
+},
+{
+  "type": "node",
+  "id": 12171861848,
+  "lat": 57.3967178,
+  "lon": 21.5676373,
+  "tags": {
+    "addr:city": "Ventspils",
+    "addr:country": "LV",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-3601",
+    "addr:street": "Tirgus iela",
+    "craft": "winery",
+    "name": "Ventspils vīna darītava",
+    "ref:LV:addr": "101661215"
+  }
+},
+{
+  "type": "node",
+  "id": 13630347688,
+  "lat": 57.0382257,
+  "lon": 24.1757501,
+  "tags": {
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "107",
+    "addr:postcode": "LV-1023",
+    "addr:street": "Jaunciema gatve",
+    "craft": "winery",
+    "name": "Angel's Share",
+    "ref:LV:addr": "101138103"
+  }
+},
+{
+  "type": "way",
+  "id": 1299498794,
+  "center": {
+    "lat": 56.9176803,
+    "lon": 22.8360729
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+}
+
+  ]
+}

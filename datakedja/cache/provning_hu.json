@@ -1,0 +1,4167 @@
+{
+ "http://diszesuveg.hu/": {
+  "status": "ok",
+  "ord": 819
+ },
+ "http://bortars.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://egkep.com/?wdea": {
+  "status": "ok",
+  "ord": 118
+ },
+ "http://csiszarpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://borkuria.simonfay.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://fenyespince.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://europa-centruma.internettudakozo.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://barthpince.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://borfarago.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bezerics.com/": {
+  "status": "ok",
+  "ord": 201,
+  "provning": "borkostolo",
+  "utdrag": "nk palinkaink vasarlas eredmenyeink magunkrol borkostolo, vendeglatas csapatepites fesztivalok kapcsolat",
+  "provningssida": "http://bezerics.com/latogatas/",
+  "pris": "rtalmazza) borkorcsolyak: sajt-kifli-alma 800 ft/fo, hazi pogacsa 90"
+ },
+ "http://gedeonbirtok.com/": {
+  "status": "ok",
+  "ord": 225
+ },
+ "http://gergelyborhaz.hu/": {
+  "status": "ok",
+  "ord": 297
+ },
+ "http://bajnoczypince.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://csanadiszolobirtok.hu/": {
+  "status": "ok",
+  "ord": 289
+ },
+ "http://furtospince.hu": {
+  "status": "ok",
+  "ord": 556
+ },
+ "http://boraszat.szorenyi.hu/": {
+  "status": "ok",
+  "ord": 854
+ },
+ "http://harspinceszet.hu/": {
+  "status": "ok",
+  "ord": 215,
+  "provning": "borkostolo",
+  "utdrag": "ilia cuvee zold veltelini szolole biotermesztes borkostolo webaruhaz vasarlas kosar penztar a fiokom asz",
+  "provningssida": "https://harspinceszet.hu/boraszat/borkostolo/"
+ },
+ "http://disznoko.hu/": {
+  "status": "ok",
+  "ord": 194
+ },
+ "http://gombai.hu": {
+  "status": "ok",
+  "ord": 24
+ },
+ "http://babarczipince.hu/": {
+  "status": "ok",
+  "ord": 919,
+  "provning": "borkostolo",
+  "utdrag": "nyitolap pinceszet hirek borkostolo boraink csapatunk kapcsolat gal"
+ },
+ "http://arias.hu": {
+  "status": "ok",
+  "ord": 388
+ },
+ "http://hnegyzet.hu": {
+  "status": "ok",
+  "ord": 226
+ },
+ "http://furmint.hu/pinceszet/breitenbach-pince-75": {
+  "status": "ok",
+  "ord": 136
+ },
+ "http://harlekinbirtok.hu/": {
+  "status": "ok",
+  "ord": 272
+ },
+ "http://galantaibor.hu/": {
+  "status": "ok",
+  "ord": 199
+ },
+ "http://cardium.hu": {
+  "status": "ok",
+  "ord": 824
+ },
+ "http://kovacs-borhaz.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://korokapinceszet.blogspot.com/": {
+  "status": "sparrad"
+ },
+ "http://kovacspince.hu": {
+  "status": "ok",
+  "ord": 824
+ },
+ "http://kanyavaryborbirtok.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://kovacsborhaz.hu": {
+  "status": "ok",
+  "ord": 3
+ },
+ "http://ilprimo.hu": {
+  "status": "ok",
+  "ord": 195
+ },
+ "http://hoborpince.hu/": {
+  "status": "ok",
+  "ord": 250,
+  "provning": "borkostolok",
+  "utdrag": "cimlap boraink szolgaltatasaink borkostolok szallaslehetoseg latnivalok galeria kapcsol",
+  "provningssida": "http://hoborpince.hu/index.php/onkormanyzat/testuleti-ulesek"
+ },
+ "http://madikor.hu/tagok/pelle-pince/": {
+  "status": "ok",
+  "ord": 279,
+  "provning": "borkostoloink",
+  "utdrag": "atba kerulo emberek lelkes, tudatos borrajongokka valjanak. borkostoloink soran kozvetlen, szemelyes hangulatot igyekszunk kialakitan"
+ },
+ "http://firmanszkypince.hu/": {
+  "status": "ok",
+  "ord": 338
+ },
+ "http://kunvin.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://mandulasvendeghaz.hu": {
+  "status": "ok",
+  "ord": 330
+ },
+ "http://njp.hu": {
+  "status": "ok",
+  "ord": 606,
+  "provning": "borkostolo",
+  "utdrag": "csomagajanlatok evjarat kostolo es piknik csomagok borkostolo piknik 30 .000 ft koborlo piknik a volgyben 30 .",
+  "provningssida": "https://njp.hu/termek/borkostolo-piknik/"
+ },
+ "http://csepanyibor.hu": {
+  "status": "ok",
+  "ord": 105
+ },
+ "http://odonpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ottopince.hu/": {
+  "status": "ok",
+  "ord": 40,
+  "provning": "borkostolok",
+  "utdrag": "boraink bio csalad elerhetoseg borkostolok, utalvanyok termeloi bork",
+  "provningssida": "http://ottopince.hu/index.php?page=9&l=hu"
+ },
+ "http://ottopince.hu/borozo.php": {
+  "status": "ok",
+  "ord": 44
+ },
+ "http://hedonickpince.hu/": {
+  "status": "ok",
+  "ord": 447,
+  "provning": "borkostolokon",
+  "utdrag": "rad: – sajat badacsonyi hedonick borok, amelyeket vezetett borkostolokon is felfedezhetsz – tobb mint 60 fele premium parlat – kok"
+ },
+ "http://alapbor.hu": {
+  "status": "ok",
+  "ord": 484
+ },
+ "http://pantlikapinceszet.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://kecskespince.villany.hu": {
+  "status": "ok",
+  "ord": 670,
+  "provning": "borkostolas",
+  "utdrag": "ekesitese online (pl.: sajat webshop) 8 borfogyasztas 8 borkostolas 9 folyobor ertekesitese helyben 1 palackozott bor ertek"
+ },
+ "http://mezeipinceszet.eu/": {
+  "status": "sparrad"
+ },
+ "http://palinkaspinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://harsanyipinceszet.hu": {
+  "status": "ok",
+  "ord": 1953,
+  "provning": "borkostolo",
+  "utdrag": "tok boraink dulobisztro borkostolo shop",
+  "provningssida": "https://harsanyipinceszet.hu/borkostolo/",
+  "bokning": "foglal"
+ },
+ "http://lambergpince.hu/": {
+  "status": "ok",
+  "ord": 202,
+  "provning": "borkostolok",
+  "utdrag": "rolunk mori borvidek kinalat borkostolok borlap teremberlet itallap partnereink vir",
+  "provningssida": "http://lambergpince.hu/borkostolok",
+  "pris": "toval: 4 teteles borkostolo a mori pinceszetek boraibol ar: 4 500 ft/fo a program idotar"
+ },
+ "http://richter-pince.hu/": {
+  "status": "ok",
+  "ord": 597
+ },
+ "http://sabar.hu/": {
+  "status": "ok",
+  "ord": 332
+ },
+ "http://karnerwine.com/": {
+  "status": "ok",
+  "ord": 27
+ },
+ "http://agancsos.hu/": {
+  "status": "ok",
+  "ord": 482
+ },
+ "http://podmaniczkypince.hu": {
+  "status": "ok",
+  "ord": 472
+ },
+ "http://soospinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://mad-wine.com": {
+  "status": "ok",
+  "ord": 1978
+ },
+ "http://radpusztaszolobirtok.hu": {
+  "status": "ok",
+  "ord": 214
+ },
+ "http://szentantalpince.hu": {
+  "status": "ok",
+  "ord": 5
+ },
+ "http://kekajto.com": {
+  "status": "ok",
+  "ord": 524
+ },
+ "http://laczkoborhaz.hu": {
+  "status": "ok",
+  "ord": 410,
+  "provning": "borkostolonk",
+  "utdrag": "a elerheto lesz boraszatunkban. kovetkezo borkostolonk idopont:2017.11.25. helyszin: gyongyospata, laczko borha"
+ },
+ "http://szokematyas.hu": {
+  "status": "ok",
+  "ord": 177
+ },
+ "http://szilasipince.hu/bp.html": {
+  "status": "ok",
+  "ord": 191
+ },
+ "http://szbki.pte.hu": {
+  "status": "ok",
+  "ord": 330
+ },
+ "http://szemespince.hu/": {
+  "status": "ok",
+  "ord": 290
+ },
+ "http://palkonya.hu/helyszin/haraszti-csaladi-pinceszet/": {
+  "status": "ok",
+  "ord": 691,
+  "provning": "borkostolas",
+  "utdrag": ": egesz evben, bejelentkezesre pinceszolgaltatasok: borkostolas, vacsora kemences etelekkel kapacitas: 40",
+  "bokning": "foglal"
+ },
+ "http://orsolyapince.hu/": {
+  "status": "ok",
+  "ord": 70
+ },
+ "http://tajhazetyek.hu": {
+  "status": "ok",
+  "ord": 135
+ },
+ "http://tokajhetszolo.com/en/rakoczi_cellar_events/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://tokaj-classic.com/wp/": {
+  "status": "sparrad"
+ },
+ "http://toronyipince.hu/": {
+  "status": "ok",
+  "ord": 1061,
+  "provning": "borkostolo",
+  "utdrag": "osted in hirek | leave a comment 2025 evi adventi borkostolo a toronyi pincenel (szekszard, sarkoz u. 74.) 5 alkalommal",
+  "provningssida": "http://toronyipince.hu/2023/03/09/csoki-es-borkostolo-a-toronyi-pincenel-7100-szekszard-sarkoz-u-74-2023-marcius-31-en-18-00-oratol/"
+ },
+ "http://tokajbor-bene.hu": {
+  "status": "ok",
+  "ord": 5
+ },
+ "http://turistautak.hu/poi.php?id=121831": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=127641": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=130287": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=131152": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=167601": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=167603": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=167604": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=167613": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=168228": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=168670": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=168676": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=168677": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=168678": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=171671": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=177070": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=177609": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=18428": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=57694": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=72487": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=80003": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=83073": {
+  "status": "andras"
+ },
+ "http://turistautak.hu/poi.php?id=94041": {
+  "status": "andras"
+ },
+ "http://trombitas.net/borhaz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://planina-borhaz.hu/": {
+  "status": "ok",
+  "ord": 138,
+  "provning": "borkostolo",
+  "utdrag": "anina borok pinceszet borainak bemutatasa borkostolo a planinaban borasz vezetesevel: borkostolas",
+  "provningssida": "https://planina-borhaz.hu/programok/"
+ },
+ "http://postaborhaz.hu": {
+  "status": "ok",
+  "ord": 721,
+  "provning": "borkostolo",
+  "utdrag": "posta borhaz home rolunk borkostolo kontakt bejegyzesek shop shop fiokom nyel",
+  "provningssida": "https://postaborhaz.hu/borkostolo-szekszard/",
+  "pris": "en szabad helyunk! a kostolo ara 1000 ft/fo/bor, amely m",
+  "bokning": "foglal"
+ },
+ "http://newsite.kolonicspinceszet.hu/": {
+  "status": "ok",
+  "ord": 430,
+  "provning": "borkostolasaval",
+  "utdrag": "somloi borvidek csodalatos tajaival, illetve helyi boraink borkostolasaval es egyeb gasztronomiai elvezetekkel szinesitve.",
+  "bokning": "foglal"
+ },
+ "http://vojnarpince.hu/": {
+  "status": "ok",
+  "ord": 680
+ },
+ "http://szentpaly.hu": {
+  "status": "ok",
+  "ord": 284
+ },
+ "http://www.aklan-pince.hu": {
+  "status": "ok",
+  "ord": 425,
+  "provning": "borkostolas",
+  "utdrag": "agyomany menu borertekesites borkostolas boraink gyogyfuves borok fuszeres borecet pinceszet",
+  "provningssida": "http://www.aklan-pince.hu/Borkostolas"
+ },
+ "http://samueltinon.com/": {
+  "status": "ok",
+  "ord": 387
+ },
+ "http://www.abrahampince.com": {
+  "status": "ok",
+  "ord": 57
+ },
+ "http://www.angyalpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://takacs-pinceszet.hu/": {
+  "status": "ok",
+  "ord": 634,
+  "provning": "borkostolo",
+  "utdrag": "takacs pinceszet mad · tokaji borok es borkostolo 500 eves pinceben t",
+  "provningssida": "https://www.takacs-pinceszet.hu/borkostolo",
+  "bokning": "foglal"
+ },
+ "http://tokajhetszolo.com/rakoczi_pince_rendezvenyek/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.am-tokaj.wine": {
+  "status": "ok",
+  "ord": 111
+ },
+ "http://tiffans.hu": {
+  "status": "ok",
+  "ord": 1396,
+  "provning": "borkostolo",
+  "utdrag": "tiffan's pinceszet es panzio – borkostolo es szallas villanyban",
+  "provningssida": "https://tiffans.hu/borkostolas/",
+  "bokning": "foglal",
+  "pris": "kezdoknek & kivancsiaknak klasszikus borkostolo 4 500 ft / fo 5 exkluziv"
+ },
+ "http://pazmand.hu/tajhaz/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://taschner.hu": {
+  "status": "ok",
+  "ord": 362,
+  "provning": "borkostolok",
+  "utdrag": "ot – borokat es pezsgoket – mutatjuk be, mikozben panoramas borkostolok es a soproni vendegszeretet varja latogatoinkat.",
+  "provningssida": "https://taschner.hu/taschner_tasting_offer_26/"
+ },
+ "http://www.apartmannora.hu": {
+  "status": "ok",
+  "ord": 460,
+  "provning": "borkostolot",
+  "utdrag": "ok boraink es min. 10 resztvevo szamara szivesen szervezunk borkostolot csepregen a vinora borhazban. tovabb zoldveltelin"
+ },
+ "http://www.5dudasboraszat.com/": {
+  "status": "ok",
+  "ord": 345,
+  "provning": "borkostolas",
+  "utdrag": "ugras a tartalomhoz borkostolas minden szombat es vasarnap 13-18h kozott. foglalas",
+  "provningssida": "https://www.5dudasboraszat.com/shop/borkostolas/",
+  "bokning": "foglal"
+ },
+ "http://szaloczipinceszet.hu/": {
+  "status": "ok",
+  "ord": 383
+ },
+ "http://www.arpadhegypince.com/": {
+  "status": "ok",
+  "ord": 45
+ },
+ "http://www.ajandekborok.hu/": {
+  "status": "ok",
+  "ord": 277
+ },
+ "http://www.atskaroly.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.androsicsbirtok.hu": {
+  "status": "ok",
+  "ord": 215
+ },
+ "http://www.antalpinceszet.hu": {
+  "status": "ok",
+  "ord": 275
+ },
+ "http://www.bacchusetterem.hu/balaton_vonyarcvashegy_etterem_bor_borospince.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.aranysorte.hu": {
+  "status": "ok",
+  "ord": 340
+ },
+ "http://www.angyalpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bardosbor.hu": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.barklandpinceszet.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bacchusinfo.hu/borbarlang": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bazaltbor.hu/": {
+  "status": "ok",
+  "ord": 353,
+  "provning": "wine tasting",
+  "utdrag": "winery! take a look behind the scenes! to book a visit or a wine tasting, call +36 20 316 01 63 or email hableany@laposa.hu!"
+ },
+ "http://www.bakkhosz.hu": {
+  "status": "ok",
+  "ord": 390
+ },
+ "http://www.benczebirtok.hu/": {
+  "status": "ok",
+  "ord": 172,
+  "provning": "borkostolora",
+  "utdrag": "ejegyzeshez... ✵ kostolo a birtokon birtokunkon borkostolora elozetes telefonos idopont-egyeztetessel van lehetoseg. alt",
+  "pris": "etoseg. altalaban 6 teteles kostolokat tartunk, melynek ara 15.000 ft / fo es minimum 4 f"
+ },
+ "http://www.aprokertek.hu": {
+  "status": "ok",
+  "ord": 420
+ },
+ "http://www.anonympince.hu": {
+  "status": "ok",
+  "ord": 705,
+  "provning": "borkostolo",
+  "utdrag": "blog borkostolo dijak",
+  "provningssida": "https://anonympince.hu/hu/borkostolo.html"
+ },
+ "http://www.angyalboraszat.hu/": {
+  "status": "ok",
+  "ord": 621,
+  "provning": "borkostoloval",
+  "utdrag": "es villa ratkan szolok kozt, pinceszet felett, sajat borkostoloval es wellnessel. boraszat & elmenyek toka",
+  "bokning": "foglal"
+ },
+ "http://www.arvay.eu": {
+  "status": "ok",
+  "ord": 482,
+  "provning": "borkostolo",
+  "utdrag": "etunk tortenete szoloink boraink bovebben borkostolo menu rolunk kik vagyunk? pinceszetunk",
+  "provningssida": "https://www.arvay.eu/borkostolo/"
+ },
+ "http://kesabirtok.hu": {
+  "status": "ok",
+  "ord": 556
+ },
+ "http://www.bergervin.hu": {
+  "status": "ok",
+  "ord": 341,
+  "provning": "borkostolo",
+  "utdrag": "hajos pincefalu programok latnivalok borturizmus borkostolo rendezvenyekre friss hirek kapcsolat",
+  "provningssida": "https://www.bergervin.hu/borkostolo.html"
+ },
+ "http://www.bocskaipince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodnarpinceszet.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bogipince.hu/": {
+  "status": "ok",
+  "ord": 128,
+  "provning": "borkostolo",
+  "utdrag": "bogi-pince - pihenes, szabadido, borkostolo! osfas porta sajat horgaszto grillezesi"
+ },
+ "http://www.boksaypinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.apatsagipinceszet.hu": {
+  "status": "ok",
+  "ord": 652
+ },
+ "http://www.bodorborhaz.uw.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://simigh.hu": {
+  "status": "ok",
+  "ord": 122
+ },
+ "http://www.bartapince.com": {
+  "status": "ok",
+  "ord": 716,
+  "provning": "borkostolas",
+  "utdrag": "vendeghaz stilusos videki szallas elmenyek borkostolas, dulotura, biciklitura konyha megnyero receptek",
+  "provningssida": "https://bartapince.com/elmenyek/",
+  "bokning": "foglal"
+ },
+ "http://www.boszadrian.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.borbora.hu": {
+  "status": "ok",
+  "ord": 684,
+  "provning": "borkostolasra",
+  "utdrag": "elerhetosegeink borkostolasra idopont egyeztetes: +36-30/492-6857 kikapcs"
+ },
+ "http://www.annapinceszet.hu": {
+  "status": "ok",
+  "ord": 125,
+  "provning": "borkostolo",
+  "utdrag": "inoteka vinotekankban megvasarolhatod borainkat. borkostolo egyeztess velunk idopontot es latogass el hozzank b"
+ },
+ "http://www.borkatedralis.hu": {
+  "status": "ok",
+  "ord": 455
+ },
+ "http://www.bagibor.hu": {
+  "status": "ok",
+  "ord": 284
+ },
+ "http://www.borvaros.hu/zaborszky-pinceszet": {
+  "status": "ok",
+  "ord": 304
+ },
+ "http://www.budahazypince.hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bottpince.hu": {
+  "status": "ok",
+  "ord": 182
+ },
+ "http://www.buzal-morocza-pinceszet.com/": {
+  "status": "ok",
+  "ord": 85
+ },
+ "http://www.benedekpince.hu/": {
+  "status": "ok",
+  "ord": 321,
+  "provning": "borkostolo",
+  "utdrag": "aszat a matra labanal boraszatunk boraink borkostolo falusi szallashely major rendezvenyek kapcsolat",
+  "provningssida": "http://www.benedekpince.hu/borkostolo/"
+ },
+ "http://www.bujdoso.com": {
+  "status": "ok",
+  "ord": 304
+ },
+ "http://www.belward.hu": {
+  "status": "ok",
+  "ord": 231
+ },
+ "http://www.cezarpinceszet.hu": {
+  "status": "ok",
+  "ord": 226,
+  "provning": "borkostolas",
+  "utdrag": "menu kezdolap boraszatunk rolunk borkostolas borkatalogus webshop uzletunk galeria zalai b",
+  "provningssida": "https://cezarpinceszet.hu/borkostolas"
+ },
+ "http://www.babitspince.hu": {
+  "status": "ok",
+  "ord": 547,
+  "provning": "borkostolasra",
+  "utdrag": "tolcsvai pince a boraszat tolcsvai pincejet borkostolasra alakitottak ki. a pince kozel ezer eves multra tekint vissz"
+ },
+ "http://www.csillag-volgy.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.csuzipince.hu/": {
+  "status": "ok",
+  "ord": 364
+ },
+ "http://www.csernyikpince.hu": {
+  "status": "ok",
+  "ord": 255
+ },
+ "http://www.cifrapince.hu": {
+  "status": "ok",
+  "ord": 505,
+  "provning": "borkostolok",
+  "utdrag": "foglalas szolgaltatasok szallas hazirend borkostolok boraszok gasztro termelok bortrezor",
+  "provningssida": "https://cifrapince.hu/szolgaltatasok/borkostolok/",
+  "bokning": "foglal"
+ },
+ "http://www.carpinuswinery.com": {
+  "status": "ok",
+  "ord": 300
+ },
+ "http://www.curruspince.hu": {
+  "status": "fel",
+  "fel": "HTTP 530"
+ },
+ "http://www.daruszogivendeghaz.fw.hu/pince.html": {
+  "status": "ok",
+  "ord": 734,
+  "provning": "borkostolok",
+  "utdrag": "zenvedjen! szolgaltatasaink: borkorcsolyak borkostolok pal"
+ },
+ "http://www.bozoky-pinceszet.hu": {
+  "status": "ok",
+  "ord": 505,
+  "provning": "borkostolo",
+  "utdrag": "teljes borkinalat (14 tetel) vendeglatas borkostolo programjaink minden program szakvezetessel, pincejarassal",
+  "provningssida": "https://bozoky-pinceszet.hu/idopontfoglalas/?program=49",
+  "pris": "talalja. pincejaras 3 borral kb. 1,5 ora · 2 700 ft / fo",
+  "bokning": "foglal"
+ },
+ "http://www.czurda.hu": {
+  "status": "ok",
+  "ord": 77
+ },
+ "http://www.boszepinceszet.hu": {
+  "status": "ok",
+  "ord": 511
+ },
+ "http://www.balogarpad.hu": {
+  "status": "ok",
+  "ord": 1114
+ },
+ "http://www.davidborhaz.hu/": {
+  "status": "ok",
+  "ord": 144,
+  "provning": "borkostoloink",
+  "utdrag": "t borozo kostolo terem videotar vendeglatas borkostoloink borkosotlas kapcsolat elerhetosegeink palya"
+ },
+ "http://www.doliumpince.hu": {
+  "status": "ok",
+  "ord": 204
+ },
+ "http://www.dubicz.hu/": {
+  "status": "ok",
+  "ord": 46
+ },
+ "http://www.dobosistierpinceszet.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cseripinceszet.hu": {
+  "status": "ok",
+  "ord": 749,
+  "provning": "borkostolo",
+  "utdrag": "nk boraink a rajnai rizling 9 utja hirek rendezvenyhelyszin borkostolo borkostolo esemenyek",
+  "provningssida": "https://cseripinceszet.hu/hu/borkostolo",
+  "bokning": "foglal"
+ },
+ "http://www.edelenyiviragpince.hu": {
+  "status": "ok",
+  "ord": 26,
+  "provning": "borkostolas",
+  "utdrag": "menu kezdolap boraszat borkostolas hirek galeria kapcsolat"
+ },
+ "http://www.balassabor.hu": {
+  "status": "ok",
+  "ord": 126
+ },
+ "http://www.etyekibor.hu": {
+  "status": "ok",
+  "ord": 4
+ },
+ "http://www.dobosi.com": {
+  "status": "ok",
+  "ord": 1329,
+  "provning": "borkostolo",
+  "utdrag": "llal. 🍷🧀 🍷 borkostolo tipusok es arak",
+  "provningssida": "https://dobosi.com/pages/borkostolo",
+  "bokning": "foglal",
+  "pris": "o kostolo: (minden nap 16.00 orakor) 5 fajta bor kostolasa 5.000 ft/fo szakmai kostolo:"
+ },
+ "http://www.facebook.com/martinusbor": {
+  "status": "andras"
+ },
+ "http://www.bibokpinceszet.hu": {
+  "status": "ok",
+  "ord": 653,
+  "provning": "borkostolok",
+  "utdrag": "raink kivalo minosegerol. pinceszetunkben 25 foig vallaljuk borkostolok rendezeset elozetes idopont egyeztetes alapjan. b",
+  "provningssida": "https://bibokpinceszet.hu/pinceszet/"
+ },
+ "http://www.duzsitamas.hu": {
+  "status": "ok",
+  "ord": 975,
+  "provning": "borkostolora",
+  "utdrag": "ak borainak. itt talalhato a probus pince, amelyben szakmai borkostolora varjuk elozetes bejelentkezes alapjan a borkedveloket. sz"
+ },
+ "http://www.fabropince.hu/": {
+  "status": "sparrad"
+ },
+ "http://www.feind.hu": {
+  "status": "ok",
+  "ord": 3
+ },
+ "http://www.dokaevapinceszet.hu": {
+  "status": "ok",
+  "ord": 531,
+  "provning": "borkostolo",
+  "utdrag": "ns in new window instagram page opens in new window webshop borkostolo a padlaspinceben 0 kosar penztar jelen",
+  "provningssida": "https://dokaevapinceszet.hu/padlaspince-borkostolas/",
+  "pris": "el (feher, roze), 2 erlelt feher, 1 voros 7 200 ft / fo"
+ },
+ "http://www.fetzerpince.hu/": {
+  "status": "ok",
+  "ord": 68,
+  "provning": "borkostolas",
+  "utdrag": "kezdolap boraink vendeglatas borkostolas falusi vendegasztal rolunk bemutatkozas r",
+  "provningssida": "http://www.fetzerpince.hu/vendeglatas.php?p=borkostolas"
+ },
+ "http://www.bodribor.hu": {
+  "status": "ok",
+  "ord": 615,
+  "provning": "borkostolok",
+  "utdrag": "odri birtok – elmenyek faluhelyen borkostolok eskuvok",
+  "provningssida": "https://bodribor.hu/borkostolok/",
+  "bokning": "foglal",
+  "pris": "/ foglalas kedvenceink kostolosor: 6000ft/fo irsai oliver"
+ },
+ "http://www.fontpinceszet.hu": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.figula.hu": {
+  "status": "ok",
+  "ord": 503,
+  "provning": "borkostolo",
+  "utdrag": "pinceszet borbolt szolgaltatasok borkostolo borvacsora eskuvoi helyszin rendezvenyhelyszinek borkert sz",
+  "provningssida": "https://figula.hu/szolgaltatasok/borkostolo",
+  "pris": "koves 2022, koves 2023) kostolasa frissen sult pogacsaval) 15.000 ft / fo welcome na"
+ },
+ "http://elitbor.hu/boraszat/daroczi-nagy-boraszat/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.gallaypince.com": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.csanadipinceszet.hu/": {
+  "status": "ok",
+  "ord": 472,
+  "provning": "borkostolok",
+  "utdrag": "y es innovacio harmoniajaval keszitjuk borainkat. borkostolok elozetes bejelentkezessel varjuk ont pinceszetunkben egy fe"
+ },
+ "http://www.dereszla.com": {
+  "status": "ok",
+  "ord": 161
+ },
+ "http://www.demeterzoltan.hu": {
+  "status": "ok",
+  "ord": 744,
+  "provning": "winery tour",
+  "utdrag": "tokaj - from sparkling to sweet wine winery tour – wine tasting – personally",
+  "provningssida": "https://www.demeterzoltan.hu/borkostolo/"
+ },
+ "http://www.gervaijanos.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.galambospinceszet.hu": {
+  "status": "ok",
+  "ord": 215
+ },
+ "http://www.fridaywinery.com": {
+  "status": "ok",
+  "ord": 682
+ },
+ "http://www.geszlerpince.hu": {
+  "status": "sparrad"
+ },
+ "http://www.fuleky-tokaj.hu": {
+  "status": "ok",
+  "ord": 1174,
+  "provning": "borkostolon",
+  "utdrag": "t leszunk a winehub borkozpontban, a tokaj ezer arca setalo borkostolon! egy este, ahol tokaj jol ismert borai mellett ritkabb kulo"
+ },
+ "http://www.darvin.hu": {
+  "status": "ok",
+  "ord": 918,
+  "provning": "borkostolasra",
+  "utdrag": "tottuk az apartmanunkat is eger belvarosaban, igy a hozzank borkostolasra erkezo vendegeknek mar szallast is tudunk biztositani."
+ },
+ "http://www.gunspince.hu/": {
+  "status": "ok",
+  "ord": 23
+ },
+ "http://www.gunzerzoltan.hu": {
+  "status": "ok",
+  "ord": 794,
+  "provning": "borkostolok",
+  "utdrag": "latott premium faladakkal. elmeny osszes villanyi elmenyunk borkostolok, duloturak es kulonleges programok egy helyen. borkostolo c",
+  "provningssida": "https://www.gunzer.com/elmeny/borkostolo-villany",
+  "bokning": "foglal"
+ },
+ "http://www.geretamas.hu": {
+  "status": "ok",
+  "ord": 290,
+  "provning": "borkostolas",
+  "utdrag": "borkostolas",
+  "provningssida": "https://www.geretamas.hu/vendeglatas/borkostolas.html",
+  "bokning": "foglal",
+  "pris": "szerint. izelito kostolo - 3 fajta bobol 3 000 ft/fo primadon"
+ },
+ "http://www.gotzpinceszet.hu": {
+  "status": "ok",
+  "ord": 2126,
+  "provning": "borkostolas",
+  "utdrag": "fooldal - gotz pinceszet hercegkut - borkostolas, pincelatogatas, webaruhaz",
+  "provningssida": "https://gotzpinceszet.hu/borkostolo/",
+  "bokning": "foglal"
+ },
+ "http://www.grandtokaj.com": {
+  "status": "ok",
+  "ord": 589
+ },
+ "http://www.gregorianpince.hu": {
+  "status": "fel",
+  "fel": "HTTP 530"
+ },
+ "http://www.harsagyipince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heinemannpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heroldpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.frittmann.hu": {
+  "status": "ok",
+  "ord": 991,
+  "provning": "borkostolo",
+  "utdrag": "bemutatkozas csaladunk kunsag borok nextgen borkostolo szallas hirek kapcsolat eng 0",
+  "provningssida": "https://www.frittmann.hu/borkostolo/"
+ },
+ "http://www.himesudvar.hu": {
+  "status": "ok",
+  "ord": 358,
+  "provning": "borkostolas",
+  "utdrag": "fotoalbum gyere! borkostolas es birtoklatogatas tokajban arlista",
+  "provningssida": "https://www.himesudvar.hu/borkostolas-pincelatogatas-bortura-tokaj.html"
+ },
+ "http://www.gyukli.hu": {
+  "status": "ok",
+  "ord": 4233,
+  "provning": "borkostolo",
+  "utdrag": "webshop rolunk rolunk borterasz galeria blog borkostolo fured piknik okologia okologiai szolotermesztes solar",
+  "provningssida": "https://gyukli.hu/borkostolo"
+ },
+ "http://www.gere.hu": {
+  "status": "ok",
+  "ord": 201,
+  "provning": "borkostolo",
+  "utdrag": "rolunk tortenetunk birtok borok szolomag borkostolo hol kaphato? aktualis karrier kapcsolat",
+  "provningssida": "https://gere.hu/borkostolo/"
+ },
+ "http://www.hollokoi.hu": {
+  "status": "ok",
+  "ord": 566
+ },
+ "http://www.gralborpince.hu": {
+  "status": "ok",
+  "ord": 1471,
+  "provning": "borkostolas",
+  "utdrag": "kezdolap borbolt rolunk borkostolas partnerek galeria kapcsolat",
+  "provningssida": "https://gralborpince.hu/services/"
+ },
+ "http://www.horvathboraszat.hu/": {
+  "status": "ok",
+  "ord": 3
+ },
+ "http://www.halasipince.com/": {
+  "status": "ok",
+  "ord": 82
+ },
+ "http://www.hujberpince.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.hernyak.hu": {
+  "status": "ok",
+  "ord": 451,
+  "provning": "borkostolo",
+  "utdrag": "cikkek pincebemutato es borkostolo legalabb egy hettel elore, bejelentkezessel fog",
+  "provningssida": "https://hernyak.hu/pages/pincebemutato",
+  "pris": "1–1,5 ora · minimum 8 fo borkostolo — 11 900 ft/fo 2 pezsgo,",
+  "bokning": "foglal"
+ },
+ "http://www.heidrichpince.hu": {
+  "status": "ok",
+  "ord": 756,
+  "provning": "borkostolo",
+  "utdrag": "boraszat duloink boraink borkostolo-pincelatogatas galeria kapcsolat hirek olda",
+  "pris": "4 fotol, elozetes bejelentkezessel indul. alapelmeny – 4 800 ft / fo 3 bor: sarga"
+ },
+ "http://www.illesborhaz.hu": {
+  "status": "ok",
+  "ord": 301,
+  "provning": "borkostolo",
+  "utdrag": "3-as borkostolo"
+ },
+ "http://www.frey-pince.com": {
+  "status": "ok",
+  "ord": 1057,
+  "provning": "borkostolo",
+  "utdrag": "ezdolap boraink dijak webshop borturizmus borkostolo ceges rendezveny csaladi rendezveny dulotura ro",
+  "provningssida": "https://frey-pince.com/szolgaltatasaink/borkostolas/"
+ },
+ "http://www.istvandyjeno.hu": {
+  "status": "ok",
+  "ord": 1009
+ },
+ "http://www.istvanborhaz.hu": {
+  "status": "ok",
+  "ord": 134
+ },
+ "http://www.janusbor.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.jagodicspince.hu": {
+  "status": "ok",
+  "ord": 613
+ },
+ "http://www.hvp.hu": {
+  "status": "ok",
+  "ord": 549,
+  "provning": "borkostolas",
+  "utdrag": "kosar borok pinceszet tortenetunk borkostolas ajandek eskuvo kapcsolat",
+  "provningssida": "https://haraszthy.hu/borkostolas/",
+  "bokning": "foglal"
+ },
+ "http://www.hoopwines.hu": {
+  "status": "ok",
+  "ord": 127
+ },
+ "http://www.ivancsicspince.hu": {
+  "status": "ok",
+  "ord": 460,
+  "provning": "borkostolo",
+  "utdrag": "borkostolo rolunk borfajtak dijak kapcsolat media palyazat"
+ },
+ "http://www.juditpanzio.hu": {
+  "status": "ok",
+  "ord": 166
+ },
+ "http://www.kapolcsi.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kardospince.hupont.hu": {
+  "status": "ok",
+  "ord": 70
+ },
+ "http://www.kataborhaz.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.katonaborhaz.hu/": {
+  "status": "ok",
+  "ord": 446,
+  "provning": "borkostolok",
+  "utdrag": "borkostolok",
+  "provningssida": "http://www.katonaborhaz.hu/leiras/borkostolok"
+ },
+ "http://www.jandl.hu": {
+  "status": "ok",
+  "ord": 349,
+  "provning": "borkostolo",
+  "utdrag": "szolgaltatasaink – ket hangulatos borkostolo helyisegunkbe varjuk azokat a vendegeinket akik meg akarjak"
+ },
+ "http://www.etyekiborbarlang.hu": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.kellerpince.hu": {
+  "status": "ok",
+  "ord": 522,
+  "provning": "borkostolas",
+  "utdrag": "t. tovabb szolgaltatasaink borkostolas etkezesi lehetoseg rendezvenyek"
+ },
+ "http://www.jasdipince.hu": {
+  "status": "ok",
+  "ord": 667
+ },
+ "http://www.jbb.hu": {
+  "status": "ok",
+  "ord": 1547,
+  "provningssida": "https://jbb.hu/tulajdonsag/dijak/mundus-vini-2025-spring-tasting-best-of-show/",
+  "provning": "tasting",
+  "utdrag": "mundus vini 2025 spring tasting best of show - jammertal borbirtok"
+ },
+ "http://www.kekhegy.hu": {
+  "status": "ok",
+  "ord": 2
+ },
+ "http://www.ketszabo.hu/": {
+  "status": "ok",
+  "ord": 194
+ },
+ "http://www.keczepince.hu": {
+  "status": "ok",
+  "ord": 71
+ },
+ "http://www.kemenczesborhaz.hu/index.html": {
+  "status": "ok",
+  "ord": 185
+ },
+ "http://www.kiralyudvar.com": {
+  "status": "ok",
+  "ord": 12
+ },
+ "http://www.karadiesberger.hu": {
+  "status": "ok",
+  "ord": 59,
+  "provning": "borkostolo",
+  "utdrag": "orhaz erdobenye boraink webshop arlista borkostolo szallas szallas szallas – narancsi szallas – pala",
+  "provningssida": "https://karadiesberger.hu/borkostolo/"
+ },
+ "http://www.knehrpince.hu": {
+  "status": "ok",
+  "ord": 16
+ },
+ "http://www.kohegybor.hu": {
+  "status": "ok",
+  "ord": 261
+ },
+ "http://www.hilltopborbirtok.hu/": {
+  "status": "ok",
+  "ord": 447,
+  "provning": "borkostolo",
+  "utdrag": "a la carte etlap itallap & borlap borkostolo & borvacsora",
+  "provningssida": "https://hilltopborbirtok.hu/borkostolo",
+  "pris": "csomagjaink: birtok kostolo: 4 standard, 2 premium tetel – 7.990 ft/fo panorama kostolo",
+  "bokning": "foglal"
+ },
+ "http://www.csetveipince.hu": {
+  "status": "ok",
+  "ord": 402
+ },
+ "http://www.kohlenberg.wine/": {
+  "status": "ok",
+  "ord": 95
+ },
+ "http://www.biovitis.axelero.hu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.konyari.hu": {
+  "status": "ok",
+  "ord": 277,
+  "provning": "borkostolo",
+  "utdrag": "odes es idopont egyeztetes: tel.: +36 30 277-23-21 e-mail: borkostolo@konyari.hu borvasarlas es borkostolas: borkostolora idopont"
+ },
+ "http://www.kincsemkastely.com": {
+  "status": "ok",
+  "ord": 579
+ },
+ "http://www.koronaborhaz.hu": {
+  "status": "ok",
+  "ord": 170
+ },
+ "http://www.kovacsharmat.hu": {
+  "status": "ok",
+  "ord": 650
+ },
+ "http://www.kristinus.hu": {
+  "status": "ok",
+  "ord": 250
+ },
+ "http://www.krajcsipince.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.kovagopince.hu": {
+  "status": "ok",
+  "ord": 411,
+  "provning": "borkostolok",
+  "utdrag": "ajandek targyak borkostolok arjegyzek dijai",
+  "provningssida": "https://www.kovagopince.hu/borkostolok"
+ },
+ "http://www.kosziklas.hu/": {
+  "status": "ok",
+  "ord": 188,
+  "provning": "borkostolo",
+  "utdrag": "szelgetesre! emmer szabolcs es beger akos borkostolo kostolotermunkben es borteraszunkon szeretettel varjuk a",
+  "bokning": "foglal"
+ },
+ "http://www.juhaszbor.hu": {
+  "status": "ok",
+  "ord": 685,
+  "provning": "borkostolo",
+  "utdrag": "ce pinceszetunk borozonk rendezveny pince boraink borkostolo galeria virtualis tura kapcsolat fiokom",
+  "provningssida": "https://juhaszbor.hu/borkostolo/"
+ },
+ "http://www.killer-wines.com": {
+  "status": "ok",
+  "ord": 803,
+  "provning": "borkostolo",
+  "utdrag": "li borvacsora tematikus borkostolo csapatepites programok"
+ },
+ "http://www.levendulapince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.langpinceszet.hu": {
+  "status": "ok",
+  "ord": 454,
+  "provning": "borkostolas",
+  "utdrag": "bemutatkozas borkinalat borkostolas borkultura koszegen elerhetosegek galeria arak",
+  "provningssida": "https://langpinceszet.hu/hu/borkostolas1/"
+ },
+ "http://www.csoborpinceszet.hu": {
+  "status": "ok",
+  "ord": 407,
+  "provning": "borkostolo",
+  "utdrag": "ovebben tovabbi hireink borkostolo – mar 15 fotol! fedezze fel a csobor pinceszet izeit"
+ },
+ "http://www.licspince.hu": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.istenhegyiborhaz.hu": {
+  "status": "ok",
+  "ord": 1115,
+  "provning": "borkostolo",
+  "utdrag": "l.: +36-30-645-7469 istenhegyi borhaz vendeghaz borkostolo webshop aktualis rolunk kapcsolat menu",
+  "provningssida": "https://www.istenhegyiborhaz.hu/borkostolo-tokaj/"
+ },
+ "http://www.lidiaborhaz.hu/": {
+  "status": "ok",
+  "ord": 1046,
+  "provning": "borkostolo",
+  "utdrag": "boraink rolunk borkostolo kapcsolat info@lidiaborhaz.hu +36 30 544 2238",
+  "provningssida": "https://lidiaborhaz.hu/borkostolo"
+ },
+ "http://www.losonci.hu": {
+  "status": "ok",
+  "ord": 887
+ },
+ "http://www.huberpince.hu": {
+  "status": "ok",
+  "ord": 705,
+  "provning": "borkostolok",
+  "utdrag": "huber pince - hajosi pincefalu - kezmuves borok es borkostolok"
+ },
+ "http://www.lukawine.com": {
+  "status": "ok",
+  "ord": 746,
+  "provning": "borkostolok",
+  "utdrag": "borok borkostolok / borrendeles ertekesit",
+  "provningssida": "https://www.lukawine.com/borkostolo"
+ },
+ "http://www.linczpince.hu/": {
+  "status": "ok",
+  "ord": 199
+ },
+ "http://www.galpinceszet.hu": {
+  "status": "ok",
+  "ord": 552,
+  "provning": "borkostoloink",
+  "utdrag": "szuretelesu borokig! shop megtekintese oszi es marton-napi borkostoloink & borvacsoraink szeretettel varjuk! oktober 25. erd, festal",
+  "provningssida": "https://galpinceszet.hu/oszi-es-marton-napi-borkostoloink-borvacsoraink/"
+ },
+ "http://www.matravin.hu/": {
+  "status": "ok",
+  "ord": 182
+ },
+ "http://www.modosboraszat.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kernwines.com": {
+  "status": "ok",
+  "ord": 254
+ },
+ "http://www.madmoser.com": {
+  "status": "ok",
+  "ord": 1459
+ },
+ "http://www.merfelszpince.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.koczorpince.hu": {
+  "status": "ok",
+  "ord": 817,
+  "provning": "borkostoloink",
+  "utdrag": "a boraink kozul>> rendezvenyek borbemutatok borbemutatoink, borkostoloink alkalmaval, mindig igyekszunk valamit atadni mestersegunk l"
+ },
+ "http://www.n3bormuhely.hu": {
+  "status": "ok",
+  "ord": 647
+ },
+ "http://www.naphegypinceszet.hu": {
+  "status": "ok",
+  "ord": 1262,
+  "provning": "borkostolo",
+  "utdrag": "naphegy pinceszet | borok es borkostolo a bajai borvideken",
+  "pris": "rkorcsolya korlatlan borfogyasztas es hidegtal 10 000 ft/fo"
+ },
+ "http://www.kvaszinger.hu": {
+  "status": "ok",
+  "ord": 842,
+  "provning": "borkostolas",
+  "utdrag": "webaruhaz boraszat borkostolas hirek kapcsolat menu menu shopp",
+  "provningssida": "https://kvaszinger.hu/kostolo-a-bodrog-partjan/#borkostolas-dulotura-bejelenkezes",
+  "bokning": "foglal"
+ },
+ "http://www.nemethboraszat.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.mikloscsabi.com": {
+  "status": "ok",
+  "ord": 808,
+  "provning": "borkostolo",
+  "utdrag": "oscsabi en fooldal boraink szolgaltatasaink borkostolo eskuvo csapatepito dulotura edukacio szallas kapcsolat vend",
+  "provningssida": "https://mikloscsabi.com/hu/borkostolo",
+  "bokning": "foglal",
+  "pris": "talalasaval *minimum 4 fo foglalasa szukseges netto ara: 30000 ft/fo erdeklodj itt!"
+ },
+ "http://www.leglibirtok.hu": {
+  "status": "ok",
+  "ord": 533
+ },
+ "http://www.neuperger.hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.nadasbormuhely.hu": {
+  "status": "ok",
+  "ord": 372
+ },
+ "http://www.orombor.hu": {
+  "status": "ok",
+  "ord": 6
+ },
+ "http://www.lenkeypinceszet.hu": {
+  "status": "ok",
+  "ord": 590,
+  "provning": "borkostolok",
+  "utdrag": "bb borkostolok egyeni borkostolok megszervezesere is van leh",
+  "provningssida": "https://lenkeypinceszet.hu/borkostolok/"
+ },
+ "http://www.espak.hu": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.lantosbor.hu": {
+  "status": "ok",
+  "ord": 588,
+  "provning": "borkostolok",
+  "utdrag": "eletes harmonia! borkostolok, borvacsorak latogass el pinceszetunkbe!",
+  "provningssida": "https://lantosbor.hu/portfolio/#borkostolo"
+ },
+ "http://www.neiner.hu": {
+  "status": "ok",
+  "ord": 1012,
+  "provning": "wine tastings",
+  "utdrag": "hoto library contact imprint contact details route planning wine tastings about us about us our philosophy dzsiptura",
+  "provningssida": "https://neiner.hu/index.php?page=borkostolok_reszletes&id=1"
+ },
+ "http://www.nittpincepanzio.hu/": {
+  "status": "ok",
+  "ord": 235
+ },
+ "http://www.lajverwine.com": {
+  "status": "ok",
+  "ord": 722,
+  "provning": "borkostolasi",
+  "utdrag": "ciahoz es termeszetesen a borok szerelmeseinek is kedvezunk borkostolasi lehetoseggel es pincelatogatassal. boraszat"
+ },
+ "http://www.nag.hu": {
+  "status": "ok",
+  "ord": 487
+ },
+ "http://www.oszton.hu": {
+  "status": "ok",
+  "ord": 79,
+  "provning": "borkostolas",
+  "utdrag": "oszton pince borkostolas boraim kapcsolat rolam partnereim fotog"
+ },
+ "http://www.pallpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.paangold.hu": {
+  "status": "ok",
+  "ord": 76,
+  "provning": "borkostolo",
+  "utdrag": "paangold - tolcsva, boraszat, borkostolo"
+ },
+ "http://www.falusiturizmus.org/hu_HU/services/551/alexandra-kispinceszet.html": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.pastor.hu/": {
+  "status": "ok",
+  "ord": 1094
+ },
+ "http://www.pajzos-megyer.com": {
+  "status": "ok",
+  "ord": 191
+ },
+ "http://www.nagyesnagyboraszat.hu": {
+  "status": "ok",
+  "ord": 113
+ },
+ "http://www.pannontokaj.hu": {
+  "status": "ok",
+  "ord": 40
+ },
+ "http://www.molnaresfiai.hu": {
+  "status": "ok",
+  "ord": 214
+ },
+ "http://www.pannonborhaz.hu/": {
+  "status": "ok",
+  "ord": 43
+ },
+ "http://www.patricius.hu": {
+  "status": "ok",
+  "ord": 161
+ },
+ "http://www.pecseli.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.mandliborhaz.hu": {
+  "status": "ok",
+  "ord": 673,
+  "provning": "borkostolokat",
+  "utdrag": "i fuszeres boruk bekerult a nemzeti borkivalosagok koze. borkostolokat cak on tartanak. elozetes bejelentkezes szukseges. e"
+ },
+ "http://www.nyolcasbor.hu/": {
+  "status": "ok",
+  "ord": 1738
+ },
+ "http://www.ostorosbor.hu": {
+  "status": "ok",
+  "ord": 827,
+  "provning": "borkostolas",
+  "utdrag": "zet borzbar soltesz terasz galeria bag in box borkostolas borkostolo sorok csapatepitok ceges es csaladi rend",
+  "provningssida": "https://ostorosbor.hu/borkostolo-sorok/",
+  "bokning": "foglal"
+ },
+ "http://www.pontica.hu/": {
+  "status": "ok",
+  "ord": 2
+ },
+ "http://www.raposabor.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pfneiszl.hu": {
+  "status": "ok",
+  "ord": 2889,
+  "provning": "borkostolokra",
+  "utdrag": "a boraszat micsoda kreativ szakma. elkezdett fesztivalokra, borkostolokra jarni. a sparkelina a kedvenc bora. ma azt vallja, hogy"
+ },
+ "http://www.prinyo.hu": {
+  "status": "ok",
+  "ord": 124
+ },
+ "http://www.mokos.hu": {
+  "status": "ok",
+  "ord": 1470,
+  "provning": "borkostoloval",
+  "utdrag": "g baratait? okozzon oromet elmenyajandekunkkal, mellyel egy borkostoloval egybekotott vacsoran es pincelatogatason vehetnek reszt! aj",
+  "provningssida": "https://mokos.hu/borkostolok/",
+  "bokning": "foglal"
+ },
+ "http://www.polyakboraszat.hu": {
+  "status": "ok",
+  "ord": 248,
+  "provning": "borkostolo",
+  "utdrag": "tenelmunk a szolo galeria virtualis seta blog borkostolo kapcsolat a boraszat po",
+  "provningssida": "https://www.polyakboraszat.hu/index.php?lang=hu&f=borkostolo",
+  "pris": "3 fele bor kostolasa a diszteremben 2400 ft / fo"
+ },
+ "http://www.panoramabirtok.hu": {
+  "status": "ok",
+  "ord": 281
+ },
+ "http://www.puklusbor.hu": {
+  "status": "ok",
+  "ord": 1008
+ },
+ "http://www.nyakas.hu": {
+  "status": "ok",
+  "ord": 622,
+  "provning": "wine tasting",
+  "utdrag": "m the mother of 3 boys. visit to the estate and wine tasting are you curious of where our wines are made? join a wine"
+ },
+ "http://www.reisner.hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.rozsapinceszet.hu/": {
+  "status": "ok",
+  "ord": 587,
+  "provning": "borkostolo",
+  "utdrag": "kezdo rolunk boraszatunk, szoleszetunk boraink borkostolo kapcsolat kosar penztar belepes / regiszt",
+  "provningssida": "https://rozsapinceszet.hu/borkostolo",
+  "bokning": "foglal"
+ },
+ "http://www.rokusfalvy.hu": {
+  "status": "ok",
+  "ord": 1352,
+  "provning": "wine tasting",
+  "utdrag": "services programs & services wedding venue guided wine tasting thematic team building programs wine dinner e-bike",
+  "provningssida": "https://rokusfalvy.hu/en/szolgaltatasok-en/guided-wine-tasting",
+  "bokning": "reservation"
+ },
+ "http://www.rozsako-pince.hu/": {
+  "status": "ok",
+  "ord": 709,
+  "provning": "borkostolas",
+  "utdrag": "kepes etel ajanlo etlap itallap programok borkostolas borvacsora szuret marton napi libalakoma sullo f",
+  "provningssida": "http://www.rozsako-pince.hu/badacsonyi-borok-borkostolo"
+ },
+ "http://www.oroszlanos.hu/": {
+  "status": "ok",
+  "ord": 1812,
+  "provning": "borkostolok",
+  "utdrag": "boraszat 30 hektar, a duloink boraink kostolas borkostolok pezsgokeszites vasarlas webshop borok ajandekoz",
+  "provningssida": "https://barkahotel.hu/borkostolok-es-duloturak/https://barkahotel.hu/borkostolok-es-duloturak/",
+  "bokning": "foglal",
+  "pris": "tetel dulonkent a 400 eves pinceben, a borasz vezetesevel. 12 900 ft / fo 90 perc tokaj"
+ },
+ "http://www.osibor.hu/": {
+  "status": "ok",
+  "ord": 622
+ },
+ "http://www.sarosdi.hu": {
+  "status": "ok",
+  "ord": 696,
+  "provning": "borkostolok",
+  "utdrag": "arja. hangulatos borvacsorak es vezetett borkostolok kenyelmes vendeghaz csaladoknak es barati tarsasagokna"
+ },
+ "http://www.sajgopince-tolcsvabor.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.simeczpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ruppert.hu": {
+  "status": "ok",
+  "ord": 399
+ },
+ "http://www.schieberpinceszet.hu": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.somlaibor.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.solteszborhaz.hu": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.skboraszat.hu": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.palkoborok.hu": {
+  "status": "ok",
+  "ord": 384,
+  "provning": "borkostolo",
+  "utdrag": "oseg belepes +36 70 676 4380 webaruhaz borcsomagok boraink borkostolo utalvany borkostolo bejelentkezes kostolora dulotura bejele",
+  "provningssida": "https://palkoborok.hu/webaruhaz/#borkostolo_utalvanyok",
+  "pris": "! a kupon tartalma: [...] 59000 ft original price was: 59000 ft"
+ },
+ "http://www.somaborpince.hu/": {
+  "status": "ok",
+  "ord": 831
+ },
+ "http://www.somogyipince.hu": {
+  "status": "ok",
+  "ord": 12
+ },
+ "http://www.szechenyipince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.szecskopince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lelovits.hu": {
+  "status": "ok",
+  "ord": 431
+ },
+ "http://www.pendits.com": {
+  "status": "ok",
+  "ord": 147,
+  "provning": "borkostolo",
+  "utdrag": "fooldal rolunk duloink boraink borkostolo webshop fooldal rolunk duloink boraink borkosto",
+  "provningssida": "https://pendits.com/borkostolo/"
+ },
+ "http://www.skrabski.eu": {
+  "status": "ok",
+  "ord": 201,
+  "provningssida": "https://skrabski.eu/en/tastings/",
+  "provning": "wine tasting",
+  "utdrag": "g . smaller groups are also welcome to enjoy our 3- or 5-wine tasting flights in our wine shop during opening hours, without pri",
+  "bokning": "reservation"
+ },
+ "http://www.szendepince.hu": {
+  "status": "ok",
+  "ord": 467
+ },
+ "http://www.szentbenedekpinceszet.hu": {
+  "status": "ok",
+  "ord": 675,
+  "provning": "borkostolo",
+  "utdrag": "yvekben is szerepel. 2013. augusztus. 14. 001 borkostolo a szent benedek pinceszet boraival pannonhalman kol",
+  "provningssida": "http://www.szentbenedekpinceszet.hu/blog/a_kolostori_termekek_vasara_es_a_magyar_vilagoroksegek_utcaja_augusztus_19-20-an_pannonhalman!_"
+ },
+ "http://www.steigler-wines.com": {
+  "status": "ok",
+  "ord": 1038,
+  "provning": "borkostolok",
+  "utdrag": "en, 2020-tol azonban ujra szelesre tarta kapuit a vasarlok, borkostolok es erdeklodok elott. boraink premium"
+ },
+ "http://www.szeredipinceszet.hu/index.html": {
+  "status": "ok",
+  "ord": 688
+ },
+ "http://www.szepsy.hu": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.standrea.com": {
+  "status": "ok",
+  "ord": 1296,
+  "provning": "wine tasting",
+  "utdrag": "st.andrea wines webshop wine tasting events news restaurant wine & skybar",
+  "provningssida": "https://standrea.com/en/experiences",
+  "bokning": "reservation",
+  "pris": "nday-saturday 10.00 a.m – 6.00 p.m time : 1,5 hours price : 8 000 huf/person details and"
+ },
+ "http://www.schunkpince.hu/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.royal-tokaji.com/hu/index.php": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.szabopinceszet.hu/": {
+  "status": "ok",
+  "ord": 540,
+  "provning": "borkostolasos",
+  "utdrag": "oktoberi bor-sor oktoberi honapban szombatonkent borkostolasos delutanokra varjuk borkedvelo vendegeinket. nyitva: 14:30-",
+  "pris": "melyet frissen sutunk udvari kemencenkben. reszveteli dij: 2000ft/fo, mely tartalmazz",
+  "bokning": "foglal"
+ },
+ "http://www.szeremleyborhaz.hu/": {
+  "status": "ok",
+  "ord": 3977
+ },
+ "http://www.szilagyipinceszet.hu/index.html": {
+  "status": "ok",
+  "ord": 187
+ },
+ "http://www.tatraipinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.pauleczki-vin.hu": {
+  "status": "ok",
+  "ord": 188
+ },
+ "http://www.tata-horvathpince.hu/cimlap": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.szollosipinceszet.hu": {
+  "status": "ok",
+  "ord": 489
+ },
+ "http://www.thetisbirtok.hu": {
+  "status": "ok",
+  "ord": 961,
+  "provning": "borkostolon",
+  "utdrag": "ki, egyet egy ev mulva. igyal vizet a kostolas kozott. a borkostolon ugyanis mindenki szakerto – a harmadik poharig. bor es"
+ },
+ "http://www.tiffan.hu": {
+  "status": "ok",
+  "ord": 494,
+  "provning": "borkostoltatas",
+  "utdrag": "csalad, birtok borkeszites borok borkostoltatas vendeglatas borertekesites uzletek",
+  "provningssida": "https://www.tiffan.hu/hu/borkostoltatas"
+ },
+ "http://www.tokajiborkostolas.hu": {
+  "status": "ok",
+  "ord": 17,
+  "provning": "borkostolas",
+  "utdrag": "oraszati kutatointezet - tarcal borkostolas... ugy, ahogy arrol soha sem almodtal! intro atugrasa"
+ },
+ "http://www.tringaborpince.hu/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.toltlvin.hu": {
+  "status": "ok",
+  "ord": 241,
+  "provning": "borkostolo",
+  "utdrag": "toltl pinceszett 9400 sopron, zaranyi u. 21. (borkostolo) 9421 fertorakos, felsokereszthegy szolos ut 7. e-mail: ["
+ },
+ "http://www.rubinpince.hu": {
+  "status": "ok",
+  "ord": 1938,
+  "provning": "borkostolok",
+  "utdrag": "boraink szolole – must kiegeszitok konyvek borkostolok galeria kapcsolat hu open menu en",
+  "provningssida": "https://rubinpince.hu/borkostolok-esemenyek/",
+  "bokning": "foglal"
+ },
+ "http://www.trwines.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.szarkapince.hu/": {
+  "status": "ok",
+  "ord": 899,
+  "provning": "borkostolas",
+  "utdrag": "szarka pince, mad | borkostolas, etterem, szallas madon",
+  "provningssida": "https://szarkapince.hu/borkostolas-mad/"
+ },
+ "http://www.szieglpince.hu": {
+  "status": "ok",
+  "ord": 185,
+  "provning": "borkostoloink",
+  "utdrag": "ulturaban. tovabb vendeglatas borkostoloink helyszine lehet a preshazunk, de a borterasz es a kulturker"
+ },
+ "http://www.szeleshat.hu": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.tukeborhaz.hu/hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.tothbor.hu": {
+  "status": "ok",
+  "ord": 920
+ },
+ "http://www.szuromibirtok.hu/": {
+  "status": "ok",
+  "ord": 262,
+  "provning": "borkostolok",
+  "utdrag": "birtok rolunk duloink boraink webshop borkostolok kapcsolat koszonet kosar search",
+  "provningssida": "https://szuromibirtok.hu/borkostolok/",
+  "pris": "elozetes egyeztetes szukseges! kapcsolat „ravaszdi” 6 bor- 6900 ft/fo 1,5 ora idotarta"
+ },
+ "http://www.sarkirokaborhaz.hu": {
+  "status": "ok",
+  "ord": 754
+ },
+ "http://www.vitiskuria.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.szentpeteriborpince.hu/": {
+  "status": "ok",
+  "ord": 508,
+  "provning": "borkostolok",
+  "utdrag": "aranyermes borok dijaink borkostolok 50 fos befogadokepessegu rendezvenyterem"
+ },
+ "http://www.vargapince.hu": {
+  "status": "ok",
+  "ord": 1681,
+  "provning": "borkostolot",
+  "utdrag": "kostoltatas kinalatunk tartalmaz 6-os, illetve 9-es borkostolot emelle valaszthato borkorcsolyaval (alma, sajt, kifli), zsi"
+ },
+ "http://www.szigetvin.hu": {
+  "status": "ok",
+  "ord": 56
+ },
+ "http://www.vertesbirtok.hu": {
+  "status": "ok",
+  "ord": 846,
+  "provning": "borkostolok",
+  "utdrag": "elore egyeztetett idopontban lehetoseg van egyenre szabott borkostolok, legeny vagy leanybucsuk megtartasara. a borkostolo igeny s"
+ },
+ "http://www.pecsinger.hu": {
+  "status": "ok",
+  "ord": 274
+ },
+ "http://www.pellikanbirtok.hu": {
+  "status": "ok",
+  "ord": 666,
+  "provning": "borkostolok",
+  "utdrag": "eutsche speisekarte programok es rendezvenyek borkostolok fedezze fel a pellikan birtok \"oromboraszatat\" egy exkluz",
+  "bokning": "foglal"
+ },
+ "http://www.tuzkobirtok.hu": {
+  "status": "ok",
+  "ord": 309,
+  "provning": "borkostolo",
+  "utdrag": "alogatas classic ikon partnereink programok borkostolo kadaruzem terepjaros tura kirandulas rolunk",
+  "provningssida": "https://tuzkobirtok.hu/programok/#borkostolo",
+  "bokning": "foglal",
+  "pris": "n foglalhatok. araink: 5 teteles borkostolo 6-10 fo eseten: 5.600 ft/fo 11-20 fo eseten:"
+ },
+ "http://www.vinumveress.hu": {
+  "status": "ok",
+  "ord": 641
+ },
+ "http://www.weklerpince.hu": {
+  "status": "sparrad"
+ },
+ "http://www.vitenyi-pince.hu": {
+  "status": "ok",
+  "ord": 403
+ },
+ "http://www.wernerpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-wassmann.com": {
+  "status": "ok",
+  "ord": 359,
+  "provning": "weinproben",
+  "utdrag": "/ rebranding weinshop weißwein rotweine kontakt weinmessen weinproben aktuelles newsletter (mit archiv) downloads videos magyar w",
+  "provningssida": "https://www.weingut-wassmann.com/deutsch/weinproben-termine/"
+ },
+ "http://www.raspi.hu": {
+  "status": "ok",
+  "ord": 697,
+  "provning": "borkostolok",
+  "utdrag": "sch-en maximum 200 fo-ig tudunk helyet adni. lehetoseg van: borkostolok, eskuvok, ceges rendezvenyek, osszejovetelek lebonyolitasar"
+ },
+ "http://www.wellerandras.hu/": {
+  "status": "ok",
+  "ord": 836
+ },
+ "http://www.vidaborbirtok.hu/": {
+  "status": "ok",
+  "ord": 463,
+  "provning": "borkostolo",
+  "utdrag": "magunkrol borvidek csalad dulok latogatas borkostolo dulotura rendezvenyeink hireink fiok",
+  "provningssida": "https://vidaborbirtok.hu/pages/borkostolo",
+  "pris": "bikaver 2022, hidaspetre kekfrankos 2022, losz 2022 -ara: 7.000ft /fo la vida tunder"
+ },
+ "http://zanka-pinceszov.internettudakozo.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wandabor.hu": {
+  "status": "ok",
+  "ord": 452,
+  "provning": "borkostolok",
+  "utdrag": "szoleszet & dulok elmenyek borkostolok & borvacsorak csapatepites & workshopok",
+  "provningssida": "https://www.wandabor.hu/borkostolok",
+  "bokning": "foglal"
+ },
+ "http://www.weberpince.hu/": {
+  "status": "ok",
+  "ord": 791,
+  "provning": "borkostolasra",
+  "utdrag": "pincenk varja barati tarsasagok es csaladok jelentkezeset borkostolasra - akar 50 foig. baj, vinceller ut 27, 2",
+  "provningssida": "https://www.weberpince.hu/boraink/"
+ },
+ "http://www.zarandokpince.hu/": {
+  "status": "ok",
+  "ord": 1210
+ },
+ "http://www.zsiraipinceszet.hu": {
+  "status": "ok",
+  "ord": 572
+ },
+ "http://www.winecellarinn.hu": {
+  "status": "ok",
+  "ord": 109
+ },
+ "https://acapellabirtok.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://altingerbadacsony.hu/": {
+  "status": "ok",
+  "ord": 5545,
+  "provning": "borkostolo",
+  "utdrag": "nyorsi borteraszunkon csodalatos panorama mellett, vezetett borkostolo kereteben kostolhatjatok meg borainkat. foglaljatok idopont",
+  "bokning": "foglal",
+  "pris": "letszam 6–30 fo kostolo 6 teteles vezetett borkostolo: 6.000 ft/fo, kb. 1,5 ora"
+ },
+ "https://attilabirtok.hu": {
+  "status": "ok",
+  "ord": 330,
+  "provning": "borkostola3",
+  "utdrag": "(current) rolunk borok boraink borkostola3 egyedi borca­mka©k sza¡lla¡s, konyha ca©ges",
+  "provningssida": "https://attilabirtok.hu/oldal/10/borkostolok",
+  "bokning": "foglal"
+ },
+ "http://www.vinceller.com": {
+  "status": "ok",
+  "ord": 38
+ },
+ "https://balassiborpince.hu/": {
+  "status": "ok",
+  "ord": 395,
+  "provning": "borkostolo",
+  "utdrag": "etlap etterem es pizzeria borkostolo boraink rendezvenyek boraszat rolunk galeria",
+  "provningssida": "https://balassiborpince.hu/borkostolo/",
+  "bokning": "foglal"
+ },
+ "https://baloghpinceszet.hu/": {
+  "status": "ok",
+  "ord": 4321
+ },
+ "https://barczabor.wineshop.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.varsanyipinceszet.hu": {
+  "status": "ok",
+  "ord": 529,
+  "provningssida": "https://varsanyipinceszet.hu/csoportos-borkostolo-eger/",
+  "provning": "borkostolo",
+  "utdrag": "csoportos borkostolo es ceges program egerben | varsanyi borbar",
+  "pris": ". mennyibe kerul egy csoportos borkostolo? a kostolosorok 2 500 ft/fo (4 bor), 5 490 f"
+ },
+ "http://www.vylyan.hu": {
+  "status": "ok",
+  "ord": 348,
+  "provning": "borkostolok",
+  "utdrag": "abalyzat impresszum in english vylyan terasz kisharsany borkostolok eskuvo szallasok vylyan szolobirtok es pinceszet 7800 kisha",
+  "provningssida": "https://www.vylyan.hu/vylyan-terasz/vylyan-pinceszet-borkostolo-bor-villany/"
+ },
+ "https://andrassyrezidencia.hu/": {
+  "status": "ok",
+  "ord": 2920
+ },
+ "https://7-7wine.com/": {
+  "status": "ok",
+  "ord": 250
+ },
+ "https://berestokaj.hu/": {
+  "status": "ok",
+  "ord": 41
+ },
+ "http://www.wickerpince.hu": {
+  "status": "ok",
+  "ord": 355,
+  "provning": "borkostolokon",
+  "utdrag": "lettel keszulnek. pinceszetunkben lehetoseguk van tematikus borkostolokon reszt venni, valamint megkostolni legfrissebb teteleinket."
+ },
+ "https://birkasborhaz.hu/": {
+  "status": "ok",
+  "ord": 1128,
+  "provning": "borkostolok",
+  "utdrag": "birkas bor- es pezsgohaz | webshop, borkostolok, rendezvenyek",
+  "provningssida": "https://birkasborhaz.hu/borkostolok/",
+  "pris": "3 bor kostolasa 4900 ft/fo resz"
+ },
+ "https://bogdanbirtok.hu/": {
+  "status": "ok",
+  "ord": 803,
+  "provning": "borkostolok",
+  "utdrag": "k nalunk pinceszetunk telen-nyaron alkalmas rendezvenyek, borkostolok, osztalytalalkozok, kirandulo csoportok fogadasara. pazar k"
+ },
+ "https://bekassy.hu/": {
+  "status": "ok",
+  "ord": 629,
+  "provning": "borkostolo",
+  "utdrag": "× foglalas asztalfoglalas → vezetett borkostolo foglalas → ← vissza a foglalas tipusahoz idopontok be",
+  "bokning": "foglal"
+ },
+ "http://www.zsigmondpince.hu/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://berta-pince.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://borbenyiboraszat.hu/": {
+  "status": "ok",
+  "ord": 182
+ },
+ "https://borboleta.hu": {
+  "status": "ok",
+  "ord": 419,
+  "provning": "borkostolora",
+  "utdrag": "vagy borboletabaj@gmail.com vasarlashoz, megrendeleshez, borkostolora jelentkezeshez irjon nekunk vagy hivjon minket – elozetes b"
+ },
+ "https://almagyar.hu": {
+  "status": "ok",
+  "ord": 170
+ },
+ "https://borpinceszet.hu/": {
+  "status": "ok",
+  "ord": 632
+ },
+ "https://bothpinceszet.webnode.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://antmannpince.hu": {
+  "status": "ok",
+  "ord": 256,
+  "provning": "borkostolo",
+  "utdrag": "kezdolap pinceszetunk borkostolo szallas blog galeria kapcsolat",
+  "provningssida": "https://antmannpince.hu/borkostolo/",
+  "pris": "tolo ara a bemutatott borok zsiroskenyerrel kinalva: 5500 ft / fo paraszttalla"
+ },
+ "https://bussaypince.hu": {
+  "status": "ok",
+  "ord": 466,
+  "provning": "borkostolo",
+  "utdrag": "hasznos belepes boraink bio borkostolo torteneteink esemenyek fotogaleria receptek kapcsolat",
+  "provningssida": "https://bussaypince.hu/borkostolo",
+  "bokning": "foglal",
+  "pris": "a receptek kapcsolat borkostolo classic 8.900 ft / fo idopontot fo"
+ },
+ "https://basilicus.hu/": {
+  "status": "ok",
+  "ord": 1802,
+  "provning": "borkostolo",
+  "utdrag": "kan (2018) minden nap 11:00 es 16:00 oratol indulo vezetett borkostolo programmal varjuk vendegeinket! borkostolok",
+  "provningssida": "https://basilicus.hu/borkostolo/",
+  "bokning": "foglal",
+  "pris": "mellett. privat borkostolo foglalas eseten a program dija: 20.000 ft / fo"
+ },
+ "https://cak.hu/index.php/latogatoknak-turistaknak": {
+  "status": "ok",
+  "ord": 409,
+  "provning": "borkostolasra",
+  "utdrag": "seg. (bejelentkezes: feher csabane kati +36-20/246-0180) borkostolasra a mandli borhazban es a stefanich pinceszetben van lehetose"
+ },
+ "http://zolduloterasz.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://csaladipinceszet.hu/": {
+  "status": "ok",
+  "ord": 1278
+ },
+ "https://bardonwines.com/": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://csendes-dulo.hu/": {
+  "status": "ok",
+  "ord": 306
+ },
+ "https://csite.wine": {
+  "status": "ok",
+  "ord": 15
+ },
+ "http://www.zelna.hu": {
+  "status": "ok",
+  "ord": 2054,
+  "provning": "borkostolok",
+  "utdrag": "ajanlatkeres szolgaltatasok elmenyek elmenyek borkostolok duloturak programnaptar rendezvenyek webshop",
+  "provningssida": "https://zelna.hu/elmenyek/borkostolok/",
+  "bokning": "foglal",
+  "pris": "/fo). nem tartalmazzak az egyszeri kiszallasi dijat, mert 10000ft/alkalom. minimum"
+ },
+ "https://csongradiborvidek.hu/bodor-borhaz/": {
+  "status": "ok",
+  "ord": 305,
+  "provning": "borkostolo",
+  "utdrag": "bora” cimet. kinalatuk fokozatosan bovulo tendenciat mutat. borkostolo helyet is mukodtetnek, ahol lehetoseg adodik az eloallitott"
+ },
+ "https://brigadpincemor.hu/": {
+  "status": "ok",
+  "ord": 21
+ },
+ "https://bonis-reitter.com/": {
+  "status": "ok",
+  "ord": 504,
+  "provning": "borkostolok",
+  "utdrag": "ara alkalmas, boltives kostolo helyiseg varja vendegeinket. borkostolok alkalmaval betekintest nyerhetnek a pince evszazadokon atny",
+  "bokning": "foglal"
+ },
+ "https://dezsmapince.hu/balatoni-borkostolo/": {
+  "status": "ok",
+  "ord": 319,
+  "provning": "borkostolo",
+  "utdrag": "balatoni borkostolo szarszon | dezsma pince - esszencia haz",
+  "provningssida": "https://dezsmapince.hu/balatoni-borkostolo/",
+  "bokning": "foglal"
+ },
+ "https://bolykipinceszet.hu": {
+  "status": "ok",
+  "ord": 743,
+  "provning": "borkostolo",
+  "utdrag": "rik a csapat olvasnek webshop ennel – innal borkostolo van kaja eskuvo rendezveny kapcsolat kerese",
+  "provningssida": "https://bolykipinceszet.hu/ennel-innal/borkostolo/",
+  "pris": "kihagyhatatlan darabjai. 6 bor – setaval a birtokon, 5200 ft/fo „meta tema”",
+  "bokning": "foglal"
+ },
+ "https://dorgicselo.hu/": {
+  "status": "ok",
+  "ord": 2430
+ },
+ "https://bojtbor.com/": {
+  "status": "ok",
+  "ord": 912
+ },
+ "https://debreczenipince.hu/": {
+  "status": "ok",
+  "ord": 71
+ },
+ "https://cottage.co.hu/": {
+  "status": "ok",
+  "ord": 706,
+  "provning": "borkostolokhoz",
+  "utdrag": "et, osszesen 6 ferohellyel, valamint exkluziv pinceszobaval borkostolokhoz, csaladi es ceges rendezvenyekhez. hazak"
+ },
+ "https://eszterbauer-bor.hu/": {
+  "status": "ok",
+  "ord": 479,
+  "provningssida": "https://www.eszterbauer-bor.hu/vendeglatas-borkostolo/",
+  "provning": "borkostolot",
+  "utdrag": "vendeghazunkban minimum 8, maximum 50 fo reszere kinalunk borkostolot es finom eteleket, az egyszeru borkorcsolyatol a tobbfogaso"
+ },
+ "https://buttnerwine.com/": {
+  "status": "ok",
+  "ord": 71
+ },
+ "https://facebook.com/BeckPince": {
+  "status": "andras"
+ },
+ "https://facebook.com/besenyeiborhaz": {
+  "status": "andras"
+ },
+ "https://facebook.com/frikkertokajhegyalja.hu/": {
+  "status": "andras"
+ },
+ "https://facebook.com/harsch.pince": {
+  "status": "andras"
+ },
+ "https://facebook.com/oszvaldpincehajos": {
+  "status": "andras"
+ },
+ "https://facebook.com/takacspince": {
+  "status": "andras"
+ },
+ "https://farsangpinceszet.hu": {
+  "status": "ok",
+  "ord": 78
+ },
+ "https://beothypince.hu/": {
+  "status": "ok",
+  "ord": 500,
+  "provning": "borkostolo",
+  "utdrag": "evszados boraszata rolunk boraink borkostolo rolunk boraink borkostolo",
+  "provningssida": "https://beothypince.hu/borkostolo/"
+ },
+ "https://fischer-badacsony.hu/": {
+  "status": "ok",
+  "ord": 585,
+  "provning": "borkostolo",
+  "utdrag": "eszet szolgaltatasok termekek borok borcsomagok borkostolo egyeb termekek borkostolo esemenyek blog kapc",
+  "provningssida": "https://fischer-badacsony.hu/product-category/borkostolo/"
+ },
+ "https://en.gilvesy.hu/b-%C3%BCzem": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://csanyipinceszet.hu/": {
+  "status": "ok",
+  "ord": 29
+ },
+ "https://fontanyiboraszat.hu/": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://garaipince.hu/": {
+  "status": "ok",
+  "ord": 784,
+  "provning": "borkostolok",
+  "utdrag": "ekkel. bovebben webshop borkostolok 5 soros borkostolo 5 tetel kostolasa po"
+ },
+ "http://www.zomborypince.com/": {
+  "status": "ok",
+  "ord": 294,
+  "provning": "wine tasting",
+  "utdrag": "ben! foglalas wine tasting © 2026 zombory pince m",
+  "bokning": "foglal"
+ },
+ "https://garaypince.hu/": {
+  "status": "ok",
+  "ord": 1262,
+  "provning": "borkostolo",
+  "utdrag": "szekszard borkostolo es borbolt - garay elmenypince"
+ },
+ "https://bukolyimarcell.hu": {
+  "status": "ok",
+  "ord": 457,
+  "provning": "borkostolo",
+  "utdrag": "arcell winemaker +36304815694 hello@bukolyimarcell.hu borkostolo: elozetes egyeztetes alapjan bukolyi marcell wine farm 3"
+ },
+ "https://demetervin.hu/": {
+  "status": "ok",
+  "ord": 311
+ },
+ "https://duneborbirtok.hu/": {
+  "status": "ok",
+  "ord": 666,
+  "provning": "borkostolok",
+  "utdrag": "vendeglatas borhazunk lehetove teszi 25-30 foig borkostolok, kisebb csaladi, barati rendezvenyek lebonyolitasat.",
+  "pris": "karacsonyi borvalogatas 13 370 ft original price was: 13 370 ft. 10 690 ft current"
+ },
+ "https://etyekikuria.com/": {
+  "status": "ok",
+  "ord": 650
+ },
+ "https://gottwald.hu/galeria-boraszat/": {
+  "status": "ok",
+  "ord": 8
+ },
+ "https://greg-vin.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://dezsmapince.hu": {
+  "status": "ok",
+  "ord": 381,
+  "provning": "borkostolo",
+  "utdrag": "dezsma pince - balatoni boraszat es borkostolo szarszon",
+  "provningssida": "https://dezsmapince.hu/balatoni-borkostolo/",
+  "bokning": "foglal"
+ },
+ "https://hangavari.hu": {
+  "status": "ok",
+  "ord": 439
+ },
+ "https://bakonyibor.hu/": {
+  "status": "ok",
+  "ord": 852,
+  "provning": "borkostolas",
+  "utdrag": "rolunk boraink borkostolas szoloteruletek cart /"
+ },
+ "https://hauzer-bormanufaktura.hu/": {
+  "status": "ok",
+  "ord": 16
+ },
+ "https://gyuszubirtok.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://gilvesy.hu/": {
+  "status": "ok",
+  "ord": 850,
+  "provning": "borkostolok",
+  "utdrag": "b-uzem esemenyek borkostolok kapcsolat",
+  "provningssida": "https://gilvesy.hu/pages/borkostolok",
+  "bokning": "foglal"
+ },
+ "https://hablik-pince.vercel.app/home": {
+  "status": "ok",
+  "ord": 34
+ },
+ "https://hangyalpinceszet.hu/": {
+  "status": "ok",
+  "ord": 1418
+ },
+ "https://holdvolgy.com/": {
+  "status": "ok",
+  "ord": 477,
+  "provning": "borkostolo",
+  "utdrag": "gathatjak. 0 borok birtok borkostolo bortrezor tokaji aszu borklub experience kapcsola",
+  "provningssida": "https://holdvolgy.com/borkostolo"
+ },
+ "https://homolapinceszet.hu/": {
+  "status": "ok",
+  "ord": 735
+ },
+ "https://homonna.com/": {
+  "status": "ok",
+  "ord": 26
+ },
+ "https://gizellapince.hu": {
+  "status": "ok",
+  "ord": 414
+ },
+ "https://heumannwines.com/index.php/hu/": {
+  "status": "ok",
+  "ord": 114
+ },
+ "https://hugoeshilda.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://flamingopanzioesborhaz.hu/": {
+  "status": "ok",
+  "ord": 357,
+  "provning": "borkostolokkal",
+  "utdrag": "ja a videki kikapcsolodas elmenyet ude borokkal, hangulatos borkostolokkal, finom etelekkel, wellness szolgaltatasokkal egesz evben.",
+  "bokning": "foglal"
+ },
+ "https://illespince.hu": {
+  "status": "ok",
+  "ord": 273,
+  "provning": "borkostolo",
+  "utdrag": "yeink galeria tokaji borvidek erdobenye borkostolo hireink kapcsolat magyar ▾",
+  "provningssida": "https://illespince.hu/borkostolo/"
+ },
+ "https://hungariapezsgo.hu/": {
+  "status": "ok",
+  "ord": 418
+ },
+ "https://hegyiborterasz.hu/": {
+  "status": "ok",
+  "ord": 24
+ },
+ "https://fatabadacsony.hu/": {
+  "status": "ok",
+  "ord": 777,
+  "provning": "borkostolo",
+  "utdrag": "s csomagunk tartalma 2 fo reszere: 🍷 4 teteles borkostolo a fata pinceben 🥐 finom, boseges reggeli"
+ },
+ "https://gondabor.hu/": {
+  "status": "ok",
+  "ord": 1356,
+  "provning": "borkostolok",
+  "utdrag": "menu boraszatunk webaruhaz boraink pince borkostolok rendezvenyek kapcsolat boraszatun",
+  "bokning": "foglal"
+ },
+ "https://hoffmanns.hu/": {
+  "status": "ok",
+  "ord": 62
+ },
+ "https://kardos-tokaj.com": {
+  "status": "ok",
+  "ord": 607,
+  "provning": "borkostolasra",
+  "utdrag": "tovabb jelentkezz be hozzank borkostolasra kardos-tokaj.com foglalas",
+  "provningssida": "https://kardos-tokaj.com/palyazatok/",
+  "bokning": "foglal"
+ },
+ "https://hypeandhyper.com/semmit-sem-hozzaadni-es-semmit-sem-elvenni-grand-vin-de-barnag/": {
+  "status": "ok",
+  "ord": 952
+ },
+ "https://kemendypezsgomuhely.hu/": {
+  "status": "ok",
+  "ord": 2404
+ },
+ "https://fodorvin.hu": {
+  "status": "ok",
+  "ord": 1113,
+  "provning": "borkostolo",
+  "utdrag": "5–6. generacio a csalad tortenete borkostolo a kali-medenceben, borbolt aszofon tihany mellett, a bala"
+ },
+ "https://kaloimrepinceszet.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinhaus.hu": {
+  "status": "ok",
+  "ord": 285
+ },
+ "https://husegbirtok.hu": {
+  "status": "ok",
+  "ord": 47
+ },
+ "https://hetenyipince.hu": {
+  "status": "ok",
+  "ord": 496
+ },
+ "https://kofejtopince.hu/kofejto-pince-en/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://garamvariszolobirtok.hu/": {
+  "status": "ok",
+  "ord": 758
+ },
+ "https://jootamas.com/": {
+  "status": "ok",
+  "ord": 97
+ },
+ "https://dominiumwine.com/": {
+  "status": "ok",
+  "ord": 467,
+  "provning": "borkostolo",
+  "utdrag": "rolunk szallas foglalas rendezvenyek borkostolo webshop okologia galeria kapcsolat",
+  "provningssida": "https://dominiumwine.com/borkostolo/",
+  "bokning": "foglal",
+  "pris": ", 6 500 ft/fo ismerd meg"
+ },
+ "https://kostolomborbar.hu/kostolom-balaton-borhaz-gyenesdias/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://koharipinceszet.hu": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://korozs.hu": {
+  "status": "ok",
+  "ord": 8
+ },
+ "https://m.facebook.com/Ujvari.Pince/": {
+  "status": "andras"
+ },
+ "https://m.facebook.com/eberhardtpince/": {
+  "status": "andras"
+ },
+ "https://kisspince.com/": {
+  "status": "ok",
+  "ord": 129,
+  "provning": "borkostolo",
+  "utdrag": "pezsgok borcsomagok borkostolo kiegeszitok",
+  "provningssida": "https://kisspince.com/borkostolo-174"
+ },
+ "https://katarina.hu/": {
+  "status": "ok",
+  "ord": 339,
+  "provning": "borkostolok",
+  "utdrag": "soron levo bormuzeummal valo egyuttmukodese es a rendszeres borkostolok szervezese reven a borkultura es a hajos-bajai borvidek bor"
+ },
+ "https://ludanyipince.hu/": {
+  "status": "ok",
+  "ord": 587,
+  "provning": "borkostolas",
+  "utdrag": "ludanyi pince | matrai borok es borkostolas mat",
+  "provningssida": "https://ludanyipince.hu/wine-tasting;jsessionid=11625786E1189952ED2AACC89F5DC4C2",
+  "bokning": "foglal"
+ },
+ "http://www.telekiszakkepzo.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://markoticsbirtok.webnode.hu/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://malatinszky.hu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://martonbirtok.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://mikloscsabi.com/": {
+  "status": "ok",
+  "ord": 808,
+  "provning": "borkostolo",
+  "utdrag": "oscsabi en fooldal boraink szolgaltatasaink borkostolo eskuvo csapatepito dulotura edukacio szallas kapcsolat vend",
+  "provningssida": "https://mikloscsabi.com/hu/borkostolo",
+  "bokning": "foglal",
+  "pris": "talalasaval *minimum 4 fo foglalasa szukseges netto ara: 30000 ft/fo erdeklodj itt!"
+ },
+ "https://kuveborbar.hu": {
+  "status": "ok",
+  "ord": 175
+ },
+ "https://jakab-badacsony.hu/": {
+  "status": "ok",
+  "ord": 426
+ },
+ "https://monoripincefalu.eu/pinceink/lukacsy-pince": {
+  "status": "ok",
+  "ord": 834,
+  "provning": "borkostolok",
+  "utdrag": "kunsagi borvidek, monor monori pincefalu borturak, borkostolok es rendezvenyek a monori pincefaluban monor, legyen neked",
+  "provningssida": "https://monoripincefalu.eu/monori-pincefalu/borturak-es-borkostolok-a-monori-pincefaluban"
+ },
+ "https://nagygombos.com": {
+  "status": "ok",
+  "ord": 16
+ },
+ "https://oregpreshaz.eu/": {
+  "status": "ok",
+  "ord": 169
+ },
+ "https://molnarpinceszet.hu": {
+  "status": "ok",
+  "ord": 11
+ },
+ "https://ormaibor.hu/": {
+  "status": "ok",
+  "ord": 233
+ },
+ "https://napvolgy.hu": {
+  "status": "ok",
+  "ord": 957,
+  "provning": "borkostolok",
+  "utdrag": "nuajanlat eskuvo rendezvenyeink elmenyek es esemenyek borkostolok rendezvenyek webshop kapcsolat menu eskuvo rendezvenyei",
+  "provningssida": "https://napvolgy.hu/elmenyek-es-esemenyek/borkostolok/",
+  "pris": "5 t e t e l b o r r a l 8.500 ft / fo + 12% szervizd",
+  "bokning": "foglal"
+ },
+ "https://mayerpince.com/": {
+  "status": "ok",
+  "ord": 301,
+  "provning": "borkostolo",
+  "utdrag": "mayer pince villany | villanyi boraszat, borkostolo es szallas",
+  "bokning": "foglal"
+ },
+ "https://palffypince.hu/": {
+  "status": "ok",
+  "ord": 365,
+  "provning": "borkostolo",
+  "utdrag": "ltetelek cart 0 borkostolo az ev minden napjan varjuk onoket, idojarasi viszonyoktol f"
+ },
+ "https://markaz.hu/vazsonyi-pince/": {
+  "status": "ok",
+  "ord": 537,
+  "provning": "borkostolas",
+  "utdrag": "vazsonyi pince vazsonyi csaba borkostolas, borertekesites telefon: + 36 20 364 3159 cim: 3262 marka"
+ },
+ "https://maul.hu/": {
+  "status": "ok",
+  "ord": 411
+ },
+ "https://kerekespince.com": {
+  "status": "ok",
+  "ord": 403
+ },
+ "https://patzaybadacsony.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://julietvictor.hu/": {
+  "status": "ok",
+  "ord": 382,
+  "provning": "borkostolas",
+  "utdrag": "k 18 eves, elhagyom az oldalt! nyitolap borkostolas ceges es magan rendezvenyeken madon kivul exkluziv bork"
+ },
+ "https://ozorawine.wineshop.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://petocz.hu/": {
+  "status": "ok",
+  "ord": 276,
+  "provning": "borkostolas",
+  "utdrag": "a boraszatrol aszari borvidek boraink boraink borkostolas vasarlas vendeghaz informacio es foglalas lat",
+  "provningssida": "https://petocz.hu/borkostolas/",
+  "bokning": "foglal",
+  "pris": "kostolo csomagjaink jo bort mertekkel 5 fajta bor 4000 ft/fo hetvezer 7 fajt"
+ },
+ "https://pince.bock.hu/": {
+  "status": "ok",
+  "ord": 603,
+  "provning": "borkostolas",
+  "utdrag": "terem reven lesz teljes a villanyi-gasztronomiai elmeny. borkostolas itallap letoltese boraink vorosborok 228 bor 20 evj"
+ },
+ "https://paulusetterem.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://pocca.hu/": {
+  "status": "ok",
+  "ord": 95
+ },
+ "https://kisspinceszet.hu": {
+  "status": "ok",
+  "ord": 160,
+  "provning": "borkostolo",
+  "utdrag": "borkostolo csoportok szamara i",
+  "bokning": "foglal"
+ },
+ "https://polyakborbirtok.com": {
+  "status": "ok",
+  "ord": 509
+ },
+ "https://prantnerpince.hu/": {
+  "status": "ok",
+  "ord": 1744,
+  "provning": "borkostolo",
+  "utdrag": "borkostolo – izek es tortenetek szekszard szivebol szeretne megkostoln"
+ },
+ "https://poczpinceszet.hu/": {
+  "status": "sparrad"
+ },
+ "https://kissborbirtok.com": {
+  "status": "ok",
+  "ord": 220
+ },
+ "https://ottopanzio.hu/": {
+  "status": "ok",
+  "ord": 207,
+  "provning": "borkostolok",
+  "utdrag": "“bor-toto” kozeli nevezetessegek pincelatogatasok, borkostolok turak kapcsolat",
+  "provningssida": "https://ottopanzio.hu/programok/pincelatogatasok-borkostolok/"
+ },
+ "https://pecsipuspokseg.hu/szolgaltatasok/borkostolo/": {
+  "status": "ok",
+  "ord": 678,
+  "provning": "borkostolo",
+  "utdrag": "pecsi turisztika | borkostolo",
+  "provningssida": "https://pecsipuspokseg.hu/szolgaltatasok/borkostolo/"
+ },
+ "https://effenpergel.hu/": {
+  "status": "ok",
+  "ord": 258
+ },
+ "https://pinceszet.villavolgy.hu": {
+  "status": "ok",
+  "ord": 243,
+  "provning": "borkostolo",
+  "utdrag": "boraink borcsomagok egyeb termekek eredmenyek borkostolo hotel galeria kapcsolat rendeles",
+  "provningssida": "https://pinceszet.villavolgy.hu/borkostolo",
+  "pris": "kostolo dija : 5 teteles kostolo (5 x 0,6 dl bor): 5 600 ft/fo 7 teteles kost",
+  "bokning": "foglal"
+ },
+ "https://sauska.hu/hu/pinceszet/villany": {
+  "status": "ok",
+  "ord": 674,
+  "provning": "borkostolok",
+  "utdrag": "sa aktualis esemenyeink rendezvenyek sauska villany borkostolok sauska tokaj borkostolok sauska budafok pezsgokostolok",
+  "provningssida": "https://sauska.hu/sauska-villany-borkostolok/"
+ },
+ "https://reneswineheaven.hu/": {
+  "status": "ok",
+  "ord": 242,
+  "provning": "borkostolok",
+  "utdrag": "kisebb-nagyobb csoportokat, ahol csaladias hangulatu, vidam borkostolok kereteben ismerkedhetnek meg vendegeink a termekeinkkel es"
+ },
+ "https://schieberwine.hu/": {
+  "status": "ok",
+  "ord": 391,
+  "provning": "borkostolo",
+  "utdrag": "feherbor rose vorosbor pezsgo borvalogatasok borkostolo maganszemelyeknek ceges borkostolo husegklub",
+  "provningssida": "https://schieberwine.hu/borkostolo/"
+ },
+ "https://sebestyen-szekszard.hu/": {
+  "status": "ok",
+  "ord": 1718,
+  "provning": "borkostolo",
+  "utdrag": "ezdtuk az uj szolotelepitest a gorogszoban. borkostolo szekszardon elozetes egyeztetes kovetoen nagy orommel fog",
+  "pris": "s helyi sajtokat kinalunk. borkostolo het premium borral: 9.500 ft/fo paraszttal: 7."
+ },
+ "https://sanzontokaj.borbolt.hu/": {
+  "status": "ok",
+  "ord": 75
+ },
+ "https://sikeboraszat.hu": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://osipince.hu/": {
+  "status": "ok",
+  "ord": 1717
+ },
+ "https://skrabski.hu/": {
+  "status": "ok",
+  "ord": 201,
+  "provningssida": "https://skrabski.eu/en/tastings/",
+  "provning": "wine tasting",
+  "utdrag": "g . smaller groups are also welcome to enjoy our 3- or 5-wine tasting flights in our wine shop during opening hours, without pri",
+  "bokning": "reservation"
+ },
+ "http://www.taklerkuria.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://meszarospince.info": {
+  "status": "ok",
+  "ord": 70
+ },
+ "https://kissattilabor.hu/": {
+  "status": "ok",
+  "ord": 2780,
+  "provning": "borkostolas",
+  "utdrag": "elest kovetoen tisztitjuk a voros bort es palackozzuk borkostolas lepesrol lepesre 1. megfigyeles: szin es arnyalat, tiszta"
+ },
+ "https://streit-zagonyi.hu/": {
+  "status": "ok",
+  "ord": 13279,
+  "provning": "borkostolot",
+  "utdrag": "ra kerul egy, a korszakrol szolo virtualis kiallitas is. a borkostolot egy hadtorteneti eloadas kiseri. rendezvenyen mintegy sza"
+ },
+ "https://paunochbirtok.hu/": {
+  "status": "ok",
+  "ord": 405,
+  "provning": "borkostolo",
+  "utdrag": "kezdolap rolunk borok unnepi csomagok borkostolo disznovagas kapcsolat paunoch birtok",
+  "provningssida": "https://paunochbirtok.hu/borkostolo/",
+  "bokning": "foglal"
+ },
+ "https://stroblpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://siposborhaz.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://szabaduljki.wordpress.com": {
+  "status": "ok",
+  "ord": 1880
+ },
+ "https://preselo.hu/": {
+  "status": "ok",
+  "ord": 814
+ },
+ "https://sonkamester.hu/asztalfoglalas/": {
+  "status": "ok",
+  "ord": 54
+ },
+ "https://szabopince.eu/": {
+  "status": "ok",
+  "ord": 3878
+ },
+ "https://kovacsnimrodwinery.hu/": {
+  "status": "ok",
+  "ord": 298,
+  "provning": "borkostolok",
+  "utdrag": "cs nimrod boraszat boraszat hirek borok borkostolok galeria partnerek kapcsolat english kovacs nimr",
+  "provningssida": "https://kovacsnimrodwinery.hu/borkostolok-2/",
+  "bokning": "foglal",
+  "pris": "es kekfrankos, rhapsody egri bikaver, soul syrah, njk ara: 7700 ft/fo ii. grand tast"
+ },
+ "https://royalsekt.hu/": {
+  "status": "ok",
+  "ord": 183
+ },
+ "https://stubenvoll.hu/": {
+  "status": "ok",
+  "ord": 234
+ },
+ "https://strommerbor.myshopify.com/": {
+  "status": "ok",
+  "ord": 288
+ },
+ "https://szentesipince.hu/": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://szedmak.hu": {
+  "status": "ok",
+  "ord": 364,
+  "provning": "borkostolok",
+  "utdrag": "fooldal aktualitasok rolunk borshop boraszat borkostolok klasszikus tokaji borkostolo szedmak seven kovesd n",
+  "provningssida": "https://szedmak.hu/borkostolok/",
+  "bokning": "foglal",
+  "pris": "orok kulonleges karaktererol is. borok szama: 5 tetel ar: 5000 ft/fo idotartam: 1 or"
+ },
+ "https://sandorzsolt.com/": {
+  "status": "ok",
+  "ord": 624,
+  "provning": "borkostolas",
+  "utdrag": "se zweigelt pet-nat medina pet-nat chardonnay borkostolas megrendeles hirek rolunk irtak miskolc szolo es b",
+  "provningssida": "https://sandorzsolt.com/borkostolas/"
+ },
+ "https://szivekpince.hu/": {
+  "status": "ok",
+  "ord": 750
+ },
+ "https://szentgyorgykuria.hu": {
+  "status": "ok",
+  "ord": 157
+ },
+ "https://patanyipinceszet.hu/": {
+  "status": "ok",
+  "ord": 168,
+  "provning": "borkostolok",
+  "utdrag": "kezdolap rolunk borkostolok rendezvenyterem webshop elerhetosegeink facebook",
+  "provningssida": "https://patanyipinceszet.hu/borkostolok/",
+  "bokning": "foglal"
+ },
+ "https://tokajkikelet.hu": {
+  "status": "ok",
+  "ord": 163
+ },
+ "https://szabobalazspinceje.hu/": {
+  "status": "ok",
+  "ord": 381
+ },
+ "https://szaszibirtok.hu/": {
+  "status": "ok",
+  "ord": 387,
+  "provning": "borkostolo",
+  "utdrag": "ntkezes regisztracio boraink rolunk etterem szallas borkostolo rendezveny ajandekutalvany kapcsolat",
+  "provningssida": "https://szaszibirtok.hu/borkostolo",
+  "pris": "bejelentkezes : szaszibirtok@gmail.com a borkostolo ara: 11.500 ft/fo"
+ },
+ "https://tokajicum.hu/": {
+  "status": "ok",
+  "ord": 489
+ },
+ "https://somloiborbirtok.hu": {
+  "status": "ok",
+  "ord": 1552,
+  "provning": "borkostolo",
+  "utdrag": "autentikus csaladi somloi boraszat | borkostolo a naszejszakak boraval - kabor somloi borbirtok",
+  "provningssida": "https://somloiborbirtok.hu/kozeledo-esemenyek/somloi-borkostolo/",
+  "bokning": "foglal",
+  "pris": "lyszin: somloszolos - kabor somloi borbirtok koltseg: 5 000 ft/fo facebook oldal"
+ },
+ "https://tornyosborhaz.hu/": {
+  "status": "ok",
+  "ord": 800
+ },
+ "https://schariothbirtok.com/": {
+  "status": "ok",
+  "ord": 350,
+  "provning": "borkostolo",
+  "utdrag": "szallas rendezvenyek ceges rendezveny csapatepito borkostolo exkluziv borvacsora ajandekutalvany scharioth gar",
+  "provningssida": "https://schariothbirtok.com/borkostolo/",
+  "pris": "kkal kb. 1,5 ora csoportmeret minimum 4 fo, max. 15 fo. ar: 12.000 ft/fo"
+ },
+ "https://szaboesfia.hu/?fbclid=IwAR3abh3gDfZ1RYspaVSoJuoykV3SmJJKU24K5ulYWTNDIoRJkbysAmy4S9k": {
+  "status": "ok",
+  "ord": 190
+ },
+ "https://torleymuzeum.hu": {
+  "status": "ok",
+  "ord": 531
+ },
+ "https://valibor.hu/": {
+  "status": "ok",
+  "ord": 854,
+  "provning": "borkostolas",
+  "utdrag": "szallas, borkostolas, borvacsora, borrendeles badacsony, bor hazhozszallitas, we",
+  "provningssida": "https://www.valibor.hu/borkostolas/",
+  "bokning": "foglal",
+  "pris": "ringatozva! maximum 7 fo (+ a kapitany) berleti dij: 30 000 ft/ora minimum berle"
+ },
+ "https://vargabor.hu/": {
+  "status": "ok",
+  "ord": 517
+ },
+ "https://vesztergombi.hu/": {
+  "status": "ok",
+  "ord": 51,
+  "provning": "wine tasting",
+  "utdrag": "hu en menu wines ▼ wines wine tasting results about us media ▼ news gallery video",
+  "provningssida": "https://vesztergombi.hu/borkostolo",
+  "bokning": "reservation",
+  "pris": "ting, as reservations. vesztergombi 5 7500 huf/person"
+ },
+ "https://ungerbauer.hu/": {
+  "status": "ok",
+  "ord": 299,
+  "provning": "borkostolas",
+  "utdrag": "cimlap csaladi gazdasagunk ›› csaladi borpince borkostolas kepgaleria horgasztavunk hirek adatvedelmi nyilatko",
+  "provningssida": "https://ungerbauer.hu/borkostolas/"
+ },
+ "https://trifectawines.hu": {
+  "status": "ok",
+  "ord": 333,
+  "provning": "borkostolok",
+  "utdrag": "trifecta esemenyek borkostolok pinceszet",
+  "bokning": "foglal"
+ },
+ "https://umenhofferpince.hu/index.php": {
+  "status": "ok",
+  "ord": 146,
+  "provning": "borkostolo",
+  "utdrag": "fooldal rolunk boraink eteleink borkostolo toltodj fel! hetvege kapcsolat borportre",
+  "provningssida": "https://umenhofferpince.hu/borkostolo.php"
+ },
+ "https://szentgaal.hu/": {
+  "status": "ok",
+  "ord": 594,
+  "provning": "borkostolo",
+  "utdrag": "oje a szent gaal borelmenynek. megnezem a borhaz szallas,borkostolo es program ajanlatait →",
+  "bokning": "foglal"
+ },
+ "https://villanyiborvidek.hu/szallasok/dani-pince-es-vendeghaz/": {
+  "status": "ok",
+  "ord": 650
+ },
+ "https://vitenyi-pince.hu/": {
+  "status": "ok",
+  "ord": 403
+ },
+ "https://tothferencpinceszet.hu/": {
+  "status": "ok",
+  "ord": 680,
+  "provning": "borkostolo",
+  "utdrag": "9 490 ft osszes bor → webshop karacsony borkostolo esemenyek helyszinek szallas en | hu b",
+  "provningssida": "https://tothferencpinceszet.hu/borkostolo/",
+  "bokning": "foglal",
+  "pris": "g 2025 · kekfrankos rose 2026 · egri bikaver 2023 1 990 ft / fo foglalas"
+ },
+ "https://whc.unesco.org/en/list/1063/": {
+  "status": "andras"
+ },
+ "https://villatolnay.hu/": {
+  "status": "ok",
+  "ord": 400,
+  "provningssida": "https://villatolnay.hu/wine-tasting/",
+  "provning": "wine tasting",
+  "utdrag": "wine tasting - villatolnay.hu",
+  "bokning": "reservation"
+ },
+ "https://szekretarwines.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://soovarywines.hu": {
+  "status": "ok",
+  "ord": 190,
+  "provning": "borkostolo",
+  "utdrag": "y pinceszet tortenetunk ultetvenyeink pincelatogatas, borkostolo hirek, aktualitasok kapcsolat",
+  "provningssida": "https://soovarywines.hu/pincelatogatas/"
+ },
+ "https://vojtekpince.hu/kezdolap/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://kalibalazs.hu": {
+  "status": "ok",
+  "ord": 446,
+  "provning": "borkostolo",
+  "utdrag": "zer palack bor evente borkostolo borkostolas igeny szerint rendelheto a gyonyoru termeszeti"
+ },
+ "https://tagyonbirtok.hu/": {
+  "status": "ok",
+  "ord": 664,
+  "provning": "borkostolo",
+  "utdrag": "nivegy-volgy rolunk mondtak etterem boraszat borkostolo szallas rendezvenyek programok ceges vitorlaz",
+  "provningssida": "https://tagyonbirtok.hu/borkostolo/",
+  "pris": "krol. bor helyett szorpfogyaszto sofor vendegeink szamara 2.500 ft / fo a kispince k",
+  "bokning": "foglal"
+ },
+ "https://tomolikpinceszet.hu/": {
+  "status": "ok",
+  "ord": 477,
+  "provning": "borkostolo",
+  "utdrag": "rolunk tolnai borvidek es bolcske tortenete borkostolo eskuvo kapcsolat",
+  "provningssida": "https://tomolikpinceszet.hu/borkostolo/"
+ },
+ "https://www.2ha.hu/": {
+  "status": "ok",
+  "ord": 570
+ },
+ "https://www.auberginepince.hu": {
+  "status": "ok",
+  "ord": 197
+ },
+ "https://www.baldavari.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.barathbormuhely.hu": {
+  "status": "ok",
+  "ord": 82
+ },
+ "https://villasandahl.hu/": {
+  "status": "ok",
+  "ord": 598,
+  "provning": "borkostolo",
+  "utdrag": "t a tanuhegy evente megenged. borok megvasarlasa borkostolo a teraszon a borok most a polcon tizen",
+  "provningssida": "https://villasandahl.hu/borkostolo/",
+  "pris": "ze. mid range medium borkostolo 5 tetel 4 500 ft / fo tiszta, test"
+ },
+ "https://www.benifamilywinefarm.com/": {
+  "status": "ok",
+  "ord": 127
+ },
+ "https://www.balatonwines.hu/": {
+  "status": "ok",
+  "ord": 482,
+  "provning": "borkostolo",
+  "utdrag": "bozo balatoni boraszatoktol - tematikus borvideki tura – borkostolo egy adott borvidek fokuszaval (pl.badacsony, balatonfured-c"
+ },
+ "https://winelife.hu/": {
+  "status": "ok",
+  "ord": 867,
+  "provning": "borkostolo",
+  "utdrag": "jogi informaciok adatkezelesi tajekoztato aszf borkostolo fotogaleria copyright",
+  "provningssida": "https://winelife.hu/borkostolo/",
+  "pris": "tipusok es arak standard winelife borkostolo (6 tetel) 4.900 ft/fo extra winelife"
+ },
+ "https://www.biborbirtok.com/kapcsolat/": {
+  "status": "ok",
+  "ord": 229,
+  "provningssida": "https://www.biborbirtok.com/borkostolo/",
+  "provning": "borkostolas",
+  "utdrag": "z minket... borkostolas a bibor birtokon! szeretettel varjuk borkostolonkra negyt"
+ },
+ "https://www.21hordo.hu": {
+  "status": "ok",
+  "ord": 1075,
+  "provning": "borkostolo",
+  "utdrag": "ai borok balaton-felvideki borok hordos borok borkostolo borklub elofizetes 21 hordo boraszat 21 h"
+ },
+ "https://villasalve.hu/borterasz/": {
+  "status": "ok",
+  "ord": 502,
+  "provning": "borkostolorol",
+  "utdrag": "gramjainkat. legyen szo barati osszejovetelrol, csapatepito borkostolorol, vagy kulturalis rendezvenyekrol, borteraszunkon mindig fel",
+  "provningssida": "https://villasalve.hu/2026/07/13/kedvezmenyes-vezetett-borkostolo-es-birtoktura-dijnyertes-borainkkal/",
+  "bokning": "foglal",
+  "pris": "csonytomaj, 8261, bogyay lajos ut.6 reszveteli dij: 13.500 ft helyett 9000 ft /"
+ },
+ "https://www.borbaratok.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.borbelypince.hu/": {
+  "status": "ok",
+  "ord": 1564,
+  "provning": "borkostoloinkra",
+  "utdrag": "ssel szivesen latunk csoportokat a ritkasagokat is bemutato borkostoloinkra, ahol bepillanthatnak csaladi hagyomanyainkba es elmelyulhe"
+ },
+ "https://www.borhalo.hu/budakeszi": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.borhalo.com/budaors": {
+  "status": "ok",
+  "ord": 817,
+  "provning": "borkostolok",
+  "utdrag": "webshop borkostolok kozelgo esemenyek osszes borkostolo",
+  "provningssida": "https://borhalo.com/borkostolo-lista.php"
+ },
+ "https://tokajnobilis.hu/": {
+  "status": "ok",
+  "ord": 238,
+  "provning": "borkostolas",
+  "utdrag": "/ webshop boraszatunk szoloink szallas reggelizo borkostolas hirek kapcsolat",
+  "provningssida": "https://tokajnobilis.hu/borkostolas/"
+ },
+ "https://www.bormuzeumszekszard.hu/": {
+  "status": "sparrad"
+ },
+ "https://www.danielpince.hu/": {
+  "status": "ok",
+  "ord": 445
+ },
+ "https://www.delbalatonibor.hu/del-balatoni-borut/szolosgyorok/trunko-pinceszet/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.blumpince.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.cselling.hu": {
+  "status": "ok",
+  "ord": 956
+ },
+ "https://wineshop.illesbor.hu/": {
+  "status": "ok",
+  "ord": 454
+ },
+ "https://www.benifarm.hu": {
+  "status": "ok",
+  "ord": 127
+ },
+ "https://www.5hb.hu": {
+  "status": "ok",
+  "ord": 527,
+  "provning": "borkostolora",
+  "utdrag": "elozetes bejelentkezes alapjan latogathato borkostolora es borvacsorara elozetes egyeztetes utan orommel fogadjuk v"
+ },
+ "https://www.clementspinceszet.hu": {
+  "status": "ok",
+  "ord": 104,
+  "provning": "borkostolas",
+  "utdrag": "esemenyek, rendezvenyek birtoklatogatas, borkostolas hirek udvozoljuk! a cle",
+  "provningssida": "https://clementspinceszet.hu/somloboraszat/bor-clements-juhfark-furmint-olaszrizling-borkostolas"
+ },
+ "https://www.aszemuvegessrac.hu": {
+  "status": "ok",
+  "ord": 1000
+ },
+ "https://www.dobrogeczszolobirtok.hu": {
+  "status": "ok",
+  "ord": 291
+ },
+ "https://www.baslana.hu": {
+  "status": "ok",
+  "ord": 207
+ },
+ "https://www.bakbirtok.hu": {
+  "status": "ok",
+  "ord": 287
+ },
+ "https://www.facebook.com/100063948404546": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/61575076202308": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/B%C3%B3ka-Borok-110850550381454": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/BacchusBogacs": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Dravucz-Monika-Csaladi-Boraszat-114822959946867/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Dudovics-Pinc%C3%A9szet-506813199754665/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Fedor-Pinc%C3%A9szet-1570710879836308/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/GutmanBorpince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/H%C3%A1rs-Pince-Debr%C5%91-103139312100267/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/HorvathBorhaz/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Kalinicsbirtok": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/KecskesSzilardEsFiaPinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Kisspince-Szentantalfán-1695998170655326": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Kompa-pince-345076535694428": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/LaposaBirtok": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Mar%C3%B3ti-Pince-100832873354145/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/NemethPince/?locale=hu_HU/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/PappPinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Pappesfiai/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Soma-Pince-355970734029": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Somlói-Forrás-Pincészet-2339069812971070/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Szab%C3%B3-Pince-168780196514554/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/SzucskoPince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Vimavin-Manufakt%C3%BAra-Pinc%C3%A9szet-922598924483654/photos/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/acapellabirtok/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/acspince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/bakospinceszetcsobanc": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/baratcsuha.borhaz": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/bioborok/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/bleicherbalaton/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/eglyszolobirtok": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/eklezsiapinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/foczeny.pinceszet/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/fuleboraszat/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/galambosborhaz": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/gelleripince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/gralpince.hu/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/grassipince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/gruberpinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/gyogyeibirtok/?ref=page_internal": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/hagymasi.borozoeger/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/hangacsiesfiapinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/hoffmanpince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/kovacs.pince.lesencetomaj": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/kovacspinceszet/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/kvassaybor/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/leirerpince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/lekicspince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/licspince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/losoncziboraszat": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/madarasbor": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/madhill.boraszat": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/matospince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/morkpince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/muller.pince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/naar.csaladi.pince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/oreghollopincesomlo": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/pages/Béla-És-Bandi-Borpavilon/135522936540409": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/pages/K%C3%BCrti-Pince-%C3%89s-Vend%C3%A9gh%C3%A1z/443056695738565": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/pages/Mersics-Porta/203239499836465": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/palmetta.pinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/palosipincecsobanchegy/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/people/Barna-Borozó/100066713882486/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100054318229114": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057032966001": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057203210119": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057525606222": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057848551339": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100062975423258": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100063658388871": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61558525438122": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61575903124022": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/provinumerdobenye/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/reizingerpince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/sikebalazspinceje": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/suhogo.borokpinceje/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/szalaipince/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/szentdonatborkuria": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/tagyontitkoskamraja/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/tamaspincecsopak": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/tollaspince1": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/toth.csaladi.pinceszet": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/triopince": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vitifarmkft/": {
+  "status": "andras"
+ },
+ "https://www.facsigabirtok.hu/": {
+  "status": "ok",
+  "ord": 810
+ },
+ "https://www.deneshegybirtok.hu": {
+  "status": "ok",
+  "ord": 548,
+  "provningssida": "https://www.deneshegybirtok.hu/index.php/borkostolas/",
+  "provning": "borkostolas",
+  "utdrag": "borkostolas – denes hegybirtok"
+ },
+ "https://www.eliasbirtok.com/": {
+  "status": "ok",
+  "ord": 193
+ },
+ "https://www.fakapupince.hu/": {
+  "status": "ok",
+  "ord": 361,
+  "provning": "borkostolo",
+  "utdrag": "— fakapu pince — egy pohar bor pincehangulatban, borkostolo, borvacsora a fakapuban kostold meg a haz borat!"
+ },
+ "https://www.feketeborpince.hu/": {
+  "status": "ok",
+  "ord": 244,
+  "provning": "borkostolas",
+  "utdrag": "tekesites borvasarlas borrendeles viszonteladok vendeglatas borkostolas borbonbon szallas megkozelites borbemutato bortrezor progra",
+  "provningssida": "https://www.feketeborpince.hu/borkostolas",
+  "pris": "borainak minosegi szintje szerint a borkostolo lehet: alap (6500 ft/fo) premium (9500 f",
+  "bokning": "foglal"
+ },
+ "https://www.domaine-edegger.com/": {
+  "status": "ok",
+  "ord": 325,
+  "provning": "wine tasting",
+  "utdrag": "ditionally, bring your family and friends to a personalized wine tasting. here you can create unique memories capturing the essence",
+  "provningssida": "https://www.domaine-edegger.com/bar/",
+  "bokning": "book now"
+ },
+ "https://www.eifertborhaz.hu": {
+  "status": "ok",
+  "ord": 470,
+  "provning": "borkostolas",
+  "utdrag": "t 0 kosar fooldal borkostolas rolunk kapcsolat webshop menu fooldal",
+  "provningssida": "https://eifertborhaz.hu/borhaz/"
+ },
+ "https://www.frankosborhaz.hu/index.html": {
+  "status": "ok",
+  "ord": 7872
+ },
+ "https://www.feketepincesomlo.hu": {
+  "status": "ok",
+  "ord": 15
+ },
+ "https://simkopince.hu/": {
+  "status": "ok",
+  "ord": 592,
+  "provning": "borkostolas",
+  "utdrag": "s a tartalomhoz boraink borkostolas tokaj-hegyalja vendeghazak simko vendeghaz lavill",
+  "provningssida": "https://simkopince.hu/borkostolas/",
+  "bokning": "foglal",
+  "pris": "ulnak. silver 3 pohar – 4 900 ft / fo kost"
+ },
+ "https://www.galpince.hu/": {
+  "status": "ok",
+  "ord": 321
+ },
+ "https://quiarbirtok.hu/": {
+  "status": "ok",
+  "ord": 698,
+  "provning": "borkostolo",
+  "utdrag": "tortenet bolt termohely fajtak borkostolo kapcsolat aszf tovabbi informacio fomenu",
+  "provningssida": "https://quiarbirtok.hu/termek/ajandekutalvany-pincetura-borkostoloval/"
+ },
+ "https://www.feiszt.hu/": {
+  "status": "ok",
+  "ord": 590,
+  "provning": "borkostolo",
+  "utdrag": "vertikalis kekfrankos borkostolo tovabb"
+ },
+ "https://www.ganglbor.hu/": {
+  "status": "ok",
+  "ord": 392,
+  "provning": "borkostolo",
+  "utdrag": "rainkat ! kezdolap rolunk borkostolo kapcsolat webaruhaz felhasznalasi feltetelek",
+  "provningssida": "https://www.ganglbor.hu/munkatarsaink/"
+ },
+ "https://www.gergen.hu/": {
+  "status": "ok",
+  "ord": 447,
+  "provning": "borkostolas",
+  "utdrag": "i tajekoztato elerhetoseg webshop blog fomenu borkostolas! gergen birtok boraszatunk gergen",
+  "provningssida": "http://www.gergen.hu/borkostolas/"
+ },
+ "https://www.folly.hu/": {
+  "status": "ok",
+  "ord": 784,
+  "provning": "borkostolok",
+  "utdrag": "borkostolok es borvacsorak",
+  "provningssida": "https://www.folly.hu/kostolo-programok-39",
+  "pris": "zezonalitas fuggvenyeben. a 3-teteles szorpkostolo ara: 2.900 ft/fo 3 te"
+ },
+ "https://www.bfk-tokaj.hu/": {
+  "status": "ok",
+  "ord": 776
+ },
+ "https://www.fehervaribirtok.hu": {
+  "status": "ok",
+  "ord": 548
+ },
+ "https://www.hajosipincefalu-balintborhaz.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.gilberriesandwine.com/": {
+  "status": "ok",
+  "ord": 534
+ },
+ "https://www.eredetpince.hu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.heimann.hu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.hegymente.hu/": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://www.grofdegenfeld.com/": {
+  "status": "ok",
+  "ord": 399,
+  "provning": "borkostolas",
+  "utdrag": "carte etlap asztalfoglalas boraszatunk boraink 3d pincetura borkostolas rendezveny eskuvok rendezvenyek kapolna kapcsolat",
+  "provningssida": "https://www.grofdegenfeld.com/programok",
+  "bokning": "foglal"
+ },
+ "https://www.hableanybadacsony.hu/": {
+  "status": "ok",
+  "ord": 1047,
+  "provning": "winery tour",
+  "utdrag": "tion hu | en bistro- wine bar winery tour menu contact us +36 20 316 01 63",
+  "bokning": "reservation"
+ },
+ "https://www.gallajos.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fuloppince.hu": {
+  "status": "ok",
+  "ord": 729
+ },
+ "https://www.homokypinceszet.hu/": {
+  "status": "ok",
+  "ord": 218
+ },
+ "https://www.hetenyipinceszet.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ikonboraszat.hu/": {
+  "status": "ok",
+  "ord": 630,
+  "provning": "borkostolas",
+  "utdrag": "e kosar 0 menu webshop borok rolunk borkostolas rendezvenyek galeria hirek kapcsolat instagram",
+  "provningssida": "https://www.ikonboraszat.hu/borkostolas/",
+  "bokning": "foglal"
+ },
+ "https://www.hellipince.hu": {
+  "status": "ok",
+  "ord": 922,
+  "provning": "borkostolo",
+  "utdrag": "borozo - borkostolo",
+  "provningssida": "https://www.hellipince.hu/borozo-es-borkostolo"
+ },
+ "https://www.helikontaverna.hu/": {
+  "status": "ok",
+  "ord": 270
+ },
+ "https://www.hoffmannbadacsony.hu/": {
+  "status": "ok",
+  "ord": 37
+ },
+ "https://www.imreborpince.hu": {
+  "status": "ok",
+  "ord": 20
+ },
+ "https://www.jackfall.com/": {
+  "status": "ok",
+  "ord": 805
+ },
+ "https://www.horvathpince.hu/": {
+  "status": "ok",
+  "ord": 128
+ },
+ "https://www.erdosbor.hu": {
+  "status": "ok",
+  "ord": 286
+ },
+ "https://www.istvandy-pinceszet.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.duliczboraszat.hu/": {
+  "status": "ok",
+  "ord": 1169,
+  "provning": "borkostolo",
+  "utdrag": "tatas, privat esemenyek borellatasa borkostolo a szolotokek mellett? a hordobol frissen fejtett nedu izlel"
+ },
+ "https://www.kampitspince.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.juhfark.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.egriborvidek.hu/boraszatok": {
+  "status": "ok",
+  "ord": 416
+ },
+ "https://www.kalakapince.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kochboraszat.hu": {
+  "status": "ok",
+  "ord": 538,
+  "provning": "borkostolo",
+  "utdrag": "open vendeglatas koch panzio borkostolo es pincetura koch borkereskedesek",
+  "provningssida": "https://kochboraszat.hu/borkostolo/",
+  "pris": "lo felszamolas 6-14 fo reszere 6500 ft/fo 15-40 foresz"
+ },
+ "https://www.kochboraszat.hu/": {
+  "status": "ok",
+  "ord": 538,
+  "provning": "borkostolo",
+  "utdrag": "open vendeglatas koch panzio borkostolo es pincetura koch borkereskedesek",
+  "provningssida": "https://kochboraszat.hu/borkostolo/",
+  "pris": "lo felszamolas 6-14 fo reszere 6500 ft/fo 15-40 foresz"
+ },
+ "https://www.inhauserpinceszet.hu": {
+  "status": "ok",
+  "ord": 421
+ },
+ "https://www.grofbuttler.hu": {
+  "status": "ok",
+  "ord": 413,
+  "provning": "borkostolo",
+  "utdrag": "agok grof buttler limited edition kosar penztar borkostolo rendezvenykozpont rendezvenykozpont eskuvok esk",
+  "provningssida": "https://grofbuttler.hu/borkostolo/"
+ },
+ "https://www.kislaki.com/": {
+  "status": "ok",
+  "ord": 49
+ },
+ "https://www.kofejtopince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.havasestimar.hu": {
+  "status": "ok",
+  "ord": 1082,
+  "provning": "borkostolas",
+  "utdrag": "pincelatogatas, borkostolas elozetes bejelentkezessel: havas balazs borasz, tulajdon"
+ },
+ "https://www.kreinbacher.hu/": {
+  "status": "ok",
+  "ord": 190
+ },
+ "https://www.kultpince.hu": {
+  "status": "ok",
+  "ord": 388
+ },
+ "https://www.laszlopince.hu/": {
+  "status": "ok",
+  "ord": 122
+ },
+ "https://www.kancellarbirtok.hu": {
+  "status": "ok",
+  "ord": 30
+ },
+ "https://www.lerantpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.kochborhazkecskemet.hu/": {
+  "status": "ok",
+  "ord": 899,
+  "provning": "borkostolok",
+  "utdrag": "menu hirek esemenyek-borkostolok koch borkereskedesek webaruhaz feherborok vo",
+  "provningssida": "https://www.kochborhazkecskemet.hu/buvesz-show-borkostolo",
+  "bokning": "foglal"
+ },
+ "https://www.istvandy.hu/": {
+  "status": "ok",
+  "ord": 586
+ },
+ "https://www.lsimon.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.majorosbirtok.hu": {
+  "status": "ok",
+  "ord": 420,
+  "provning": "borkostoloja",
+  "utdrag": "majoros laszlo, szemelyesen nagy lelkesedessel elmeselt borkostoloja, szerintem fantasztikus, informalis de egyben nagyon egyedi",
+  "provningssida": "https://majorosbirtok.hu/hu/pinceszet/",
+  "bokning": "foglal"
+ },
+ "https://www.kelemenpince.hu/": {
+  "status": "ok",
+  "ord": 550,
+  "provning": "borkostolo",
+  "utdrag": "ek & programok latogasson el hozzank 🍷 vezetett borkostolo fedezze fel kelemen robert borait szemelyes kalauzolas me"
+ },
+ "https://www.mc-bauchemie.hu/": {
+  "status": "ok",
+  "ord": 567
+ },
+ "https://www.medvebor.hu/": {
+  "status": "ok",
+  "ord": 819,
+  "provning": "borkostolo",
+  "utdrag": "zalai boraszat. minden jog fenntartva. borkostolo hazhoz megyunk palyazatok palyazat: vp6-19.2.1.-99-9-",
+  "provningssida": "https://www.medvebor.hu/site/index.php/en/nyitott-porta/borkostolo"
+ },
+ "https://www.juhaszvin.hu/": {
+  "status": "ok",
+  "ord": 1173,
+  "provning": "borkostolok",
+  "utdrag": "feher rose voros valogatasok borkostolok ajandekutalvanyok diszdobozok winebar & s",
+  "provningssida": "https://juhaszbrotherswinery.hu/termekkategoria/borkostolok/"
+ },
+ "https://www.kokenyesfia.com/": {
+  "status": "ok",
+  "ord": 127
+ },
+ "https://www.loverpince.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.nadasy-pince.com": {
+  "status": "ok",
+  "ord": 61
+ },
+ "https://www.malikpince.hu/": {
+  "status": "ok",
+  "ord": 664,
+  "provning": "borkostoloval",
+  "utdrag": "ejelentkezes alapjan egesz evben varjuk kedves vendegeinket borkostoloval, etkezesi lehetoseggel. fotoalbum boraszp"
+ },
+ "https://vincellerhaz.hu": {
+  "status": "ok",
+  "ord": 142
+ },
+ "https://www.kocsisboraszat.hu": {
+  "status": "ok",
+  "ord": 203,
+  "provning": "borkostolo",
+  "utdrag": "bortura bortura egy kalandos borkostolo a soproni borvideken elektromos kisbusszal. ez egy felejthe",
+  "bokning": "foglal"
+ },
+ "https://www.nyaripince.hu/hu/": {
+  "status": "ok",
+  "ord": 147,
+  "provning": "borkostolo",
+  "utdrag": "elte... bovebben borkostolo a bor mindig ott esik a legjobban, ahol szuletett. kulono",
+  "provningssida": "https://www.nyaripince.hu/hu/borkostolo",
+  "pris": "csalad vagy a barati kor; 8 fo felett 6 tetel kostolasa: 6500 ft/fo 8 tetel kostol"
+ },
+ "https://www.liszkay.com/hu/": {
+  "status": "ok",
+  "ord": 364
+ },
+ "https://www.hollopince.hu": {
+  "status": "ok",
+  "ord": 83
+ },
+ "https://www.nyilaspinceszet.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.megyerifiverek.hu": {
+  "status": "ok",
+  "ord": 432,
+  "provning": "borkostolo",
+  "utdrag": "borkapolna borkostolo borok kertunk mosolya kapcsolat tudastar",
+  "provningssida": "https://megyerifiverek.hu/borkostolo/"
+ },
+ "https://www.niklecziborpince.hu": {
+  "status": "ok",
+  "ord": 77
+ },
+ "https://www.optimuswinery.hu/": {
+  "status": "ok",
+  "ord": 113,
+  "provning": "borkostolok",
+  "utdrag": "egyeb ajandekutalvany borkostolok szallas esemenyek",
+  "provningssida": "https://www.optimuswinery.hu/borkostolok-160"
+ },
+ "https://www.paulayborhaz.hu/": {
+  "status": "ok",
+  "ord": 145,
+  "provning": "borkostolo",
+  "utdrag": ", furdoszoba tartozik. paulay borhaz es vendeghaz vendeghaz borkostolo vinoteka © 2020 paulay borhaz. keszitette: creative ide"
+ },
+ "https://www.demeterboraszat.hu/": {
+  "status": "ok",
+  "ord": 1327
+ },
+ "https://www.peterpinceszet.hu/": {
+  "status": "ok",
+  "ord": 657
+ },
+ "https://www.papwines.com/magyar/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.meszarosborhaz.com": {
+  "status": "ok",
+  "ord": 129
+ },
+ "https://www.petreny.hu": {
+  "status": "sparrad"
+ },
+ "https://www.negy80.hu/": {
+  "status": "ok",
+  "ord": 1005,
+  "provning": "borkostoloval",
+  "utdrag": "2 honapig pihentetjuk. az erdeklodoket szeretettel varjuk borkostoloval egybekotott pincelatogatasra. nyolc teteles kostolosorunk"
+ },
+ "https://www.pezsgogyar.com/": {
+  "status": "ok",
+  "ord": 163
+ },
+ "https://www.petranyipince.hu/": {
+  "status": "ok",
+  "ord": 1625,
+  "provning": "borkostolo",
+  "utdrag": "rterasz bemutatkozas rendezvenyszervezes helyisegek kincses borkostolo esemenyek utalvany rolunk tortenetunk duloink es borkeszite",
+  "provningssida": "https://www.petranyipince.hu/borkostolo/",
+  "bokning": "foglal",
+  "pris": "sajtokkal es olivabogyoval tesszuk teljesse. kostolo ara: 9 990 ft/fo borkostolora jel"
+ },
+ "https://www.puklusvin.hu/hu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.pannonborbolt.hu/boraink/tovabbi_borvidekek_219/villanyi-borok?manufacturer_id=19": {
+  "status": "ok",
+  "ord": 2304
+ },
+ "https://palotapince.hu": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.regebirtok.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.rollpinceszet.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.patzayborbirtok.hu/": {
+  "status": "ok",
+  "ord": 820,
+  "provning": "borkostolok",
+  "utdrag": "patzay borbirtok – premium borok es borkostolok badacsonyban",
+  "provningssida": "https://patzayborbirtok.hu/borkostolo/",
+  "bokning": "foglal",
+  "pris": "az ipari kategoriaban. a vezetett tura kb. 20–25 perc, ara 3 500 ft/fo. pince"
+ },
+ "https://www.seybold-garab.com/": {
+  "status": "ok",
+  "ord": 254,
+  "provning": "borkostolo",
+  "utdrag": "utca 39. seybold - garab pince bemutatkozas rendezvenyek borkostolo tortenetunk galeria aktualitasok elerhetoseg more... use ta",
+  "provningssida": "https://www.seybold-garab.com/borkostolo"
+ },
+ "https://www.schonpince.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.rejijiwines.com/": {
+  "status": "ok",
+  "ord": 11
+ },
+ "https://www.palo.hu/": {
+  "status": "ok",
+  "ord": 57
+ },
+ "https://www.lazokbirtok.com": {
+  "status": "ok",
+  "ord": 225
+ },
+ "https://www.moriborvidek.hu/boraszatok/szabadkai-pinceszet/": {
+  "status": "ok",
+  "ord": 221
+ },
+ "https://www.galtibor.hu": {
+  "status": "ok",
+  "ord": 690,
+  "provning": "borkostolora",
+  "utdrag": "... bejelentkezes borkostolora bovebben",
+  "pris": "8900 ft poharral egerben tura - borkostolo melle 8 fotol - 6500 ft poharral egerben tu"
+ },
+ "https://www.somlopezsgo.hu": {
+  "status": "ok",
+  "ord": 15
+ },
+ "https://www.sazubalaton.com/hu/": {
+  "status": "ok",
+  "ord": 120,
+  "provning": "borkostolas",
+  "utdrag": "borkostolas webaruhaz fogla",
+  "provningssida": "https://www.sazubalaton.com/wine-tasting.html",
+  "bokning": "booking"
+ },
+ "https://www.soptei.hu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.somlowine.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.somloijuhfark.hu": {
+  "status": "ok",
+  "ord": 65,
+  "provning": "borkostolo",
+  "utdrag": "juhfark magunkrol boraink vasarlas borkostolo naszejszakak bora kapcsolat",
+  "provningssida": "https://somloijuhfark.hu/borkostolas",
+  "pris": "gymas zsiros kenyeret vagy pogacsat kinalunk igeny szerint (1000 ft/fo). fontos! a p"
+ },
+ "https://www.somlokincse.hu": {
+  "status": "ok",
+  "ord": 1284,
+  "provning": "borkostolok",
+  "utdrag": "es szolofajtaink szolofajtak szolomuveles borkostolok szallas hirek kapcsolat boraruhaz kezdola",
+  "provningssida": "https://www.somlokincse.hu/borkostolok",
+  "bokning": "foglal"
+ },
+ "https://szbki.naik.hu/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.sterlik.com": {
+  "status": "ok",
+  "ord": 14
+ },
+ "https://www.riczutamas.com/": {
+  "status": "ok",
+  "ord": 1116,
+  "provning": "borkostolas",
+  "utdrag": "boradatlap borkostolas es vendeglatas boraszatunk hazai es nemzetkozileg dij"
+ },
+ "https://www.szentesipince.hu/": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://www.szatmaripinceszet.hu/": {
+  "status": "ok",
+  "ord": 398,
+  "provning": "borkostoloinkon",
+  "utdrag": "ligeten kivul is tudsz szatmari borokat kostolni, rendelni, borkostoloinkon reszt venni mas varosokban is. bizunk benne, hogy neh"
+ },
+ "https://www.petrovaipince.hu": {
+  "status": "ok",
+  "ord": 699,
+  "provning": "borkostolok",
+  "utdrag": "zejovetelek borkostolok ceges esemenyek",
+  "provningssida": "https://petrovaipince.hu/rendezvenyhelyszin#borkostolas"
+ },
+ "https://www.somloivandor.hu": {
+  "status": "ok",
+  "ord": 741
+ },
+ "https://www.szokepinceszet.hu": {
+  "status": "ok",
+  "ord": 346
+ },
+ "https://www.spiegelberg.hu": {
+  "status": "ok",
+  "ord": 57
+ },
+ "https://www.takacszsoltpinceszete.hu/": {
+  "status": "ok",
+  "ord": 243
+ },
+ "https://www.simonbor.hu/": {
+  "status": "ok",
+  "ord": 418,
+  "provning": "borkostoltatas",
+  "utdrag": "segeink: szolotermesztes boraszat borkereskedelem borkostoltatas a pince: riolittufa kozetbe vajt, kozel 1 000 m2"
+ },
+ "https://www.tarjanyipince.hu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.szerencsesborhaz.hu": {
+  "status": "ok",
+  "ord": 615,
+  "provning": "borkostoloink",
+  "utdrag": "inka, cserszegi fuszeres es kekfrankos. borkostoloink es rendezvenyeink lehetoseget kinalnak arra, hogy felfedezz"
+ },
+ "https://www.nagykovacs.hu/": {
+  "status": "ok",
+  "ord": 568
+ },
+ "https://www.tornaipince.hu/": {
+  "status": "ok",
+  "ord": 760,
+  "provning": "borkostolo",
+  "utdrag": "et. etterem, borterasz, borkostolo, borvacsora, dulotura, vendeghaz, eskuvo eld at a somlo"
+ },
+ "https://www.turaypince.hu/": {
+  "status": "ok",
+  "ord": 18
+ },
+ "https://www.tuskepince.hu/": {
+  "status": "ok",
+  "ord": 382,
+  "provning": "borkostolas",
+  "utdrag": "rolunk boraink ultetvenyek receptek borkostolas partnerek rolunk a vallalkozas a feleseg",
+  "provningssida": "https://tuskepince.hu/borkostolas"
+ },
+ "https://www.tokaj-turizmus.hu/Benko-Borhaz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.tomcsanyibirtok.hu": {
+  "status": "ok",
+  "ord": 654
+ },
+ "https://www.vargabor.hu/": {
+  "status": "ok",
+  "ord": 512
+ },
+ "https://www.thsz.eu": {
+  "status": "ok",
+  "ord": 499
+ },
+ "https://www.tormapince.com": {
+  "status": "ok",
+  "ord": 583,
+  "provning": "borkostolo",
+  "utdrag": "acebook instagram trip advisor kezdolap pince boraink borkostolo programok galeria blog kapcsolat menu toggle menu",
+  "provningssida": "https://tormapince.com/borkostolo-programok/"
+ },
+ "https://www.varkapitanypinceszet.hu": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.szentdonat.hu": {
+  "status": "ok",
+  "ord": 450,
+  "provning": "tastings",
+  "utdrag": "ening hours (click here) ​ • for groups• pre-arranged tastings and wine dinners for groups throughout the year: tuesday-sa"
+ },
+ "https://www.thummerer.hu": {
+  "status": "ok",
+  "ord": 638
+ },
+ "https://www.vorospince.hu/": {
+  "status": "ok",
+  "ord": 163,
+  "provning": "borkostolok",
+  "utdrag": ". kezdolap rolunk borkostolok borfesztivalok kapcsolat webaruhaz felhaszn",
+  "provningssida": "https://www.vorospince.hu/borkostolok/"
+ },
+ "https://www.tothborbirtok.hu/": {
+  "status": "ok",
+  "ord": 1141,
+  "provning": "borkostolo",
+  "utdrag": "tottak. koszonjuk szepen a privat borkostolo lehetoseget. nagyon jo hangulatban telt. a borokat bemutato"
+ },
+ "https://www.pinopince.hu": {
+  "status": "ok",
+  "ord": 107,
+  "provning": "borkostolo",
+  "utdrag": "idopontfoglalas eskuvoi rendezvenyhaz borkostolo borshop galeria rolunk kapcsolat 0 termekek 0 ft",
+  "provningssida": "https://pinopince.hu/borkostolo/",
+  "pris": "rkostolo 6 teteles borkostolo, aktualis evjaratokbol, 5.500 huf/fo reszveteli let"
+ },
+ "https://www.rabaiwinery.hu/": {
+  "status": "ok",
+  "ord": 224,
+  "provning": "borkostolo",
+  "utdrag": "raszatunk elozetes bejelentkezessel barmikor latogathato. a borkostolo mellett borkorcsolyakkal varjuk vendegeinket. igeny eseten",
+  "bokning": "foglal"
+ },
+ "https://www.weninger.com/": {
+  "status": "ok",
+  "ord": 406,
+  "provning": "tastings",
+  "utdrag": "july 16 - 18, 2026 abotag | july 19, 2026 triff uns tastings and cellar visits only by appointment at weingut@weninger.",
+  "bokning": "by appointment",
+  "vinstuga": "heuriger"
+ },
+ "https://www.szarvaspinceszet.hu": {
+  "status": "ok",
+  "ord": 175,
+  "provning": "borkostolas",
+  "utdrag": "yvolgy 4-es pince rendezvenyek, borkostolas pinceszetunkben lehetoseg van rendezvenyekre es teremberles"
+ },
+ "https://www.zafirwinehouse.com": {
+  "status": "ok",
+  "ord": 477,
+  "provning": "wine tasting",
+  "utdrag": "top of page home zafir in etyek menu wine loft event & wine tasting reservations wine collections online store experiences dave",
+  "provningssida": "https://www.zafirwinehouse.com/booking-calendar/wine-tasting-borkóstoló",
+  "bokning": "reservation",
+  "pris": "e & ham board . hosted in english or hungarian . from 12,900 huf per person limited"
+ },
+ "https://zacharbor.hu": {
+  "status": "ok",
+  "ord": 386,
+  "provning": "borkostolo",
+  "utdrag": "rolunk boraszat borkostolo boraink szallas",
+  "provningssida": "https://zacharbor.hu/borkostolo",
+  "bokning": "foglal"
+ },
+ "https://zoad.hu": {
+  "status": "ok",
+  "ord": 532,
+  "provning": "borkostolok",
+  "utdrag": "termekeink boraink pezsgoink rendezvenyeink borkostolok csapatepitok eskuvok leanybucsuk, legenybucsuk szuletesnapi",
+  "provningssida": "https://zoad.hu/borkostolok/"
+ },
+ "https://www.stkristof.com": {
+  "status": "ok",
+  "ord": 276
+ },
+ "https://www.veghcsaladipince.hu": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.varszegipinceszet.hu/": {
+  "status": "ok",
+  "ord": 275
+ },
+ "https://www.vabrikpince.hu/": {
+  "status": "ok",
+  "ord": 430
+ },
+ "https://www.szemereypince.hu": {
+  "status": "ok",
+  "ord": 438,
+  "provning": "borkostolok",
+  "utdrag": "l menu toggle szoloteruleteink hirek, esemenyek borkostolok, etelek galeria elerhetoseg",
+  "provningssida": "https://szemereypince.hu/borkostolok-etelek/",
+  "bokning": "foglal"
+ },
+ "https://www.varadipince.hu": {
+  "status": "ok",
+  "ord": 186,
+  "provning": "borkostolo",
+  "utdrag": "pince boraink rolunk borkostolo kapcsolat pince boraink rolunk borkos",
+  "provningssida": "https://varadipince.hu/borkostolo/",
+  "bokning": "foglal"
+ },
+ "https://www.solmontis.hu": {
+  "status": "ok",
+  "ord": 248,
+  "provning": "borkostolo",
+  "utdrag": "sol montis english tortenetunk elmenyek borkostolo boraink palyazat kapcsolat borrendeles",
+  "provningssida": "https://solmontis.hu/borkostolo/"
+ },
+ "https://www.villagyetvai.hu/hu/": {
+  "status": "ok",
+  "ord": 360,
+  "provning": "borkostolok",
+  "utdrag": "x uj evjaratok, legfrissebb versenyeredmenyek, borkostolok, borvacsorak, kiallitasmegnyitok, es akar divatbemutatok va",
+  "provningssida": "https://villagyetvai.hu/borkostolo/"
+ },
+ "https://www.koronczai-pince.hu/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.vassbor.hu": {
+  "status": "ok",
+  "ord": 546,
+  "provning": "borkostolo",
+  "utdrag": "borkostolo vass boraszat bor webshop teljes borkinalatunk cs",
+  "provningssida": "https://vassbor.hu/borkostolo/",
+  "pris": "iegeszitve olajos magvakkal es ropogtatni valoval. 3 990 ft/fo"
+ },
+ "https://www.klementborhaz.hu": {
+  "status": "ok",
+  "ord": 220,
+  "provning": "borkostolo",
+  "utdrag": "borkostolo kostold meg borainkat,",
+  "provningssida": "https://klementborhaz.hu/services/wine-tasting/"
+ }
+}

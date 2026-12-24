@@ -1,0 +1,423 @@
+[
+ {
+  "namn": "Punaisen Tuvan Viinitila",
+  "ort": "Alajärvi",
+  "region": "Etelä-Pohjanmaa",
+  "land": "FI",
+  "webb": "https://punaisentuvanviinitila.fi/",
+  "adress": "Koskenvarrentie 337, 62900 ALAJÄRVI",
+  "lat": 62.980551,
+  "lon": 23.758066,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning, husbilsplatser. Presentationer, provning och måltider för grupper på förbeställning.",
+  "osm": "n8345661876"
+ },
+ {
+  "namn": "Anolan Viinitila",
+  "ort": "Pieksämäki",
+  "region": "Etelä-Savo",
+  "land": "FI",
+  "webb": "https://www.anolanranta.fi",
+  "adress": "Suonenjoentie 522, 76100 Pieksämäki",
+  "lat": 62.330637,
+  "lon": 27.097235,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang. Broschyren 2024 listar \"Vedenjakajan Viinitila, Pieksämäki\" – möjligen samma.",
+  "osm": "n12991275389"
+ },
+ {
+  "namn": "Ollinmäen Viinitila",
+  "ort": "Anttola (Mikkeli)",
+  "region": "Etelä-Savo",
+  "land": "FI",
+  "webb": "https://ollinmaenviinitila.fi/",
+  "adress": "Anttolantie 1640, 52100 Anttola",
+  "lat": 61.596259,
+  "lon": 27.525927,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang, logi, husbilsplatser. Provning och butik; restaurangen Ollinkellari; logi.",
+  "osm": "n2368183530"
+ },
+ {
+  "namn": "Tarkiainen Winery",
+  "ort": "Naarajärvi (Pieksämäki)",
+  "region": "Etelä-Savo",
+  "land": "FI",
+  "webb": "https://tarkiainenwinery.com/",
+  "adress": "Kangasniementie 705, 76850 Naarajärvi",
+  "lat": 62.239042,
+  "lon": 26.956844,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini)."
+ },
+ {
+  "namn": "Tyryn Viini",
+  "ort": "Mäntyharju",
+  "region": "Etelä-Savo",
+  "land": "FI",
+  "webb": "http://www.tyrynviini.fi/",
+  "adress": "Pekkojärventie 118, 52700 Mäntyharju",
+  "lat": 61.325685,
+  "lon": 26.75429,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning. Butik; vinstuga för grupper endast på beställning.",
+  "osm": "n1367725308"
+ },
+ {
+  "namn": "Vuokatin Viini",
+  "ort": "Sotkamo (Vuokatti)",
+  "region": "Kainuu",
+  "land": "FI",
+  "webb": "https://www.vuokatinviini.fi/",
+  "adress": "Kainuuntie 15, 88600 Sotkamo",
+  "lat": 64.130341,
+  "lon": 28.3848,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning."
+ },
+ {
+  "namn": "Lepaan Viini- ja Puutarhatila",
+  "ort": "Lepaa (Hattula)",
+  "region": "Kanta-Häme",
+  "land": "FI",
+  "webb": "https://www.facebook.com/lepaanviinitila/",
+  "adress": "Viinitilantie 12, 14610 Hattula",
+  "lat": 61.114016,
+  "lon": 24.343107,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Vin- och trädgårdsbutik; kafé-restaurang april–december enligt 2016-källa.",
+  "osm": "n5082352044"
+ },
+ {
+  "namn": "Uusi-Yijälän Tila (Patapirtti)",
+  "ort": "Jämsä",
+  "region": "Keski-Suomi",
+  "land": "FI",
+  "webb": "https://www.patapirtti.fi/",
+  "adress": "Jyväskyläntie 848, 42100 Jämsä",
+  "lat": 61.897302,
+  "lon": 25.299119,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat",
+   "https://www.viinitilat.net/wp-content/uploads/2024/09/Suomen-viinitilat_-yhteisesite_2024.pdf"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning, logi, husbilsplatser. Vinbutik och restaurang (2016-källa); kartan stavar \"Uusi-Ylijälän\".",
+  "osm": "n8345683116"
+ },
+ {
+  "namn": "Mustila Viini",
+  "ort": "Elimäki (Kouvola)",
+  "region": "Kymenlaakso",
+  "land": "FI",
+  "webb": "https://mustilaviini.fi/",
+  "adress": "Mustilan puistotie, 47200 Elimäki",
+  "lat": 60.731483,
+  "lon": 26.429723,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning. Vinpresentation med provning på beställning; Viinipuoti och Viinitupa; maj–september (2016-källa); intill Arboretum Mustila.",
+  "osm": "w1032908567"
+ },
+ {
+  "namn": "Kajabacan Viinitila",
+  "ort": "Urjalankylä (Urjala)",
+  "region": "Pirkanmaa",
+  "land": "FI",
+  "webb": "https://kajabaca.fi/",
+  "adress": "Kajalahdentie 20, 31720 Urjala",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://kajabaca.fi/",
+   "https://kajabaca.fi/yhteystiedot",
+   "https://www.viinitilat.net/wp-content/uploads/2024/09/Suomen-viinitilat_-yhteisesite_2024.pdf"
+  ],
+  "anmarkning": "Frukt-/bärvin (krusbär, vinbär); butik öppen lördagar 12–15 under julsäsongen 2026; tar emot besökare.",
+  "lat": 61.087194,
+  "lon": 23.468721,
+  "lage": "ort"
+ },
+ {
+  "namn": "Rönnvikin Viinitila",
+  "ort": "Laitikkala (Pälkäne)",
+  "region": "Pirkanmaa",
+  "land": "FI",
+  "webb": "https://www.ronnvik.com/",
+  "adress": "Hämeenlinnantie 270, 36660 Laitikkala",
+  "lat": 61.249863,
+  "lon": 24.352185,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning. Vinbutik, bryggeri, bageri; stallkafé sommartid (2016-källa).",
+  "osm": "n773490422"
+ },
+ {
+  "namn": "Hermannin Viinitila",
+  "ort": "Ilomantsi",
+  "region": "Pohjois-Karjala",
+  "land": "FI",
+  "webb": "http://www.hermannin.fi",
+  "adress": "Käymiskuja 1, 82900 Ilomantsi",
+  "lat": 62.665628,
+  "lon": 30.926788,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: husbilsplatser. Mousserande och bärviner; visning med provning för grupper på beställning; vinbutik året runt; vinbaren Huippu i vattentorn sommartid (2016-källa).",
+  "osm": "n8345732117"
+ },
+ {
+  "namn": "Alahovin Viinitila",
+  "ort": "Kortejoki (Kuopio)",
+  "region": "Pohjois-Savo",
+  "land": "FI",
+  "webb": "http://www.alahovi.com",
+  "adress": "Alahovintie 236, 71130 Kortejoki",
+  "lat": 62.902588,
+  "lon": 27.795409,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang, husbilsplatser. Provning och vinframställning kan visas; öppet för allmänheten sommartid, vintertid på beställning (2016-källa).",
+  "osm": "n8345681678"
+ },
+ {
+  "namn": "Valamon Viinitila (Valamon luostari)",
+  "ort": "Uusi-Valamo (Heinävesi)",
+  "region": "Pohjois-Savo",
+  "land": "FI",
+  "webb": "https://valamo.fi/myymalat/viinitila",
+  "adress": "Valamon luostari, Valamontie 42, 79850 Uusi-Valamo",
+  "lat": 62.562956,
+  "lon": 28.79052,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang, logi. Klosterviner; vinbutik året runt; restaurang och logi vid klostret.",
+  "osm": "n8345702983"
+ },
+ {
+  "namn": "Ainoa Winery",
+  "ort": "Hollola",
+  "region": "Päijät-Häme",
+  "land": "FI",
+  "webb": "https://www.ainoawinery.com/",
+  "adress": "Rekolanpolku 65, 15700 Hollola",
+  "lat": 60.912007,
+  "lon": 25.624447,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning.",
+  "osm": "n8345568803"
+ },
+ {
+  "namn": "Viini- ja Puutarhatila Pihamaa",
+  "ort": "Kalkkinen (Asikkala)",
+  "region": "Päijät-Häme",
+  "land": "FI",
+  "webb": "https://viini-pihamaa.fi/",
+  "adress": "Siltatie 12, 17240 Kalkkinen",
+  "lat": 61.296315,
+  "lon": 25.682068,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning. Gårdsbutik.",
+  "osm": "n3666883464"
+ },
+ {
+  "namn": "Viiniheila",
+  "ort": "Heinola",
+  "region": "Päijät-Häme",
+  "land": "FI",
+  "webb": "https://heilan.fi/",
+  "adress": "Työmiehentie 35, 18200 Heinola",
+  "lat": 61.232627,
+  "lon": 26.045863,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini).",
+  "osm": "n8345603575"
+ },
+ {
+  "namn": "Mattilan Marjatila",
+  "ort": "Huittinen",
+  "region": "Satakunta",
+  "land": "FI",
+  "webb": "https://mattilanmarjatila.fi/",
+  "adress": "Karhiniementie 353, 32710 Huittinen",
+  "lat": 61.23066,
+  "lon": 22.659768,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning. Kafé Hiidenkolo och butik; gårdsturer för grupper på beställning; öppet dagligen sommartid (2016-källa).",
+  "osm": "n8345583678"
+ },
+ {
+  "namn": "Viinitila Meggala",
+  "ort": "Venesjärvi (Kankaanpää)",
+  "region": "Satakunta",
+  "land": "FI",
+  "webb": "https://www.viinitilameggala.fi",
+  "adress": "Venesjärventie 1005, 38760 Venesjärvi",
+  "lat": 61.814318,
+  "lon": 22.1731,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning.",
+  "osm": "n8345622494"
+ },
+ {
+  "namn": "Ciderberg (Alitalon omenaviinitila)",
+  "ort": "Lohjansaari (Lohja)",
+  "region": "Uusimaa",
+  "land": "FI",
+  "webb": "http://www.ciderberg.fi",
+  "adress": "Pietiläntie 138, 08800 Lohjansaari, Lohja",
+  "lat": 60.235327,
+  "lon": 23.894844,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Äppelvin, cider och likör; restaurangen Saaribaari för provning, öppet juni–augusti enligt 2016-källa.",
+  "osm": "n4592501042"
+ },
+ {
+  "namn": "Lepola Drinks",
+  "ort": "Ylönkylä (Salo)",
+  "region": "Varsinais-Suomi",
+  "land": "FI",
+  "webb": "https://www.lepoladrinks.fi",
+  "adress": "Kemiöntie 1008, 25610 Ylönkylä",
+  "lat": 60.173525,
+  "lon": 22.965482,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang.",
+  "osm": "n10727539644"
+ },
+ {
+  "namn": "Tammiluodon Viinitila",
+  "ort": "Parainen",
+  "region": "Varsinais-Suomi",
+  "land": "FI",
+  "webb": "https://tammiluoto.fi/",
+  "adress": "Tammiluoto 261, 21630 Pargas",
+  "lat": 60.27972,
+  "lon": 22.357386,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.viinitilat.net/wp-json/wpgmza/v1/markers",
+   "https://www.viinitilat.net/tilaviinit/",
+   "https://www.rantapallo.fi/ruoka-juomat-viinit/suomessakin-voi-tehda-viinimatkan-katso-lista-kotimaan-viinitiloista/",
+   "https://www.xn--mkit-5qa.fi/suomen-viinitilat"
+  ],
+  "anmarkning": "Frukt-/bärvin (tilaviini). Enligt Suomen Viiniyrittäjät-kartan: restaurang på beställning, logi, husbilsplatser. Äppel- och bärvin, cider; vinstuga och restaurang (2016-källa); nås även sjövägen.",
+  "osm": "n8345515403"
+ }
+]

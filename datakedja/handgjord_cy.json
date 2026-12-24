@@ -1,0 +1,1080 @@
+[
+ {
+  "namn": "A.A. Evangelou Winery",
+  "ort": "Agios Konstantinos",
+  "region": "Commandaria (Limassol)",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Wine Route 5 (Commandaria (Limassol)) enligt Wine Map of Cyprus (nov 2026); Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.873388,
+  "lon": 33.076367,
+  "lage": "ort"
+ },
+ {
+  "namn": "Co-op Commandaria Winery",
+  "ort": "Kalo Chorio",
+  "region": "Commandaria (Limassol)",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 5 (Commandaria (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25542266; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 35.11566,
+  "lon": 32.876991,
+  "lage": "ort"
+ },
+ {
+  "namn": "Karseras Winery",
+  "ort": "Doros",
+  "region": "Commandaria (Limassol)",
+  "land": "CY",
+  "webb": "https://www.commandariakarseras.com",
+  "adress": "Doros, 4750 Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.commandariakarseras.com/",
+   "https://www.commandariakarseras.com/find-us"
+  ],
+  "anmarkning": "Wine Route 5 (Commandaria (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 99319646; Källan: kontakta vingården i förväg för att boka besök/provning | Tors–fre–lör 10:00–16:00; boka provning.",
+  "lat": 34.815221,
+  "lon": 32.909086,
+  "lage": "adress"
+ },
+ {
+  "namn": "Menargos Winery",
+  "ort": "Monagri",
+  "region": "Commandaria (Limassol)",
+  "land": "CY",
+  "webb": "https://www.commandaria.wine",
+  "adress": "Monagri, 4746 Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.commandaria.wine/",
+   "https://www.commandaria.wine/contact.html"
+  ],
+  "anmarkning": "Wine Route 5 (Commandaria (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25433674, 99478279; Källan: kontakta vingården i förväg för att boka besök/provning | Gratis provning mån–lör 10:00–16:00 (boka); grupper välkomna med kort varsel. Postadress P.O. Box 74, 4746 Monagri.",
+  "osm": "n5293007130"
+ },
+ {
+  "namn": "Revecca Winery",
+  "ort": "Agios Mamas",
+  "region": "Commandaria (Limassol)",
+  "land": "CY",
+  "webb": "https://reveccawinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://reveccawinery.com/"
+  ],
+  "anmarkning": "Wine Route 5 (Commandaria (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25433433; Källan: kontakta vingården i förväg för att boka besök/provning; 2015-broschyren: \"Revecca Traditional Winery and Museum\" | Commandaria-vingård i Agios Mamas. \"Introduction to Commandaria\" ons–lör 11:00–16:00, drop-in välkommet, bokning uppskattas. Längre tur med provning och lunch (ca 4 h) efter bokning. Uttryckligen ingen restaurang.",
+  "lat": 34.850142,
+  "lon": 32.948452,
+  "lage": "ort"
+ },
+ {
+  "namn": "Lagria Winery",
+  "ort": "Salamiou",
+  "region": "Diarizos Valley (Paphos)",
+  "land": "CY",
+  "webb": "https://lagriawinery.com",
+  "adress": "RMMQ+7C, 8620 Salamiou",
+  "lat": 34.83319187609157,
+  "lon": 32.68598757620281,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://lagriawinery.com/",
+   "https://lagriawinery.com/contact/"
+  ],
+  "anmarkning": "Wine Route 3 (Diarizos Valley (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 99764400, 26952411, 99346990; Källan: kontakta vingården i förväg för att boka besök/provning | Provningsrum: ring för bekräftelse (mån–tors och fre–sön). Koordinat från inbäddad Google-karta.",
+  "osm": "w1093456020"
+ },
+ {
+  "namn": "Mystes Winery",
+  "ort": "Pano Archimandrita",
+  "region": "Diarizos Valley (Paphos)",
+  "land": "CY",
+  "webb": "https://www.mysteswinery.com",
+  "adress": "E612, 8603 Pano Archimandrita, Paphos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mysteswinery.com/"
+  ],
+  "anmarkning": "NY. Guidade besök med provning; boka tid (\"Book your appointment\"). Ekologisk odling.",
+  "lat": 34.737562,
+  "lon": 32.669317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nelion Winery",
+  "ort": "Praitori",
+  "region": "Diarizos Valley (Paphos)",
+  "land": "CY",
+  "webb": "https://www.nelionwinery.com",
+  "adress": "F616, 8630 Praitori, Pafos",
+  "lat": 34.8549941,
+  "lon": 32.7513002,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.nelionwinery.com/"
+  ],
+  "anmarkning": "Wine Route 3 (Diarizos Valley (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 25442445, 99536550; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet 7 dagar i veckan. Discovery Tasting €15 och Signature Tasting €20 dagligen 10:00–16:00; Winemaker’s Journey (tur + provning) €35 mån–fre 10:00–15:00, 24 h förvarning, minst 2 personer. Drop-in välkommet. Ekologisk. Koordinat från webbplatsens företagsdata."
+ },
+ {
+  "namn": "Antoniades Winery",
+  "ort": "Mandria",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://antoniadeswinery.com",
+  "adress": "4778 Mandria, Limassol",
+  "lat": 34.86720851893274,
+  "lon": 32.83098940021223,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://antoniadeswinery.com/",
+   "https://antoniadeswinery.com/contact.php"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25384121, 25422638, 99824475; Källan: kontakta vingården i förväg för att boka besök/provning | Kontaktsidan anger vingården i Mandria 4778 och huvudkontor 16 Kretes, 3087 Limassol. Inga öppettider. Koordinat från inbäddad Google-karta.",
+  "osm": "n5039312821"
+ },
+ {
+  "namn": "Argyrides Winery",
+  "ort": "Vasa",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://argyrideswinery.com",
+  "adress": "Vasa Kilaniou, 3803 Lemesos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://argyrideswinery.com/",
+   "https://argyrideswinery.com/contact/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25945999; Källan: kontakta vingården i förväg för att boka besök/provning | Begränsat antal provningar, endast bokning; privata turer. Postadress P.O.Box 70777, 3802 Lemesos.",
+  "lat": 34.833676,
+  "lon": 32.791727,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ayia Mavri Winery",
+  "ort": "Koilani",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://ayiamavriwinery.com",
+  "adress": "8 Archimandriti Kyprianou, 4776 Koilani",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "http://www.ayiamavri.com/",
+   "https://ayiamavriwinery.com/",
+   "https://ayiamavriwinery.com/contact/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25470225, 25370777, 99491649; Källan: kontakta vingården i förväg för att boka besök/provning | Provningstider: måndag stängt; tis–sön 11:00–16:00. Webbplats flyttad till ayiamavriwinery.com.",
+  "osm": "w305316950"
+ },
+ {
+  "namn": "Chatzicharalampous Winery",
+  "ort": "Koilani",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://www.chatzicharalampouswinery.com",
+  "adress": "Grigori Afxentiou 42, Koilani, Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.chatzicharalampouswinery.com/",
+   "https://www.chatzicharalampouswinery.com/contact/",
+   "https://www.chatzicharalampouswinery.com/experiences/visit/"
+  ],
+  "anmarkning": "NY. Mån–lör 10:00–15:00. Guidad tur i två stenbyggda vinerier med provning €20/person, små grupper upp till 6 personer, bokning.",
+  "lat": 34.838992,
+  "lon": 32.853554,
+  "lage": "ort"
+ },
+ {
+  "namn": "Constantinou Winery",
+  "ort": "Pera Pedi",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25470370, 99681341; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.86069,
+  "lon": 32.874353,
+  "lage": "ort"
+ },
+ {
+  "namn": "Erimoudis Winery",
+  "ort": "Koilani",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://erimoudeswinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 99625826; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.838992,
+  "lon": 32.853554,
+  "lage": "ort"
+ },
+ {
+  "namn": "Hadjiantonas Winery",
+  "ort": "Parekklisia",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://www.hadjiantonas.com.cy",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.hadjiantonas.com.cy/",
+   "https://cyprus-mail.com/2025/05/19/punin-group-to-establish-cyprus-first-winery-in-chateau-tradition"
+  ],
+  "anmarkning": "Finns i CTO:s Cyprus Wine Routes-broschyr (2015, Route 4) men inte i Wine Map 2026 – kan vara stängd/omdöpt; broschyren: ring i förväg före besök | hadjiantonas.com.cy löser inte upp (DNS). Enligt Cyprus Mail (maj 2025) har Punin Group köpt vingården i Parekklisia och ska bygga om den till Château Punin; ingen webbplats eller besöksinformation angiven.",
+  "lat": 34.742872,
+  "lon": 33.161366,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ktima Gerolemo",
+  "ort": "Omodos",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://www.ktimagerolemo.com",
+  "adress": "4760 Omodos",
+  "lat": 34.86417339999999,
+  "lon": 32.802226299999994,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.ktimagerolemo.com/",
+   "https://www.ktimagerolemo.com/contact-us/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 99667903, 99696031, 25422122; Källan: kontakta vingården i förväg för att boka besök/provning; i 2015-broschyren som Profitis Elias Winery (www.ktimagerolemo.com) | Vinprovningsupplevelser; \"Wine Brunching Sundays\" (sommar- och vinterupplaga); bröllop och privata evenemang. Inga öppettider angivna. Koordinat från inbäddad Google-karta.",
+  "osm": "n4583543392"
+ },
+ {
+  "namn": "Lambouri Winery",
+  "ort": "Kato Platres",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://lionspirit.eu",
+  "adress": "Ag. Demetrius Str. 24A, Kato Platres, 4815 Limassol",
+  "lat": 34.8762262,
+  "lon": 32.8371888,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://lionspirit.eu/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25422525; Källan: kontakta vingården i förväg för att boka besök/provning | lambouri.com omdirigerar till lionspirit.eu; heter numera LionSpirit (Lambouri Winery), vingård och destilleri med takbistro. Sommar (apr–okt): provningsrum tis–lör 10:00–20:00, sön 10:00–18:00, mån 10:00–19:00. Vinter (nov–mar): sön–tors 10:00–18:00, fre–lör 10:00–20:00. 24 och 31 dec 10:00–16:00; stängt 25–26 dec och 1 jan. Provning 3 viner €10, 6 viner €18, Deluxe €25; turer till vingård och destilleri tis–fre 16/17/18 (sommar), bokas minst en dag i förväg. Koordinat från schema.org geo.",
+  "osm": "n4370562690"
+ },
+ {
+  "namn": "Linos Winery",
+  "ort": "Omodos",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://linoswines.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://linoswines.com/",
+   "https://www.linoswinery.com/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25422700, 99672104; Källan: kontakta vingården i förväg för att boka besök/provning | linoswines.com löser inte upp (DNS); linoswinery.com visar \"Website not configured\". Webb ej verifierad.",
+  "lat": 34.838401,
+  "lon": 32.809406,
+  "lage": "namn"
+ },
+ {
+  "namn": "Malia Winery (KEO)",
+  "ort": "Malia",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://keo.com.cy",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25942131, 99692295; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.81665,
+  "lon": 32.785129,
+  "lage": "namn"
+ },
+ {
+  "namn": "Michaelides Winery",
+  "ort": "Koilani",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://michaelideswinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25752755, 99598555, 99901103; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.838992,
+  "lon": 32.853554,
+  "lage": "ort"
+ },
+ {
+  "namn": "Monolithos Winery",
+  "ort": "Pachna",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://monolithos.eu",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 99557457; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "osm": "n3174686690"
+ },
+ {
+  "namn": "Nicolaides Winery",
+  "ort": "Anogyra",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://nicolaideswinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25221709, 99649655; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.739796,
+  "lon": 32.734062,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nikoletino Winery",
+  "ort": "Arsos",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://www.nikolettino.com",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Finns i CTO:s Cyprus Wine Routes-broschyr (2015, Route 4) men inte i Wine Map 2026 – kan vara stängd/omdöpt; broschyren: ring i förväg före besök",
+  "lat": 34.840546,
+  "lon": 32.76889,
+  "lage": "ort"
+ },
+ {
+  "namn": "Oenou Yi - Ktima Vassiliadi",
+  "ort": "Omodos",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://oenouyi.wine",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "http://oenouyi.wine/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25446000; Källan: kontakta vingården i förväg för att boka besök/provning | oenouyi.wine ger annonsomdirigering; https-certifikat felaktigt; webb ej verifierad.",
+  "lat": 34.848091,
+  "lon": 32.807805,
+  "lage": "ort"
+ },
+ {
+  "namn": "Olympus Winery (ETKO)",
+  "ort": "Omodos",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://www.etkowines.com",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.etkowines.com/"
+  ],
+  "anmarkning": "Finns i CTO:s Cyprus Wine Routes-broschyr (2015, Route 4) men inte i Wine Map 2026 – kan vara stängd/omdöpt; broschyren: ring i förväg före besök | etkowines.com är inte längre vingårdens webbplats (orelaterat innehåll); webb ej verifierad.",
+  "lat": 34.848091,
+  "lon": 32.807805,
+  "lage": "ort"
+ },
+ {
+  "namn": "Papaioannou Winery",
+  "ort": "Vasa",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://papaioannouwinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://papaioannouwinery.com/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 99608247; Källan: kontakta vingården i förväg för att boka besök/provning | papaioannouwinery.com är parkerad (omdirigerar till /lander); webb ej verifierad.",
+  "lat": 34.833676,
+  "lon": 32.791727,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vlassides Winery",
+  "ort": "Koilani",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://vlassideswinery.com",
+  "adress": "Koilani (Kilani), 4776 Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://vlassideswinery.com/",
+   "https://vlassideswinery.com/visits/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 97789560; Källan: kontakta vingården i förväg för att boka besök/provning | Turer och provningar varje dag utom söndagar och helgdagar 11:00–16:00, endast bokning. Open Doors-tur €10/person (mån–fre 11:00, 13:00, 14:30; lör 11:00). Riedel-provning vardagar, förbokning minst 1 dag före.",
+  "osm": "w1478738517"
+ },
+ {
+  "namn": "Yiaskouris Winery",
+  "ort": "Pachna",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://yiaskouriswines.net",
+  "adress": "Theodorou Skelea 6, 4700 Pachna, Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://yiaskouriswines.net/",
+   "https://yiaskouriswines.net/contact/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 99633730, 99599998; Källan: kontakta vingården i förväg för att boka besök/provning | Besök endast efter bokning. Provningar och turer.",
+  "osm": "w1231403788"
+ },
+ {
+  "namn": "Zambartas Wineries",
+  "ort": "Agios Amvrosios",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "webb": "https://zambartaswineries.com",
+  "adress": "39 Grigori Afxentiou Street, 4710 Agios Amvrosios, Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://zambartaswineries.com/",
+   "https://zambartaswineries.com/contact-us/"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25942424, 99300166; Källan: kontakta vingården i förväg för att boka besök/provning | Turer och provningar (\"Tours & Tastings\"); kontakta för besök. Inga öppettider angivna.",
+  "lat": 34.776703,
+  "lon": 32.824201,
+  "lage": "namn"
+ },
+ {
+  "namn": "Zenon Winery",
+  "ort": "Omodos",
+  "region": "Krasochoria Lemesou (Limassol)",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 4 (Krasochoria Lemesou (Limassol)) enligt Wine Map of Cyprus (nov 2026); Tel: 25423555, 99492979; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "osm": "n12797917305"
+ },
+ {
+  "namn": "Fikardos Winery",
+  "ort": "Mesogi",
+  "region": "Laona-Akamas (Paphos)",
+  "land": "CY",
+  "webb": "https://www.fikardoswines.com.cy",
+  "adress": "22 Michalaki Savvidi, 8280 Mesogi, Paphos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.fikardoswines.com.cy/",
+   "https://www.fikardoswines.com.cy/contact-faq/"
+  ],
+  "anmarkning": "Wine Route 1 (Laona-Akamas (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26949814, 99126595; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet mån–fre 08:00–13:00 och 14:30–17:00; lör 11:30–13:00 och 14:30–17:00 (sidfoten anger lör 08:00–13:00). Stängt helgdagar (2026: 15 aug, 1 okt, 28 okt, 25–26 dec). Provning och tur kan bokas.",
+  "osm": "w350104491"
+ },
+ {
+  "namn": "Kamanterena Winery",
+  "ort": "Stroumbi",
+  "region": "Laona-Akamas (Paphos)",
+  "land": "CY",
+  "webb": "https://kamanterena.com.cy",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://kamanterena.com.cy/",
+   "https://www.kamanterena.com/"
+  ],
+  "anmarkning": "Wine Route 1 (Laona-Akamas (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26633000; Källan: kontakta vingården i förväg för att boka besök/provning | kamanterena.com.cy ger Cloudflare-fel 525 (ej läsbar); kamanterena.com är en parkerad domän.",
+  "osm": "w349835248"
+ },
+ {
+  "namn": "Sterna Winery",
+  "ort": "Kathikas",
+  "region": "Laona-Akamas (Paphos)",
+  "land": "CY",
+  "webb": "https://sterna-winery.com",
+  "adress": "Sternas 50, Kathikas, 8573 Paphos",
+  "lat": 34.91717742902757,
+  "lon": 32.43556655667003,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://sterna-winery.com/",
+   "https://sterna-winery.com/our-story/contact/"
+  ],
+  "anmarkning": "Wine Route 1 (Laona-Akamas (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 99170699, 99699082; Källan: kontakta vingården i förväg för att boka besök/provning | Mån–lör 08:00–17:00. Drop-in under öppettider; grupper över 10 personer bokar i förväg. Vinmuseum på gården. Koordinat från inbäddad Google-karta.",
+  "osm": "w220786847"
+ },
+ {
+  "namn": "Vasilikon Winery",
+  "ort": "Kathikas",
+  "region": "Laona-Akamas (Paphos)",
+  "land": "CY",
+  "webb": "https://vasilikon.com",
+  "adress": "Vasilika 6, 8573 Kathikas, Paphos",
+  "lat": 34.9141151,
+  "lon": 32.4130035,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://vasilikon.com/",
+   "https://vasilikon.com/contact/"
+  ],
+  "anmarkning": "Wine Route 1 (Laona-Akamas (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26633999, 99647004, 99466960; Källan: kontakta vingården i förväg för att boka besök/provning | Vingården öppen dagligen 08:30–17:30; provning dagligen 09:30–16:30; restaurang 10:00–16:00 (stängd söndagar och helgdagar). Koordinat från Google Maps-länk på kontaktsidan.",
+  "osm": "n3095377358"
+ },
+ {
+  "namn": "Domes Sergiou Winery",
+  "ort": "Skarinou",
+  "region": "Larnaca",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Listad under \"Other Wineries\" i Wine Map of Cyprus (nov 2026); Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.82139,
+  "lon": 33.357168,
+  "lage": "ort"
+ },
+ {
+  "namn": "Theophanous Winery",
+  "ort": "Pissouri",
+  "region": "Limassol",
+  "land": "CY",
+  "webb": "https://ktimatheophanous.com.cy",
+  "adress": "Havouzas, 4607 Pissouri",
+  "lat": 34.668882184918324,
+  "lon": 32.7258371763485,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://ktimatheophanous.com.cy/",
+   "https://ktimatheophanous.com.cy/contactus/en/"
+  ],
+  "anmarkning": "Listad under \"Other Wineries\" i Wine Map of Cyprus (nov 2026); Tel: 99674943; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet mån–sön 10:00–18:00. Vingårdstur och provning; 4x4-tur Sultanina Trail; privat grill efter bokning."
+ },
+ {
+  "namn": "Kykko Winery",
+  "ort": "Tsakistra",
+  "region": "Marathasa (Nicosia district)",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Listad under \"Other Wineries\" i Wine Map of Cyprus (nov 2026); Tel: 22942727; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 35.024518,
+  "lon": 32.72307,
+  "lage": "ort"
+ },
+ {
+  "namn": "Marathasa Wines",
+  "ort": "Kalopanagiotis",
+  "region": "Marathasa (Nicosia district)",
+  "land": "CY",
+  "webb": "https://www.marathasawines.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.marathasawines.com/",
+   "https://www.marathasawines.com/contact-us/"
+  ],
+  "anmarkning": "Listad under \"Other Wineries\" i Wine Map of Cyprus (nov 2026); Tel: 22008500; Källan: kontakta vingården i förväg för att boka besök/provning | Webbplatsen erbjuder \"Tours & Tastings\" via kontaktformulär. Inga öppettider eller adress angivna.",
+  "osm": "w1193501828"
+ },
+ {
+  "namn": "Aes Ambelis Winery",
+  "ort": "Kalo Chorio Orinis",
+  "region": "Mountainous Larnaca-Nicosia",
+  "land": "CY",
+  "webb": "https://aesambelis.com",
+  "adress": "Kalo Chorio Orinis, 2616 Nicosia",
+  "lat": 35.0199212,
+  "lon": 33.1556547,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://aesambelis.com/",
+   "https://aesambelis.com/contact-us/"
+  ],
+  "anmarkning": "Wine Route 7 (Mountainous Larnaca-Nicosia) enligt Wine Map of Cyprus (nov 2026); Tel: 22050015, 99335358, 99651361; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet för besök och provning året runt; provningssal; butik. Koordinat från kartmarkör på kontaktsidan.",
+  "osm": "n5002701624"
+ },
+ {
+  "namn": "Dafermou Winery",
+  "ort": "Lefkara",
+  "region": "Mountainous Larnaca-Nicosia",
+  "land": "CY",
+  "webb": "https://www.dafermouwinery.com",
+  "adress": "Pano Lefkara, Larnaka",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.dafermouwinery.com/",
+   "https://www.dafermouwinery.com/en/contact/"
+  ],
+  "anmarkning": "Wine Route 7 (Mountainous Larnaca-Nicosia) enligt Wine Map of Cyprus (nov 2026); Tel: 70008373, 99635469; Källan: kontakta vingården i förväg för att boka besök/provning | Mån–fre 10:30–16:30. Vinprovning från €7/person; bokning via webbplatsen.",
+  "osm": "n9041634917"
+ },
+ {
+  "namn": "Ktima Christoudia Winery",
+  "ort": "Kato Drys",
+  "region": "Mountainous Larnaca-Nicosia",
+  "land": "CY",
+  "webb": "https://www.christoudia.com",
+  "adress": "Vavlas Road, 7714 Kato Drys, Larnaca",
+  "lat": 34.8431483,
+  "lon": 33.2917422,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.christoudia.com/",
+   "https://www.christoudia.com/contact/"
+  ],
+  "anmarkning": "Wine Route 7 (Mountainous Larnaca-Nicosia) enligt Wine Map of Cyprus (nov 2026); Tel: 99034828, 99813075; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet dagligen 09:00–17:00. Provningsturer, litet museum med traditionella produkter, brunch. Webbadress flyttad från ktimachristoudia.com till christoudia.com. Koordinat från Google Maps-platslänk.",
+  "osm": "n5022810522"
+ },
+ {
+  "namn": "Santa Irene Winery",
+  "ort": "Farmakas",
+  "region": "Mountainous Larnaca-Nicosia",
+  "land": "CY",
+  "webb": "https://santairenewinery.com",
+  "adress": "Dimokratias Street, 2620 Farmakas",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://santairenewinery.com/",
+   "https://santairenewinery.com/contact-us/"
+  ],
+  "anmarkning": "Wine Route 7 (Mountainous Larnaca-Nicosia) enligt Wine Map of Cyprus (nov 2026); Tel: 22515515, 99299990; Källan: kontakta vingården i förväg för att boka besök/provning | Turer i vingård och vinodlingar endast efter bokning. Restaurang Ierambelos på gården: fre–lör 10:00–23:00, sön 10:00–17:00, bokning krävs.",
+  "lat": 34.912829,
+  "lon": 33.136079,
+  "lage": "ort"
+ },
+ {
+  "namn": "The Anama Concept",
+  "ort": "Lythrodontas",
+  "region": "Mountainous Larnaca-Nicosia",
+  "land": "CY",
+  "webb": "https://www.theanamaconcept.com",
+  "adress": "P.O. Box 96, 2565 Lythrodontas",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.theanamaconcept.com/en/home",
+   "https://www.theanamaconcept.com/en/contact-us"
+  ],
+  "anmarkning": "NY. Boutiquevingård i tallskog; provningar i provningsrum eller trädgårdsterrass, bokning via webbplatsen; evenemang och bröllop. Adressen är postbox; inga öppettider angivna.",
+  "osm": "n8009222885"
+ },
+ {
+  "namn": "Rodothea Winery",
+  "ort": "Pera Orinis",
+  "region": "Nicosia district",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Listad under \"Other Wineries\" i Wine Map of Cyprus (nov 2026); Tel: 99055550; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 35.031929,
+  "lon": 33.253596,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ekfraseis Winery",
+  "ort": "Chandria",
+  "region": "Pitsilia",
+  "land": "CY",
+  "webb": "https://www.ekfraseis.com",
+  "lat": 34.94458037283397,
+  "lon": 32.988311575897356,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.ekfraseis.com/",
+   "https://www.ekfraseis.com/visits"
+  ],
+  "anmarkning": "Wine Route 6 (Pitsilia) enligt Wine Map of Cyprus (nov 2026); Tel: 25211604, 99400205; Källan: kontakta vingården i förväg för att boka besök/provning | Chandria under Madari, 1 300 m ö.h. Provning från €12/person, 11:00–17:00, förbokning krävs; paket Πρώτη Αφή €12 (1 h) och Γεύσεις Ασορτί €45 (2 h) lör–sön; dagar varierar per paket. Koordinat från inbäddad Google-karta."
+ },
+ {
+  "namn": "Ktima Dymatou",
+  "ort": "Dymes",
+  "region": "Pitsilia",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf"
+  ],
+  "anmarkning": "Wine Route 6 (Pitsilia) enligt Wine Map of Cyprus (nov 2026); Tel: 99328857; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.918283,
+  "lon": 32.983681,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kyperounda Winery",
+  "ort": "Kyperounta",
+  "region": "Pitsilia",
+  "land": "CY",
+  "webb": "https://kyperoundawinery.com",
+  "adress": "Griva Digeni 102, 4876 Kyperounta, Limassol",
+  "lat": 34.944571542487644,
+  "lon": 32.98065651076556,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://kyperoundawinery.com/",
+   "https://kyperoundawinery.com/contact-us/"
+  ],
+  "anmarkning": "Wine Route 6 (Pitsilia) enligt Wine Map of Cyprus (nov 2026); Tel: 25532043; Källan: kontakta vingården i förväg för att boka besök/provning | Inga öppettider angivna på webbplatsen. Koordinat från inbäddad Google-karta.",
+  "osm": "n3778340459"
+ },
+ {
+  "namn": "Pittali Winery",
+  "ort": "Agios Theodoros Agrou",
+  "region": "Pitsilia",
+  "land": "CY",
+  "webb": "https://pittaliwinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://pittaliwinery.com/en/home/",
+   "https://pittaliwinery.com/en/visits/"
+  ],
+  "anmarkning": "Wine Route 6 (Pitsilia) enligt Wine Map of Cyprus (nov 2026); Tel: 96605030; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet söndagar 11:00 till solnedgång, bokning rekommenderas starkt. Guidad tur med provning av fyra viner, valfri tallrik. Louveri-kvarteret, Agios Theodoros Agrou."
+ },
+ {
+  "namn": "Tsiakkas Winery",
+  "ort": "Pelendri",
+  "region": "Pitsilia",
+  "land": "CY",
+  "webb": "https://tsiakkaswinery.com",
+  "adress": "4878 Pelendri, Limassol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://tsiakkaswinery.com/",
+   "https://tsiakkaswinery.com/contact-us"
+  ],
+  "anmarkning": "Wine Route 6 (Pitsilia) enligt Wine Map of Cyprus (nov 2026); Tel: 25991080; Källan: kontakta vingården i förväg för att boka besök/provning | Besökstider mån–fre nov–apr 10:00–16:00; lördagar året runt 11:00–17:00. Kontor mån–fre 08:00–16:00. Bokning via visit@tsiakkaswinery.com.",
+  "osm": "n1882930336"
+ },
+ {
+  "namn": "Avacas Winery",
+  "ort": "Statos-Agios Fotios",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://avacasw.weebly.com",
+  "adress": "11 K. Savvidi, 8651 Statos-Agios Fotios, Pafos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://avacasw.weebly.com/",
+   "https://avacasw.weebly.com/contact-us.html"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26945792, 99632562; Källan: kontakta vingården i förväg för att boka besök/provning | Webbplatsen anger endast adress och telefon; inga öppettider.",
+  "lat": 34.879858,
+  "lon": 32.601705,
+  "lage": "ort"
+ },
+ {
+  "namn": "Chrysorrogiatissa Winery",
+  "ort": "Panagia",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26722457, 99547083; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 35.069303,
+  "lon": 33.466677,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ezousa Winery",
+  "ort": "Kannaviou",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://www.ezousa.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.ezousa.com/",
+   "https://www.ezousa.com/contact/"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 70008844; Källan: kontakta vingården i förväg för att boka besök/provning | Guidade provningar och källarbesök; bokning via webbplatsen (\"Book a visit\"). Inga öppettider angivna.",
+  "osm": "w1053676922"
+ },
+ {
+  "namn": "HCH Winery (Hadjicharalambous)",
+  "ort": "Stroumbi",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://hchwinery.com",
+  "adress": "13 Lainas Avenue, 8550 Stroumbi, Paphos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hchwinery.com/",
+   "https://hchwinery.com/contact"
+  ],
+  "anmarkning": "NY. Besökstider: mån stängt; tis–lör 11:00–13:00 och 14:30–17:30; sön endast bokning för 4+ personer. Bokning föredras för tur och provning. Tider kan ändras vid privata evenemang.",
+  "osm": "n14458134801"
+ },
+ {
+  "namn": "Kalamos Winery",
+  "ort": "Amargeti",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://www.kalamoswinery.com",
+  "adress": "Kira Eleni 6, 8642 Amargeti, Paphos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.kalamoswinery.com/",
+   "https://www.kalamoswinery.com/contact-us/"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26723224, 99519268; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet 08:00–16:00 mån–sön. Även zivaniadestilleri.",
+  "lat": 34.823625,
+  "lon": 32.583248,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kolios Winery",
+  "ort": "Statos-Agios Fotios",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://www.kolioswinery.com.cy",
+  "adress": "Statos-Agios Fotios, 2651 Paphos (ca 1 km utanför byn mot Chrysorrogiatissa-klostret)",
+  "lat": 34.891800138014986,
+  "lon": 32.613740172542286,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.kolioswinery.com.cy/",
+   "https://www.kolioswinery.com.cy/contact/"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26724090, 99479330; Källan: kontakta vingården i förväg för att boka besök/provning | Vinter (1 okt–28 feb): mån–lör 09:00–15:00. Sommar (1 mar–30 sep): mån–lör 08:30–17:00. Provningsrum. Koordinat från inbäddad Google-karta. Postnummer enligt webbplatsen (2651).",
+  "osm": "n5651486421"
+ },
+ {
+  "namn": "Lazarou Winery",
+  "ort": "Choulou",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://www.lazarou.wine",
+  "adress": "8552 Choulou, Paphos",
+  "lat": 34.8689085,
+  "lon": 32.5522046,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.lazarou.wine/"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 99293789; Källan: kontakta vingården i förväg för att boka besök/provning | Webbplatsen (grekiska, webbutik) anger adress Χούλου, Πάφος 8552; inga öppettider. Koordinat från Google Maps-länk på webbplatsen."
+ },
+ {
+  "namn": "Makarounas Winery",
+  "ort": "Letymvou",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://www.makarounaswinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.makarounaswinery.com/",
+   "https://www.makarounaswinery.com/visit-2/"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 99791915; Källan: kontakta vingården i förväg för att boka besök/provning | Tis–fre 10:00–15:00 provning, vin per glas och småplock; lör 11:00–17:00 provning med säsongslunch (bokning rekommenderas). Vinbutik mån–lör. Privata evenemang 15–50 gäster. Ingen fast restaurang.",
+  "osm": "n12732476218"
+ },
+ {
+  "namn": "Makkas Winery",
+  "ort": "Statos-Agios Fotios",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://makkaswinery.com.cy",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 77772221; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "lat": 34.879858,
+  "lon": 32.601705,
+  "lage": "ort"
+ },
+ {
+  "namn": "Shoufas Winery",
+  "ort": "Koilineia",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://www.shoufas.com",
+  "lat": 34.8817105,
+  "lon": 32.6315682,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf",
+   "https://www.shoufas.com/",
+   "https://www.shoufas.com/index.php/contact-us"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 99435436; Källan: kontakta vingården i förväg för att boka besök/provning | \"Visitors are always welcome\" för provning och visning i Kilinia (Koilineia). Postadress 22 Thessalonikis Street, 8028 Paphos. Koordinat från karta på kontaktsidan."
+ },
+ {
+  "namn": "Tsalapatis Winery",
+  "ort": "Polemi",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Finns i CTO:s Cyprus Wine Routes-broschyr (2015, Route 2) men inte i Wine Map 2026 – kan vara stängd/omdöpt; broschyren: ring i förväg före besök",
+  "lat": 34.885627,
+  "lon": 32.507548,
+  "lage": "ort"
+ },
+ {
+  "namn": "Tsangarides Winery",
+  "ort": "Lemona",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://tsangarideswinery.com",
+  "adress": "Lemona, 8545 Paphos",
+  "lat": 34.861128799999996,
+  "lon": 32.5580518,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://tsangarideswinery.com/",
+   "https://tsangarideswinery.com/contact/"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26722277, 26963789, 99863205; Källan: kontakta vingården i förväg för att boka besök/provning | Öppet ons–sön 10:00–17:00. Provning och turer; bokning via webbplatsen. Ekologisk. Koordinat från inbäddad Google-karta.",
+  "osm": "n4340930989"
+ },
+ {
+  "namn": "Vouni Panayia Winery",
+  "ort": "Panagia",
+  "region": "Vouni Panagias-Ampelitis (Paphos)",
+  "land": "CY",
+  "webb": "https://vounipanayiawinery.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitcyprus.com/wp-content/uploads/2026/11/winemap.pdf",
+   "https://www.visitcyprus.com/wp-content/uploads/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"
+  ],
+  "anmarkning": "Wine Route 2 (Vouni Panagias-Ampelitis (Paphos)) enligt Wine Map of Cyprus (nov 2026); Tel: 26722770, 26722878, 99453138; Källan: kontakta vingården i förväg för att boka besök/provning",
+  "osm": "n5116091521"
+ }
+]

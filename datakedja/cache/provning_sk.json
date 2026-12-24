@@ -1,0 +1,939 @@
+{
+ "http://tokajmacik.sk/": {
+  "status": "ok",
+  "ord": 756,
+  "provning": "ochutnavky",
+  "utdrag": "erjus krabicky knihy darcekovy poukaz ubytovanie- ochutnavky kontakt novinky eur /",
+  "provningssida": "https://www.tokajmacik.sk/visit/"
+ },
+ "http://vecsey.eu/": {
+  "status": "ok",
+  "ord": 219,
+  "provning": "ochutnavky",
+  "utdrag": "znacka katalog vin vyrobny proces obchod e-shop ochutnavky vin kontakty",
+  "provningssida": "http://vecsey.eu/ochutnavky-vin-chateau-vecsey/",
+  "bokning": "objedn",
+  "pris": "degustacie s odbornym vykladom level 1 € 18 / osobu 60 min."
+ },
+ "http://www.drevenesudy.sk/": {
+  "status": "ok",
+  "ord": 158
+ },
+ "http://vinarstvokamenica.eu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://vinumaureum.sk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hospodarovvyber.sk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bratiacickovci.sk/": {
+  "status": "ok",
+  "ord": 1300
+ },
+ "http://vinocenky.sk/": {
+  "status": "ok",
+  "ord": 37
+ },
+ "http://www.chateaumodra.sk": {
+  "status": "ok",
+  "ord": 103
+ },
+ "http://www.joslik.sk": {
+  "status": "ok",
+  "ord": 327
+ },
+ "http://www.dobrypocit.sk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.borikvino.sk": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.elisongmattheus.sk": {
+  "status": "ok",
+  "ord": 28
+ },
+ "http://www.elesko.sk": {
+  "status": "ok",
+  "ord": 534
+ },
+ "http://www.blaho.sk": {
+  "status": "ok",
+  "ord": 102
+ },
+ "http://www.bockovino.sk": {
+  "status": "ok",
+  "ord": 980,
+  "provning": "ochutnavku",
+  "utdrag": "efonickom dohovore. napiste nam mate zaujem o ochutnavku alebo objednavku vina? napiste nam. meno a priezv",
+  "bokning": "objedn"
+ },
+ "http://www.lalinwine.sk/": {
+  "status": "ok",
+  "ord": 70
+ },
+ "http://www.otcoviaadcery.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.mavinvino.sk": {
+  "status": "ok",
+  "ord": 18
+ },
+ "http://www.irzvino.sk": {
+  "status": "ok",
+  "ord": 468
+ },
+ "http://www.navin.sk": {
+  "status": "ok",
+  "ord": 5
+ },
+ "http://www.incheba.sk": {
+  "status": "ok",
+  "ord": 340
+ },
+ "http://www.loczi.sk": {
+  "status": "ok",
+  "ord": 278,
+  "provning": "ochutnavku",
+  "utdrag": "i malych karpat. pomozeme vybrat spravne vino, usporiadat ochutnavku, oslavu alebo pripravit vino na svadbu ci firemnu akciu."
+ },
+ "http://www.pdchogrob.sk/": {
+  "status": "ok",
+  "ord": 67
+ },
+ "http://www.42winery.sk": {
+  "status": "ok",
+  "ord": 546
+ },
+ "http://www.pdivanka.sk/": {
+  "status": "ok",
+  "ord": 353
+ },
+ "http://www.kollarwinery.sk": {
+  "status": "ok",
+  "ord": 205
+ },
+ "http://www.kukumberg.sk": {
+  "status": "ok",
+  "ord": 92
+ },
+ "http://www.pivnicesantos.sk": {
+  "status": "ok",
+  "ord": 96
+ },
+ "http://www.senkvickevino.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sidereo.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.movino.sk/": {
+  "status": "ok",
+  "ord": 859
+ },
+ "http://www.pivnickasvatehopatrika.sk/": {
+  "status": "ok",
+  "ord": 7
+ },
+ "http://www.milovin.sk": {
+  "status": "ok",
+  "ord": 669
+ },
+ "http://maledivy.wine/": {
+  "status": "ok",
+  "ord": 514,
+  "provning": "ochutnavky",
+  "utdrag": "male divy vinarstvo vino a produkty ochutnavky kde kupite male divy podujatia kontakt apelacia",
+  "provningssida": "https://www.maledivy.wine/degustacie-a-oslavy"
+ },
+ "http://www.stiglic.sk": {
+  "status": "fel",
+  "fel": "HTTP 512"
+ },
+ "http://www.rosenthal.sk": {
+  "status": "ok",
+  "ord": 45
+ },
+ "http://www.sivko.sk": {
+  "status": "ok",
+  "ord": 591,
+  "provning": "degustacia",
+  "utdrag": "hostenim. nalieva niekto z rodiny. vybrat termin ako degustacia prebieha pre firmy firemne vecierky do 1",
+  "provningssida": "https://www.sivko.sk/degustacie/",
+  "pris": "114 341 zakladna degustacia korene pod modrou 25 € na osobu / 1,5 hodi",
+  "bokning": "objedn"
+ },
+ "http://www.pdvinohrady.sk": {
+  "status": "ok",
+  "ord": 240
+ },
+ "http://www.styriruky.sk/": {
+  "status": "ok",
+  "ord": 765
+ },
+ "http://www.vavrinskybrehler.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvobartos.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvocavojsky.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rkvinmodra.sk": {
+  "status": "ok",
+  "ord": 106,
+  "provning": "ochutnavky",
+  "utdrag": "menu uvod o nas ponuka vin ochutnavky prespanie vo vinohrade kontakt fotogaleria",
+  "provningssida": "https://www.krajcovicmodra.sk/ochutnavky/",
+  "pris": "minut. v ponuke 5 druhov vin, slane tycinky, voda • v cene 15 € za osobu pre 6 a vi",
+  "bokning": "rezerv"
+ },
+ "http://www.limbavin.sk": {
+  "status": "ok",
+  "ord": 113,
+  "provningssida": "https://limbavin.sk/sk/tastings",
+  "provning": "degustacia",
+  "utdrag": "dnotlive vina a prevedie vas vyrobnymi priestormi. 0 1 mala degustacia 5 vzoriek vina · prehliadka a vyklad someliera 60 minut 1",
+  "bokning": "rezerv",
+  "pris": "a 5 vzoriek vina · prehliadka a vyklad someliera 60 minut 10,00 € za osobu rezervac"
+ },
+ "http://www.stevino.sk": {
+  "status": "ok",
+  "ord": 283,
+  "provning": "ochutnavky",
+  "utdrag": "radostou vam ho predstavit. vsetky tie veci okolo toho ako ochutnavky, akcie, oslavy, cestovanie, party, celozivotne studium, str",
+  "provningssida": "https://www.stevino.sk/degustacia-vin-s-obcerstvenim-a12-109",
+  "bokning": "objedn"
+ },
+ "http://www.thebener.com": {
+  "status": "ok",
+  "ord": 1170,
+  "provning": "ochutnavky",
+  "utdrag": "e produkty kde nas najdete podporili sme e-shop ochutnavky a akcie ochutnavky pre skupiny cennik ochutnavok ak",
+  "provningssida": "https://www.thebener.com/ochutnavky-a-akcie"
+ },
+ "http://www.vinas.sk": {
+  "status": "ok",
+  "ord": 201
+ },
+ "http://www.jmvinar.sk": {
+  "status": "ok",
+  "ord": 760
+ },
+ "http://www.vinkohupka.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvokorbas.sk": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.tibava.sk/": {
+  "status": "ok",
+  "ord": 264,
+  "provning": "ochutnavku",
+  "utdrag": "prveho jarneho puku vinica hroznorodeho po prvu novembrovu ochutnavku mladych vin je dlha cesta. odrody, kvalita rocnika, vek a p"
+ },
+ "http://www.vinkor.sk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.pdvajnory.sk": {
+  "status": "ok",
+  "ord": 572
+ },
+ "http://www.vinkovic.sk": {
+  "status": "ok",
+  "ord": 283
+ },
+ "http://www.uhlarvino.sk": {
+  "status": "ok",
+  "ord": 308
+ },
+ "http://www.vino.tym.sk/": {
+  "status": "ok",
+  "ord": 110
+ },
+ "http://www.vinkoklimko.sk": {
+  "status": "ok",
+  "ord": 421
+ },
+ "http://www.sodomavino.sk": {
+  "status": "ok",
+  "ord": 389
+ },
+ "http://www.simonovic.sk": {
+  "status": "ok",
+  "ord": 488
+ },
+ "http://www.juranzmodry.sk/": {
+  "status": "ok",
+  "ord": 2163,
+  "provning": "ochutnavka",
+  "utdrag": "spoznajte nas o vinarstve ponuka vin ochutnavka vinoteka juran kontakt english spoznajt",
+  "provningssida": "https://www.juranzmodry.sk/degustacia/",
+  "pris": "stihuju chut modranskeho vinohradnickeho chotara. 25 € / osoba",
+  "bokning": "rezerv"
+ },
+ "http://www.vinobona.sk": {
+  "status": "ok",
+  "ord": 103
+ },
+ "http://www.pereg.sk": {
+  "status": "ok",
+  "ord": 10165
+ },
+ "http://www.vino-maravilla.sk": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.ulrichvino.sk": {
+  "status": "ok",
+  "ord": 679
+ },
+ "http://www.vino-belko.sk": {
+  "status": "ok",
+  "ord": 326,
+  "provning": "ochutnavky",
+  "utdrag": "dranke vyberte si svoje vino vase oblubene produkty ochutnavky a degustacie vina v prijemnom prostredi rodinnej pivnice v"
+ },
+ "http://www.vinohubinsky.com": {
+  "status": "sparrad"
+ },
+ "http://www.vinazmlyna.sk": {
+  "status": "ok",
+  "ord": 666
+ },
+ "http://www.vinodudo.sk": {
+  "status": "ok",
+  "ord": 271
+ },
+ "http://www.vinobognar.sk": {
+  "status": "ok",
+  "ord": 721
+ },
+ "http://www.vinojano.sk": {
+  "status": "ok",
+  "ord": 644
+ },
+ "http://www.vinoholka.sk": {
+  "status": "ok",
+  "ord": 40
+ },
+ "http://www.vinokukumberg.sk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinokanich.sk": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "http://www.vinohavel.sk": {
+  "status": "ok",
+  "ord": 535
+ },
+ "http://www.vinobazalik.sk": {
+  "status": "ok",
+  "ord": 431
+ },
+ "http://www.vinopegas.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinojurcovic.sk": {
+  "status": "ok",
+  "ord": 198
+ },
+ "http://www.vinodious.sk": {
+  "status": "ok",
+  "ord": 342
+ },
+ "http://www.vinoludvik.sk": {
+  "status": "ok",
+  "ord": 1013,
+  "provning": "ochutnavky",
+  "utdrag": "ik domov zasielame do celeho sveta ocenenia e-shop vinoteka/ochutnavky kontakt nizkohistaminove vina najlepsie slovenske vina blog",
+  "provningssida": "https://www.vinoludvik.sk/wine-tasting",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvosadlon.sk": {
+  "status": "ok",
+  "ord": 155
+ },
+ "http://www.vinonoskovic.sk": {
+  "status": "ok",
+  "ord": 142
+ },
+ "http://www.vinoradnica.sk": {
+  "status": "ok",
+  "ord": 281
+ },
+ "http://www.vinopezinok.sk/": {
+  "status": "ok",
+  "ord": 99
+ },
+ "http://www.vinoromanov.sk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinosity.sk": {
+  "status": "ok",
+  "ord": 197
+ },
+ "http://www.vinorajnic.sk": {
+  "status": "ok",
+  "ord": 1621
+ },
+ "http://www.vinomatus.sk": {
+  "status": "ok",
+  "ord": 104
+ },
+ "http://www.vintop-karko.sk/": {
+  "status": "ok",
+  "ord": 26
+ },
+ "http://www.vinovalenta.sk": {
+  "status": "ok",
+  "ord": 81
+ },
+ "http://www.vinostefanak.sk": {
+  "status": "ok",
+  "ord": 497
+ },
+ "http://www.vinnepivnice.sk": {
+  "status": "ok",
+  "ord": 1589
+ },
+ "http://www.winex.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinswinery.sk": {
+  "status": "ok",
+  "ord": 647
+ },
+ "http://www.zetwine.sk/": {
+  "status": "ok",
+  "ord": 172,
+  "provning": "ochutnavky",
+  "utdrag": "vnicku, ktoru okrem vyroby kvalitneho vinka vyuzivame aj na ochutnavky vin, rodinne stretnutia a posedenia s priatelmi. k nasim"
+ },
+ "http://www.winery.sk": {
+  "status": "ok",
+  "ord": 102
+ },
+ "https://carpatediem.sk/": {
+  "status": "ok",
+  "ord": 772
+ },
+ "http://www.vvdpkarpaty.sk": {
+  "status": "ok",
+  "ord": 1165
+ },
+ "https://eoswine.sk/": {
+  "status": "ok",
+  "ord": 683,
+  "provning": "ochutnavka",
+  "utdrag": "tion domov vinny poradca historia vinarstvo vinna turistika ochutnavka vin ubytovanie volny cas porady, mitingy, teambuildingy blo",
+  "provningssida": "https://eoswine.sk/vinna-turistika/ochutnavka-vin/",
+  "bokning": "objedn"
+ },
+ "https://komjathi.sk/": {
+  "status": "ok",
+  "ord": 178,
+  "provning": "ochutnavka",
+  "utdrag": "e male vinarstvo, ale s kvalitnym vinkom z vlastnych vinic. ochutnavka vina vina priamo od vinara 10 rokov na trhu 1073",
+  "provningssida": "https://komjathi.sk/kontakty/#degustacia",
+  "bokning": "objedn"
+ },
+ "https://linktr.ee/nitrapivnicka": {
+  "status": "sparrad"
+ },
+ "https://majerbara.sk/": {
+  "status": "ok",
+  "ord": 749,
+  "provning": "ochutnavky",
+  "utdrag": "ka oblast kam na tokaji vinarstvo nase vinice ochutnavky majer bara ubytovanie restauracia wellness",
+  "provningssida": "https://majerbara.sk/vinarstvo/ochutnavky/"
+ },
+ "https://ovocinarhrehor.sk/": {
+  "status": "ok",
+  "ord": 1361
+ },
+ "http://www.vinojurasek.sk": {
+  "status": "ok",
+  "ord": 359
+ },
+ "https://branobahna.sk/": {
+  "status": "ok",
+  "ord": 305
+ },
+ "http://www.vinorakyta.sk": {
+  "status": "ok",
+  "ord": 447
+ },
+ "https://promitor-vinorum.sk": {
+  "status": "ok",
+  "ord": 502,
+  "provning": "ochutnavky",
+  "utdrag": "upenky \" kupit tu \" podujatia ochutnavky ochutnavky vin promitor vinorum nezabudnutelne",
+  "provningssida": "https://promitor-vinorum.sk/ochutnavky/#ochutnavka",
+  "bokning": "rezerv"
+ },
+ "https://tokaj.sk": {
+  "status": "ok",
+  "ord": 15
+ },
+ "http://www.vitis.sk/uvodna-stranka/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vinaripukanec.sk/vinari/andrej-kurti/": {
+  "status": "ok",
+  "ord": 173
+ },
+ "https://vinaripukanec.sk/vinari/daniel-ballon/": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://vinaripukanec.sk/vinari/jozef-blaho/": {
+  "status": "ok",
+  "ord": 149
+ },
+ "https://vinaripukanec.sk/vinari/najvacsia-vinna-pivnica/": {
+  "status": "ok",
+  "ord": 140
+ },
+ "https://vinaripukanec.sk/vinari/peter-klinko/": {
+  "status": "ok",
+  "ord": 47
+ },
+ "https://vinaripukanec.sk/vinari/pivnica-villa-graca/": {
+  "status": "ok",
+  "ord": 232
+ },
+ "https://vinaripukanec.sk/vinari/stano-krizan/": {
+  "status": "ok",
+  "ord": 189
+ },
+ "https://vinaripukanec.sk/vinari/vinna-pivnica-kysel": {
+  "status": "ok",
+  "ord": 228
+ },
+ "https://vinaripukanec.sk/vinari/vino-z-vajrabu/": {
+  "status": "ok",
+  "ord": 212
+ },
+ "http://www.vinopacka.sk": {
+  "status": "ok",
+  "ord": 255
+ },
+ "https://vinobartal.sk/": {
+  "status": "ok",
+  "ord": 604
+ },
+ "https://pivnicaorechova.sk/": {
+  "status": "ok",
+  "ord": 492
+ },
+ "https://vinohradnik.sk/?page_id=370": {
+  "status": "ok",
+  "ord": 152
+ },
+ "https://vinohradnik.sk/wordpress/?page_id=326": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://vinohrady-vladar.sk/": {
+  "status": "ok",
+  "ord": 522
+ },
+ "https://velkeer.sk/": {
+  "status": "ok",
+  "ord": 360
+ },
+ "https://vinolevice.sk/": {
+  "status": "ok",
+  "ord": 220
+ },
+ "https://dotwine.sk/": {
+  "status": "ok",
+  "ord": 280
+ },
+ "https://vinolednar-sk.webnode.sk/": {
+  "status": "ok",
+  "ord": 307,
+  "provning": "ochutnavkami",
+  "utdrag": "nez dvoch rokoch opat vraciame do vinohradu fixel s nasimi ochutnavkami vo vinici. stretneme sa tam s vami v piatok 15.8. v poobedn"
+ },
+ "http://www.vinokmeto.sk": {
+  "status": "ok",
+  "ord": 630,
+  "provning": "ochutnavky",
+  "utdrag": "no results domov obchod ochutnavky o nas blog kontakt domov obchod",
+  "provningssida": "https://www.vinokmeto.sk/ochutnavky/"
+ },
+ "https://www.bovinel.sk/": {
+  "status": "ok",
+  "ord": 431,
+  "provning": "ochutnavky",
+  "utdrag": "home o nas doplnky prenajom ochutnavky pasterizacia fotogaleria eshop kontakt",
+  "provningssida": "https://www.bovinel.sk/ochutnavky",
+  "pris": "degustacia vin - zakladna ochutnavka 6 vin / 20€ osoba trvanie: 1,"
+ },
+ "https://www.cachtickechotare.sk/": {
+  "status": "ok",
+  "ord": 2756
+ },
+ "https://www.drinks24.sk/": {
+  "status": "ok",
+  "ord": 7075
+ },
+ "https://www.dubovskygrancic.sk/": {
+  "status": "ok",
+  "ord": 392
+ },
+ "https://www.esterhazygalanta.sk/vinaren": {
+  "status": "ok",
+  "ord": 252
+ },
+ "https://www.facebook.com//V%C3%ADno-JR-Ru%C5%BEek-744481115626346/?fref=ts": {
+  "status": "andras"
+ },
+ "https://www.facebook.com//vinarstvo.revin?fref=ts": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/1511581009096928": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/513823098683624": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/515943378485123": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/DeGustoWinery/?fref=ts": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Easternvineyardsandwinery/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/MSvinoStrezenicky/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/ModranKlimkoWine/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Mysl%C3%ADk-Winery-1020955271448075/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Račanský-vinohradnícky-chodník-254161585294709": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/VinarstvoKrasnansky/?fref=ts": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Vinárstvo-Križanovič-Prievozník-1480935488602125/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/barokovovinarstvo/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/bobulles/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/https://www.facebook.com/Cintav%C3%BD-Pisar%C4%8D%C3%ADk-Vin%C3%A1rstvo-1002378293142700/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057257057429": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/somminiwine/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/sunny.winery/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinarstvohergotic": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinojozefachberger/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinoondrusek": {
+  "status": "andras"
+ },
+ "https://www.fedormalik.sk": {
+  "status": "ok",
+  "ord": 601
+ },
+ "https://www.frtuswinery.sk/": {
+  "status": "ok",
+  "ord": 879
+ },
+ "https://www.granarium.sk/vinna-pivnica/": {
+  "status": "ok",
+  "ord": 9
+ },
+ "https://www.grandbari.sk": {
+  "status": "ok",
+  "ord": 665
+ },
+ "https://www.hubertsekt.sk": {
+  "status": "ok",
+  "ord": 76
+ },
+ "https://www.jurskevino.sk/": {
+  "status": "ok",
+  "ord": 337
+ },
+ "https://www.kalt.sk/": {
+  "status": "ok",
+  "ord": 6
+ },
+ "https://www.karpatskaperla.sk/": {
+  "status": "ok",
+  "ord": 480
+ },
+ "https://dominkusicky.sk/": {
+  "status": "ok",
+  "ord": 785
+ },
+ "https://www.kozara.sk/": {
+  "status": "ok",
+  "ord": 816
+ },
+ "https://www.meagrati.sk/": {
+  "status": "ok",
+  "ord": 3370,
+  "provning": "ochutnavku",
+  "utdrag": "i sme 9/2025. mali sme objednany neskory obed, prehliadku a ochutnavku vin. jedlo velmi chutne, prezen... zobrazit viac tanicka k",
+  "provningssida": "https://www.meagrati.sk/novinky/urban-2026-ochutnavka-vina-v-kastieli/",
+  "bokning": "objedn"
+ },
+ "https://www.mrvastanko.sk/": {
+  "status": "ok",
+  "ord": 431
+ },
+ "https://pdmoj.sk/": {
+  "status": "ok",
+  "ord": 979
+ },
+ "http://www.vinovin.sk": {
+  "status": "ok",
+  "ord": 136
+ },
+ "https://www.pavelkavino.sk/": {
+  "status": "ok",
+  "ord": 472
+ },
+ "https://www.ostrozovic.sk/": {
+  "status": "ok",
+  "ord": 640,
+  "provning": "ochutnavka",
+  "utdrag": "zy speciality archivne vina degustacie ochutnavka tokajskych vin ochutnavky u klienta teambuildingy a osl",
+  "provningssida": "https://www.ostrozovic.sk/clanok/ochutnavka-tokajskych-vin",
+  "bokning": "rezerv",
+  "pris": "sich vinohradov. ponukame siedmu vzorku ako bonus. cena: 19,60 € s dph"
+ },
+ "https://www.plodoovoc-contexo.sk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pretzelmayer.sk/": {
+  "status": "ok",
+  "ord": 842
+ },
+ "https://www.sykorafinewines.sk/": {
+  "status": "ok",
+  "ord": 84
+ },
+ "https://www.repawinery.sk/": {
+  "status": "ok",
+  "ord": 312
+ },
+ "https://www.vilagiwinery.sk/": {
+  "status": "ok",
+  "ord": 618
+ },
+ "https://www.villavinoraca.sk/": {
+  "status": "ok",
+  "ord": 816
+ },
+ "https://vinovdovjak.sk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pivnicacebovce.sk/": {
+  "status": "ok",
+  "ord": 604
+ },
+ "https://www.vinarstvorariga.sk/": {
+  "status": "ok",
+  "ord": 120
+ },
+ "https://www.vinarstvoukona.sk/": {
+  "status": "ok",
+  "ord": 23
+ },
+ "https://www.vino-tokaj.sk/sk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://pivnicaradosina.sk/": {
+  "status": "ok",
+  "ord": 684
+ },
+ "https://www.vinochudy.sk/": {
+  "status": "ok",
+  "ord": 117
+ },
+ "https://www.vinohladky.sk": {
+  "status": "ok",
+  "ord": 860,
+  "provningssida": "https://www.vinohladky.sk/sk/degustacia/",
+  "provning": "degustacia",
+  "utdrag": "degustacia | vino hladky - skalica"
+ },
+ "https://www.vinohulansky.sk": {
+  "status": "ok",
+  "ord": 444
+ },
+ "https://www.vinomagula.sk": {
+  "status": "ok",
+  "ord": 900
+ },
+ "http://www.vinkova.sk": {
+  "status": "ok",
+  "ord": 450,
+  "provning": "ochutnavku",
+  "utdrag": "predajna vinkova® pridajte sa k nam na nezabudnutelnu ochutnavku vin v nasej vinoteke! nasi zanieteni somelieri vam predstav"
+ },
+ "https://www.vinomatysak.sk/o-nas/matysak-shop/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinoodfrancuza.sk/sk/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinoruban.sk/": {
+  "status": "ok",
+  "ord": 80
+ },
+ "https://www.vinostraka.sk": {
+  "status": "ok",
+  "ord": 558
+ },
+ "https://www.vinotajna.sk/": {
+  "status": "ok",
+  "ord": 759
+ },
+ "https://www.vinotop.sk": {
+  "status": "ok",
+  "ord": 704
+ },
+ "https://www.kastielpalffy.sk/": {
+  "status": "ok",
+  "ord": 489
+ },
+ "https://www.zamockevinarstvo.sk/sk/": {
+  "status": "ok",
+  "ord": 1360,
+  "provning": "ochutnavke",
+  "utdrag": "ch restauracii a vinarni. idealne aj na firemne akcie - pri ochutnavke vin s vykladom si kazdy z nas nasiel svoje top vino (myslim"
+ },
+ "https://www.zsigmond.sk/": {
+  "status": "ok",
+  "ord": 46
+ },
+ "https://www.vinarstvohanusek.sk/": {
+  "status": "ok",
+  "ord": 237
+ },
+ "https://www.vinodemandice.sk/": {
+  "status": "ok",
+  "ord": 473,
+  "provning": "ochutnavky",
+  "utdrag": "podujatia a ochutnavky",
+  "provningssida": "https://www.vinodemandice.sk/podujatia-ochutnavky"
+ },
+ "https://www.vinarstvotrnovec.sk/": {
+  "status": "ok",
+  "ord": 330
+ },
+ "http://www.vinopurus.sk/": {
+  "status": "ok",
+  "ord": 387
+ },
+ "https://vinarstvovalkovic.sk/": {
+  "status": "ok",
+  "ord": 540
+ },
+ "https://www.vinumnobile.sk/": {
+  "status": "ok",
+  "ord": 869
+ },
+ "https://www.uherpereg.eu/": {
+  "status": "ok",
+  "ord": 619
+ },
+ "https://vipef.sk": {
+  "status": "ok",
+  "ord": 293,
+  "provningssida": "https://vipef.sk/degustacia-vin.html",
+  "provning": "degustacia",
+  "utdrag": "degustacia vin | vipef spol. s r.o.",
+  "pris": "vina, rozne druhy natierok, chlieb, pecivo (1 osoba) 20 € degustacia",
+  "bokning": "objedn"
+ },
+ "https://vinonichta.sk/": {
+  "status": "ok",
+  "ord": 947
+ },
+ "https://vinofrno.sk/": {
+  "status": "ok",
+  "ord": 336
+ },
+ "http://www.mikovin.sk": {
+  "status": "ok",
+  "ord": 76
+ },
+ "https://zlatystrapec.com/": {
+  "status": "ok",
+  "ord": 862,
+  "provning": "ochutnavka",
+  "utdrag": "y, ktore sa vyuzivaju pri vyrobe tokajskych vin. degustacia ochutnavka vin degustacia vina je nieco jedinecne, mensi sviatok pre v",
+  "provningssida": "https://zlataputna.sk/rezervacia?tab=degustation#rezervacia",
+  "bokning": "rezerv"
+ },
+ "https://www.vinomatula.sk/": {
+  "status": "ok",
+  "ord": 663
+ },
+ "http://www.vinofiala.sk": {
+  "status": "ok",
+  "ord": 40
+ },
+ "http://www.vinhor.sk": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.svosmo.sk": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ }
+}

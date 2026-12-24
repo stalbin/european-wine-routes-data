@@ -1,0 +1,343 @@
+[
+ {
+  "namn": "Alpeta Agroturizëm & Winery",
+  "ort": "Roshnik",
+  "region": "Berat",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning 18:00 med källar- och vingårdsvisning; restaurang och gästhus",
+  "lat": 40.718554,
+  "lon": 20.05623,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina Nurellari",
+  "ort": "Fushë Peshtan",
+  "region": "Berat",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Visning och provning; nytt gästhus",
+  "lat": 40.646078,
+  "lon": 20.037943,
+  "lage": "ort"
+ },
+ {
+  "namn": "Pupa Winery & Guest House",
+  "ort": "Fushë Peshtan",
+  "region": "Berat",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provningar från 13:00 utan bokning; vingårdstur 17:00; restaurang och boende",
+  "lat": 40.646078,
+  "lon": 20.037943,
+  "lage": "ort"
+ },
+ {
+  "namn": "Çobo Winery",
+  "ort": "Ura Vajgurore",
+  "region": "Berat",
+  "land": "AL",
+  "webb": "http://www.cobowineryonline.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provningsträdgård; två provningspaket med tilltugg",
+  "osm": "n3737018364"
+ },
+ {
+  "namn": "Abaia Winery",
+  "ort": "Durrës",
+  "region": "Durrës",
+  "land": "AL",
+  "webb": "https://abaiawinery.al/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning 3 viner + 2 raki med mat; källare i bunkrar; 8,5 km från Durrës centrum",
+  "osm": "w1226135569"
+ },
+ {
+  "namn": "Duka Winery",
+  "ort": "Durrës (32 km)",
+  "region": "Durrës",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Vingårdstur, provning, lunch/middag; gästhus La Reserve by Duka Winery",
+  "lat": 41.520287,
+  "lon": 19.559479,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kantina Belba",
+  "ort": "Kavajë",
+  "region": "Durrës",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning i restaurangen",
+  "lat": 41.192615,
+  "lon": 19.55058,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kantina Enol",
+  "ort": "Durrës (28 km)",
+  "region": "Durrës",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Agroturismrestaurang, källarvisning, provning; brant grusväg",
+  "lat": 41.428117,
+  "lon": 19.666854,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kantina Kokomani",
+  "ort": "Eminas i Vogël",
+  "region": "Durrës",
+  "land": "AL",
+  "webb": "http://www.kokomani-winery.com/",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning med tilltugg eller lunch; säsongsöppning 1 april",
+  "osm": "n4911491735"
+ },
+ {
+  "namn": "Max Mavrud",
+  "ort": "Leskovik",
+  "region": "Korçë/Leskovik",
+  "land": "AL",
+  "webb": "https://maxmavrud.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Bokning krävs; provning endast på särskild begäran",
+  "osm": "n10214388295"
+ },
+ {
+  "namn": "Melesin Distillery",
+  "ort": "Leskovik",
+  "region": "Korçë/Leskovik",
+  "land": "AL",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Destilleri som även gör vin; gästhus och restaurang",
+  "lat": 40.152794,
+  "lon": 20.599248,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kantina e Verës Isak",
+  "ort": "Sarandë (7,5 km)",
+  "region": "Sarandë",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Gårds-, vingårds- och källarvisning",
+  "lat": 39.893871,
+  "lon": 20.069765,
+  "lage": "namn"
+ },
+ {
+  "namn": "Agroturizëm Kantina Kopliku",
+  "ort": "Koplik",
+  "region": "Shkodër/Lezhë",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Vinvisning, tilltugg, tappa egen flaska; 19 km norr om Shkodër",
+  "lat": 42.211292,
+  "lon": 19.437214,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina Arbëri",
+  "ort": "Lezhë",
+  "region": "Shkodër/Lezhë",
+  "land": "AL",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Agroturismrestaurang och gästhus",
+  "lat": 41.781664,
+  "lon": 19.643354,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina Kallmeti",
+  "ort": "Kallmet",
+  "region": "Shkodër/Lezhë",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning; ring i förväg (stängt en söndag i oktober)",
+  "lat": 41.83146,
+  "lon": 19.682193,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina Mani",
+  "ort": "Shkodër",
+  "region": "Shkodër/Lezhë",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning och visning, raki-workshop eller middag",
+  "lat": 42.068137,
+  "lon": 19.512144,
+  "lage": "ort"
+ },
+ {
+  "namn": "Cassar Cantina Winery",
+  "ort": "Tirana–Durrës",
+  "region": "Tirana",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning; italiensk restaurang",
+  "lat": 41.309062,
+  "lon": 19.446123,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina Binjakët",
+  "ort": "Tirana",
+  "region": "Tirana",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Källarvisning och provning",
+  "lat": 41.33426,
+  "lon": 19.811964,
+  "lage": "namn"
+ },
+ {
+  "namn": "Shehi Winery & Vineyards",
+  "ort": "Tirana (13 km från flygplatsen)",
+  "region": "Tirana",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning, vingårdsbesök, middag; gästhus",
+  "lat": 41.328378,
+  "lon": 19.817982,
+  "lage": "ort"
+ },
+ {
+  "namn": "Uka Farm",
+  "ort": "Tirana",
+  "region": "Tirana",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning; meze/lunch i agroturismrestaurang",
+  "lat": 41.368853,
+  "lon": 19.742559,
+  "lage": "namn"
+ },
+ {
+  "namn": "Albanica Wine",
+  "ort": "Fier/Mallakastër (60 km norr om Vlorë)",
+  "region": "Vlorë",
+  "land": "AL",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Ekologiskt; plats för husbilar; nära Ardenica-klostret",
+  "lat": 40.725112,
+  "lon": 19.558208,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina & Ferma Dukat",
+  "ort": "Dukat",
+  "region": "Vlorë",
+  "land": "AL",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Restaurang och gästhus; säsongsöppning 1 maj",
+  "lat": 40.25123,
+  "lon": 19.564974,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kantina Balaj",
+  "ort": "Vlorë",
+  "region": "Vlorë",
+  "land": "AL",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://albaniavoyagers.com/wine-tasting-albania/"
+  ],
+  "anmarkning": "Provning 3 viner + raki; fisklunch; källare i tunnel",
+  "lat": 40.47076,
+  "lon": 19.491272,
+  "lage": "ort"
+ }
+]

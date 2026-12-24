@@ -1,0 +1,109 @@
+# Uppdaterar vingårdarna varje vecka: hämtar OpenStreetMap på nytt, slår ihop med de handgjorda listorna, söker igenom
+# nya vingårdars webbplatser och exporterar app/vingardar.json.gz (som apparna hämtar högst en gång i veckan).
+# Körs gratis här (publikt repo). Startas måndag natt eller för hand: Actions → "Uppdatera vingårdar" → Run workflow.
+#
+# Spärrar: datafilen publiceras bara om antalet vingårdar inte har minskat med mer än 10 % totalt, och inget land
+# med minst 50 vingårdar har tappat mer än 20 %. Annars stoppas jobbet och den förra filen ligger kvar.
+name: Uppdatera vingårdar
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"  # måndagar 02:17 UTC
+  workflow_dispatch:
+    inputs:
+      lander:
+        description: "Bara dessa länder (t.ex. 'se dk'); tomt = alla"
+        required: false
+        default: ""
+      publicera:
+        description: "Publicera datafilen (annars bara provkörning)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uppdatera-vingardar
+  cancel-in-progress: false
+
+jobs:
+  uppdatera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    defaults:
+      run:
+        working-directory: datakedja
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installera
+        run: pip install -q requests beautifulsoup4 lxml
+
+      - name: Länder
+        id: lander
+        run: |
+          L="${{ inputs.lander }}"
+          if [ -z "$L" ]; then
+            L=$(ls handgjord_*.json | sed 's/handgjord_\(..\)\.json/\1/' | tr '\n' ' ')
+          fi
+          echo "lista=$L" >> "$GITHUB_OUTPUT"
+          echo "Länder: $L"
+          cp ../app/index.json /tmp/index_fore.json
+
+      - name: Hämta OpenStreetMap
+        run: |
+          for l in ${{ steps.lander.outputs.lista }}; do
+            # Ett land som inte svarar behåller förra veckans OSM-data (cache/osm_<land>.json ligger i repot)
+            cp "cache/osm_$l.json" "/tmp/osm_$l.json" 2>/dev/null || true
+            python hamta_osm.py --om "$l" || { echo "::warning::OSM svarade inte för $l, förra veckans data används"; cp "/tmp/osm_$l.json" "cache/osm_$l.json" 2>/dev/null || true; }
+            sleep 20  # snällt mot Overpass
+          done
+
+      - name: Slå ihop med de handgjorda listorna
+        run: |
+          for l in ${{ steps.lander.outputs.lista }}; do python handgjord.py "$l"; done
+
+      - name: Sök igenom nya webbplatser
+        run: |
+          # Bara webbplatser som inte har sökts igenom förut (cache/provning_<land>.json ligger i repot)
+          for l in ${{ steps.lander.outputs.lista }}; do python sok_provning.py "$l"; done
+
+      - name: Exportera
+        run: python exportera_app.py
+
+      - name: Spärrar
+        run: |
+          python - <<'PY'
+          import json, sys
+          fore = json.load(open("/tmp/index_fore.json")); nu = json.load(open("../app/index.json"))
+          a, b = fore["count"], nu["count"]
+          print(f"Vingårdar: {a} → {b}")
+          fel = []
+          if b < a * 0.9:
+              fel.append(f"totalt {a} → {b} (mer än 10 % färre)")
+          for land, x in sorted(fore["countries"].items()):
+              y = nu["countries"].get(land, 0)
+              if x != y:
+                  print(f"  {land}: {x} → {y}")
+              if x >= 50 and y < x * 0.8:
+                  fel.append(f"{land} {x} → {y} (mer än 20 % färre)")
+          if fel:
+              print("::error::Datafilen publiceras inte: " + "; ".join(fel))
+              sys.exit(1)
+          PY
+
+      - name: Publicera
+        if: github.event_name == 'schedule' || inputs.publicera
+        run: |
+          cd ..
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add app/ datakedja/cache/osm_*.json datakedja/cache/provning_*.json datakedja/sidinfo.json datakedja/handgjord_*.json
+          if git diff --cached --quiet; then echo "Inga ändringar"; exit 0; fi
+          git commit -q -m "Vingårdar $(date +%F): $(python3 -c "import json;print(json.load(open('app/index.json'))['count'])") st"
+          git push

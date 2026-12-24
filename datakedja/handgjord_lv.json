@@ -1,0 +1,596 @@
+[
+ {
+  "namn": "Libertu bērzu vīna darītava",
+  "ort": "",
+  "region": "",
+  "land": "LV",
+  "webb": "https://sula.lv/",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "Björksavsvin (frukt-/bärvin-kategori); källarvisning för grupper upp till 80 pers.; egen webbplats kunde inte läsas."
+ },
+ {
+  "namn": "Kurzemes vīnu degustācija Šlokenbekas muižā",
+  "ort": "Šlokenbeka",
+  "region": "Engures novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/vinu_degustacija"
+  ],
+  "anmarkning": "Provning av hemgjorda kurländska viner (3–7 sorter) i herrgårdskällare; föranmälan.",
+  "lat": 56.975194,
+  "lon": 23.226834,
+  "lage": "ort"
+ },
+ {
+  "namn": "Aizputes vīna darītava (Eko Vīns)",
+  "ort": "Aizpute",
+  "region": "Kurzeme, Aizputes novads",
+  "land": "LV",
+  "webb": "https://aizputesvins.lv/en/home/",
+  "adress": "Skolas iela 1, Aizpute",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/ekovins",
+   "https://aizputesvins.lv/en/home/",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin; provning i Aizpute herrgårds valvkällare; föranmälan.",
+  "osm": "n5690062690"
+ },
+ {
+  "namn": "Durbes veltes",
+  "ort": "Durbe",
+  "region": "Kurzeme, Durbes novads",
+  "land": "LV",
+  "webb": "https://www.facebook.com/durbesveltes",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/durbes_veltes",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin (även maskrosvin); visning och provning; året runt; anmälan 2–3 dagar i förväg.",
+  "lat": 56.589191,
+  "lon": 21.370315,
+  "lage": "namn"
+ },
+ {
+  "namn": "Mazburkas",
+  "ort": "Engure",
+  "region": "Kurzeme, Engures novads",
+  "land": "LV",
+  "webb": "https://www.facebook.com/mazburkas",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/mazburkas",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "Druvvin, 5 ha vingård; provning för 5–30 pers.; föranmälan; stugor för övernattning.",
+  "lat": 56.94818,
+  "lon": 23.17615,
+  "lage": "namn"
+ },
+ {
+  "namn": "Smilškalni",
+  "ort": "Kuldīga",
+  "region": "Kurzeme, Kuldīgas novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/smilskalni"
+  ],
+  "anmarkning": "frukt-/bärvin; provning i Kuldīga ordensborgs källare (upp till 25 pers.); grupper 10+; föranmälan.",
+  "lat": 56.587773,
+  "lon": 21.270924,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vini Curlandia",
+  "ort": "Renda",
+  "region": "Kurzeme, Kuldīgas novads",
+  "land": "LV",
+  "webb": "https://www.vinicurlandia.com/",
+  "adress": "\"Ogulāji\", Rendas pag., Kuldīgas nov., LV-3319",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/vini_curlandia"
+  ],
+  "anmarkning": "Vingård och vinotek; vinprovning; säsong april–december; föranmälan.",
+  "osm": "n8500956063"
+ },
+ {
+  "namn": "Cīrulīšu mājas labumi",
+  "ort": "Kaltene",
+  "region": "Kurzeme, Rojas novads",
+  "land": "LV",
+  "webb": "https://www.facebook.com/cirulisi",
+  "adress": "\"Cīrulīši\", Kaltene, Rojas novads, LV-3264",
+  "lat": 57.4594,
+  "lon": 22.88,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/cirulisu_majas"
+  ],
+  "anmarkning": "frukt-/bärvin och cider; provning föranmäls; året runt; övernattning."
+ },
+ {
+  "namn": "Drubazas",
+  "ort": "Abavas pagasts",
+  "region": "Kurzeme, Talsu novads",
+  "land": "LV",
+  "webb": "https://www.facebook.com/drubazasvins",
+  "adress": "\"Drubazas\", Abavas pagasts, Talsu novads",
+  "lat": 57.0304,
+  "lon": 22.5966,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/drubazas",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin (även druvor); provning efter naturstig; föranmälan; året runt."
+ },
+ {
+  "namn": "Vējkalnietis",
+  "ort": "Lauciene",
+  "region": "Kurzeme, Talsu novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/vejkalnietis",
+   "https://visittalsi.com/en/where-to-go/degustacijas-naski/vina-daritava-vejkalnietis/"
+  ],
+  "anmarkning": "frukt-/bärvin (bär, frukt, blommor); provning föranmäls; daglilje-trädgård öppen juli–augusti 9–19.",
+  "lat": 57.227748,
+  "lon": 22.752671,
+  "lage": "ort"
+ },
+ {
+  "namn": "Abavas vīna darītava",
+  "ort": "Slampe",
+  "region": "Kurzeme, Tukuma novads",
+  "land": "LV",
+  "webb": "https://www.abavas.lv",
+  "adress": "\"Kalējkrāmi\", Slampes pag., Tukuma nov., LV-3133",
+  "lat": 56.908605,
+  "lon": 23.218661,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/vina_daritava_abavas",
+   "https://www.latvia.travel/en/sight/abavas-winery",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "Frukt-/bärvin, cider och sedan 2021 druvvin från egen vingård i Sabile; föranmälan; butik på plats. Koordinater från latvia.travel."
+ },
+ {
+  "namn": "Tēviņu mājas vīns",
+  "ort": "Zemīte",
+  "region": "Kurzeme, Tukuma novads",
+  "land": "LV",
+  "webb": "https://tevinumajasvins.lv",
+  "adress": "\"Tēviņi\", Zemītes pag., Tukuma nov., LV-3135",
+  "lat": 56.9179,
+  "lon": 22.8356,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/tevini"
+  ],
+  "anmarkning": "frukt-/bärvin (även druvor odlas); vinkällarvisning med provning; föranmälan."
+ },
+ {
+  "namn": "Windau Wines",
+  "ort": "Ventspils",
+  "region": "Kurzeme, Ventspils",
+  "land": "LV",
+  "webb": "https://windauwines.lv/",
+  "adress": "Tirgus iela 8, Ventspils",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://windauwines.lv/degustacijas/",
+   "https://windauwines.lv/",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin, mjöd, öl och sprit; provning med produktionsvisning, max 20 pers.; föranmälan.",
+  "lat": 57.396847,
+  "lon": 21.567653,
+  "lage": "adress"
+ },
+ {
+  "namn": "Z/s \"Kalni\"",
+  "ort": "",
+  "region": "Latgale, Preiļu novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/zs_kalni"
+  ],
+  "anmarkning": "Visning av trädgård och vinkällare, provning och försäljning; vintyp ej angiven."
+ },
+ {
+  "namn": "Dzimtas vīni (Z/s \"Dzimta\")",
+  "ort": "Nagļi",
+  "region": "Latgale, Rēzeknes novads",
+  "land": "LV",
+  "webb": "https://www.dzimtasvins.lv",
+  "adress": "Nagļi, Nagļu pagasts, Rēzeknes novads, LV-4631",
+  "lat": 56.6959,
+  "lon": 26.9279,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/zs_dzimta"
+  ],
+  "anmarkning": "frukt-/bärvin (druv-, vinbärs- och plommonsamlingar); provning endast efter föranmälan."
+ },
+ {
+  "namn": "Vecpapāņi",
+  "ort": "Ranka",
+  "region": "Vidzeme, Gulbenes novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/zs_vecpapani"
+  ],
+  "anmarkning": "frukt-/bärvin; provning för grupper upp till 25 pers.; föranmälan.",
+  "lat": 57.213353,
+  "lon": 26.153468,
+  "lage": "namn"
+ },
+ {
+  "namn": "Viesu māja \"Jokas\"",
+  "ort": "",
+  "region": "Vidzeme, Limbažu novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/viesu_maja_jokas"
+  ],
+  "anmarkning": "frukt-/bärvin; provning; föranmälan; gästhus."
+ },
+ {
+  "namn": "Līgatnes vīna darītava",
+  "ort": "Augšlīgatne",
+  "region": "Vidzeme, Līgatnes novads",
+  "land": "LV",
+  "webb": "https://www.ligatnesvinadaritava.lv",
+  "adress": "Spriņģu iela 3, Augšlīgatne, LV-4108",
+  "lat": 57.2331,
+  "lon": 25.0419,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/ligatnes_vina_daritava",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin och cider; provning i sandstensgrotta; grupper med föranmälan; butik även i Riga (Šķūņu iela 6).",
+  "osm": "n1802165897"
+ },
+ {
+  "namn": "Lubānas vīna darītava",
+  "ort": "Lubāna",
+  "region": "Vidzeme, Madonas novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "Parka iela 6, Lubāna",
+  "lat": 56.905809,
+  "lon": 26.713728,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://latvia.travel/en/sight/lubana-winery"
+  ],
+  "anmarkning": "frukt-/bärvin (äpple, rabarber, kvitten); visning och provning efter överenskommelse."
+ },
+ {
+  "namn": "Mājas vīni \"Domu pietura\"",
+  "ort": "",
+  "region": "Vidzeme, Madonas novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/majas_vini_domu_pietura"
+  ],
+  "anmarkning": "frukt-/bärvin; provning av fyra viner; föranmälan."
+ },
+ {
+  "namn": "Lauskis vīna un sidra darītava",
+  "ort": "Lēdmane (Krape muiža)",
+  "region": "Vidzeme, Ogres novads",
+  "land": "LV",
+  "webb": "https://www.facebook.com/vinadaritavalauskis",
+  "adress": "\"Lauski\", Lēdmanes pag., Ogres novads, LV-5011",
+  "lat": 56.7465,
+  "lon": 25.0998,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/lauskis",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin och cider; källare i Krape muiža; föranmälan."
+ },
+ {
+  "namn": "Dzidris mājas vīns",
+  "ort": "",
+  "region": "Vidzeme, Pļaviņu novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/dzidris"
+  ],
+  "anmarkning": "frukt-/bärvin; visning, provning och gårdsbutik; föranmälan."
+ },
+ {
+  "namn": "Saules veltes",
+  "ort": "Salaspils",
+  "region": "Vidzeme, Salaspils novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/saules_veltes"
+  ],
+  "anmarkning": "frukt-/bärvin, likörer; provning; grupper 15–20; föranmälan.",
+  "lat": 56.863454,
+  "lon": 24.354521,
+  "lage": "ort"
+ },
+ {
+  "namn": "Krimuldas muiža – vīns un stāsti (\"Cremon\")",
+  "ort": "Krimulda",
+  "region": "Vidzeme, Siguldas novads",
+  "land": "LV",
+  "webb": "https://krimuldasmuiza.lv",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/vins_stasti_krimuldas_muiza",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin; provning i herrgård; året runt.",
+  "osm": "n7599403578"
+ },
+ {
+  "namn": "Zilver",
+  "ort": "Sigulda",
+  "region": "Vidzeme, Siguldas novads",
+  "land": "LV",
+  "webb": "https://www.zilver.lv",
+  "adress": "Saltavota iela 33, Sigulda, LV-2150",
+  "lat": 57.1328,
+  "lon": 24.8519,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/auglkopibas_saimnieciba_piladzi",
+   "https://latvia.travel/en/sight/zilver-winery",
+   "https://www.latvia.travel/en/10-places-taste-latvian-wine"
+  ],
+  "anmarkning": "frukt-/bärvin och cider; provning för grupper 10–60 pers.; butik mån–fre 8–16/17, lör; latvia.travel anger adress Kalnabeites, \"Pīlādži\", Siguldas pag.",
+  "osm": "n6518154556"
+ },
+ {
+  "namn": "Berga vīni",
+  "ort": "Kocēni",
+  "region": "Vidzeme, Valmieras novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "Primenes, Kocēnu pagasts",
+  "lat": 57.537074,
+  "lon": 25.336205,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit.valmiera.lv/en/objekti/berga-wines/"
+  ],
+  "anmarkning": "frukt-/bärvin, mousserande och cider; besök 4–20 pers.; föranmälan."
+ },
+ {
+  "namn": "Naukšēnu vīni",
+  "ort": "Naukšēni",
+  "region": "Vidzeme, Valmieras novads",
+  "land": "LV",
+  "webb": "http://www.nauksenuvini.lv/",
+  "adress": "\"Saulesvārti\", Naukšēnu pagasts",
+  "lat": 57.884778,
+  "lon": 25.447889,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/nauksenu_vina_daritava",
+   "https://visit.valmiera.lv/en/objekti/naukseni-winery/"
+  ],
+  "anmarkning": "frukt-/bärvin och cider (ekologisk fruktodling); visning ca 1 h, 5–40 pers.; föranmälan."
+ },
+ {
+  "namn": "Vīna darītava \"Matilde\"",
+  "ort": "Kocēni",
+  "region": "Vidzeme, Valmieras novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "\"Bilderi\", Kocēnu pagasts",
+  "lat": 57.483839,
+  "lon": 25.362768,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.kocenunovads.lv/?p=633"
+  ],
+  "anmarkning": "frukt-/bärvin och vermouth; provning efter föranmälan; Facebook-sida \"Vīna darītava Matilde\" (URL ej angiven).",
+  "osm": "n10271206293"
+ },
+ {
+  "namn": "Edmunda Bumaņa vīna dārzs",
+  "ort": "Ķegums",
+  "region": "Vidzeme, Ķeguma novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/edmunda_bumana_vina_darzs"
+  ],
+  "anmarkning": "Druvvingård; visning och provning; grupper från 5–6 pers.; säsong maj–oktober; föranmälan.",
+  "lat": 56.747064,
+  "lon": 24.724945,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vārnavas Vīna kalns (Rudzīši)",
+  "ort": "Vārnava",
+  "region": "Viesīte (enligt källan: Viesytės apskr.)",
+  "land": "LV",
+  "webb": "http://www.vinakalns.lv",
+  "adress": "Vārnava",
+  "lat": 56.53212,
+  "lon": 23.55239,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://countryside.lt/sightseeing-places/varnavos-vyno-kalnas-rudzisi/"
+  ],
+  "anmarkning": "Druvodling (ca 60 sorter, 700 plantor); guidning, druvprovning vid god säsong, försäljning av plantor; vinprovning ej nämnd."
+ },
+ {
+  "namn": "Dūmiņu vīna darītava",
+  "ort": "",
+  "region": "Zemgale, Bauskas novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/duminu_vina_daritava"
+  ],
+  "anmarkning": "frukt-/bärvin; provning endast för grupper om minst 10 pers.; föranmälan."
+ },
+ {
+  "namn": "Kaucis Creek Winery",
+  "ort": "Bauska",
+  "region": "Zemgale, Bauskas novads",
+  "land": "LV",
+  "webb": "https://www.facebook.com/kauciswinery",
+  "adress": "",
+  "lat": 56.353928,
+  "lon": 24.179303,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit.bauska.lv/en/objects/map/kaucis-creek-winery",
+   "https://visit.bauska.lv/en/objects/Place/kaucis-creek-winery/"
+  ],
+  "anmarkning": "Vingårds- och vineritur med provning (upp till 40 pers.); maj–oktober efter överenskommelse."
+ },
+ {
+  "namn": "Kugrēnu vīna darītava",
+  "ort": "Uzvara",
+  "region": "Zemgale, Bauskas novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "Liepu iela 16, Uzvara, Bauskas nov.",
+  "lat": 56.316747,
+  "lon": 24.251456,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/kugrenu_vina_daritava",
+   "https://visit.bauska.lv/en/objects/map/winery-kugrenu-vina-daritava-"
+  ],
+  "anmarkning": "frukt-/bärvin; provning med ost; året runt."
+ },
+ {
+  "namn": "Spilves vīna darītava",
+  "ort": "Varieši",
+  "region": "Zemgale, Jēkabpils novads",
+  "land": "LV",
+  "webb": "https://www.spilves.lv",
+  "adress": "\"Spilves\", Variešu pagasts, Jēkabpils novads, LV-5236",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/spilves_vina_daritava"
+  ],
+  "anmarkning": "Druvvin och destillat; vingårdsvisning sommarhalvåret; provning på terrass efter föranmälan; säsong maj–oktober; övernattning.",
+  "lat": 56.568761,
+  "lon": 25.983197,
+  "lage": "ort"
+ },
+ {
+  "namn": "Tērvetes vīni",
+  "ort": "Tērvete",
+  "region": "Zemgale, Tērvetes novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/tervetes_vini"
+  ],
+  "anmarkning": "frukt-/bärvin; egen druvodling påbörjad 2019; visning och provning; föranmälan.",
+  "lat": 56.481435,
+  "lon": 23.388473,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vīnogu dārzs (Tērvete)",
+  "ort": "Tērvete",
+  "region": "Zemgale, Tērvetes novads",
+  "land": "LV",
+  "webb": "",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.celotajs.lv/en/e/vinogu_darzs"
+  ],
+  "anmarkning": "Druvvingård (50+ sorter); visning, druv- samt vin- och mousserande provning; säsong maj–oktober; föranmälan.",
+  "lat": 56.418947,
+  "lon": 27.337778,
+  "lage": "namn"
+ }
+]

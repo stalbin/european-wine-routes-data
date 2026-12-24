@@ -1,0 +1,1475 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:33:20Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 252286907,
+  "lat": 46.6059762,
+  "lon": 15.6162915,
+  "tags": {
+    "addr:housenumber": "212",
+    "addr:street": "Rošpoh",
+    "name": "Brunček",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 252292956,
+  "lat": 46.5985824,
+  "lon": 15.6013096,
+  "tags": {
+    "name": "Sabnik",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 290058441,
+  "lat": 45.8638755,
+  "lon": 15.4664736,
+  "tags": {
+    "name": "Gadova peč",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 360772245,
+  "lat": 46.6060894,
+  "lon": 15.5874555,
+  "tags": {
+    "name": "Hlade",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 369589535,
+  "lat": 46.6010068,
+  "lon": 15.5965980,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Šober",
+    "name": "Dobaj - Bobič",
+    "opening_hours": "Fr 15:00-22:00; Sa-Su 10:00-22:00",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 933734475,
+  "lat": 46.6314518,
+  "lon": 15.6317700,
+  "tags": {
+    "craft": "winery",
+    "name": "Doppler wine cellar",
+    "shop": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 1152480975,
+  "lat": 46.6038681,
+  "lon": 15.6053387,
+  "tags": {
+    "addr:city": "Kamnica",
+    "addr:housenumber": "8",
+    "addr:place": "Šober",
+    "addr:postcode": "2351",
+    "addr:street": "Šober",
+    "contact:facebook": "https://www.facebook.com/Vinoto%C4%8D-Jo%C5%A1t-1577497719242566/",
+    "craft": "winery",
+    "name": "Vinotoč Jošt",
+    "opening_hours": "Fr 15:00-24:00; Sa 11:30-24:00; Su 10:00-20:00",
+    "phone": "+386 2 623 10 01",
+    "tourism": "wine_cellar",
+    "website": "https://www.td-kamnica.si/vinotoc-jost/"
+  }
+},
+{
+  "type": "node",
+  "id": 3159096661,
+  "lat": 46.4201039,
+  "lon": 15.8738305,
+  "tags": {
+    "addr:city": "Ptuj",
+    "addr:housenumber": "1",
+    "addr:postcode": "2250",
+    "addr:street": "Vinarski trg",
+    "craft": "winery",
+    "email": "info@ptujska-klet.si",
+    "loc_name:de": "Stadtkeller",
+    "name": "Ptujska klet",
+    "name:de": "Pettauer Weinkeller",
+    "operator": "Ptujska klet vinarstvo d.o.o.",
+    "phone": "+386 2 787 98 10",
+    "tourism": "attraction",
+    "website": "https://www.pullus.si/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3439236491,
+  "lat": 45.9811382,
+  "lon": 13.5017239,
+  "tags": {
+    "addr:city": "Dobrovo",
+    "addr:housenumber": "32",
+    "addr:postcode": "5212",
+    "addr:street": "Plešivo",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Costantini",
+    "operator": "Dušan in Patricia Humar",
+    "website": "http://www.constantini.si"
+  }
+},
+{
+  "type": "node",
+  "id": 3439241031,
+  "lat": 45.9806666,
+  "lon": 13.5021343,
+  "tags": {
+    "addr:city": "Dobrovo",
+    "addr:housenumber": "30",
+    "addr:postcode": "5212",
+    "addr:street": "Plešivo",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Vina Blažič",
+    "website": "https://www.vina-blazic.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 3439296261,
+  "lat": 45.9977976,
+  "lon": 13.5342792,
+  "tags": {
+    "addr:city": "Dobrovo v Brdih",
+    "addr:housenumber": "38",
+    "addr:postcode": "5212",
+    "addr:street": "Biljana",
+    "craft": "winery",
+    "fixme": "\"addr:city\" changed from Dobrovo to Dobrovo v Brdih.",
+    "name": "Bjana",
+    "operator": "Miran Sirk",
+    "ref:gurs:hs_mid": "13618305",
+    "source:addr": "GURS",
+    "website": "https://bjana.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 4098457662,
+  "lat": 45.8399123,
+  "lon": 13.9322047,
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "53A",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Vino Petrič",
+    "operator": "Petrič Izidor",
+    "ref:gurs:hs_mid": "19598527",
+    "shop": "alcohol",
+    "source:addr": "GURS"
+  }
+},
+{
+  "type": "node",
+  "id": 4098457663,
+  "lat": 45.8410135,
+  "lon": 13.9345097,
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "13",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Vino Žorž",
+    "ref:gurs:hs_mid": "11083005",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 4098457664,
+  "lat": 45.8388585,
+  "lon": 13.9336139,
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "72",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Kmetija Trošt",
+    "operator": "Stojan Trošt",
+    "ref:gurs:hs_mid": "11083668"
+  }
+},
+{
+  "type": "node",
+  "id": 5050745015,
+  "lat": 46.6195358,
+  "lon": 15.5678564,
+  "tags": {
+    "addr:city": "Bresternica",
+    "addr:housenumber": "3",
+    "addr:postcode": "2354",
+    "addr:street": "Šober",
+    "contact:facebook": "https://www.facebook.com/pages/category/Local-business/Ekolo%C5%A1ka-kmetija-in-vinoto%C4%8D-Hauptman-162271447255154",
+    "craft": "winery",
+    "description": "Agritourism / Farm Tourism. Sells organic wine & organic fruit juice.",
+    "name": "Ekološka kmetija in vinotoč Hauptman",
+    "opening_hours": "\"by appointment\"",
+    "operator": "Martin Hauptman",
+    "organic": "only",
+    "phone": "+386 41 277 723",
+    "shop": "farm",
+    "source": "GURS",
+    "source:date": "2016-06-02",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5623002675,
+  "lat": 45.8400280,
+  "lon": 13.9332215,
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "52",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "craft": "winery",
+    "name": "Kmetija Pregeljc",
+    "ref:gurs:hs_mid": "11083412",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 6388097619,
+  "lat": 45.8407120,
+  "lon": 13.9345328,
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "24",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "craft": "winery",
+    "name": "Vino Marc",
+    "ref:gurs:hs_mid": "11083099"
+  }
+},
+{
+  "type": "node",
+  "id": 6459465145,
+  "lat": 45.7730304,
+  "lon": 13.8237098,
+  "tags": {
+    "craft": "winery",
+    "name": "Turistična Kmetija Živcovi"
+  }
+},
+{
+  "type": "node",
+  "id": 6459465599,
+  "lat": 45.7740925,
+  "lon": 13.8251000,
+  "tags": {
+    "craft": "winery",
+    "name": "Kraška klet Krstan"
+  }
+},
+{
+  "type": "node",
+  "id": 6459474633,
+  "lat": 45.7522077,
+  "lon": 13.8348348,
+  "tags": {
+    "craft": "winery",
+    "name": "Vina Štok"
+  }
+},
+{
+  "type": "node",
+  "id": 7137445090,
+  "lat": 46.3336894,
+  "lon": 15.0419957,
+  "tags": {
+    "addr:city": "Šmartno ob Paki",
+    "addr:housenumber": "63a",
+    "addr:postcode": "3327",
+    "addr:street": "Mali Vrh",
+    "craft": "winery",
+    "name": "Vinogradništvo Kugler",
+    "phone": "+386 31 422 948",
+    "product": "wine",
+    "website": "https://www.facebook.com/vino.kugler"
+  }
+},
+{
+  "type": "node",
+  "id": 7194880640,
+  "lat": 46.4045851,
+  "lon": 16.1561195,
+  "tags": {
+    "addr:city": "Ormož",
+    "addr:housenumber": "11",
+    "addr:postcode": "2270",
+    "addr:street": "Kolodvorska cesta",
+    "craft": "winery",
+    "fixme": "This node was inside building without addresses.",
+    "name": "Puklavec Family Wines",
+    "operator": "Jeruzalem Ormož"
+  }
+},
+{
+  "type": "node",
+  "id": 7196724524,
+  "lat": 46.0012196,
+  "lon": 15.1966585,
+  "tags": {
+    "craft": "winery",
+    "name": "Hiša vina Kamenško",
+    "opening_hours": "on call only"
+  }
+},
+{
+  "type": "node",
+  "id": 7477166364,
+  "lat": 45.8134062,
+  "lon": 13.8111357,
+  "tags": {
+    "addr:city": "Štanjel",
+    "addr:housenumber": "78",
+    "addr:postcode": "6222",
+    "addr:street": "Kobjeglava",
+    "craft": "winery",
+    "name": "Vinska klet pri Andreju - Očarjevi",
+    "ref:gurs:hs_mid": "17249185",
+    "source:addr": "GURS"
+  }
+},
+{
+  "type": "node",
+  "id": 7477213212,
+  "lat": 45.7895347,
+  "lon": 13.8653221,
+  "tags": {
+    "addr:city": "Sežana",
+    "addr:housenumber": "32",
+    "addr:postcode": "6210",
+    "addr:street": "Ponikve",
+    "craft": "winery",
+    "name": "Vinarstvo Gec",
+    "operator": "Svetlana Gec",
+    "ref:gurs:hs_mid": "14720910",
+    "website": "http://www.kraska-kmetija.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 9890513253,
+  "lat": 46.4927019,
+  "lon": 15.9738037,
+  "tags": {
+    "addr:city": "Juršinci",
+    "addr:housenumber": "24",
+    "addr:postcode": "2256",
+    "addr:street": "Juršinci",
+    "craft": "winery",
+    "email": "info@herbersteinova-klet.si",
+    "name": "Herbersteinova klet",
+    "operator": "Vinogradništvo in kletarstvo Kaučič-Božič",
+    "phone": "+386 (0) 31 614 802",
+    "website": "https://herbersteinova-klet.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 9890513254,
+  "lat": 46.4927839,
+  "lon": 15.9734601,
+  "tags": {
+    "addr:city": "Juršinci",
+    "addr:housenumber": "24C",
+    "addr:postcode": "2256",
+    "addr:street": "Juršinci",
+    "craft": "winery",
+    "email": "milan@vinarstvosostaric.si",
+    "name": "Vinarstvo Šoštarič",
+    "operator": "Milan Šoštarič",
+    "phone": "+386 41 783 704",
+    "website": "https://vinarstvosostaric.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 10555140851,
+  "lat": 45.9971042,
+  "lon": 15.6834246,
+  "tags": {
+    "craft": "winery",
+    "name": "Klet Graben"
+  }
+},
+{
+  "type": "node",
+  "id": 10555140882,
+  "lat": 45.9949026,
+  "lon": 15.6818622,
+  "tags": {
+    "craft": "winery",
+    "description": "031-862-115 Mojca",
+    "inscription": "1827-1996",
+    "mobile": "041-590-380",
+    "name": "Vinska klet v pesku - Repnica",
+    "operator": "Repnice in ribniki Kelher",
+    "phone": "031-862-115",
+    "phone1": "07/49-51-551"
+  }
+},
+{
+  "type": "node",
+  "id": 11056099301,
+  "lat": 45.4595568,
+  "lon": 15.2558617,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinoteka Grad",
+    "operator": "Grad"
+  }
+},
+{
+  "type": "node",
+  "id": 11578280943,
+  "lat": 45.7537805,
+  "lon": 13.8415913,
+  "tags": {
+    "contact:email": "infodomjo@gmail.com",
+    "contact:phone": "+386 41 562 334",
+    "craft": "winery",
+    "name": "Vinarstvo Domjo"
+  }
+},
+{
+  "type": "node",
+  "id": 11673281711,
+  "lat": 46.4573626,
+  "lon": 15.8628153,
+  "tags": {
+    "addr:city": "Ptuj",
+    "addr:housenumber": "42B",
+    "addr:postcode": "2250",
+    "addr:street": "Mestni Vrh",
+    "craft": "winery",
+    "email": "andrej.rebernisek@kgz-ptuj.si",
+    "name": "Vinogradništvo Rebernišek",
+    "operator": "Andrej Rebernišek",
+    "phone": "+386 31 688 841"
+  }
+},
+{
+  "type": "node",
+  "id": 11801385253,
+  "lat": 45.5715748,
+  "lon": 13.8576263,
+  "tags": {
+    "addr:housenumber": "17,18",
+    "addr:place": "Osp",
+    "alcohol": "wine",
+    "craft": "winery",
+    "name": "Šuber",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 12146110718,
+  "lat": 45.8732492,
+  "lon": 13.9528290,
+  "tags": {
+    "craft": "winery",
+    "name": "Vina Kodele",
+    "phone": "+386 41 444 248",
+    "website": "https://vinakodele.si"
+  }
+},
+{
+  "type": "node",
+  "id": 12201911702,
+  "lat": 45.9762350,
+  "lon": 15.4464989,
+  "tags": {
+    "addr:postcode": "8270",
+    "craft": "winery",
+    "name": "Hiša frankinje",
+    "outdoor_seating": "no",
+    "website": "https://vina-kerin.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 12389743028,
+  "lat": 46.3459875,
+  "lon": 15.4223017,
+  "tags": {
+    "craft": "winery",
+    "name": "Zlati Grič",
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa 09:00-13:00",
+    "phone": "+38637580376",
+    "website": "http://www.zlati-gric.si/"
+  }
+},
+{
+  "type": "node",
+  "id": 12450646001,
+  "lat": 46.6752307,
+  "lon": 15.6604694,
+  "tags": {
+    "addr:postcode": "2212",
+    "craft": "winery",
+    "name": "Stara klet Lilek",
+    "phone": "+386 40 810 173"
+  }
+},
+{
+  "type": "node",
+  "id": 12588068440,
+  "lat": 45.7547844,
+  "lon": 13.8319129,
+  "tags": {
+    "craft": "winery",
+    "name": "Tran Vovk"
+  }
+},
+{
+  "type": "node",
+  "id": 12588126539,
+  "lat": 45.7553438,
+  "lon": 13.8292397,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinarstvo ŠUC",
+    "opening_hours": "Mo-Su 08:30-19:30"
+  }
+},
+{
+  "type": "node",
+  "id": 12588127457,
+  "lat": 45.7540877,
+  "lon": 13.8357498,
+  "tags": {
+    "craft": "winery",
+    "name": "Domačija Lisjak"
+  }
+},
+{
+  "type": "node",
+  "id": 12588127654,
+  "lat": 45.7560807,
+  "lon": 13.8504041,
+  "tags": {
+    "craft": "winery",
+    "name": "Skerlj Wine Estate"
+  }
+},
+{
+  "type": "node",
+  "id": 12588139568,
+  "lat": 45.7553268,
+  "lon": 13.8299706,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinogradništvo, KMETIJA REŠKIČEVI"
+  }
+},
+{
+  "type": "way",
+  "id": 128384427,
+  "center": {
+    "lat": 45.9984905,
+    "lon": 13.5224752
+  },
+  "tags": {
+    "addr:city": "Dobrovo v Brdih",
+    "addr:housenumber": "9",
+    "addr:postcode": "5212",
+    "addr:street": "Zadružna cesta",
+    "building": "yes",
+    "name": "Vinska klet Goriška Brda",
+    "name:it": "Cantina vinicola Goriška Brda",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 143852929,
+  "center": {
+    "lat": 45.8492502,
+    "lon": 13.9333419
+  },
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "15",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "alcohol": "wine",
+    "building": "yes",
+    "check_date": "2026-08-05",
+    "craft": "winery",
+    "email": "vinarstvo.rovna@gmail.com",
+    "image": "http://www.vina-rouna.si/foto/Rouna-Pavlo-Zorz.jpg",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Vinska klet Rouna",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+386 5 3645783",
+    "ref:gurs:hs_mid": "11083021",
+    "ref:gurs:sta_sid": "26677634",
+    "shop": "alcohol",
+    "website": "https://vina-rouna.si/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 172265907,
+  "center": {
+    "lat": 45.9846867,
+    "lon": 13.5210363
+  },
+  "tags": {
+    "addr:city": "Dobrovo v Brdih",
+    "addr:housenumber": "20",
+    "addr:postcode": "5212",
+    "addr:street": "Medana",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "email": "klinec@klinec.si",
+    "name": "Ošterija Klinec",
+    "ref:gurs:hs_mid": "19830462",
+    "ref:gurs:sta_sid": "25008559",
+    "tourism": "wine_cellar",
+    "website": "http://www.klinec.si"
+  }
+},
+{
+  "type": "way",
+  "id": 189496215,
+  "center": {
+    "lat": 46.6683016,
+    "lon": 15.5502803
+  },
+  "tags": {
+    "addr:city": "Zgornja Kungota",
+    "addr:housenumber": "19",
+    "addr:postcode": "2201",
+    "addr:street": "Špičnik",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@vina-serbinek.si",
+    "name": "Vina Šerbinek",
+    "phone": "+386 2 65 64 901",
+    "website": "https://www.vina-serbinek.si/en/wine-from-the-heart/"
+  }
+},
+{
+  "type": "way",
+  "id": 220093642,
+  "center": {
+    "lat": 46.5718307,
+    "lon": 15.6073210
+  },
+  "tags": {
+    "addr:city": "Kamnica",
+    "addr:housename": "Vinogradništvo Ravnjak",
+    "addr:housenumber": "59",
+    "addr:postcode": "2351",
+    "addr:street": "Pod vinogradi",
+    "building": "yes",
+    "name": "Ravnjak",
+    "source": "GURS",
+    "source:date": "2015-04-29",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 332172165,
+  "center": {
+    "lat": 46.5486589,
+    "lon": 15.5886695
+  },
+  "tags": {
+    "addr:city": "Limbuš",
+    "addr:housenumber": "4",
+    "addr:postcode": "2341",
+    "addr:street": "Hrastje",
+    "building": "yes",
+    "contact:email": "info@somian.si",
+    "contact:facebook": "https://www.facebook.com/Somian-Hi%C5%A1a-Vina-356015264517599",
+    "contact:mobile": "+386 41 354 075",
+    "craft": "winery",
+    "name": "Hiša Somian"
+  }
+},
+{
+  "type": "way",
+  "id": 355558988,
+  "center": {
+    "lat": 46.6655304,
+    "lon": 16.0007638
+  },
+  "tags": {
+    "addr:city": "Gornja Radgona",
+    "addr:housenumber": "41",
+    "addr:postcode": "9250",
+    "addr:street": "Ljutomerska cesta",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Omega"
+  }
+},
+{
+  "type": "way",
+  "id": 377821311,
+  "center": {
+    "lat": 46.7773163,
+    "lon": 16.0049552
+  },
+  "tags": {
+    "building": "hotel",
+    "contact:mobile": "+38641623125",
+    "craft": "winery",
+    "name": "Vina Gjerkeš",
+    "operator": "Leon Gjerkeš",
+    "phone": "+38625588620",
+    "ref:gurs:sta_sid": "34481743",
+    "website": "http://www.vina-gjerkes.com"
+  }
+},
+{
+  "type": "way",
+  "id": 393001976,
+  "center": {
+    "lat": 46.6766191,
+    "lon": 15.9255992
+  },
+  "tags": {
+    "building": "yes",
+    "construction_date": "1973",
+    "contact:phone": "+38641 768 026",
+    "craft": "winery",
+    "email": "steyer.vina@siol.net",
+    "phone": "+386 2 569 14 66",
+    "ref:gurs:sta_sid": "23259716",
+    "website": "http://www.steyer.si/index.php"
+  }
+},
+{
+  "type": "way",
+  "id": 393025619,
+  "center": {
+    "lat": 46.6741676,
+    "lon": 15.9634992
+  },
+  "tags": {
+    "addr:city": "Gornja Radgona",
+    "addr:housenumber": "41a",
+    "addr:postcode": "9250",
+    "addr:street": "Hercegovščak",
+    "building": "yes",
+    "contact:phone": "041716527",
+    "craft": "winery",
+    "email": "info@f-p.si",
+    "name": "Hiša penin Frangež",
+    "ref:gurs:hs_mid": "19130053",
+    "ref:gurs:sta_sid": "23260354"
+  }
+},
+{
+  "type": "way",
+  "id": 396571764,
+  "center": {
+    "lat": 46.6649333,
+    "lon": 16.3233218
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tatjana & ViktorPivar",
+    "ref:gurs:sta_sid": "23271298"
+  }
+},
+{
+  "type": "way",
+  "id": 397707876,
+  "center": {
+    "lat": 46.4891587,
+    "lon": 15.9729070
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinarstvo Toplak"
+  }
+},
+{
+  "type": "way",
+  "id": 413178588,
+  "center": {
+    "lat": 46.8048510,
+    "lon": 16.0118619
+  },
+  "tags": {
+    "addr:city": "Rogašovci",
+    "addr:housenumber": "44",
+    "addr:place": "Rogašovci",
+    "addr:postcode": "9262",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vina Maric"
+  }
+},
+{
+  "type": "way",
+  "id": 449104408,
+  "center": {
+    "lat": 46.0466962,
+    "lon": 15.2937225
+  },
+  "tags": {
+    "addr:city": "Sevnica",
+    "addr:country": "SI",
+    "addr:housenumber": "10",
+    "addr:postcode": "8290",
+    "addr:street": "Orešje nad Sevnico",
+    "building": "house",
+    "craft": "winery",
+    "name": "Vinska klet Mastnak",
+    "official_name": "Posestvo Krakovo - Vina Mastnak",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 462640466,
+  "center": {
+    "lat": 46.5155656,
+    "lon": 16.2823727
+  },
+  "tags": {
+    "addr:city": "Štrigova",
+    "addr:housenumber": "125",
+    "addr:street": "Banfi",
+    "building": "yes",
+    "check_date": "2026-09-03",
+    "craft": "winery",
+    "name": "Vinarija Kunčić",
+    "website": "https://www.vina-kuncic.hr/"
+  }
+},
+{
+  "type": "way",
+  "id": 491151414,
+  "center": {
+    "lat": 45.9762526,
+    "lon": 15.4465244
+  },
+  "tags": {
+    "addr:city": "Krško",
+    "addr:housenumber": "2",
+    "addr:postcode": "8270",
+    "addr:street": "Straža pri Krškem",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Hiša Frankinje",
+    "operator": "Vina Kerin",
+    "phone": "+38631306053",
+    "source": "GURS",
+    "source:date": "20030507",
+    "website": "https://www.vina-kerin.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 493390106,
+  "center": {
+    "lat": 46.5683341,
+    "lon": 15.6929566
+  },
+  "tags": {
+    "addr:city": "Malečnik",
+    "addr:housenumber": "3",
+    "addr:postcode": "2229",
+    "addr:street": "Vodole",
+    "building": "yes",
+    "contact:website": "https://malecnik.si/vinarstvo-in-vinotoc-mak/",
+    "craft": "winery",
+    "name": "Vinarstvo in vinotoč Mak"
+  }
+},
+{
+  "type": "way",
+  "id": 518782693,
+  "center": {
+    "lat": 46.5559162,
+    "lon": 16.2692509
+  },
+  "tags": {
+    "addr:city": "Črenšovci",
+    "addr:housenumber": "148",
+    "addr:postcode": "9232",
+    "addr:street": "Gornja Bistrica",
+    "building": "yes",
+    "contact:phone": "+386 41 421 252",
+    "craft": "winery",
+    "name": "Vina Krampač",
+    "operator": "Egon Krampač",
+    "ref:gurs:hs_mid": "12599811",
+    "ref:gurs:sta_sid": "23331460",
+    "source:addr:date": "1995-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 597373372,
+  "center": {
+    "lat": 45.8435460,
+    "lon": 13.7342888
+  },
+  "tags": {
+    "addr:city": "Komen",
+    "addr:housenumber": "62",
+    "addr:place": "Škrbina",
+    "addr:postcode": "6223",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kmetija Buntovi",
+    "name:en": "Winery Buntovi",
+    "name:sl": "Kmetija Buntovi",
+    "phone": "+386 31 867 632",
+    "source": "GURS",
+    "source_dat": "2023-08-18",
+    "website": "https://www.buntovi.si"
+  }
+},
+{
+  "type": "way",
+  "id": 621502087,
+  "center": {
+    "lat": 46.4188829,
+    "lon": 15.8734938
+  },
+  "tags": {
+    "craft": "winery",
+    "fixme": "cellar might be even bigger then here mapped\n\nHV: i have indicated the outer limits of the winery.. feel free to change the scope if you have more info..",
+    "layer": "-1",
+    "level": "-1",
+    "name": "Fürstova Hiša",
+    "old_name:de": "Weinkeller Ornig ehemals Fürst",
+    "old_name:de:description": "Vine cellar original family Fürst, later sold to family Ornig",
+    "old_name:de:end_date": "1945-08-02",
+    "old_name:de:note": "name before the compulsory acquisition of german property after 2.WW due to \"Potsdammer Abkommen\"",
+    "was:craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 621502088,
+  "center": {
+    "lat": 46.4200735,
+    "lon": 15.8736300
+  },
+  "tags": {
+    "addr:city": "Ptuj",
+    "addr:housenumber": "1",
+    "addr:postcode": "2250",
+    "addr:street": "Vinarski trg",
+    "craft": "winery",
+    "email": "info@ptujska-klet.si",
+    "fixme": "cellar might be even bigger then here mapped\nHV: Yes..the cellar is bigger - please indicate if you know the dimensions",
+    "layer": "-1",
+    "level": "-1",
+    "name": "Ptujska klet",
+    "old_name:de": "Weinkeller Ornig",
+    "old_name:de:end_date": "1945-08-02",
+    "old_name:de:note": "name before the compulsory acquisition of german property after 2.WW due to \"Potsdammer Abkommen\"",
+    "old_name:en": "Vine cellar of family Ornig",
+    "operator": "Ptujska klet vinarstvo d.o.o.",
+    "phone": "+386 2 787 98 10",
+    "website": "https://www.ptujska-klet.si/"
+  }
+},
+{
+  "type": "way",
+  "id": 684294618,
+  "center": {
+    "lat": 46.6456445,
+    "lon": 15.6921853
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 687618382,
+  "center": {
+    "lat": 46.5611229,
+    "lon": 15.6504589
+  },
+  "tags": {
+    "access": "yes",
+    "building:levels": "1",
+    "building:part": "cellar",
+    "craft": "winery",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "min_level": "-1",
+    "name": "Vinska klet VINAG",
+    "name:de": "Weinkeller VINAG",
+    "name:en": "Wine Cellar VINAG",
+    "name:fr": "Chais VINAG",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 731881088,
+  "center": {
+    "lat": 46.6671240,
+    "lon": 15.9801781
+  },
+  "tags": {
+    "addr:city": "Gornja Radgona",
+    "addr:country": "SI",
+    "addr:housenumber": "35",
+    "addr:postcode": "9250",
+    "addr:street": "Norički Vrh",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinska klet Kolarič",
+    "operator": "Kolarič",
+    "ref:gurs:hs_mid": "11613691",
+    "ref:gurs:sta_sid": "23260975"
+  }
+},
+{
+  "type": "way",
+  "id": 784000452,
+  "center": {
+    "lat": 46.6219430,
+    "lon": 16.0321150
+  },
+  "tags": {
+    "addr:city": "Radenci",
+    "addr:country": "SI",
+    "addr:housenumber": "21",
+    "addr:postcode": "9252",
+    "addr:street": "Paričjak",
+    "building": "house",
+    "craft": "winery",
+    "name": "Vinogradniška Hiša"
+  }
+},
+{
+  "type": "way",
+  "id": 881229383,
+  "center": {
+    "lat": 45.6474144,
+    "lon": 15.3171389
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Klet KZ Metlika"
+  }
+},
+{
+  "type": "way",
+  "id": 881229384,
+  "center": {
+    "lat": 45.6472820,
+    "lon": 15.3166222
+  },
+  "tags": {
+    "addr:city": "Metlika",
+    "addr:country": "SI",
+    "addr:housenumber": "68",
+    "addr:postcode": "8330",
+    "addr:street": "Cesta bratstva in enotnosti",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinoteka"
+  }
+},
+{
+  "type": "way",
+  "id": 937390884,
+  "center": {
+    "lat": 46.6828509,
+    "lon": 15.5882341
+  },
+  "tags": {
+    "building": "yes",
+    "contact:email": "info@ducalwines.com",
+    "contact:facebook": "https://www.facebook.com/p/Wine-Ducal-100047312263425/",
+    "contact:phone": "+386 41 413 087",
+    "craft": "winery",
+    "name": "Ducal Wines",
+    "website": "https://ducalwines.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1050837399,
+  "center": {
+    "lat": 46.4528593,
+    "lon": 16.2501078
+  },
+  "tags": {
+    "addr:city": "Kog",
+    "addr:housenumber": "31",
+    "addr:postcode": "2276",
+    "addr:street": "Lačaves",
+    "building": "house",
+    "craft": "winery",
+    "name": "Roka winery",
+    "ref:gurs:hs_mid": "13981655",
+    "ref:gurs:sta_sid": "23376748",
+    "website": "https://www.rokawinery.com/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1132019400,
+  "center": {
+    "lat": 45.9978921,
+    "lon": 15.6829844
+  },
+  "tags": {
+    "addr:city": "Bizeljsko",
+    "addr:housenumber": "32",
+    "addr:postcode": "8259",
+    "addr:street": "Brezovica",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Repnica Najger",
+    "phone": "+38641204876"
+  }
+},
+{
+  "type": "way",
+  "id": 1205416350,
+  "center": {
+    "lat": 46.6482409,
+    "lon": 15.5746301
+  },
+  "tags": {
+    "addr:city": "Zgornja Kungota",
+    "addr:housenumber": "8",
+    "addr:postcode": "2201",
+    "addr:street": "Grušena",
+    "building": "yes",
+    "contact:email": "info@vinovracko.si",
+    "contact:phone": "031 707 656",
+    "contact:website": "https://vinovracko.si/",
+    "craft": "winery",
+    "name": "Vino Vračko",
+    "source": "GURS orthophoto;survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1227669856,
+  "center": {
+    "lat": 46.6676119,
+    "lon": 16.3211060
+  },
+  "tags": {
+    "building": "warehouse",
+    "construction_date": "2021",
+    "craft": "winery",
+    "internet_access": "wlan",
+    "name": "Countess Emiliana",
+    "ref:gurs:sta_sid": "38415945",
+    "website": "https://www.countess-emiliana.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1278285762,
+  "center": {
+    "lat": 45.9270006,
+    "lon": 13.7443854
+  },
+  "tags": {
+    "building": "yes",
+    "construction_date": "1980",
+    "craft": "winery",
+    "ref:gurs:sta_sid": "25040004",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS"
+  }
+},
+{
+  "type": "way",
+  "id": 1292177565,
+  "center": {
+    "lat": 46.6768231,
+    "lon": 15.9258549
+  },
+  "tags": {
+    "addr:city": "Apače",
+    "addr:housenumber": "10",
+    "addr:postcode": "9253",
+    "addr:street": "Plitvica",
+    "building": "yes",
+    "construction_date": "1960",
+    "contact:phone": "+38641 768 026",
+    "craft": "winery",
+    "email": "steyer.vina@siol.net",
+    "name": "Styer hiša dišečega traminca",
+    "phone": "+386 2 569 14 66",
+    "ref:gurs:hs_mid": "11617395",
+    "ref:gurs:sta_sid": "23259718",
+    "website": "http://www.steyer.si/index.php"
+  }
+},
+{
+  "type": "way",
+  "id": 1292177566,
+  "center": {
+    "lat": 46.6767329,
+    "lon": 15.9253098
+  },
+  "tags": {
+    "building": "yes",
+    "construction_date": "2001",
+    "craft": "winery",
+    "email": "steyer.vina@siol.net",
+    "ref:gurs:sta_sid": "31248205"
+  }
+},
+{
+  "type": "way",
+  "id": 1317499921,
+  "center": {
+    "lat": 46.3118727,
+    "lon": 15.8067725
+  },
+  "tags": {
+    "addr:city": "Žetale",
+    "addr:country": "SI",
+    "addr:housenumber": "38",
+    "addr:postcode": "2287",
+    "addr:street": "Kočice",
+    "building": "farm",
+    "contact:mobile": "+38641963411",
+    "craft": "winery",
+    "image": "https://i.imgur.com/Hr07xze.jpg",
+    "name": "Kmetija Ber",
+    "note": "Pridelava domačih sokov",
+    "operator": "Ivan Ber",
+    "ref:gurs:hs_mid": "21070564",
+    "ref:gurs:sta_sid": "33910854"
+  }
+},
+{
+  "type": "way",
+  "id": 1346224598,
+  "center": {
+    "lat": 46.4567292,
+    "lon": 16.1641497
+  },
+  "tags": {
+    "addr:city": "Ivanjkovci",
+    "addr:housenumber": "44",
+    "addr:postcode": "2259",
+    "addr:street": "Mihalovci",
+    "building": "yes",
+    "construction_date": "1991",
+    "craft": "winery",
+    "name": "Vina Slavinec",
+    "ref:gurs:hs_mid": "13988935",
+    "ref:gurs:sta_sid": "23374517"
+  }
+},
+{
+  "type": "way",
+  "id": 1346227911,
+  "center": {
+    "lat": 46.4627820,
+    "lon": 16.1529923
+  },
+  "tags": {
+    "addr:city": "Ivanjkovci",
+    "addr:housenumber": "66",
+    "addr:postcode": "2259",
+    "addr:street": "Ivanjkovci",
+    "building": "yes",
+    "construction_date": "1980",
+    "craft": "winery",
+    "operator": "Kociper Simon",
+    "ref:gurs:hs_mid": "13976856",
+    "ref:gurs:sta_sid": "23374307"
+  }
+},
+{
+  "type": "way",
+  "id": 1346355558,
+  "center": {
+    "lat": 46.4597066,
+    "lon": 16.1454962
+  },
+  "tags": {
+    "addr:city": "Ivanjkovci",
+    "addr:housenumber": "47",
+    "addr:postcode": "2259",
+    "addr:street": "Stanovno",
+    "building": "house",
+    "construction_date": "1962",
+    "contact:phone": "+38641880208",
+    "craft": "winery",
+    "name": "VINA GORJAK",
+    "operator": "Gorjak Andrej",
+    "ref:gurs:hs_mid": "14015507",
+    "ref:gurs:sta_sid": "23374102"
+  }
+},
+{
+  "type": "way",
+  "id": 1347349306,
+  "center": {
+    "lat": 45.8397992,
+    "lon": 13.9336714
+  },
+  "tags": {
+    "addr:city": "Vipava",
+    "addr:housenumber": "48",
+    "addr:postcode": "5271",
+    "addr:street": "Slap",
+    "building": "house",
+    "craft": "winery",
+    "email": "info@rondic.si",
+    "name": "Hiša vin Rondič",
+    "name:en": "Rondič Wine House",
+    "operator": "Peter Rondič",
+    "phone": "+386 5 3645 751;+386 31 459 330;+386 31 459 330",
+    "shop": "alcohol",
+    "source:addr": "GURS",
+    "website": "https://www.rondic.si/"
+  }
+},
+{
+  "type": "way",
+  "id": 1349146778,
+  "center": {
+    "lat": 46.7770495,
+    "lon": 16.0049097
+  },
+  "tags": {
+    "addr:city": "Rogašovci",
+    "addr:housenumber": "49",
+    "addr:postcode": "9262",
+    "addr:street": "Fikšinci",
+    "building": "yes",
+    "construction_date": "1925",
+    "contact:mobile": "+38641 623125",
+    "craft": "winery",
+    "name": "Vina Gjerkeš",
+    "operator": "Leon Gjerkeš",
+    "phone": "+386 2 5588620",
+    "ref:gurs:hs_mid": "13454485",
+    "ref:gurs:sta_sid": "23226571",
+    "website": "http://www.vina-gjerkes.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1349146821,
+  "center": {
+    "lat": 46.7899537,
+    "lon": 16.0030834
+  },
+  "tags": {
+    "addr:city": "Rogašovci",
+    "addr:housenumber": "17",
+    "addr:postcode": "9262",
+    "addr:street": "Fikšinci",
+    "amenity": "restaurant",
+    "building": "yes",
+    "construction_date": "1928",
+    "craft": "winery",
+    "cuisine": "regional",
+    "name": "Vinotoč Stesl",
+    "name:de": "Buschenschank Stesl",
+    "ref:gurs:hs_mid": "13454116",
+    "ref:gurs:sta_sid": "23227228"
+  }
+},
+{
+  "type": "way",
+  "id": 1420238269,
+  "center": {
+    "lat": 45.6550614,
+    "lon": 15.3302739
+  },
+  "tags": {
+    "addr:city": "Metlika",
+    "addr:housenumber": "7",
+    "addr:postcode": "8330",
+    "addr:street": "Čurile",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pečarič",
+    "operator": "Martin Pečarič",
+    "ref:gurs:hs_mid": "13333963",
+    "website": "https://pecaric.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 17610358,
+  "center": {
+    "lat": 45.9923098,
+    "lon": 13.5191443
+  },
+  "tags": {
+    "building": "yes",
+    "construction_date": "2023",
+    "craft": "winery",
+    "name": "Trifolium winery",
+    "ref:gurs:sta_sid": "100000008717",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

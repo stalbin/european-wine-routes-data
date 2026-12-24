@@ -1,0 +1,273 @@
+{
+ "https://www.erdevikestate.com/": {
+  "status": "ok",
+  "ord": 2281
+ },
+ "https://vinarijarankovic.com/": {
+  "status": "ok",
+  "ord": 779
+ },
+ "https://www.facebook.com/Salaš-Vinska-kuća-Brestovački-Erdevik-2067135780241746": {
+  "status": "andras"
+ },
+ "https://100women.wine/": {
+  "status": "ok",
+  "ord": 532,
+  "provningssida": "https://100women.wine/zakazite-degustaciju.html",
+  "provning": "degustaciju",
+  "utdrag": "zakaa3⁄4ite degustaciju vina | vinarija 100 a3⁄4ena vele polje"
+ },
+ "https://mccvino.com/": {
+  "status": "ok",
+  "ord": 210
+ },
+ "https://despotika.rs/": {
+  "status": "ok",
+  "ord": 228
+ },
+ "http://www.milijanjelic.com/": {
+  "status": "ok",
+  "ord": 136,
+  "provning": "tasting room",
+  "utdrag": "our story the estate our wines tasting room restaurant news & events contact",
+  "provningssida": "http://www.milijanjelic.com/en/tasting-room/"
+ },
+ "http://www.vinarijakomuna.rs": {
+  "status": "ok",
+  "ord": 280
+ },
+ "https://vinarijamagaza.com/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://maurer.rs": {
+  "status": "ok",
+  "ord": 588,
+  "provningssida": "https://maurer.rs/en/blog/article/grand-tasting-belgrade-2332019/6",
+  "provning": "tasting",
+  "utdrag": "ilac uz ulaznicu dobija katalog s opisom svih vina na grand tasting 2019, vinsku casu i apoene u vrednosti od 2.000 dinara, svo"
+ },
+ "https://sokolovzamak.rs/en/": {
+  "status": "ok",
+  "ord": 595,
+  "provningssida": "https://sokolovzamak.rs/category/degustacija-vina/",
+  "provning": "degustacija",
+  "utdrag": "sokolov zamak vinarija - degustacija vina 2026"
+ },
+ "https://www.krstacica.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.podrumradovanovic.rs": {
+  "status": "ok",
+  "ord": 341
+ },
+ "https://www.podrum-acanski.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.sapat.rs/": {
+  "status": "ok",
+  "ord": 3173
+ },
+ "https://www.trimedjeioblak.com/": {
+  "status": "ok",
+  "ord": 2007,
+  "provning": "degustacije",
+  "utdrag": "a¡tu vinograda van naselja, uz dozu luksuza u vidu bazena i degustacije premijum vina. rezervacije za smea¡taj moa3⁄4ete izvra¡iti",
+  "bokning": "rezerv"
+ },
+ "https://www.janucic.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vimmid.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.quetwine.com/": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://www.belobrdo.com/": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "http://www.podrum-miljevic.co.rs/": {
+  "status": "ok",
+  "ord": 143
+ },
+ "https://www.francuskavinarija.com/": {
+  "status": "ok",
+  "ord": 1487
+ },
+ "https://www.vinarijabrindza.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://vinarijaverkat.com": {
+  "status": "ok",
+  "ord": 210
+ },
+ "https://www.mackovpodrum.co.rs/": {
+  "status": "ok",
+  "ord": 987,
+  "provningssida": "https://www.mackovpodrum.co.rs/degustacije-i-posete/",
+  "provning": "degustacije",
+  "utdrag": "degustacije i posete - mackov podrum | vinogradi i vinarija | irig"
+ },
+ "https://www.vinarija-mrdjanin.rs/": {
+  "status": "ok",
+  "ord": 38
+ },
+ "https://www.vinarijadzervin.rs": {
+  "status": "ok",
+  "ord": 1114
+ },
+ "https://www.vinarijadumo.rs/": {
+  "status": "ok",
+  "ord": 410
+ },
+ "https://www.bukovo.edu.rs/": {
+  "status": "ok",
+  "ord": 1928
+ },
+ "https://www.vinarijakm.rs/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarijamitrovic.com/": {
+  "status": "ok",
+  "ord": 395
+ },
+ "https://www.vinarijapetra.com/": {
+  "status": "ok",
+  "ord": 1056
+ },
+ "https://www.vinarijapodrumdanguba.rs/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.mataljvinarija.rs/": {
+  "status": "ok",
+  "ord": 466,
+  "provningssida": "https://www.mataljvinarija.rs/degustacija.html",
+  "provning": "degustacija",
+  "utdrag": "vina podrum vinogradi media degustacija kontakt"
+ },
+ "https://klinockiwine.rs/": {
+  "status": "ok",
+  "ord": 369,
+  "provningssida": "https://klinockiwine.rs/degustacija-vina/",
+  "provning": "degustacija",
+  "utdrag": "degustacija vina - klinocki wine",
+  "pris": "dovoljili sve zaheteve dragim nasim gostima. osnovni paket 10€ po osobi prezentaci"
+ },
+ "https://www.vinarijadulka.rs/": {
+  "status": "ok",
+  "ord": 1094
+ },
+ "https://www.vinarijastojanovic.rs/": {
+  "status": "ok",
+  "ord": 514
+ },
+ "https://www.vinarijavirtus.rs/": {
+  "status": "ok",
+  "ord": 379
+ },
+ "https://www.vinarijazvonkobogdan.com/en": {
+  "status": "ok",
+  "ord": 62,
+  "provning": "winery tour",
+  "utdrag": "winery wines terroir online sale winery tour awards zvonko bogdan homested of zvonko b",
+  "provningssida": "https://www.vinarijazvonkobogdan.com/en/winery-tour",
+  "bokning": "booking",
+  "pris": "nds, fresh grapes,a mix of seasonal fruits, baget price: 9.600,00 rsd per person the o"
+ },
+ "https://www.vinarijabajilo.rs/": {
+  "status": "ok",
+  "ord": 334
+ },
+ "https://www.vinarijaaven.rs/": {
+  "status": "ok",
+  "ord": 2338
+ },
+ "https://www.vinarijakis.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://podrumsukac.rs/": {
+  "status": "ok",
+  "ord": 370
+ },
+ "https://www.vinogradiurosevic.rs/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vinarija-acumincum.com/": {
+  "status": "ok",
+  "ord": 907,
+  "provningssida": "https://www.vinarija-acumincum.com/degustacija-vina/",
+  "provning": "degustacija",
+  "utdrag": "degustacija vina – vinarija acumincum",
+  "pris": "a 1500 rsd porucite 2013. bonvivan cabernet sauvignon cena 2500 rsd porucite iskusite j"
+ },
+ "https://www.manufakturaspasic.com/": {
+  "status": "ok",
+  "ord": 322
+ },
+ "https://www.djurdjic.rs/": {
+  "status": "ok",
+  "ord": 136
+ },
+ "https://www.vinarijakovacevic.com/": {
+  "status": "ok",
+  "ord": 1169,
+  "provning": "degustacija",
+  "utdrag": "vinska kuca restoran online rezervacije degustacija event centar kovacevic 3d tura nas tim nas ti",
+  "provningssida": "https://vinarijakovacevic.com/degustacija/",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarijatrivanovic.rs/": {
+  "status": "ok",
+  "ord": 1043,
+  "provningssida": "https://vinarijatrivanovic.rs/posete-vinariji/",
+  "provning": "degustacija",
+  "utdrag": "slanina, barena jaja, sir i hleb) 1.750rsd / osobi ili b. degustacija 5 vina (optimus, pinot grigio, lex rose, chardonnay barik",
+  "pris": "gustacioni tanjir (sunka, slanina, barena jaja, sir i hleb) 1.750rsd / osobi ili b. de"
+ },
+ "https://www.dvasunca.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarija-in.rs/": {
+  "status": "ok",
+  "ord": 110
+ },
+ "https://www.museumzivanovic.com/": {
+  "status": "ok",
+  "ord": 349
+ },
+ "https://www.vinarijareljic.com/": {
+  "status": "ok",
+  "ord": 193
+ },
+ "https://www.vinarijatonkovic.com/": {
+  "status": "ok",
+  "ord": 544,
+  "provning": "degustaciju",
+  "utdrag": "zelite da zakazete degustaciju? popunite formu ispod i ubrzo cemo vas kontaktira"
+ },
+ "https://www.vinum.rs/": {
+  "status": "ok",
+  "ord": 304
+ },
+ "https://www.vinarijadeuric.com/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.vindulo.com/home.html/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ }
+}

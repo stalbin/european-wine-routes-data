@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# Datakedjan: stora eller tillfälliga filer stannar på den lokala datorn och i jobbets maskin
+/datakedja/cache/sidor/
+/datakedja/cache/insamling/
+/datakedja/cache/*.log
+/datakedja/cache/provning_*_v*.json
+/datakedja/cache/sa.json
+/datakedja/ut/
+/app/vingardar.json

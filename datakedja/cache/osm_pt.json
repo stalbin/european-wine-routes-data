@@ -1,0 +1,4147 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:36:20Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1799575752,
+  "lat": 40.6425880,
+  "lon": -8.6539625,
+  "tags": {
+    "addr:country": "PT",
+    "addr:housenumber": "20",
+    "addr:street": "Rua dos Mercadores",
+    "craft": "winery",
+    "name": "Faros"
+  }
+},
+{
+  "type": "node",
+  "id": 2596027627,
+  "lat": 38.8540313,
+  "lon": -7.6079581,
+  "tags": {
+    "addr:city": "Estremoz",
+    "addr:housename": "Quinta da Esperança",
+    "addr:postcode": "7100-145",
+    "craft": "winery",
+    "name": "Quinta da Esperança",
+    "note": "\"Encostas de Estremoz” wines are produced from the Quinta da Esperança vineyards in the Alentejo.",
+    "place": "farm",
+    "website": "https://grandesescolhas.com/pesquisa-de-vinhos/quinta-da-esperanca-4/"
+  }
+},
+{
+  "type": "node",
+  "id": 2613846270,
+  "lat": 41.3274095,
+  "lon": -8.1513440,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta da Lixa"
+  }
+},
+{
+  "type": "node",
+  "id": 3441562743,
+  "lat": 37.1305532,
+  "lon": -8.6847495,
+  "tags": {
+    "craft": "winery",
+    "name": "Monte da Casteleja",
+    "operator": "Guillaume Leroux"
+  }
+},
+{
+  "type": "node",
+  "id": 3705842167,
+  "lat": 32.6477880,
+  "lon": -16.9106637,
+  "tags": {
+    "addr:city": "Funchal",
+    "addr:housenumber": "28",
+    "addr:street": "Avenida Arriaga",
+    "check_date": "2025-10-10",
+    "craft": "winery",
+    "name": "Blandy's",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 3760903209,
+  "lat": 38.2480579,
+  "lon": -7.8999100,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3760903210,
+  "lat": 38.2481232,
+  "lon": -7.8996901,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3760903211,
+  "lat": 38.2495310,
+  "lon": -7.8984687,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3781529662,
+  "lat": 41.1338250,
+  "lon": -8.3801642,
+  "tags": {
+    "craft": "winery",
+    "name": "Wine bar Casa da Viúva"
+  }
+},
+{
+  "type": "node",
+  "id": 3902266594,
+  "lat": 39.1515153,
+  "lon": -8.9184513,
+  "tags": {
+    "craft": "winery",
+    "name": "SIVAC"
+  }
+},
+{
+  "type": "node",
+  "id": 4348623097,
+  "lat": 40.9553244,
+  "lon": -8.6549620,
+  "tags": {
+    "addr:city": "Esmoriz",
+    "addr:country": "PT",
+    "addr:housenumber": "166",
+    "addr:postcode": "3885-402",
+    "addr:street": "Avenida da Barrinha",
+    "check_date": "2025-05-17",
+    "check_date:currency:XBT": "2025-05-17",
+    "contact:facebook": "ptwinehouse",
+    "contact:instagram": "ptwinehouse",
+    "craft": "winery",
+    "currency:XBT": "yes",
+    "email": "info@ptwinehouse.com",
+    "name": "PT WineHouse",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+351 9256 10103",
+    "roof:colour": "#FF6633",
+    "roof:material": "roof_tiles",
+    "survey:date": "2024-04-10",
+    "website": "https://ptwinehouse.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4378168983,
+  "lat": 41.1818775,
+  "lon": -7.5328112,
+  "tags": {
+    "name": "Quinta das Carvalhas",
+    "place": "farm",
+    "tourism": "wine_cellar",
+    "wikidata": "Q88609591",
+    "wikimedia_commons": "Category:Quinta das Carvalhas"
+  }
+},
+{
+  "type": "node",
+  "id": 4411417990,
+  "lat": 41.1380237,
+  "lon": -8.6109786,
+  "tags": {
+    "addr:housenumber": "344",
+    "addr:postcode": "4400-111",
+    "addr:street": "Avenida de Diogo Leite",
+    "charge": "12 EUR",
+    "fee": "yes",
+    "name": "Cálem",
+    "name:en": "Cálem",
+    "name:pt": "Cálem",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+351916113451",
+    "shop": "alcohol",
+    "toilets:wheelchair": "yes",
+    "tourism": "wine_cellar",
+    "website": "https://calem.pt/",
+    "wheelchair": "yes",
+    "wikidata": "Q76947447",
+    "wikimedia_commons": "Category:Calém wine cellars"
+  }
+},
+{
+  "type": "node",
+  "id": 4674547513,
+  "lat": 37.1232458,
+  "lon": -8.2804543,
+  "tags": {
+    "craft": "winery",
+    "name": "Adega do Cantor",
+    "operator": "Cliff Richard"
+  }
+},
+{
+  "type": "node",
+  "id": 4751054356,
+  "lat": 41.1844207,
+  "lon": -7.6875538,
+  "tags": {
+    "check_date": "2024-12-18",
+    "craft": "winery",
+    "name": "Adega do Rosca",
+    "operator": "Coimbra de Mattos, Lda."
+  }
+},
+{
+  "type": "node",
+  "id": 4924697822,
+  "lat": 41.1369095,
+  "lon": -8.6192930,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "70",
+    "addr:postcode": "4400-082",
+    "addr:street": "Avenida Ramos Pinto",
+    "charge": "23 EUR",
+    "fee": "yes",
+    "mobile": "+351 937 850 335",
+    "name": "Caves Ferreira",
+    "name:en": "Ferreira Cellars",
+    "name:pt": "Caves Ferreira",
+    "opening_hours": "Mo-Su 10:00-12:30,14:00-18:00",
+    "phone": "+351 223 746 106;+351 223 746 107;+351 223 746 108",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://portoferreira.com/port-cellars"
+  }
+},
+{
+  "type": "node",
+  "id": 5041795491,
+  "lat": 38.7936024,
+  "lon": -9.4607455,
+  "tags": {
+    "craft": "winery",
+    "name": "Casal Santa Maria",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5413549401,
+  "lat": 38.5589553,
+  "lon": -7.8389337,
+  "tags": {
+    "craft": "winery",
+    "name": "Herdade da Fonte Coberta"
+  }
+},
+{
+  "type": "node",
+  "id": 5413549402,
+  "lat": 38.5434077,
+  "lon": -7.8697362,
+  "tags": {
+    "craft": "winery",
+    "name": "Monte de Pinheiros"
+  }
+},
+{
+  "type": "node",
+  "id": 5499424124,
+  "lat": 41.1367974,
+  "lon": -8.6140068,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "10",
+    "addr:postcode": "4400-111",
+    "addr:street": "Rua de França",
+    "craft": "winery",
+    "description": "Winecellar Portwine",
+    "name": "Augusto's",
+    "opening_hours": "Mo-Su 11:00-18:00",
+    "operator": "Augusto's",
+    "phone": "+351 223 190 614",
+    "tourism": "wine_cellar",
+    "website": "http://portoaugustos.pt/site/"
+  }
+},
+{
+  "type": "node",
+  "id": 5609935151,
+  "lat": 38.7407161,
+  "lon": -9.4030289,
+  "tags": {
+    "addr:street": "Rua Terceira Idade",
+    "addr:unit": "211",
+    "craft": "winery",
+    "name": "Adega Quintinha"
+  }
+},
+{
+  "type": "node",
+  "id": 5711614118,
+  "lat": 41.1327122,
+  "lon": -8.6011141,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "314",
+    "addr:postcode": "4431-952",
+    "addr:street": "Rua Azevedo Magalhães",
+    "craft": "winery",
+    "name": "Real Companhia Velha",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+351 22 377 5100",
+    "website": "https://www.realcompanhiavelha.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 5801792676,
+  "lat": 38.6407503,
+  "lon": -7.7400288,
+  "tags": {
+    "addr:city": "São Miguel de Machede",
+    "addr:housename": "Herdade da Pimenta",
+    "addr:postcode": "7005-752",
+    "craft": "winery",
+    "description": "Casa Agrícola Alexandre Relvas - Herdade de São Miguel, one of Alentejo's main wineries, exporting wines from Portugal to over 30 countries worldwide.",
+    "name": "Casa Relvas",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "Casa Agrícola Alexandre Relvas",
+    "phone": "+351 266 988 034",
+    "tourism": "attraction",
+    "website": "http://www.herdadesaomiguel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5823781695,
+  "lat": 42.0975865,
+  "lon": -8.3098714,
+  "tags": {
+    "addr:city": "Alvaredo",
+    "addr:postcode": "4960-010",
+    "craft": "winery",
+    "name": "Quinta de Soalheiro",
+    "name:en": "Soalheiro vineyard",
+    "phone": "+351251416769",
+    "tourism": "attraction",
+    "website": "https://www.soalheiro.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5960996831,
+  "lat": 41.1188645,
+  "lon": -7.9888121,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta de Covela",
+    "website": "https://www.covela.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 6410386495,
+  "lat": 38.6481389,
+  "lon": -8.2938756,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6441649102,
+  "lat": 39.1114870,
+  "lon": -7.8693826,
+  "tags": {
+    "addr:city": "Benavila",
+    "addr:housenumber": "1",
+    "addr:postcode": "7480-228",
+    "addr:street": "Travessa Abreu Callado",
+    "craft": "winery",
+    "name": "Fundação Abreu Callado",
+    "office": "foundation",
+    "phone": "+351 242 430 000"
+  }
+},
+{
+  "type": "node",
+  "id": 6535432837,
+  "lat": 41.0886939,
+  "lon": -6.8084246,
+  "tags": {
+    "craft": "winery",
+    "description": "Vente de vins"
+  }
+},
+{
+  "type": "node",
+  "id": 6647149301,
+  "lat": 41.9226451,
+  "lon": -8.4542145,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7598114635,
+  "lat": 38.8480979,
+  "lon": -7.4611363,
+  "tags": {
+    "addr:housename": "Monte Novo do Jardim",
+    "addr:locality": "Orada-Borba",
+    "addr:postcode": "7150-306",
+    "contact:mobile": "+351 965 809 009",
+    "craft": "winery",
+    "email": "info@cardeira.pt",
+    "fax": "+351 268 840 278",
+    "name": "Herdade da Cardeira",
+    "name:en": "Cardeira",
+    "name:pt": "Herdade da Cardeira",
+    "phone": "+351 268 802 174",
+    "product": "wine;olive_oil",
+    "url": "https://www.instagram.com/cardeira_pt/",
+    "website": "https://www.cardeira.pt",
+    "wikidata": "Q96109031"
+  }
+},
+{
+  "type": "node",
+  "id": 7847072590,
+  "lat": 40.3337025,
+  "lon": -7.8682775,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7909036386,
+  "lat": 41.1968448,
+  "lon": -7.5291230,
+  "tags": {
+    "contact:email": "info@quintadojalloto.pt",
+    "contact:phone": "+351 254 011 749",
+    "craft": "winery",
+    "name": "Quinta do Jalloto",
+    "place": "farm",
+    "website": "https://www.quintadojalloto.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 7969590922,
+  "lat": 41.1936022,
+  "lon": -7.5523604,
+  "tags": {
+    "addr:postcode": "5085-245",
+    "addr:street": "EN 323",
+    "craft": "winery",
+    "name": "Quinta da Eira Velha",
+    "place": "farm",
+    "wikidata": "Q99195016",
+    "wikimedia_commons": "Category:Quinta da Eira Velha"
+  }
+},
+{
+  "type": "node",
+  "id": 7978979131,
+  "lat": 41.1904233,
+  "lon": -7.5494555,
+  "tags": {
+    "addr:street": "EM 590",
+    "craft": "winery",
+    "name": "Quinta da Foz",
+    "place": "farm",
+    "postal_code": "5085-242",
+    "wikidata": "Q88841220",
+    "wikimedia_commons": "Category:Quinta da Foz"
+  }
+},
+{
+  "type": "node",
+  "id": 8003868416,
+  "lat": 41.2005770,
+  "lon": -7.5609650,
+  "tags": {
+    "addr:street": "EN 323",
+    "craft": "winery",
+    "name": "Quinta da Casa Nova",
+    "place": "farm",
+    "postal_code": "5085-244",
+    "wikidata": "Q99542758",
+    "wikimedia_commons": "Category:Quinta da Casa Nova"
+  }
+},
+{
+  "type": "node",
+  "id": 8007439835,
+  "lat": 41.1935055,
+  "lon": -7.5490342,
+  "tags": {
+    "addr:street": "EM 590",
+    "craft": "winery",
+    "name": "Quinta do Sagrado",
+    "place": "farm",
+    "postal_code": "5085-243",
+    "wikidata": "Q99439477",
+    "wikimedia_commons": "Category:Quinta do Sagrado"
+  }
+},
+{
+  "type": "node",
+  "id": 8067130421,
+  "lat": 41.1982345,
+  "lon": -7.5556274,
+  "tags": {
+    "addr:street": "EN 323",
+    "craft": "winery",
+    "name": "Quinta dos Gaviões",
+    "place": "farm",
+    "postal_code": "5085-245",
+    "wikidata": "Q99439111",
+    "wikimedia_commons": "Category:Quinta dos Gaviões"
+  }
+},
+{
+  "type": "node",
+  "id": 8072902484,
+  "lat": 41.2010458,
+  "lon": -7.5628962,
+  "tags": {
+    "addr:street": "EN 323",
+    "craft": "winery",
+    "name": "Quinta do Carvalhal",
+    "place": "farm",
+    "postal_code": "5085-244",
+    "wikidata": "Q99548813",
+    "wikimedia_commons": "Category:Quinta do Carvalhal"
+  }
+},
+{
+  "type": "node",
+  "id": 8346098924,
+  "lat": 38.2485458,
+  "lon": -7.8993766,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 8409215279,
+  "lat": 40.0600633,
+  "lon": -8.3928500,
+  "tags": {
+    "addr:city": "Podentes",
+    "addr:housenumber": "80",
+    "addr:postcode": "3230-529",
+    "addr:street": "Rua do Paço",
+    "craft": "winery",
+    "name": "Adega Monte Formigão",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "opening_hours:covid19": "restricted",
+    "phone": "+351 963 419 729"
+  }
+},
+{
+  "type": "node",
+  "id": 8421198990,
+  "lat": 38.5689592,
+  "lon": -8.9137691,
+  "tags": {
+    "addr:housenumber": "66",
+    "addr:postcode": "2950-298",
+    "addr:street": "Rua Doutor Bernardo Teixeira Botelho",
+    "craft": "winery",
+    "name": "Adega Camolas",
+    "website": "https://adegacamolas.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 8645434487,
+  "lat": 41.3915554,
+  "lon": -8.4891741,
+  "tags": {
+    "addr:city": "Antas e Abade de Vermoim",
+    "addr:housenumber": "710",
+    "addr:postcode": "4770-014",
+    "addr:street": "Rua 25 de Abril",
+    "craft": "winery",
+    "name": "Somidol -Sociedade Vinícola"
+  }
+},
+{
+  "type": "node",
+  "id": 8865677696,
+  "lat": 39.0169997,
+  "lon": -7.8548032,
+  "tags": {
+    "craft": "winery",
+    "name": "Herdade Fonte Paredes"
+  }
+},
+{
+  "type": "node",
+  "id": 8984970718,
+  "lat": 41.1390950,
+  "lon": -8.6089599,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "1",
+    "addr:postcode": "4400-111",
+    "addr:street": "Largo Dom Luís I",
+    "alt_name": "Burmester Wine Cellars;Caves Burmester",
+    "charge": "13 EUR",
+    "email": "visitas.burmester@sogevinus.com",
+    "fee": "yes",
+    "name": "Burmester",
+    "name:en": "Burmester's cellars",
+    "name:pt": "Caves Burmester",
+    "opening_hours": "Apr-Oct: Mo-Su 10:00-13:00, 14:00-19:00; Nov-Mar: Mo-Su 10:00-13:00, 14:00-18:00; Dec 25, Jan 1 off",
+    "phone": "+351 913 288 994",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://burmester.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 9048058924,
+  "lat": 41.2675983,
+  "lon": -7.6983366,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "Lotes 23,24",
+    "addr:postcode": "5000-033",
+    "addr:street": "Regia Douro Park",
+    "craft": "winery",
+    "email": "office@wineandsoul.com",
+    "name": "Wine & Soul",
+    "office": "company",
+    "official_name": "Wine And Soul, Lda.",
+    "phone": "+351 254 738 076",
+    "website": "https://www.wineandsoul.com/pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 9048058925,
+  "lat": 41.2682788,
+  "lon": -7.6976701,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "Lote 34",
+    "addr:postcode": "5000-033",
+    "addr:street": "Regia Douro Park",
+    "craft": "winery",
+    "email": "geral@quintadovallado.com",
+    "name": "Quinta do Vallado",
+    "office": "company",
+    "official_name": "Quinta do Vallado - Sociedade Agrícola, Lda.",
+    "old_addr:housenumber": "Lotes 20,21",
+    "phone": "+351 254 323 147",
+    "website": "https://www.quintadovallado.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9048058936,
+  "lat": 41.2680973,
+  "lon": -7.6970474,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "Lote 29",
+    "addr:postcode": "5000-033",
+    "addr:street": "Regia Douro Park",
+    "craft": "winery",
+    "email": "menin@menin.pt",
+    "name": "Menin Wine Company",
+    "office": "company",
+    "official_name": "MWC, Lda.",
+    "phone": "+351 259 470 278",
+    "website": "https://menin.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 9048058937,
+  "lat": 41.2686957,
+  "lon": -7.6965587,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "Lote 31",
+    "addr:postcode": "5000-033",
+    "addr:street": "Regia Douro Park",
+    "craft": "winery",
+    "email": "geral@cortesdotua.pt",
+    "name": "Cortes do Tua",
+    "office": "company",
+    "official_name": "Cortes do Tua Wines, Lda.",
+    "phone": "+351 278 669 021",
+    "website": "https://cortesdotua.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 9098733524,
+  "lat": 39.1988846,
+  "lon": -7.8032765,
+  "tags": {
+    "craft": "winery",
+    "name": "Herdade Vale Barqueiros"
+  }
+},
+{
+  "type": "node",
+  "id": 9243946405,
+  "lat": 41.1558938,
+  "lon": -7.8949794,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 10216889351,
+  "lat": 38.5160283,
+  "lon": -8.9993416,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta da Califórnia"
+  }
+},
+{
+  "type": "node",
+  "id": 10255234914,
+  "lat": 42.0910524,
+  "lon": -8.3202259,
+  "tags": {
+    "addr:street": "Zona Industrial De Penso, Lt. 2 Ranhó, 4960-310, Portugal",
+    "contact:phone": "+351 251 096 157",
+    "contact:website": "http://www.anselmomendes.pt/",
+    "craft": "winery",
+    "name": "Anselmo Mendes Vinhos, Lda.",
+    "opening_hours": "Mo-Fr 08:30-17:30; PH closed"
+  }
+},
+{
+  "type": "node",
+  "id": 10291183919,
+  "lat": 41.1455485,
+  "lon": -7.7871222,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta dos Álamos"
+  }
+},
+{
+  "type": "node",
+  "id": 10738292525,
+  "lat": 41.1547029,
+  "lon": -7.1237672,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta do Vale Meão",
+    "place": "farm",
+    "wikidata": "Q76953518",
+    "wikimedia_commons": "Category:Quinta do Vale Meão"
+  }
+},
+{
+  "type": "node",
+  "id": 10811719162,
+  "lat": 41.1280957,
+  "lon": -7.5825367,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta da Padrela",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 10885477045,
+  "lat": 41.5221681,
+  "lon": -8.5950874,
+  "tags": {
+    "craft": "winery",
+    "name": "Adega Cooperativa de Barcelos"
+  }
+},
+{
+  "type": "node",
+  "id": 11045455858,
+  "lat": 38.1825267,
+  "lon": -7.5927549,
+  "tags": {
+    "craft": "winery",
+    "name": "Herdade do Sobroso"
+  }
+},
+{
+  "type": "node",
+  "id": 11287268419,
+  "lat": 41.2350466,
+  "lon": -7.5311244,
+  "tags": {
+    "addr:city": "Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas",
+    "addr:postcode": "5085-101",
+    "addr:street": "Lugar do Passadouro",
+    "craft": "winery",
+    "name": "Quinta do Passadouro Vinhos",
+    "phone": "+351 254 731 950"
+  }
+},
+{
+  "type": "node",
+  "id": 11406499798,
+  "lat": 41.1273232,
+  "lon": -8.6114419,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "170",
+    "addr:postcode": "4400-320",
+    "addr:street": "Rua Teixeira Lopes",
+    "contact:facebook": "https://www.facebook.com/quinta.daboeira",
+    "contact:instagram": "https://www.instagram.com/quintadaboeira/",
+    "contact:youtube": "https://www.youtube.com/channel/UCWDprkCHlb_HYHY3gn6F4qA",
+    "craft": "winery",
+    "mobile": "+351 924 246 759",
+    "name": "Quinta da Boeira",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+351 223 751 338",
+    "website": "https://www.quintadaboeira.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 11408632563,
+  "lat": 41.1328057,
+  "lon": -8.6164633,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "86",
+    "addr:postcode": "4431-901",
+    "addr:street": "Travessa do Barão de Forrester",
+    "contact:fax": "+351 223 776 301",
+    "contact:phone": "+351 223 776 300",
+    "contact:website": "https://www.dows-port.com/",
+    "craft": "winery",
+    "name": "Dow's Port",
+    "office": "company",
+    "operator": "Symington Family Estates Vinhos S.A."
+  }
+},
+{
+  "type": "node",
+  "id": 11431811253,
+  "lat": 32.7995109,
+  "lon": -17.0352048,
+  "tags": {
+    "craft": "winery",
+    "email": "quintadobarbusano@gmail.com",
+    "facebook": "https://www.facebook.com/quintadobarbusano/",
+    "name": "Quinta do Barbusano",
+    "opening_hours": "Tu-Sa 09:30-18:00",
+    "phone": "+351 926637730"
+  }
+},
+{
+  "type": "node",
+  "id": 11476164934,
+  "lat": 39.5618796,
+  "lon": -8.4322963,
+  "tags": {
+    "craft": "winery",
+    "name": "Curral das Freiras"
+  }
+},
+{
+  "type": "node",
+  "id": 11518696779,
+  "lat": 38.5671036,
+  "lon": -8.9137523,
+  "tags": {
+    "addr:street": "Rua Helena Cardoso",
+    "craft": "winery",
+    "name": "Quinta do Piloto",
+    "opening_hours": "Tu-Su 10:00-13:00,14:00-19:00",
+    "phone": "+351212333030",
+    "shop": "wine",
+    "website": "https://www.quintadopiloto.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 11704376176,
+  "lat": 41.2821832,
+  "lon": -7.6967001,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "35",
+    "addr:postcode": "5000-081",
+    "addr:street": "Rua da Estrada Nacional",
+    "craft": "winery",
+    "email": "enofast@enofast.com",
+    "level": "1",
+    "name": "Enofast Wine Lab",
+    "office": "company",
+    "phone": "+351 259 336 360",
+    "start_date": "2003",
+    "website": "https://enofast.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11772233529,
+  "lat": 41.8751859,
+  "lon": -8.3450488,
+  "tags": {
+    "addr:full": "Lugar de Portela, B.400 CX 404\n4970-097 Cabana Maior AVV",
+    "addr:housenumber": "B.400 CX 404",
+    "addr:street": "Lugar de Portela",
+    "check_date": "2024-06-29",
+    "contact:email": "geral@virguwines.com",
+    "contact:mobile": "+351 911 000 717",
+    "craft": "winery",
+    "description": "Loja on-line especializada em vinhos portugueses com produção com recurso a técnicas amigas do ambiente, que promove provas de vinhos, entre outras atividades.",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Virgu Wines - Cabana Maior",
+    "website": "https://virguwines.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11799852229,
+  "lat": 32.6678653,
+  "lon": -16.9977902,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinhos Barbeito",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 11903520700,
+  "lat": 38.5316990,
+  "lon": -8.9735927,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta de Alcube",
+    "place": "farm",
+    "website": "https://www.quintadealcube.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 11963692872,
+  "lat": 41.1623561,
+  "lon": -7.5954306,
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta Nova de Nossa Senhora do Carmo",
+    "place": "farm",
+    "wikidata": "Q97067155",
+    "wikimedia_commons": "Category:Quinta do Vale Meão"
+  }
+},
+{
+  "type": "node",
+  "id": 12138990401,
+  "lat": 41.2827479,
+  "lon": -7.7227278,
+  "tags": {
+    "craft": "winery",
+    "man_made": "works",
+    "name": "Wine Rest",
+    "official_name": "Wine Rest, Lda."
+  }
+},
+{
+  "type": "node",
+  "id": 12319254186,
+  "lat": 38.7543521,
+  "lon": -9.1423847,
+  "tags": {
+    "craft": "winery",
+    "name": "Dois Dedos de Conserva"
+  }
+},
+{
+  "type": "node",
+  "id": 12390460795,
+  "lat": 38.7117853,
+  "lon": -9.1430543,
+  "tags": {
+    "craft": "winery",
+    "name": "wine lover bairro alto"
+  }
+},
+{
+  "type": "node",
+  "id": 12390484303,
+  "lat": 38.7122846,
+  "lon": -9.1431786,
+  "tags": {
+    "craft": "winery",
+    "name": "old porto"
+  }
+},
+{
+  "type": "node",
+  "id": 12390484304,
+  "lat": 38.7125178,
+  "lon": -9.1432412,
+  "tags": {
+    "craft": "winery",
+    "name": "napoleão"
+  }
+},
+{
+  "type": "node",
+  "id": 12529604190,
+  "lat": 41.5539432,
+  "lon": -8.4281229,
+  "tags": {
+    "craft": "winery",
+    "name": "Garrafeira"
+  }
+},
+{
+  "type": "node",
+  "id": 12529638813,
+  "lat": 41.5540878,
+  "lon": -8.4281949,
+  "tags": {
+    "craft": "winery",
+    "name": "A deliciosa do mercado"
+  }
+},
+{
+  "type": "node",
+  "id": 12757905949,
+  "lat": 38.7955714,
+  "lon": -9.4704517,
+  "tags": {
+    "addr:city": "Colares",
+    "addr:housenumber": "nº 2 e 3",
+    "addr:postcode": "2705-041",
+    "addr:street": "Largo Comendador Gomes da Silva",
+    "craft": "winery",
+    "email": "info@viuvagomes.com",
+    "name": "Adega Viúva Gomes",
+    "opening_hours": "Mo-Fr 09:00-17:30",
+    "phone": "+351 219 290 903",
+    "website": "https://viuvagomes.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12766404684,
+  "lat": 41.2080846,
+  "lon": -7.6610383,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housename": "Casa da Cadeia",
+    "addr:housenumber": "15A",
+    "addr:postcode": "5000-111",
+    "addr:street": "Rua do Nogueirão",
+    "craft": "winery",
+    "email": "geral@ceirawines.com",
+    "name": "Ceira Wines and Vines",
+    "phone": "+351 932 296 024",
+    "website": "https://www.ceirawines.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12778498164,
+  "lat": 41.2939610,
+  "lon": -7.7398198,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "34",
+    "addr:postcode": "5000-570",
+    "addr:street": "Rua Monsenhor Jerónimo Amaral",
+    "craft": "winery",
+    "email": "geral@barbarasistelo.com",
+    "name": "BSF - Bárbara Sistelo",
+    "official_name": "Bárbara Sistelo & Filhos, Lda.",
+    "phone": "+351 259 092 594",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 12906274166,
+  "lat": 41.1310230,
+  "lon": -8.6109306,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "670",
+    "addr:postcode": "4400-071",
+    "addr:street": "Rua de Cândido dos Reis",
+    "craft": "winery",
+    "name": "Niepoort",
+    "operator": "Niepoort Vinhos, S.A.",
+    "phone": "+351223777770",
+    "website": "https://www.niepoort.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 13018949727,
+  "lat": 39.2717368,
+  "lon": -7.9956647,
+  "tags": {
+    "craft": "winery",
+    "man_made": "works",
+    "name": "Adega do Sor"
+  }
+},
+{
+  "type": "node",
+  "id": 13144129168,
+  "lat": 41.2210843,
+  "lon": -7.5312968,
+  "tags": {
+    "craft": "winery",
+    "description:en": "Nestled within the beautiful Pinhão Valley, Vale de Mendiz is a magical place. This former museum was bought by Niepoort in 2003, and then converted into a winemaking facility.Today it is the cradle of Niepoort’s Port wines, which are crafted in its ancie",
+    "name": "Niepoort - Vale de Mendiz",
+    "website": "https://www.niepoort.pt/en"
+  }
+},
+{
+  "type": "node",
+  "id": 13312138850,
+  "lat": 38.8361550,
+  "lon": -9.4651248,
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adegas Beira Mar"
+  }
+},
+{
+  "type": "node",
+  "id": 13344285864,
+  "lat": 41.1490411,
+  "lon": -7.8403060,
+  "tags": {
+    "craft": "winery",
+    "name": "Alma Soalheira",
+    "website": "https://almasoalheira.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13355387577,
+  "lat": 41.2358532,
+  "lon": -8.1733751,
+  "tags": {
+    "craft": "winery",
+    "name": "vinha agricula"
+  }
+},
+{
+  "type": "node",
+  "id": 13609894696,
+  "lat": 41.2822206,
+  "lon": -7.6972316,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "52",
+    "addr:postcode": "5000-081",
+    "addr:street": "Rua Estrada Nacional",
+    "craft": "winery",
+    "email": "geral@lrwe.wine",
+    "mobile": "+351 937 314 066",
+    "name": "LR Wines & Experiences",
+    "operator": "LR Wines & Experiences, Unipessoal, Lda.",
+    "shop": "wine",
+    "website": "https://lrwe.wine/"
+  }
+},
+{
+  "type": "node",
+  "id": 13609906774,
+  "lat": 41.2012972,
+  "lon": -7.6852862,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "4",
+    "addr:postcode": "5000 – 014",
+    "addr:street": "Lugar da Estalagem",
+    "craft": "winery",
+    "email": "info@marthasgroup.com",
+    "fax": "+351 254 828 096",
+    "name": "Martha's Wines & Spirits",
+    "phone": "+351 254 828 095",
+    "website": "https://marthasgroup.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13609906853,
+  "lat": 41.2004129,
+  "lon": -7.6942861,
+  "tags": {
+    "craft": "winery",
+    "email": "geral.altodaserra@gmail.com",
+    "mobile": "+351 937 292 328",
+    "name": "Quinta Alto da Serra",
+    "website": "https://quintaaltodaserra.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 13609906918,
+  "lat": 41.2080022,
+  "lon": -7.7097737,
+  "tags": {
+    "craft": "winery",
+    "email": "qtadaprelada@gmail.com",
+    "mobile": "+351 964 350 274",
+    "name": "Quinta da Prelada Wine and Tourism",
+    "website": "https://quintadaprelada.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13684797493,
+  "lat": 41.1375481,
+  "lon": -8.6124638,
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "47",
+    "addr:postcode": "4400-222",
+    "addr:street": "Largo de Miguel Bombarda",
+    "alt_name": "Sandeman Wine Cellars",
+    "charge": "23 EUR",
+    "contact:mobile": "+351 937 850 534",
+    "contact:phone": "+351 223 740 534;+351 223 740 535;+351 223 740 533",
+    "contact:website": "https://www.sandeman.com/",
+    "fee": "yes",
+    "name": "Caves Sandeman",
+    "opening_hours": "Mo-Su 10:00-12:30, 14:00-18:00",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 13822362479,
+  "lat": 41.2689954,
+  "lon": -7.6970893,
+  "tags": {
+    "addr:city": "Vila Real",
+    "addr:housenumber": "Lote 17",
+    "addr:postcode": "5000-033",
+    "addr:street": "Regia Douro Park",
+    "craft": "winery",
+    "name": "Costa Boal Family Estates",
+    "office": "company",
+    "official_name": "Costa Boal - Family Estates, Lda.",
+    "website": "https://www.costaboal.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13851685948,
+  "lat": 40.2197283,
+  "lon": -7.5253411,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinhos Tranca da Barriga."
+  }
+},
+{
+  "type": "node",
+  "id": 13851693858,
+  "lat": 40.2210473,
+  "lon": -7.5291632,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinhos Tranca da barriga."
+  }
+},
+{
+  "type": "node",
+  "id": 13895587462,
+  "lat": 41.1876188,
+  "lon": -8.4587699,
+  "tags": {
+    "craft": "winery",
+    "name": "Casa Pichel"
+  }
+},
+{
+  "type": "node",
+  "id": 14129508335,
+  "lat": 38.6373132,
+  "lon": -8.2045218,
+  "tags": {
+    "addr:city": "Montemor-o-Novo",
+    "addr:postcode": "7050-203",
+    "addr:street": "Estrada Municipal 537",
+    "craft": "winery",
+    "name": "Quinta da Plansel",
+    "phone": "+351 266 898 920",
+    "website": "https://www.adega.plansel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14191507442,
+  "lat": 40.5058055,
+  "lon": -8.4384686,
+  "tags": {
+    "addr:city": "Águeda",
+    "addr:country": "Portugal",
+    "addr:housenumber": "9",
+    "addr:postcode": "3750-035",
+    "addr:street": "Rua Principal do Vidoeiro, Aguada de Baixo",
+    "alt_name": "Malápio",
+    "building:levels": "1",
+    "contact:facebook": "https://www.facebook.com/vinhomalapio",
+    "contact:instagram": "https://www.instagram.com/adegamalapio",
+    "craft": "winery",
+    "description": "Adega centenária Malápio dedicada à recuperação e produção artesanal de vinhos de talha em talhas de barro na região da Bairrada. Produção de baixa intervenção a partir de vinhas velhas e espaço com atividades e experiências de enoturismo na Bairrada.",
+    "email": "geral@malapio.pt",
+    "image": "https://0122f60c76.clvaw-cdnwnd.com/520c9b1b97e3011487b022da4160e914/200000507-3bd223bd24/Fachada_nova.webp?ph=0122f60c76",
+    "internet_access": "yes",
+    "mobile": "+351963353686",
+    "name": "Adega Centenária Malápio",
+    "note": "Edifício com dupla função: produção artesanal de vinho de talha (craft=winery) e espaço de enoturismo na Bairrada aberta ao público para provas de vinho de almoços/jantares regionais.",
+    "opening_hours": "Mo-Su 09:30-23:00",
+    "operator": "Romeu Martins",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:notes": "yes",
+    "phone": "+351963353686",
+    "product": "food;meat;apple;fruit",
+    "ref:vatin": "201730049",
+    "short_name": "Adega Malápio",
+    "website": "https://www.malapio.pt",
+    "wheelchair": "yes",
+    "wikidata": "Q141537798"
+  }
+},
+{
+  "type": "node",
+  "id": 14221317508,
+  "lat": 41.2424411,
+  "lon": -7.5572774,
+  "tags": {
+    "addr:housenumber": "89",
+    "addr:postcode": "5060-024",
+    "addr:street": "Ria de Sao Caetano",
+    "check_date": "2026-09-26",
+    "craft": "winery",
+    "name": "Quinta do Bucheiro",
+    "phone": "+351 259 937 180",
+    "website": "https://quintadobucheiro.pt"
+  }
+},
+{
+  "type": "node",
+  "id": 14275223601,
+  "lat": 38.2133800,
+  "lon": -7.8245623,
+  "tags": {
+    "addr:street": "Rua 1º de Maio",
+    "check_date": "2026-10-11",
+    "craft": "winery",
+    "name": "Gerações da Talha"
+  }
+},
+{
+  "type": "node",
+  "id": 14455034256,
+  "lat": 41.2681212,
+  "lon": -7.4938560,
+  "tags": {
+    "craft": "winery",
+    "name": "Quanta Terra"
+  }
+},
+{
+  "type": "node",
+  "id": 14490871349,
+  "lat": 37.1320546,
+  "lon": -8.4542584,
+  "tags": {
+    "craft": "winery",
+    "name": "Adega Cooperativa de Lagoa",
+    "opening_hours": "Mo-Fr 09:00-12:00,14:00-18:00, PH off",
+    "shop": "wine",
+    "website": "https://www.unicaadegacooperativadoalgarve.com"
+  }
+},
+{
+  "type": "way",
+  "id": 98780684,
+  "center": {
+    "lat": 38.5242273,
+    "lon": -9.0156690
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Bacalhôa",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "way",
+  "id": 106343318,
+  "center": {
+    "lat": 37.1500436,
+    "lon": -8.4329387
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 118246489,
+  "center": {
+    "lat": 38.6203231,
+    "lon": -8.7271041
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Filipe Palhoça",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 134803342,
+  "center": {
+    "lat": 41.1440819,
+    "lon": -7.6857742
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard"
+  }
+},
+{
+  "type": "way",
+  "id": 156292884,
+  "center": {
+    "lat": 39.2008688,
+    "lon": -8.6601663
+  },
+  "tags": {
+    "craft": "winery",
+    "email": "web@casalmonteiro.pt",
+    "name": "Quinta do Casal Monteiro",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+351 243592414",
+    "website": "https://casalmonteiro.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 157379333,
+  "center": {
+    "lat": 41.4261265,
+    "lon": -7.9732354
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "online@quintadaraza.pt",
+    "name": "Quinta da Raza",
+    "phone": "+351 255 368 159",
+    "source": "Bing",
+    "website": "https://quintadaraza.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 159187067,
+  "center": {
+    "lat": 39.0502483,
+    "lon": -7.0941048
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Mayor"
+  }
+},
+{
+  "type": "way",
+  "id": 181376059,
+  "center": {
+    "lat": 32.8079412,
+    "lon": -17.0484068
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega de São Vicente"
+  }
+},
+{
+  "type": "way",
+  "id": 183768542,
+  "center": {
+    "lat": 41.1830379,
+    "lon": -7.7586831
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Adega",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 183771996,
+  "center": {
+    "lat": 41.1655154,
+    "lon": -7.7969619
+  },
+  "tags": {
+    "check_date": "2026-09-17",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega - Cadão Douro"
+  }
+},
+{
+  "type": "way",
+  "id": 196926194,
+  "center": {
+    "lat": 41.0574848,
+    "lon": -7.7387524
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Caves da Murganheira"
+  }
+},
+{
+  "type": "way",
+  "id": 197596373,
+  "center": {
+    "lat": 41.6013403,
+    "lon": -7.3073927
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Valpaços"
+  }
+},
+{
+  "type": "way",
+  "id": 252193777,
+  "center": {
+    "lat": 40.5229402,
+    "lon": -7.5791812
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa de São Paio"
+  }
+},
+{
+  "type": "way",
+  "id": 290188250,
+  "center": {
+    "lat": 40.7569977,
+    "lon": -8.4847712
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Cooperativa da Branca"
+  }
+},
+{
+  "type": "way",
+  "id": 290225461,
+  "center": {
+    "lat": 40.6613648,
+    "lon": -7.9011208
+  },
+  "tags": {
+    "alt_name": "Solar do Vinho do Dão;Antigo Paço Episcopal do Fontelo;Paço Episcopal do Fontelo",
+    "building": "yes",
+    "craft": "winery",
+    "heritage": "yes",
+    "heritage:website": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=22920017",
+    "heritage:website:sipa": "http://monumentos.pt/Site/APP_PagesUser/SIPA.aspx?id=7285",
+    "historic": "manor",
+    "name": "Solar do Dão",
+    "ref:dgpc": "22920017",
+    "ref:ipa": "7285",
+    "site_status": "Em Vias de Classificação",
+    "source:ref": "https://dre.pt/application/conteudo/106999623",
+    "website": "https://www.cvrdao.pt/solar.asp",
+    "wikidata": "Q98713614"
+  }
+},
+{
+  "type": "way",
+  "id": 303333474,
+  "center": {
+    "lat": 38.5178880,
+    "lon": -9.0155057
+  },
+  "tags": {
+    "addr:city": "Vila Nogueira de Azeitão",
+    "addr:housenumber": "11/13",
+    "addr:postcode": "2925-942",
+    "addr:street": "Rua José Augusto Coelho",
+    "building": "yes",
+    "craft": "winery",
+    "email": "enoturismo@jmfonseca.pt",
+    "name": "Casa Museu José Maria da Fonseca",
+    "phone": "+351 212 198 940",
+    "shop": "wine",
+    "website": "https://www.jmf.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 332919612,
+  "center": {
+    "lat": 38.8063742,
+    "lon": -9.4508757
+  },
+  "tags": {
+    "addr:street": "Avenida do Atlântico",
+    "architect": "Manuel Joaquim Norte Júnior",
+    "building": "yes",
+    "building:colour": "white",
+    "craft": "winery",
+    "name": "Adega Visconde de Salréu",
+    "wikidata": "Q119979320",
+    "wikimedia_commons": "Category:Caves Visconde de Salreu"
+  }
+},
+{
+  "type": "way",
+  "id": 340363128,
+  "center": {
+    "lat": 40.5755377,
+    "lon": -7.9821607
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta de Lemos",
+    "website": "https://quintadelemos.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 349674598,
+  "center": {
+    "lat": 41.1257812,
+    "lon": -7.4040876
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta do Sairrão"
+  }
+},
+{
+  "type": "way",
+  "id": 349865471,
+  "center": {
+    "lat": 41.1374320,
+    "lon": -8.6240908
+  },
+  "tags": {
+    "check_date": "2024-07-07",
+    "craft": "winery",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Graham's Port Lodge",
+    "payment:apple_pay": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:google_pay": "yes",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 351963769,
+  "center": {
+    "lat": 38.5924261,
+    "lon": -28.8150640
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Adega do Vulcão",
+    "website": "https://www.adegadovulcao.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 365150184,
+  "center": {
+    "lat": 38.8389844,
+    "lon": -9.4617539
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 365605893,
+  "center": {
+    "lat": 38.9886810,
+    "lon": -9.0772986
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega cooperativa"
+  }
+},
+{
+  "type": "way",
+  "id": 365605894,
+  "center": {
+    "lat": 38.9880957,
+    "lon": -9.0771919
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa"
+  }
+},
+{
+  "type": "way",
+  "id": 366458320,
+  "center": {
+    "lat": 38.5353062,
+    "lon": -28.3417391
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "A Buraca"
+  }
+},
+{
+  "type": "way",
+  "id": 366533536,
+  "center": {
+    "lat": 38.8371659,
+    "lon": -9.4642161
+  },
+  "tags": {
+    "addr:housenumber": "62",
+    "addr:street": "Avenida Luís Augusto Colares",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tavares & Rodrigues"
+  }
+},
+{
+  "type": "way",
+  "id": 373901232,
+  "center": {
+    "lat": 40.9697695,
+    "lon": -7.2420316
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta Vale d'Aldeia"
+  }
+},
+{
+  "type": "way",
+  "id": 374778741,
+  "center": {
+    "lat": 41.1338085,
+    "lon": -8.3801411
+  },
+  "tags": {
+    "amenity": "bar",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Wine Bar Casa da Viúva"
+  }
+},
+{
+  "type": "way",
+  "id": 380690355,
+  "center": {
+    "lat": 42.0930772,
+    "lon": -8.2987673
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Quintas de Melgaço",
+    "website": "https://www.quintasdemelgaco.pt/PT/welcome/"
+  }
+},
+{
+  "type": "way",
+  "id": 381613552,
+  "center": {
+    "lat": 41.2750897,
+    "lon": -8.0910297
+  },
+  "tags": {
+    "alt_name": "Adega Moura Basto",
+    "craft": "winery",
+    "name": "Caves Moura Basto",
+    "official_name": "Caves Moura Basto, S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 383310489,
+  "center": {
+    "lat": 38.2822592,
+    "lon": -8.0988016
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Adega da Herdade. das Barras"
+  }
+},
+{
+  "type": "way",
+  "id": 386975008,
+  "center": {
+    "lat": 39.1511065,
+    "lon": -8.9181850
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 390227053,
+  "center": {
+    "lat": 41.7694903,
+    "lon": -8.5796800
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Ponte de Lima"
+  }
+},
+{
+  "type": "way",
+  "id": 425086468,
+  "center": {
+    "lat": 40.5231354,
+    "lon": -8.0726411
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa de Tondela"
+  }
+},
+{
+  "type": "way",
+  "id": 429896324,
+  "center": {
+    "lat": 39.4247228,
+    "lon": -9.1530398
+  },
+  "tags": {
+    "addr:city": "Campo",
+    "addr:postcode": "2500",
+    "addr:street": "Rua Henrique Gomes De Oliveira Estrada do Campo",
+    "craft": "winery",
+    "name": "NVR-Novos Vinhos Rainha"
+  }
+},
+{
+  "type": "way",
+  "id": 440114042,
+  "center": {
+    "lat": 41.1822039,
+    "lon": -7.5338488
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Quinta das Carvalhas",
+    "place": "farm",
+    "wikidata": "Q88609591",
+    "wikimedia_commons": "Category:Quinta das Carvalhas"
+  }
+},
+{
+  "type": "way",
+  "id": 440468893,
+  "center": {
+    "lat": 41.2083260,
+    "lon": -8.3085994
+  },
+  "tags": {
+    "addr:city": "Penafiel",
+    "addr:housenumber": "2",
+    "addr:postcode": "4560-570",
+    "addr:street": "Rua da Aveleda",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@aveleda.pt",
+    "name": "Aveleda, SA",
+    "phone": "+351255718200",
+    "website": "https://aveleda.com/pt"
+  }
+},
+{
+  "type": "way",
+  "id": 449891382,
+  "center": {
+    "lat": 40.3755086,
+    "lon": -8.4476565
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Caves Messias",
+    "operator": "Caves Messias"
+  }
+},
+{
+  "type": "way",
+  "id": 461723933,
+  "center": {
+    "lat": 41.6033724,
+    "lon": -8.3478230
+  },
+  "tags": {
+    "addr:city": "Braga",
+    "addr:postcode": "4710-730",
+    "addr:street": "Lugar da Pena",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Solar da Pena"
+  }
+},
+{
+  "type": "way",
+  "id": 469903094,
+  "center": {
+    "lat": 40.5575794,
+    "lon": -7.7862754
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 469903095,
+  "center": {
+    "lat": 40.5581133,
+    "lon": -7.7863612
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 469903096,
+  "center": {
+    "lat": 40.5578057,
+    "lon": -7.7862467
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 482219303,
+  "center": {
+    "lat": 41.1618963,
+    "lon": -8.6440340
+  },
+  "tags": {
+    "addr:city": "Porto",
+    "addr:housenumber": "169",
+    "addr:street": "Rua de O Primeiro de Janeiro",
+    "building": "apartments",
+    "building:levels": "5",
+    "craft": "winery",
+    "name": "Quinta de Vale de Pios",
+    "official_name": "Quinta de Vale de Pios, Lda.",
+    "website": "http://pios.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 484908852,
+  "center": {
+    "lat": 41.1844081,
+    "lon": -7.6875484
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2024-12-18",
+    "craft": "winery",
+    "name": "Adega do Rosca",
+    "operator": "Coimbra de Mattos, Lda."
+  }
+},
+{
+  "type": "way",
+  "id": 484908853,
+  "center": {
+    "lat": 41.1842648,
+    "lon": -7.6879089
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "operator": "Coimbra de Mattos, Lda."
+  }
+},
+{
+  "type": "way",
+  "id": 487951387,
+  "center": {
+    "lat": 38.4245483,
+    "lon": -7.5294321
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega José de Sousa"
+  }
+},
+{
+  "type": "way",
+  "id": 501640079,
+  "center": {
+    "lat": 39.2406420,
+    "lon": -9.0987600
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa do Cadaval"
+  }
+},
+{
+  "type": "way",
+  "id": 502723013,
+  "center": {
+    "lat": 39.2046769,
+    "lon": -9.1158151
+  },
+  "tags": {
+    "craft": "winery",
+    "crop": "grape",
+    "landuse": "farmyard",
+    "produce": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 506305296,
+  "center": {
+    "lat": 38.8406119,
+    "lon": -7.6315107
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "J. Portugal Ramos Vinhos S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 541985160,
+  "center": {
+    "lat": 38.6090932,
+    "lon": -28.7650605
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 548478506,
+  "center": {
+    "lat": 41.1554702,
+    "lon": -7.8958390
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Mesão Frio"
+  }
+},
+{
+  "type": "way",
+  "id": 553525544,
+  "center": {
+    "lat": 38.5857884,
+    "lon": -7.9196083
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega da Cartuxa"
+  }
+},
+{
+  "type": "way",
+  "id": 556321724,
+  "center": {
+    "lat": 39.2409607,
+    "lon": -9.3055906
+  },
+  "tags": {
+    "addr:city": "Lourinhã e Atalaia",
+    "addr:postcode": "2530 - 111 Lourinhã",
+    "addr:street": "Avenida de Moçambique",
+    "craft": "winery",
+    "name": "Adega Cooperativa da Lourinhã"
+  }
+},
+{
+  "type": "way",
+  "id": 575542876,
+  "center": {
+    "lat": 41.4120254,
+    "lon": -8.5039131
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Quinta da Mouta"
+  }
+},
+{
+  "type": "way",
+  "id": 592197618,
+  "center": {
+    "lat": 41.1823223,
+    "lon": -7.5524882
+  },
+  "tags": {
+    "addr:city": "Pinhão",
+    "addr:postcode": "5085-215",
+    "building": "yes",
+    "check_date": "2023-09-06",
+    "craft": "winery",
+    "name": "Quinta de La Rosa",
+    "phone": "+351 254 732 254",
+    "website": "https://quintadelarosa.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 593861061,
+  "center": {
+    "lat": 38.6210162,
+    "lon": -8.9152583
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-02-15",
+    "craft": "winery",
+    "name": "ASL Tomé"
+  }
+},
+{
+  "type": "way",
+  "id": 598508761,
+  "center": {
+    "lat": 38.6439936,
+    "lon": -7.5509981
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Redondo"
+  }
+},
+{
+  "type": "way",
+  "id": 603679146,
+  "center": {
+    "lat": 38.0507008,
+    "lon": -7.9265404
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega do Monte Novo e Figueirinha"
+  }
+},
+{
+  "type": "way",
+  "id": 618572630,
+  "center": {
+    "lat": 39.1370486,
+    "lon": -8.6976343
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa de Benfica do RIbatejo"
+  }
+},
+{
+  "type": "way",
+  "id": 622014426,
+  "center": {
+    "lat": 40.8882237,
+    "lon": -6.9616701
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Figueira de Castelo Rodrigo",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 642340760,
+  "center": {
+    "lat": 38.6409221,
+    "lon": -8.6949025
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Casal Freitas"
+  }
+},
+{
+  "type": "way",
+  "id": 643407137,
+  "center": {
+    "lat": 38.4455146,
+    "lon": -7.6232008
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Ervideira"
+  }
+},
+{
+  "type": "way",
+  "id": 649298554,
+  "center": {
+    "lat": 40.9955088,
+    "lon": -7.2692888
+  },
+  "tags": {
+    "area": "yes",
+    "craft": "winery",
+    "name": "Vinilourenço"
+  }
+},
+{
+  "type": "way",
+  "id": 655354573,
+  "center": {
+    "lat": 38.4587941,
+    "lon": -7.6528475
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Monte Perescuma"
+  }
+},
+{
+  "type": "way",
+  "id": 656780413,
+  "center": {
+    "lat": 38.2606479,
+    "lon": -7.7923948
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 666210562,
+  "center": {
+    "lat": 38.1798775,
+    "lon": -7.8309159
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 666545513,
+  "center": {
+    "lat": 41.1879417,
+    "lon": -7.7268562
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta Seara d'Ordens",
+    "website": "https://searadordens.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 668577144,
+  "center": {
+    "lat": 39.7133285,
+    "lon": -8.7960038
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta da Serradinha"
+  }
+},
+{
+  "type": "way",
+  "id": 704541509,
+  "center": {
+    "lat": 38.7299246,
+    "lon": -7.8786001
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Herdade de Coelheiros"
+  }
+},
+{
+  "type": "way",
+  "id": 710486475,
+  "center": {
+    "lat": 38.0015745,
+    "lon": -7.5429888
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Adega do Montado"
+  }
+},
+{
+  "type": "way",
+  "id": 726890617,
+  "center": {
+    "lat": 38.5326738,
+    "lon": -28.3260715
+  },
+  "tags": {
+    "addr:city": "São Roque do Pico",
+    "addr:postcode": "9940-210",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Czar Winery",
+    "phone": "+351914253646",
+    "website": "https://www.czarwinery.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 727833764,
+  "center": {
+    "lat": 41.3275000,
+    "lon": -8.1516145
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 758927794,
+  "center": {
+    "lat": 39.0845163,
+    "lon": -9.0985982
+  },
+  "tags": {
+    "addr:city": "Aldeia Gavinha",
+    "addr:street": "Rua Jacinto da Costa Cadete",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta da Cotezia"
+  }
+},
+{
+  "type": "way",
+  "id": 759817547,
+  "center": {
+    "lat": 41.1505909,
+    "lon": -7.2538988
+  },
+  "tags": {
+    "addr:city": "Seixo de Ansiães",
+    "craft": "winery",
+    "name": "Quinta das Amendoeiras",
+    "phone": "+351 917 703 407",
+    "website": "https://www.negreirostinto.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 760251139,
+  "center": {
+    "lat": 37.6022356,
+    "lon": -7.6466462
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 767955500,
+  "center": {
+    "lat": 41.1514553,
+    "lon": -7.5772779
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Fonseca Quinta do Pascanal",
+    "website": "http://www.fonseca.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 813178358,
+  "center": {
+    "lat": 41.2736126,
+    "lon": -7.7194995
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega de Vila Real"
+  }
+},
+{
+  "type": "way",
+  "id": 813178359,
+  "center": {
+    "lat": 41.2954850,
+    "lon": -7.7196782
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Centro de Vinificação de Vila Real - Sogrape Vinhos",
+    "operator": "Sogrape - Distribuição, S.A.",
+    "start_date": "1962"
+  }
+},
+{
+  "type": "way",
+  "id": 821978816,
+  "center": {
+    "lat": 39.2621337,
+    "lon": -9.0728809
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 825205047,
+  "center": {
+    "lat": 41.3587608,
+    "lon": -8.4179976
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "craft": "winery",
+    "name": "Camilo e Vinhos",
+    "roof:colour": "red",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 833316135,
+  "center": {
+    "lat": 41.2636854,
+    "lon": -8.4787075
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 835378216,
+  "center": {
+    "lat": 38.6345953,
+    "lon": -8.6956005
+  },
+  "tags": {
+    "addr:city": "Fernando Pó",
+    "addr:postcode": "2965-595",
+    "addr:street": "Rua Manuel João de Freitas",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Casa Ermelinda Freitas",
+    "website": "https://www.ermelindafreitas.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 835378258,
+  "center": {
+    "lat": 38.6374889,
+    "lon": -8.6907506
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Casa Dupó"
+  }
+},
+{
+  "type": "way",
+  "id": 835378270,
+  "center": {
+    "lat": 38.6353664,
+    "lon": -8.6946740
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Casa Ermelinda Freitas",
+    "website": "https://www.ermelindafreitas.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 847272100,
+  "center": {
+    "lat": 41.2118156,
+    "lon": -7.7838433
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Caves Santa Marta"
+  }
+},
+{
+  "type": "way",
+  "id": 848023710,
+  "center": {
+    "lat": 41.1692977,
+    "lon": -7.7956584
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Caves Vale do Rodo, C.R.L."
+  }
+},
+{
+  "type": "way",
+  "id": 848055759,
+  "center": {
+    "lat": 41.1642218,
+    "lon": -7.7793578
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Indústrias Céspedes",
+    "official_name": "Indústrias Céspedes, Lda."
+  }
+},
+{
+  "type": "way",
+  "id": 852072141,
+  "center": {
+    "lat": 41.2629082,
+    "lon": -7.5806132
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Sabrosa"
+  }
+},
+{
+  "type": "way",
+  "id": 852072143,
+  "center": {
+    "lat": 41.2654403,
+    "lon": -7.5912891
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vallegre"
+  }
+},
+{
+  "type": "way",
+  "id": 852072144,
+  "center": {
+    "lat": 41.2656037,
+    "lon": -7.5897729
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Epordouro - Vinhos e Azeites do Douro",
+    "official_name": "Epordouro - Vinhos e Azeites do Douro, S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 852072146,
+  "center": {
+    "lat": 41.2659406,
+    "lon": -7.5888151
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vieira de Sousa - Porto & Douro Wines"
+  }
+},
+{
+  "type": "way",
+  "id": 852072150,
+  "center": {
+    "lat": 41.2655757,
+    "lon": -7.5867606
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta do Crasto"
+  }
+},
+{
+  "type": "way",
+  "id": 852072151,
+  "center": {
+    "lat": 41.2660750,
+    "lon": -7.5875034
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lavradores de Feitoria Vinhos de Quinta",
+    "official_name": "Lavradores de Feitoria Vinhos de Quinta, S. A."
+  }
+},
+{
+  "type": "way",
+  "id": 877965037,
+  "center": {
+    "lat": 40.9893826,
+    "lon": -7.1696982
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "description": "Adega"
+  }
+},
+{
+  "type": "way",
+  "id": 890244497,
+  "center": {
+    "lat": 41.2126344,
+    "lon": -7.8130683
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega de Medrões"
+  }
+},
+{
+  "type": "way",
+  "id": 908477663,
+  "center": {
+    "lat": 41.1374996,
+    "lon": -7.7432768
+  },
+  "tags": {
+    "addr:city": "Parada do Bispo e Valdigem",
+    "addr:postcode": "5100-650",
+    "addr:street": "Quinta de Santa Eufémia",
+    "building": "yes",
+    "craft": "winery",
+    "description": "Family owned wine farm founded in 1864. Tourist attraction with guided tours and wine tastings.",
+    "fax": "+351 254331970",
+    "name": "Quinta de Santa Eufémia",
+    "opening_hours:covid19": "restricted",
+    "phone": "+351 254331970",
+    "website": "https://www.qtastaeufemia.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 940869664,
+  "center": {
+    "lat": 38.1758799,
+    "lon": -7.8266249
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Paulo Laureano"
+  }
+},
+{
+  "type": "way",
+  "id": 945800299,
+  "center": {
+    "lat": 39.5960042,
+    "lon": -8.4196018
+  },
+  "tags": {
+    "craft": "winery",
+    "disused": "yes",
+    "industrial": "warehouse",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Tomar"
+  }
+},
+{
+  "type": "way",
+  "id": 947017043,
+  "center": {
+    "lat": 41.1318026,
+    "lon": -8.0514799
+  },
+  "tags": {
+    "addr:city": "Gove",
+    "addr:street": "Rua de Quintela",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa de Baião"
+  }
+},
+{
+  "type": "way",
+  "id": 956114175,
+  "center": {
+    "lat": 38.5183225,
+    "lon": -9.0141521
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 980867043,
+  "center": {
+    "lat": 41.0900865,
+    "lon": -7.8247152
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Caves da Raposeira"
+  }
+},
+{
+  "type": "way",
+  "id": 998026977,
+  "center": {
+    "lat": 39.2657975,
+    "lon": -9.1104462
+  },
+  "tags": {
+    "addr:city": "Vermelha",
+    "addr:country": "PT",
+    "addr:postcode": "2550-538",
+    "addr:street": "Rua do Bairro das Amoreiras",
+    "craft": "winery",
+    "email": "geral@mundus.pt",
+    "name": "Adega Cooperativa da Vermelha",
+    "phone": "+351 262 699 200",
+    "website": "https://mundos.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 998167067,
+  "center": {
+    "lat": 39.0885402,
+    "lon": -9.0703585
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega de Olhavo"
+  }
+},
+{
+  "type": "way",
+  "id": 1002077623,
+  "center": {
+    "lat": 39.1132429,
+    "lon": -9.0779802
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa da Labrugeira"
+  }
+},
+{
+  "type": "way",
+  "id": 1025386489,
+  "center": {
+    "lat": 38.6427015,
+    "lon": -7.5561984
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Redondo"
+  }
+},
+{
+  "type": "way",
+  "id": 1025436342,
+  "center": {
+    "lat": 39.1218741,
+    "lon": -9.3155125
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Santos & Santos"
+  }
+},
+{
+  "type": "way",
+  "id": 1026477799,
+  "center": {
+    "lat": 38.6433562,
+    "lon": -7.5422807
+  },
+  "tags": {
+    "addr:city": "Redondo",
+    "addr:housenumber": "76",
+    "addr:postcode": "7170-128",
+    "addr:street": "Rua de Aldeias de Montoito",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Maroteira Vinhos Lda",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+351 914 680 140",
+    "website": "https://www.maroteira.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1034665411,
+  "center": {
+    "lat": 41.1886839,
+    "lon": -7.5936586
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1036361284,
+  "center": {
+    "lat": 41.1734839,
+    "lon": -7.5772373
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Soeiro de Carvalho"
+  }
+},
+{
+  "type": "way",
+  "id": 1040420213,
+  "center": {
+    "lat": 40.6644322,
+    "lon": -7.7594430
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1043709845,
+  "center": {
+    "lat": 41.1474677,
+    "lon": -7.7672759
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta Branca"
+  }
+},
+{
+  "type": "way",
+  "id": 1043709846,
+  "center": {
+    "lat": 41.1475729,
+    "lon": -7.7654249
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta dos Poços"
+  }
+},
+{
+  "type": "way",
+  "id": 1074552044,
+  "center": {
+    "lat": 41.2710994,
+    "lon": -7.5039513
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Favaios"
+  }
+},
+{
+  "type": "way",
+  "id": 1096391740,
+  "center": {
+    "lat": 39.0407991,
+    "lon": -9.1842201
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa de Dois Portos"
+  }
+},
+{
+  "type": "way",
+  "id": 1096391741,
+  "center": {
+    "lat": 39.0402397,
+    "lon": -9.1843765
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa de Dois Portos"
+  }
+},
+{
+  "type": "way",
+  "id": 1123025707,
+  "center": {
+    "lat": 38.6416341,
+    "lon": -8.6915753
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Fernão Pó"
+  }
+},
+{
+  "type": "way",
+  "id": 1131055889,
+  "center": {
+    "lat": 41.2653986,
+    "lon": -7.5891853
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Epordouro - Vinhos e Azeites do Douro, S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 1136337272,
+  "center": {
+    "lat": 41.2638029,
+    "lon": -7.6138781
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Cálem São Martinho"
+  }
+},
+{
+  "type": "way",
+  "id": 1136337277,
+  "center": {
+    "lat": 41.2599151,
+    "lon": -7.5812972
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lavradores de Feitoria - Vinhos de Quinta",
+    "official_name": "Lavradores de Feitoria - Vinhos de Quinta, S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 1153474984,
+  "center": {
+    "lat": 38.5556329,
+    "lon": -28.4720284
+  },
+  "tags": {
+    "addr:postcode": "9950-054",
+    "addr:street": "Rua do Poço Velho",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2024-06-06",
+    "craft": "winery",
+    "email": "info@azoreswinecompany.com;enoturismo@azoreswinecompany.com",
+    "name": "Adega Azores Wine Company",
+    "opening_hours": "Mo-Su 14:00-19:00",
+    "phone": "+351 912 530 237;+351 292 241 840;+351 918 266 989",
+    "roof:shape": "flat",
+    "website": "https://www.antoniomacanita.com/pt/vinhos/azores-wine-company/enoturismo-pico"
+  }
+},
+{
+  "type": "way",
+  "id": 1153477330,
+  "center": {
+    "lat": 38.5310775,
+    "lon": -28.5327326
+  },
+  "tags": {
+    "addr:housenumber": "29",
+    "addr:postcode": "9950-302",
+    "addr:street": "Avenida Padre Nunes da Rosa",
+    "craft": "winery",
+    "description": "Portuguese summary: https://www.cm-madalena.pt/pt/servicos-publicos/comercio-e-industria/item/comercio-e-industria/cooperativa-vitivinicola-da-ilha-do-pico-crl",
+    "email": "geral@picowines.com",
+    "landuse": "industrial",
+    "name": "Cooperativa Vitivinícola da Ilha do Pico",
+    "name:de": "Weinbaugenossenschaft der Insel Pico",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+351 292 622 262;+351 912 533 243",
+    "start_date": "1961",
+    "website": "https://www.picowines.com",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1168335132,
+  "center": {
+    "lat": 37.1715894,
+    "lon": -8.4710132
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "ARVAD"
+  }
+},
+{
+  "type": "way",
+  "id": 1168335133,
+  "center": {
+    "lat": 37.1714119,
+    "lon": -8.4713384
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "ARVAD"
+  }
+},
+{
+  "type": "way",
+  "id": 1178779592,
+  "center": {
+    "lat": 38.5180521,
+    "lon": -9.0137990
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1199233645,
+  "center": {
+    "lat": 38.6462914,
+    "lon": -8.6914380
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Marcolino Freitas & Filho"
+  }
+},
+{
+  "type": "way",
+  "id": 1199234553,
+  "center": {
+    "lat": 38.6530685,
+    "lon": -8.7051230
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta do Monte Alegre"
+  }
+},
+{
+  "type": "way",
+  "id": 1208926551,
+  "center": {
+    "lat": 41.0485700,
+    "lon": -8.2702126
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa"
+  }
+},
+{
+  "type": "way",
+  "id": 1211839930,
+  "center": {
+    "lat": 41.1726632,
+    "lon": -7.7953032
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1213897374,
+  "center": {
+    "lat": 41.1492046,
+    "lon": -7.7985934
+  },
+  "tags": {
+    "addr:city": "Lamego",
+    "addr:housenumber": "739",
+    "addr:postcode": "5100-381",
+    "addr:street": "Lugar da Adega do Chão",
+    "craft": "winery",
+    "name": "Quinta de Monsul - Rozès S.A.",
+    "phone": "+351254320780",
+    "website": "http://www.rozes.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 1213897673,
+  "center": {
+    "lat": 41.1609257,
+    "lon": -7.5392259
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta do Bom Retiro",
+    "operator": "Ramos Pinto",
+    "website": "https://www.ramospinto.pt/en/vineyards/bom-retiro/"
+  }
+},
+{
+  "type": "way",
+  "id": 1213897718,
+  "center": {
+    "lat": 41.1857569,
+    "lon": -7.5299025
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Quinta da Roêda",
+    "website": "https://croftport.com/en/visit-us/quinta-da-roeda-douro-valley/",
+    "wikidata": "Q88131130",
+    "wikimedia_commons": "Category:Quinta da Roêda"
+  }
+},
+{
+  "type": "way",
+  "id": 1216203791,
+  "center": {
+    "lat": 41.1574181,
+    "lon": -7.6163899
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta do São Luiz",
+    "operator": "Kopke",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 1216361448,
+  "center": {
+    "lat": 41.1884850,
+    "lon": -7.5393250
+  },
+  "tags": {
+    "craft": "winery",
+    "email": "quintadobomfim@symington.com",
+    "landuse": "industrial",
+    "name": "Quinta do Bomfim",
+    "phone": "+351 254 730 370",
+    "place": "farm",
+    "shop": "wine",
+    "website": "https://www.symington.com/visit/quinta-do-bomfim/3",
+    "wikidata": "Q88610687",
+    "wikimedia_commons": "Category:Quinta do Bomfim"
+  }
+},
+{
+  "type": "way",
+  "id": 1222475563,
+  "center": {
+    "lat": 41.2398275,
+    "lon": -7.5684926
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard"
+  }
+},
+{
+  "type": "way",
+  "id": 1225512206,
+  "center": {
+    "lat": 41.1779522,
+    "lon": -7.7700381
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Quinta de Romarigo"
+  }
+},
+{
+  "type": "way",
+  "id": 1225629416,
+  "center": {
+    "lat": 41.2565306,
+    "lon": -7.7683927
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1227686296,
+  "center": {
+    "lat": 41.1121249,
+    "lon": -7.3876406
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1227686367,
+  "center": {
+    "lat": 41.1417333,
+    "lon": -7.3174008
+  },
+  "tags": {
+    "alt_name": "Vargelas",
+    "craft": "winery",
+    "name": "Quinta de Vargellas"
+  }
+},
+{
+  "type": "way",
+  "id": 1228505184,
+  "center": {
+    "lat": 41.1768034,
+    "lon": -7.5148172
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta de Ventozelo",
+    "website": "https://quintadeventozelo.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 1228606867,
+  "center": {
+    "lat": 41.0481366,
+    "lon": -6.8121040
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Porttable Produtos Alimentares"
+  }
+},
+{
+  "type": "way",
+  "id": 1229875450,
+  "center": {
+    "lat": 41.1366513,
+    "lon": -7.5991617
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1230213631,
+  "center": {
+    "lat": 41.1322169,
+    "lon": -8.6115241
+  },
+  "tags": {
+    "addr:city": "Vila Nova de Gaia",
+    "addr:housenumber": "36",
+    "addr:postcode": "4400-700",
+    "addr:street": "Rua da Cabaça",
+    "charge": "12.00 EUR",
+    "contact:phone": "+351 223 771 680",
+    "contact:website": "https://www.rozes.pt/",
+    "fee": "yes",
+    "name": "Caves Rozès",
+    "name:en": "Rozès Cellars",
+    "opening_hours": "Mo-Fr 10:00-12:00,14:00-17:00",
+    "operator": "Rozès S.A.",
+    "reservation": "required",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 1230682592,
+  "center": {
+    "lat": 41.1540971,
+    "lon": -7.7974538
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Quinta da Pacheca",
+    "website": "https://quintadapacheca.com",
+    "wikidata": "Q54475112",
+    "wikimedia_commons": "Category:Quinta da Pacheca"
+  }
+},
+{
+  "type": "way",
+  "id": 1230944812,
+  "center": {
+    "lat": 41.1491658,
+    "lon": -7.8396748
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1231181246,
+  "center": {
+    "lat": 41.1625844,
+    "lon": -7.6086908
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Maçanita Vinhos"
+  }
+},
+{
+  "type": "way",
+  "id": 1231215634,
+  "center": {
+    "lat": 41.1414913,
+    "lon": -7.2644711
+  },
+  "tags": {
+    "access": "customers",
+    "addr:city": "Numão",
+    "addr:housename": "Quinta do Vesúvio",
+    "addr:postcode": "5155-638",
+    "contact:phone": "+351 223 776 300",
+    "contact:website": "https://www.quintadovesuvio.com/",
+    "craft": "winery",
+    "name": "Quinta do Vesúvio",
+    "operator": "Symington Family Estates Vinhos S.A.",
+    "ref:vatin": "PT500251673",
+    "reservation": "required",
+    "wikidata": "Q76955613",
+    "wikimedia_commons": "Category:Quinta do Vesúvio"
+  }
+},
+{
+  "type": "way",
+  "id": 1232047010,
+  "center": {
+    "lat": 41.1714499,
+    "lon": -7.5102176
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard"
+  }
+},
+{
+  "type": "way",
+  "id": 1232515631,
+  "center": {
+    "lat": 41.1490628,
+    "lon": -7.6426347
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Niepoort Quinta de Nápoles - Douro"
+  }
+},
+{
+  "type": "way",
+  "id": 1232789371,
+  "center": {
+    "lat": 41.1408215,
+    "lon": -7.7366709
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Symington Vinhos - Quinta do Sol"
+  }
+},
+{
+  "type": "way",
+  "id": 1234757915,
+  "center": {
+    "lat": 41.3051507,
+    "lon": -7.4801747
+  },
+  "tags": {
+    "barrier": "fence",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Gran Cruz"
+  }
+},
+{
+  "type": "way",
+  "id": 1242257477,
+  "center": {
+    "lat": 37.9110416,
+    "lon": -7.4719434
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Barão & Borge Lda"
+  }
+},
+{
+  "type": "way",
+  "id": 1262334110,
+  "center": {
+    "lat": 41.5099528,
+    "lon": -7.1615121
+  },
+  "tags": {
+    "building": "warehouse",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 1290359748,
+  "center": {
+    "lat": 41.1672382,
+    "lon": -7.6462642
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "geral@mwc.wine",
+    "name": "Adega Menin Douro Estates",
+    "operator": "Menin Wine Company",
+    "phone": "+351 259 470 278",
+    "website": "https://menindouroestates.wine/adega/"
+  }
+},
+{
+  "type": "way",
+  "id": 1290359750,
+  "center": {
+    "lat": 41.1626605,
+    "lon": -7.7012301
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega do Borralho"
+  }
+},
+{
+  "type": "way",
+  "id": 1292528177,
+  "center": {
+    "lat": 41.2217524,
+    "lon": -7.5701725
+  },
+  "tags": {
+    "addr:city": "Provesende",
+    "addr:postcode": "5060-261",
+    "addr:street": "Quinta do Cume",
+    "building": "yes",
+    "craft": "winery",
+    "email": "quintadocume@quintadocume.pt",
+    "name": "Quinta do Cume",
+    "operator": "Quinta do Cume",
+    "phone": "+351 914 457 550",
+    "product": "wine",
+    "website": "https://quintadocume.pt"
+  }
+},
+{
+  "type": "way",
+  "id": 1309936646,
+  "center": {
+    "lat": 41.0290586,
+    "lon": -7.7723369
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Adega Cooperativa do Vale do Tâmega"
+  }
+},
+{
+  "type": "way",
+  "id": 1318152007,
+  "center": {
+    "lat": 40.6032202,
+    "lon": -7.7885471
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Adega Cooperativa de Mangualde",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 1331694193,
+  "center": {
+    "lat": 41.4244367,
+    "lon": -8.4530731
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1331694194,
+  "center": {
+    "lat": 41.4242486,
+    "lon": -8.4534774
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1331694195,
+  "center": {
+    "lat": 41.4241120,
+    "lon": -8.4529344
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1334257570,
+  "center": {
+    "lat": 41.0697580,
+    "lon": -7.2198259
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1343797158,
+  "center": {
+    "lat": 41.1378219,
+    "lon": -7.8001500
+  },
+  "tags": {
+    "addr:city": "Rio Bom",
+    "addr:postcode": "5100-421",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta das Lamelas Wines",
+    "phone": "+351 917 559 098",
+    "website": "https://www.lamelaswines.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 1344865278,
+  "center": {
+    "lat": 41.1531045,
+    "lon": -7.4344371
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Quinta Do Cadão - Mateus & Sequeira Vinhos"
+  }
+},
+{
+  "type": "way",
+  "id": 1360186583,
+  "center": {
+    "lat": 41.3603098,
+    "lon": -8.5211074
+  },
+  "tags": {
+    "addr:city": "Lousado",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta dos Rebelos"
+  }
+},
+{
+  "type": "way",
+  "id": 1366645736,
+  "center": {
+    "lat": 41.1666855,
+    "lon": -7.8089565
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Sogrape - Armazém de Ariz"
+  }
+},
+{
+  "type": "way",
+  "id": 1372204565,
+  "center": {
+    "lat": 39.7569982,
+    "lon": -7.6167896
+  },
+  "tags": {
+    "architect": "Atelier RUA",
+    "architect:wikidata": "Q133571703",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega 23",
+    "start_date": "2018-06-09"
+  }
+},
+{
+  "type": "way",
+  "id": 1386618037,
+  "center": {
+    "lat": 41.2316152,
+    "lon": -8.6351621
+  },
+  "tags": {
+    "barrier": "fence",
+    "contact:website": "https://portal.vinhoverde.pt/",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Comissão de Viticultura da Região dos Vinhos Verdes",
+    "office": "association"
+  }
+},
+{
+  "type": "way",
+  "id": 1386954882,
+  "center": {
+    "lat": 38.9972251,
+    "lon": -9.2761626
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Adega de Azueira"
+  }
+},
+{
+  "type": "way",
+  "id": 1388878764,
+  "center": {
+    "lat": 39.0747237,
+    "lon": -9.3719768
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Sociedade Vitivinícola do Formigal"
+  }
+},
+{
+  "type": "way",
+  "id": 1426312698,
+  "center": {
+    "lat": 41.2372667,
+    "lon": -7.7615136
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "H.O Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1443927437,
+  "center": {
+    "lat": 41.1867641,
+    "lon": -7.5422930
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1444779888,
+  "center": {
+    "lat": 39.1458746,
+    "lon": -8.9066216
+  },
+  "tags": {
+    "addr:city": "Aveiras de Cima",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Terreiro, Lda - Sede",
+    "phone": "+351 263 092 200",
+    "product": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 1456115839,
+  "center": {
+    "lat": 41.1568338,
+    "lon": -7.6399930
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1456115840,
+  "center": {
+    "lat": 41.1568824,
+    "lon": -7.6402554
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1482259615,
+  "center": {
+    "lat": 41.2325813,
+    "lon": -7.7634348
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta da Gaivosa - Alves de Sousa Douro and Port Wines"
+  }
+},
+{
+  "type": "way",
+  "id": 1486539703,
+  "center": {
+    "lat": 40.6238411,
+    "lon": -7.8909267
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta dos Penassais"
+  }
+},
+{
+  "type": "way",
+  "id": 1512300977,
+  "center": {
+    "lat": 40.5341804,
+    "lon": -7.8526316
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Federação dos Vitivinicultores do Dão",
+    "note": "Painted Mural"
+  }
+},
+{
+  "type": "way",
+  "id": 1532448768,
+  "center": {
+    "lat": 41.0317115,
+    "lon": -8.2376539
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta do Religães",
+    "website": "https://gostodaalma.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837939,
+  "center": {
+    "lat": 40.6635837,
+    "lon": -7.9186727
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837940,
+  "center": {
+    "lat": 40.6635669,
+    "lon": -7.9187905
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837941,
+  "center": {
+    "lat": 40.6634732,
+    "lon": -7.9187731
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837942,
+  "center": {
+    "lat": 40.6633623,
+    "lon": -7.9188737
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837943,
+  "center": {
+    "lat": 40.6632606,
+    "lon": -7.9188550
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837944,
+  "center": {
+    "lat": 40.6632759,
+    "lon": -7.9187302
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837945,
+  "center": {
+    "lat": 40.6633766,
+    "lon": -7.9187477
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837946,
+  "center": {
+    "lat": 40.6633928,
+    "lon": -7.9186310
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837947,
+  "center": {
+    "lat": 40.6632983,
+    "lon": -7.9186149
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1544837948,
+  "center": {
+    "lat": 40.6634834,
+    "lon": -7.9186484
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1561745731,
+  "center": {
+    "lat": 40.3745143,
+    "lon": -8.4834179
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Casa de Sarmeno"
+  }
+},
+{
+  "type": "way",
+  "id": 1562612918,
+  "center": {
+    "lat": 38.6673457,
+    "lon": -8.6890706
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pegos Claros"
+  }
+},
+{
+  "type": "way",
+  "id": 1569388395,
+  "center": {
+    "lat": 40.4206439,
+    "lon": -8.5228291
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Quinta da Lagôa Velha"
+  }
+},
+{
+  "type": "relation",
+  "id": 10716420,
+  "center": {
+    "lat": 38.8132030,
+    "lon": -8.8820420
+  },
+  "tags": {
+    "alt_name": "Adega do Catapereiro",
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Herdade do Catapereiro",
+    "operator": "Companhia das Lezírias",
+    "type": "multipolygon",
+    "website": "https://vinhoazeite.cl.pt/adega"
+  }
+},
+{
+  "type": "relation",
+  "id": 13656392,
+  "center": {
+    "lat": 38.8371240,
+    "lon": -9.4648120
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Tavares & Rodrigues",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 14046913,
+  "center": {
+    "lat": 39.1051124,
+    "lon": -7.8790354
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Abreu Callado",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 20619401,
+  "center": {
+    "lat": 39.0866684,
+    "lon": -28.0156178
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Adega Cooperativa da Graciosa",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 20674372,
+  "center": {
+    "lat": 40.5363056,
+    "lon": -7.8550955
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "layer": "3",
+    "shop": "wine",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 21843129,
+  "center": {
+    "lat": 41.1346017,
+    "lon": -8.6147889
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Caves Croft Port",
+    "roof:colour": "red",
+    "roof:shape": "gabled",
+    "type": "multipolygon",
+    "wikimedia_commons": "File:Porto DSCN3307 (55205549163).jpg"
+  }
+}
+
+  ]
+}

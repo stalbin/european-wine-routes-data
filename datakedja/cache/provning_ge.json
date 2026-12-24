@@ -1,0 +1,142 @@
+{
+ "https://www.facebook.com/NasrashviliWinery": {
+  "status": "andras"
+ },
+ "https://ruispiris-marani.com/": {
+  "status": "ok",
+  "ord": 38
+ },
+ "https://merebashvili.com": {
+  "status": "ok",
+  "ord": 931,
+  "provning": "tasting room",
+  "utdrag": "ur wine cellar is based on ancient family traditions. the tasting room is a unique place where the passions of wine, hunting and f"
+ },
+ "http://www.facebook.com/winecellarmate": {
+  "status": "andras"
+ },
+ "http://giuaani.ge/": {
+  "status": "ok",
+  "ord": 267,
+  "provning": "tasting",
+  "utdrag": "about us awards giuaani winery our winery hotel restaurant tasting & activities wine shop events wines white wines amber wines",
+  "provningssida": "https://giuaani.ge/tasting-activities/",
+  "bokning": "book now"
+ },
+ "https://iberowinery.ge": {
+  "status": "ok",
+  "ord": 1104,
+  "provning": "wine tastings",
+  "utdrag": "t us products visits wine tastings georgian feast camping art workshop blog cont",
+  "pris": "ilable if it’s booked the minimum day in advance. price – 75 gel georgian"
+ },
+ "http://www.shcellar.ge/": {
+  "status": "ok",
+  "ord": 134
+ },
+ "http://akhmetawinehouse.ge/": {
+  "status": "ok",
+  "ord": 1236,
+  "provning": "wine tasting",
+  "utdrag": "home home page wine tasting tour amber wine history of wine-making",
+  "provningssida": "https://akhmetawinehouse.com/collections/wine-tasting-tour",
+  "pris": "with visitor’s desire or general availability: tour price €12/person; minimum num"
+ },
+ "https://mere.ge/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://georgianwines.com/": {
+  "status": "ok",
+  "ord": 121
+ },
+ "https://www.facebook.com/akidowine": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/shalauriwinecellar": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/wineyard.ge": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/winery_old_mukhranii": {
+  "status": "andras"
+ },
+ "https://www.bagrationi.ge/": {
+  "status": "ok",
+  "ord": 457
+ },
+ "https://www.kindzmaraulicorporation.ge/": {
+  "status": "ok",
+  "ord": 313
+ },
+ "https://www.tripadvisor.ru/Restaurant_Review-g1902860-d15368235-Reviews-New_Cafe_Daeli-Mestia_Upper_Svaneti_Samegrelo_Zemo_Svaneti_Region.html": {
+  "status": "andras"
+ },
+ "https://www.temi-community.org": {
+  "status": "ok",
+  "ord": 131
+ },
+ "https://www.uglyfellas.wine/": {
+  "status": "ok",
+  "ord": 216
+ },
+ "https://telianivalley.com/": {
+  "status": "ok",
+  "ord": 362
+ },
+ "https://chateaumukhrani.com/": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://winery-khareba.com/": {
+  "status": "ok",
+  "ord": 312
+ },
+ "http://www.kmwine.ge": {
+  "status": "ok",
+  "ord": 28
+ },
+ "https://pheasantstears.com/": {
+  "status": "ok",
+  "ord": 154
+ },
+ "https://gotsawines.com/": {
+  "status": "ok",
+  "ord": 237
+ },
+ "https://marani.ge/": {
+  "status": "ok",
+  "ord": 334
+ },
+ "https://badagoni.com/": {
+  "status": "ok",
+  "ord": 335
+ },
+ "https://tsinandali.com/": {
+  "status": "ok",
+  "ord": 1340,
+  "provning": "wine tasting",
+  "utdrag": "learn more plan your visit wine tasting explore the vineyards of tsinandali estate and visit the",
+  "provningssida": "https://tsinandaliestate.ge/things-to-do/wine-tasting/"
+ },
+ "https://schuchmann-wines.com/": {
+  "status": "ok",
+  "ord": 76
+ },
+ "https://royalkhvanchkara.ge/": {
+  "status": "ok",
+  "ord": 497
+ },
+ "https://teleda.ge/": {
+  "status": "ok",
+  "ord": 201
+ },
+ "https://ghviarawinery.com/": {
+  "status": "sparrad"
+ },
+ "https://kvarelicellar.ge/": {
+  "status": "ok",
+  "ord": 365
+ }
+}

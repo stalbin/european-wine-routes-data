@@ -1,0 +1,35 @@
+{
+ "https://worldwines.me": {
+  "status": "ok",
+  "ord": 79
+ },
+ "https://www.storiadipietra.me/": {
+  "status": "ok",
+  "ord": 288
+ },
+ "https://castelsavina.me/": {
+  "status": "ok",
+  "ord": 636,
+  "provning": "tasting",
+  "utdrag": "ine selection story region vineyard cellar book a tasting herceg novi · montenegro where th",
+  "provningssida": "https://castelsavina.me/book-tour",
+  "bokning": "booking"
+ },
+ "https://vinarijamarkovic.com/": {
+  "status": "ok",
+  "ord": 601,
+  "provning": "degustacija",
+  "utdrag": "vinarije markovic posjetite nas obilazak imanja i degustacija vina rezervacija smjestaja restoran",
+  "provningssida": "https://vinarijamarkovic.com/posetite-nas",
+  "bokning": "rezerv",
+  "pris": "a zakuska, u trajanju do 120 min – cijena u 2025: po osobi 30€ obilazak vi"
+ },
+ "https://www.plantaze.com/": {
+  "status": "ok",
+  "ord": 840,
+  "provning": "degustacije",
+  "utdrag": "roizvodi maloprodajni objekti vinske ture i degustacije degustacije slaganje hrane i vina p",
+  "provningssida": "https://www.plantaze.com/degustacije/",
+  "bokning": "rezerv"
+ }
+}

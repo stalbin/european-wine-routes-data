@@ -1,0 +1,1735 @@
+{
+ "https://cmrecnjak.hr/": {
+  "status": "ok",
+  "ord": 277
+ },
+ "http://www.sinkovic.hr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://vinarija-august.com": {
+  "status": "ok",
+  "ord": 422
+ },
+ "https://bire.hr/": {
+  "status": "ok",
+  "ord": 124
+ },
+ "http://sibon.hr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://trost-vina.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.rizman.com.hr/": {
+  "status": "ok",
+  "ord": 417
+ },
+ "https://cossetto.com.hr": {
+  "status": "ok",
+  "ord": 741
+ },
+ "http://tomekovbreg.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https:// www.vinapapak.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vina-alojznovak.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.erdutski-vinogradi.hr": {
+  "status": "ok",
+  "ord": 256,
+  "provningssida": "http://www.erdutski-vinogradi.hr/hr/turizam/obilasci-i-degustacije",
+  "provning": "degustacija",
+  "utdrag": "degustacija 3 ili 5 vina u prostoru ispred velike bacve degustacija ukljucuje neutralizatore okusa cijene i dodatne opcije:",
+  "pris": "atore okusa cijene i dodatne opcije: obilazak djeca 15€, mlađi od 18 godina",
+  "bokning": "rezerv"
+ },
+ "http://www.kezele-vino.hr/vino/": {
+  "status": "ok",
+  "ord": 235
+ },
+ "https://damjanic.eu/": {
+  "status": "ok",
+  "ord": 175,
+  "provningssida": "https://damjanic.eu/degustacije/",
+  "provning": "degustacija",
+  "utdrag": "no vođenje kroz nasu proslost i sadasnjost obilazak podruma degustacija 4 razlicita vina istarski suhomesnati proizvodi i sirevi ma",
+  "bokning": "rezerv"
+ },
+ "https://f-f-ravalico.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://coslovich.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://galic-vina.hr/": {
+  "status": "ok",
+  "ord": 543,
+  "provningssida": "https://galic-vina.hr/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "iskustva s vinarijom galic | degustacije i vinske ture"
+ },
+ "https://hr-hr.facebook.com/KrystalModus/": {
+  "status": "andras"
+ },
+ "https://hr-hr.facebook.com/VinarijaConer/": {
+  "status": "andras"
+ },
+ "https://hr-hr.facebook.com/VinarijaSever/": {
+  "status": "andras"
+ },
+ "https://dravskipeski.hr/vinarija-topolovcan": {
+  "status": "ok",
+  "ord": 332
+ },
+ "https://enjingi.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://adzic.hr": {
+  "status": "ok",
+  "ord": 198
+ },
+ "https://agrolaguna.hr": {
+  "status": "ok",
+  "ord": 483
+ },
+ "https://benvenutivina.com": {
+  "status": "ok",
+  "ord": 195,
+  "provningssida": "https://benvenutivina.com/posjetite-nas",
+  "provning": "degustacije",
+  "utdrag": "bilaska podruma: 13:00, 15:00 vrijeme trajanja degustacije: 70 – 90 min jezici: hrvatski, engleski",
+  "bokning": "rezerv"
+ },
+ "https://agromedjimurje.hr": {
+  "status": "ok",
+  "ord": 99
+ },
+ "https://kabola.hr/": {
+  "status": "ok",
+  "ord": 6
+ },
+ "https://hvarhills.com/en/": {
+  "status": "ok",
+  "ord": 820
+ },
+ "https://bire.hr": {
+  "status": "ok",
+  "ord": 124
+ },
+ "https://bertosawines.com": {
+  "status": "ok",
+  "ord": 28,
+  "provning": "wine tasting",
+  "utdrag": "(0)91 545 3519 info@bertosawines.com book your wine tasting experience with the best motovun and sunset view!"
+ },
+ "https://demar-vina.com": {
+  "status": "ok",
+  "ord": 940
+ },
+ "https://defratta.hr": {
+  "status": "ok",
+  "ord": 346
+ },
+ "https://kolaric-vina.hr": {
+  "status": "ok",
+  "ord": 16
+ },
+ "https://bodren.hr": {
+  "status": "ok",
+  "ord": 261,
+  "provning": "degustacije",
+  "utdrag": "vrhunska ledena i slatka vina! molimo rezervirajte termin degustacije putem e-maila [email protected] ili na telefon +385 98 37",
+  "bokning": "rezerv"
+ },
+ "https://frankovic.hr": {
+  "status": "ok",
+  "ord": 422,
+  "provningssida": "https://frankovic.hr/degustacija/",
+  "provning": "degustacija",
+  "utdrag": "naslovnica vina frankovic ostarija rondo degustacija smjestaj shop hrvatska europa maslinovo ulj"
+ },
+ "https://enosophia.hr": {
+  "status": "ok",
+  "ord": 641
+ },
+ "https://krauthaker.hr": {
+  "status": "ok",
+  "ord": 265
+ },
+ "https://lunika-vina.com/": {
+  "status": "ok",
+  "ord": 269
+ },
+ "https://josic.hr": {
+  "status": "ok",
+  "ord": 759
+ },
+ "https://lfw.hr": {
+  "status": "ok",
+  "ord": 931,
+  "provning": "wine tasting",
+  "utdrag": "home wine tasting & experiences blues & wines about us estate wines",
+  "provningssida": "https://lfw.hr/wine-tasting-experiences/",
+  "bokning": "book now",
+  "pris": "transform into a sea of vibrant colors. price : 79 eur per person, which i"
+ },
+ "https://kapic.hr": {
+  "status": "ok",
+  "ord": 232
+ },
+ "https://matocec-vinospeskov.com": {
+  "status": "ok",
+  "ord": 493
+ },
+ "https://kalavojna.hr": {
+  "status": "ok",
+  "ord": 372
+ },
+ "https://meneghetti.hr": {
+  "status": "ok",
+  "ord": 713
+ },
+ "https://monterossoistra.com/": {
+  "status": "ok",
+  "ord": 577,
+  "provningssida": "https://monterossoistra.com/degustation/",
+  "provning": "tasting",
+  "utdrag": "riences to have a quality time each tasting is private for the announced group, and it is necessary to",
+  "bokning": "reservation"
+ },
+ "https://kutjevo.com": {
+  "status": "ok",
+  "ord": 4
+ },
+ "https://oh-wines.com/": {
+  "status": "ok",
+  "ord": 455
+ },
+ "https://litterarii.hr": {
+  "status": "ok",
+  "ord": 147
+ },
+ "https://katunar.hr/hr/": {
+  "status": "ok",
+  "ord": 396
+ },
+ "https://opg-hazic.com/": {
+  "status": "ok",
+  "ord": 538,
+  "provning": "wine tasting",
+  "utdrag": "tion process for her family's apple products and wines. the wine tasting session was accompanied by delicious local specialties such"
+ },
+ "https://ipsa-maslinovaulja.com": {
+  "status": "ok",
+  "ord": 473,
+  "provning": "degustaciju",
+  "utdrag": "in cart menu toggle rezervirajte degustaciju naslovna nasa prica vina maslinova ulja",
+  "provningssida": "https://ipsa-maslinovaulja.com/posjetite-nas/#book",
+  "bokning": "rezerv",
+  "pris": "uschette te domaci kruh * trajanje: 60 min cijena: 35 € / osobi cijena n"
+ },
+ "https://onehillwines.com": {
+  "status": "ok",
+  "ord": 1478,
+  "provning": "wine tasting",
+  "utdrag": "hill delux elevate your tasting experience. beside a guided wine tasting you'll enjoy a guided tour of our property and cellar, with",
+  "bokning": "book now"
+ },
+ "https://misna-vina.hr": {
+  "status": "ok",
+  "ord": 672
+ },
+ "https://opg-persuric.hr/vina": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://opg-pecaver.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://marceta.hr": {
+  "status": "ok",
+  "ord": 302
+ },
+ "https://opg-svitok.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://pinorossi-vina.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://perak.hr": {
+  "status": "ok",
+  "ord": 1249
+ },
+ "https://plesivica.hr/": {
+  "status": "ok",
+  "ord": 313
+ },
+ "https://kupine-spoljar.hr": {
+  "status": "ok",
+  "ord": 241
+ },
+ "https://opet-pijemo-gustin.com": {
+  "status": "ok",
+  "ord": 367
+ },
+ "https://posip.hr/": {
+  "status": "ok",
+  "ord": 2168
+ },
+ "https://peljeski-vrhovi-pz-janjina.hr/index.php": {
+  "status": "ok",
+  "ord": 246,
+  "provningssida": "https://peljeski-vrhovi-pz-janjina.hr/degustacija.php",
+  "provning": "degustacija",
+  "utdrag": "vac mali desertno vino plavac mali janjina o nama degustacija i prodaja kontakt degustacija i proda"
+ },
+ "https://pupitres.hr/": {
+  "status": "ok",
+  "ord": 963,
+  "provning": "wine tasting",
+  "utdrag": "titeljstvu tematske veceri “spirits drinks” u pupitresu wine tasting @ pupitres biljeske o vinu vinski klub jelene simic va",
+  "provningssida": "https://pupitres.hr/savjetovanje-za-posebna-dogadanja/",
+  "bokning": "rezerv"
+ },
+ "https://mokalo.hr/2/": {
+  "status": "ok",
+  "ord": 248
+ },
+ "https://nericavina.com": {
+  "status": "ok",
+  "ord": 117,
+  "provning": "wine tasting",
+  "utdrag": "big hearts.” wine tasting we are situated in charming village of cara, in t"
+ },
+ "https://kurija-budinscak.com": {
+  "status": "ok",
+  "ord": 343
+ },
+ "https://santommaso.hr/winery/": {
+  "status": "ok",
+  "ord": 626,
+  "provning": "wine tasting",
+  "utdrag": "a of over 500 m2. main house is equipped with a large hall, wine tasting facility, winery and a small ethnographic museum. in front",
+  "bokning": "reservation"
+ },
+ "https://saintshills.com/hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://pz-ivanec.hr": {
+  "status": "ok",
+  "ord": 282
+ },
+ "https://istarska-kapljica.eu": {
+  "status": "ok",
+  "ord": 527,
+  "provningssida": "https://istarska-kapljica.eu/degustacije/",
+  "provning": "degustaciju",
+  "utdrag": "ili e-mailom. nedjeljom zatvoreno zainterisirani ste za degustaciju? dogovorite svoj termin prihvacam"
+ },
+ "https://srijem-vinarija-zajac.hr": {
+  "status": "ok",
+  "ord": 566
+ },
+ "https://baraka.co": {
+  "status": "ok",
+  "ord": 832,
+  "provning": "tasting room",
+  "utdrag": "discover view all tastings join us in our tasting room and enjoy a wide range of local and international varietals",
+  "bokning": "reservation"
+ },
+ "https://matosevic.com": {
+  "status": "ok",
+  "ord": 160
+ },
+ "https://tzp-sredisnja-podravina.hr/vinarija-cik/": {
+  "status": "ok",
+  "ord": 468,
+  "provning": "kusanje vina",
+  "utdrag": "inara u hrvatskoj koji ga proizvodi. posjetiteljima se nudi kusanje vina i uzivanje u domacim suhim narescima u tradicionalnoj obite"
+ },
+ "https://tzp-sredisnja-podravina.hr/vinogradarstvo-benkek/": {
+  "status": "ok",
+  "ord": 368
+ },
+ "https://tomsic.hr/": {
+  "status": "sparrad"
+ },
+ "https://prigora.hr": {
+  "status": "ok",
+  "ord": 131
+ },
+ "https://vina-anticevic.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://pincin-monticello.hr": {
+  "status": "ok",
+  "ord": 696
+ },
+ "https://seletkovic.eu": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://vina-bodegrajac.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://soldo.hr": {
+  "status": "ok",
+  "ord": 376,
+  "provning": "degustaciju",
+  "utdrag": "j vise o nama posjetite nas podrum zakazite degustaciju i obilazak podruma uz prethodnu najavu, organiziramo vo",
+  "bokning": "rezerv"
+ },
+ "https://vina-kos-jurisic.eu/": {
+  "status": "ok",
+  "ord": 323
+ },
+ "https://vina-kota.hr": {
+  "status": "ok",
+  "ord": 257,
+  "provning": "kusanje vina",
+  "utdrag": "s njim. naculite svoja osjetila i krenite u avanturu zvanu kusanje vina. pjenusci vrhunska kota pjenusa"
+ },
+ "https://vina-petrovecki.hr/": {
+  "status": "ok",
+  "ord": 1043
+ },
+ "https://vina-durinski.hr": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://lipanovic.com": {
+  "status": "ok",
+  "ord": 532,
+  "provning": "degustaciju",
+  "utdrag": "prije i prepustite se unikatnom eno & gastro dozivljaju uz degustaciju bozanstvenih plodova viskog sunca, tla i vrijednih ruku.",
+  "provningssida": "https://lipanovic.com/degustacije/",
+  "bokning": "rezerv"
+ },
+ "https://jakobovic-vina.hr": {
+  "status": "ok",
+  "ord": 368
+ },
+ "https://pjenusci.hr": {
+  "status": "ok",
+  "ord": 383
+ },
+ "https://royalhillestate.com": {
+  "status": "ok",
+  "ord": 758
+ },
+ "https://popij.me": {
+  "status": "ok",
+  "ord": 511
+ },
+ "https://vina-dean.hr": {
+  "status": "ok",
+  "ord": 476
+ },
+ "https://sontacchi-vinarija.hr": {
+  "status": "ok",
+  "ord": 32
+ },
+ "https://vina-preiner.hr": {
+  "status": "ok",
+  "ord": 128
+ },
+ "https://vina-dvanajscak.hr": {
+  "status": "ok",
+  "ord": 466
+ },
+ "https://vinababos.com": {
+  "status": "ok",
+  "ord": 155,
+  "provning": "degustaciju",
+  "utdrag": "nasi proizvodi rezervacija za degustaciju vina istarski terroir o nama",
+  "provningssida": "https://vinababos.com/degustacija-vina",
+  "bokning": "rezerv"
+ },
+ "https://podrum-strigova.hr": {
+  "status": "ok",
+  "ord": 1550,
+  "provning": "degustacije",
+  "utdrag": "o nama vina vinogradi podrum degustacije vina web-shop kontakt o nama vina vinogradi",
+  "provningssida": "https://stjerome.hr/degustacije-vina/"
+ },
+ "https://vina-zdolc.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://vinapuhelekpurek.hr": {
+  "status": "ok",
+  "ord": 258
+ },
+ "https://vina-tomic.com/en/": {
+  "status": "ok",
+  "ord": 1705,
+  "provning": "wine tasting",
+  "utdrag": "am google savour your hours wine tasting tomic wines meet winemaker andro tomic andro tomi",
+  "provningssida": "https://vina-tomic.com/en/posjetite-nas/",
+  "pris": "tasting in small groups duration: approx. 60 minutes price: €30 per person",
+  "bokning": "reservation"
+ },
+ "https://vinarija-ramic.hr/": {
+  "status": "ok",
+  "ord": 160
+ },
+ "https://vinarija-trdenic.hr": {
+  "status": "ok",
+  "ord": 507,
+  "provning": "kusanje vina",
+  "utdrag": "je degustacija u podrumu setnja podrumom, vinskim cestama i kusanje vina grupe i tvrtke team building, poslovni sastanci i bozicni d",
+  "bokning": "rezerv"
+ },
+ "https://vinarijavucica.com/": {
+  "status": "ok",
+  "ord": 3382
+ },
+ "https://vinafurjan.hr": {
+  "status": "ok",
+  "ord": 480
+ },
+ "https://vinarija-grasa.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vino-gregoric.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vinaindijan.eu": {
+  "status": "ok",
+  "ord": 757,
+  "provning": "kusanje vina",
+  "utdrag": "iaan omjer kiselosti i slatkoae te je odliana uvertira u kusanje vina postupa i dingaaa indijan. zbog svoje klime, poluotok pelj",
+  "provningssida": "https://vinaindijan.eu/hr/plavac-mali-peljesac-degustacije-vina.html"
+ },
+ "https://vina-jakopic.hr": {
+  "status": "ok",
+  "ord": 235
+ },
+ "https://vina-skoro.hr": {
+  "status": "ok",
+  "ord": 1243,
+  "provningssida": "https://www.vina-skoro.hr/kontakt/",
+  "provning": "degustacija",
+  "utdrag": "posjet vinariji i degustacija u mitrovcu, kutjevo | vina skoro"
+ },
+ "https://vinarija-marincic.com": {
+  "status": "ok",
+  "ord": 378
+ },
+ "https://vinarija-florijanovic.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://badel1862.hr": {
+  "status": "ok",
+  "ord": 1332
+ },
+ "https://ss-ilok.skole.hr": {
+  "status": "ok",
+  "ord": 1212
+ },
+ "https://www.agro-slavetic.hr": {
+  "status": "ok",
+  "ord": 102
+ },
+ "https://opg-jurovic.hr": {
+  "status": "ok",
+  "ord": 294
+ },
+ "https://vinajakovac.hr": {
+  "status": "ok",
+  "ord": 675
+ },
+ "https://vinarija-miksa.hr": {
+  "status": "ok",
+  "ord": 818
+ },
+ "https://vina-katavic.com": {
+  "status": "ok",
+  "ord": 637
+ },
+ "https://www.belje.hr/turizam/vinski-podrum/": {
+  "status": "ok",
+  "ord": 630
+ },
+ "https://www.bolfanvinskivrh.hr": {
+  "status": "ok",
+  "ord": 696,
+  "provningssida": "https://www.bolfanvinskivrh.hr/degustacija-ekoloskih-bolfan-vina-3/",
+  "provning": "degustaciju",
+  "utdrag": "narezaka. prezentacija u vinskoj kleti (min. 2 osobe) : (degustaciju vode nasi vinski konobari) - 4 x bolfan vina: 14,00 € / o",
+  "pris": "degustaciju vode nasi vinski konobari) - 4 x bolfan vina: 14,00 € / osobi // cijena n"
+ },
+ "https://voceipovrce.eu/opg-belosevic-zvonko/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.arman.hr": {
+  "status": "ok",
+  "ord": 681
+ },
+ "https://www.adriatic-mikulic.hr": {
+  "status": "ok",
+  "ord": 542
+ },
+ "https://www.apolitico.hr": {
+  "status": "ok",
+  "ord": 336
+ },
+ "https://vinaradovan.com": {
+  "status": "ok",
+  "ord": 300,
+  "provning": "wine tasting",
+  "utdrag": "2025 current vintage winery wine tasting delight your senses with our wine selection and be"
+ },
+ "https://www.capovina.hr": {
+  "status": "ok",
+  "ord": 12
+ },
+ "https://www.brautovic.com": {
+  "status": "ok",
+  "ord": 328
+ },
+ "https://www.boskinac.com": {
+  "status": "ok",
+  "ord": 523,
+  "provningssida": "https://www.boskinac.com/degustacije",
+  "provning": "degustacije",
+  "utdrag": "vinogradi i podrumi vina boskinac rakije degustacije poklon paketi fotogalerija",
+  "bokning": "rezerv",
+  "pris": "odlezani paski sir gligora 57,00 € po osobi - aktualna"
+ },
+ "https://www.castlebelaj.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://vina-zabic.hr": {
+  "status": "ok",
+  "ord": 809
+ },
+ "https://www.bogdanovicwinery.com": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://www.bastian.hr": {
+  "status": "ok",
+  "ord": 17407,
+  "provning": "tasting room",
+  "utdrag": "invite you to taste bastian komovice in the ambiance of our tasting room in buje. for any additional information, contact: - inf",
+  "bokning": "reservation"
+ },
+ "https://vino-mihalj.hr": {
+  "status": "ok",
+  "ord": 401
+ },
+ "https://www.agroturizam-konavle.hr/hr/agroturizam/4/miljas-d-o-o": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.degeorgiis.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dalmacijavino.hr": {
+  "status": "ok",
+  "ord": 546
+ },
+ "https://www.degrassi.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dingac-postir.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.brzica.com": {
+  "status": "ok",
+  "ord": 532,
+  "provning": "kusanje vina",
+  "utdrag": "ina chardonnay crna vina back merlot cabernet sauvignon kusanje vina kontaktirajte nas pratite nas vinotel brzica aljmas - smjes",
+  "provningssida": "https://www.brzica.com/ku%C5%A1anje-vina",
+  "pris": "sea, uz neutralizatore okusa. cijena je prikazana po osobi. €12,00 kusanje vina -"
+ },
+ "https://vinoveritas.hr": {
+  "status": "ok",
+  "ord": 177
+ },
+ "https://www.blato1902.hr": {
+  "status": "ok",
+  "ord": 755
+ },
+ "https://www.apostol-trnava.com": {
+  "status": "ok",
+  "ord": 526
+ },
+ "https://www.andjelini-vina.hr": {
+  "status": "ok",
+  "ord": 179
+ },
+ "https://www.dubrovacki-podrumi.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.eistra.info/opg-suran/": {
+  "status": "ok",
+  "ord": 1144,
+  "provning": "wine tasting",
+  "utdrag": "nd extra virgin olive oils . call us and book a unique wine tasting experience! cesta pitanja koja vina proizvodi opg suran?",
+  "provningssida": "https://www.eistra.info/opg-suran/3557/degustacija-vina-i-maslinovog-ulja-4974329.jpg"
+ },
+ "https://www.clai.hr/hr/": {
+  "status": "ok",
+  "ord": 386,
+  "provningssida": "https://clai.hr/hr/degustacija/",
+  "provning": "degustacija",
+  "utdrag": "anche maslinovo ulje cijena: 35,00 € / 45,00 € po osobi degustacija uz prethodnu najavu *** degustacija za grupe vece od 6 osob",
+  "pris": "uhomesnati proizvodi, terrebianche maslinovo ulje cijena: 35,00 € / 45,00 € po osobi"
+ },
+ "https://www.facebook.com/AhearneVino/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/KucaSretnogCovjekaVinskaKucaMimica/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/LagenaWineryMoslavina/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/OPGKamenjak/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Podrumi-Šimunović-349756798894591/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Vina.Glavica/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/VinaBelliakov?_rdc=1&_rdr": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/griffinwinery": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/matosinvino": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/monsaureus/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/nikola.matkovic8": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/pg/podrumgrmoja": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/restoranhuljic?locale=hr_HR": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinaplancic/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinarija.znidaric/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinarijacergar/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinarijakostanjevec": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinarijasusic/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/zlatnadalmacija/": {
+  "status": "andras"
+ },
+ "https://www.edivovina.hr": {
+  "status": "ok",
+  "ord": 821
+ },
+ "https://www.etnokucamartinov.com.hr": {
+  "status": "ok",
+  "ord": 8
+ },
+ "https://www.byistria.com": {
+  "status": "ok",
+  "ord": 367,
+  "provningssida": "https://byistria.com/experience/wine-tastings",
+  "provning": "degustacija",
+  "utdrag": "rezervirajte termin turtian experience degustacija vina s polozaja podno srednjovjekovne utvrde turtian. otkri",
+  "bokning": "rezerv"
+ },
+ "https://www.fiore-vino.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ferenac.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.dingac.hr": {
+  "status": "ok",
+  "ord": 705
+ },
+ "https://www.feravino.hr": {
+  "status": "ok",
+  "ord": 641
+ },
+ "https://www.francarman.hr": {
+  "status": "ok",
+  "ord": 1715,
+  "provning": "kusanje vina",
+  "utdrag": "uz razna jela s tartufima. franc arman kusanje vina svako nase vino prica svoju jedinstvenu pricu i vod",
+  "bokning": "rezerv"
+ },
+ "https://www.fakinwines.com": {
+  "status": "ok",
+  "ord": 210,
+  "provning": "wine tastings",
+  "utdrag": "visit us we are open year-round for wine tastings, gastronomy dinners, vineyard tours, and learning experienc",
+  "provningssida": "https://fakinwines.com/en/kontakt/#rezervacije",
+  "bokning": "reservation"
+ },
+ "https://www.gerzinic.com": {
+  "status": "ok",
+  "ord": 49
+ },
+ "https://www.cuj.hr/en/": {
+  "status": "ok",
+  "ord": 406,
+  "provning": "tasting room",
+  "utdrag": "al pleasure in our facility. on the ground floor there is a tasting room where guests come for breakfast in the morning and after br",
+  "provningssida": "https://www.cuj.hr/en/tastings.html",
+  "bokning": "reservation"
+ },
+ "https://www.instagram.com/colnago_winery/?hl=en": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/konobapinjata/": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/luvijiwines/?hl=en": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/vina_bojanic/": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/vinamarijan/": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/vinaventus/": {
+  "status": "andras"
+ },
+ "https://www.istriaoliveoil.eu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.djakovacka-vina.hr": {
+  "status": "ok",
+  "ord": 324,
+  "provning": "degustacija",
+  "utdrag": "a podruma, prica o povjesti vinarije i procesu proizvodnje, degustacija 3-5 odabranih vina, razgled vinograda (ovisno o sezoni), mo",
+  "bokning": "rezerv"
+ },
+ "https://www.grk-cebalo.com": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://www.gospoja.hr": {
+  "status": "ok",
+  "ord": 10,
+  "provning": "wine tasting",
+  "utdrag": "gospoja vrbnik – winery, vinotel & wine tasting - gospoja"
+ },
+ "https://www.ilocki-podrumi.hr": {
+  "status": "ok",
+  "ord": 651
+ },
+ "https://www.celega.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ivancic-winery.com": {
+  "status": "ok",
+  "ord": 864,
+  "provning": "wine tasting",
+  "utdrag": "moreno ivancic winery | istrian wines & wine tasting",
+  "provningssida": "https://ivancic-winery.com/wine-tasting/",
+  "bokning": "reservation",
+  "pris": "seated wine tasting 20 € / person"
+ },
+ "https://www.korakwinery.com/hr/restoran": {
+  "status": "ok",
+  "ord": 1266,
+  "provning": "degustacije",
+  "utdrag": "u upoznajte nas kontakt vinarija vina shop vinogradi ture i degustacije restoran konferencije i sastanci hr en rez",
+  "provningssida": "https://www.korakwinery.com/hr/korak-vinarija/ture-i-degustacije/",
+  "bokning": "rezerv",
+  "pris": "okruzenih vinogradima ili u prostorijama u sklopu vinarije. € 39 po osobi 10.09.2026"
+ },
+ "https://www.korcula-holidays.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.coronica.eu": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://vk.hr": {
+  "status": "ok",
+  "ord": 107
+ },
+ "https://www.korenko.hr": {
+  "status": "ok",
+  "ord": 311
+ },
+ "https://www.kortakatarina.com": {
+  "status": "ok",
+  "ord": 1095,
+  "provning": "wine tastings",
+  "utdrag": "and blog reserve villa wine tastings m/y katharine"
+ },
+ "https://www.kolarwines.suzabaranje.com": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.kurtalj.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.kadumwines.com": {
+  "status": "ok",
+  "ord": 244,
+  "provning": "degustaciju",
+  "utdrag": "irnom ambijentu naseg dvorista ili kusaone i opustite se uz degustaciju nasih vina. rezervirajte termin kontaktirajte nas +385 (0)9",
+  "provningssida": "https://www.kadumwines.com/degustacije",
+  "bokning": "rezerv"
+ },
+ "https://www.dobraberba.hr": {
+  "status": "ok",
+  "ord": 385
+ },
+ "https://www.legovina.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cattunar.hr": {
+  "status": "ok",
+  "ord": 357,
+  "provningssida": "https://www.cattunar.hr/hr/degustacije/8",
+  "provning": "tasting",
+  "utdrag": "te nas telefonom na broj +385 99 4863 508 ili pisite nam na tasting@cattunar.hr",
+  "bokning": "rezerv"
+ },
+ "https://www.leonardo-palcic.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.krk-agroturizam.com": {
+  "status": "ok",
+  "ord": 1285,
+  "provning": "wine tastings",
+  "utdrag": "such as horse riding, boat trips, bike tours, kayak hire or wine tastings. accommodation options — view fullsiz"
+ },
+ "https://www.domainekoquelicot.eu": {
+  "status": "ok",
+  "ord": 330,
+  "provning": "wine tasting",
+  "utdrag": "french burgundy barriques for sale. red & whi wine tasting indulge in the art of wine tasting at our domaine. book you",
+  "provningssida": "http://domainekoquelicot.eu/contact/",
+  "bokning": "reservation"
+ },
+ "https://www.frajona.hr": {
+  "status": "ok",
+  "ord": 733,
+  "provning": "wine tastings",
+  "utdrag": "nies or shared patios. on-site winery & wine tastings one of frajona’s most distinctive features is its in-house"
+ },
+ "https://www.masvin-polaca.hr": {
+  "status": "ok",
+  "ord": 22
+ },
+ "https://www.iuriswinery.com": {
+  "status": "ok",
+  "ord": 460,
+  "provningssida": "https://iuriswinery.com/degustacije/",
+  "provning": "degustacija",
+  "utdrag": "mena. dobrodoslica u vinariju, obilazak podruma i degustacija triju vina. do 6 osoba – 20 € od 7 osoba – 15 €",
+  "bokning": "rezerv",
+  "pris": "ju, obilazak podruma i degustacija triju vina. do 6 osoba – 20 € od 7 osoba – 15 €"
+ },
+ "https://www.danubio.hr": {
+  "status": "ok",
+  "ord": 466
+ },
+ "https://www.kraljevski-vinogradi.hr": {
+  "status": "ok",
+  "ord": 360
+ },
+ "https://www.mladina.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kalazicwines.com": {
+  "status": "ok",
+  "ord": 387,
+  "provningssida": "https://kalazicwines.com/degustacija-vina/",
+  "provning": "degustacija",
+  "utdrag": "na cuvee blanc cabernet sauvignon – kasna berba degustacija vina o nama nagrade vinogradi ekoloska proizvodnj"
+ },
+ "https://www.markotavina.com": {
+  "status": "ok",
+  "ord": 19
+ },
+ "https://www.nada-vrbnik.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.opg-brajkovic.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.grgic-vina.com": {
+  "status": "ok",
+  "ord": 509
+ },
+ "https://www.pavlomir.hr": {
+  "status": "ok",
+  "ord": 952
+ },
+ "https://www.nectarisporec.com": {
+  "status": "ok",
+  "ord": 7
+ },
+ "https://www.dingac-skaramuca.hr": {
+  "status": "ok",
+  "ord": 584
+ },
+ "https://www.lagradi.com": {
+  "status": "ok",
+  "ord": 120
+ },
+ "https://www.petrac.hr/": {
+  "status": "ok",
+  "ord": 288,
+  "provning": "tasting room",
+  "utdrag": "ppy to share our identity and we're waiting you at our cozy tasting room. petrac win",
+  "provningssida": "https://www.petrac.hr/media/50/download/cozy-tasting-room.jpg?v=1"
+ },
+ "https://www.pinkert.hr/": {
+  "status": "ok",
+  "ord": 462
+ },
+ "https://www.piquentum.com": {
+  "status": "ok",
+  "ord": 766
+ },
+ "https://www.peljesacwineholidays.com": {
+  "status": "ok",
+  "ord": 10
+ },
+ "https://www.crvik-wine.com": {
+  "status": "ok",
+  "ord": 407
+ },
+ "https://www.kairos-vina.com": {
+  "status": "ok",
+  "ord": 630
+ },
+ "https://www.novacco.hr/#/": {
+  "status": "ok",
+  "ord": 74,
+  "provning": "degustacije",
+  "utdrag": "rvacije za individualne i grupne posjete nasoj vinariji za degustacije i prodaju! svakim radnim danom po dogovoru",
+  "bokning": "rezerv"
+ },
+ "https://www.misal.hr": {
+  "status": "ok",
+  "ord": 58
+ },
+ "https://www.posip-milan.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.matusko-vina.hr": {
+  "status": "ok",
+  "ord": 601,
+  "provning": "degustacije",
+  "utdrag": "rose maslinovo ulje o nama podrumi lokacije kontakt webshop degustacije instagram facebook-f upoznajt"
+ },
+ "https://www.kozlovic.hr": {
+  "status": "ok",
+  "ord": 2236,
+  "provning": "wine tasting",
+  "utdrag": "informacije o radnom vremenu na stranici kozlovic winery: wine tasting and wine purchase kupnja vina: molimo provjerite radno vr",
+  "bokning": "rezerv",
+  "pris": "oditeljem moguci su uz prethodni dogovor) cijena: odrasli: € 50.00 po osobi. djeca do"
+ },
+ "https://www.podrum-marija.hr": {
+  "status": "ok",
+  "ord": 231
+ },
+ "https://www.lovric.info": {
+  "status": "ok",
+  "ord": 9
+ },
+ "https://www.mementomoris.eu": {
+  "status": "ok",
+  "ord": 159
+ },
+ "https://www.medea.hr": {
+  "status": "ok",
+  "ord": 947
+ },
+ "https://www.polovanec.com": {
+  "status": "ok",
+  "ord": 522
+ },
+ "https://www.pzpostup.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.prelac.hr": {
+  "status": "ok",
+  "ord": 145
+ },
+ "https://www.pz-svirce.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.peljesac-vino.hr": {
+  "status": "ok",
+  "ord": 658,
+  "provning": "wine tasting",
+  "utdrag": "toggle wine sale order wine online wine tasting about us contact us search for:",
+  "provningssida": "https://peljesac-vino.hr/en/wine-tasting/",
+  "bokning": "booking"
+ },
+ "https://www.rakije-barbaric.hr": {
+  "status": "ok",
+  "ord": 845
+ },
+ "https://www.provin-lnt.hr/o-nama/": {
+  "status": "ok",
+  "ord": 355,
+  "provning": "degustacije",
+  "utdrag": "o nama | vina a aria o nama lokalitet degustacije vina lastovo blog rezerviraj degustaciju naslovnica a",
+  "provningssida": "https://provin-lnt.hr/degustacije",
+  "bokning": "rezerv"
+ },
+ "https://www.rawino.com": {
+  "status": "ok",
+  "ord": 662
+ },
+ "https://www.pporahovica.hr": {
+  "status": "ok",
+  "ord": 363
+ },
+ "https://www.sagulvina.net": {
+  "status": "ok",
+  "ord": 27
+ },
+ "https://www.rotawine.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.roxanich.hr": {
+  "status": "ok",
+  "ord": 1155,
+  "provning": "wine tasting",
+  "utdrag": "nich winery & design hotel freedom by nature accommodation, wine tasting and istrian bistronomy in motovun wine shop hotel reservati",
+  "provningssida": "https://www.roxanich.com/book-wine-tasting",
+  "pris": "asting from tuesday to sunday duration: 90 minutes price: 43,00 eur",
+  "bokning": "reservation"
+ },
+ "https://www.sikuli.hr": {
+  "status": "ok",
+  "ord": 633,
+  "provning": "wine tasting",
+  "utdrag": "he sikuli experience, where you can indulge in a delightful wine tasting journey. our selection boasts a variety of exquisite wines",
+  "provningssida": "https://sikuli.hr/sikuli-experience",
+  "bokning": "reservation",
+  "pris": "➤ kastel sikuli kastelanski crljenak price on 10.09.2026 – 50 eur wine & fo"
+ },
+ "https://www.milos.hr": {
+  "status": "ok",
+  "ord": 432,
+  "provning": "degustacije",
+  "utdrag": "narudzbama, slobodno nam se javite. za rezervaciju termina degustacije molimo koristite rubriku posjetite nas , a za sve ostale u",
+  "bokning": "rezerv"
+ },
+ "https://www.sember.hr": {
+  "status": "ok",
+  "ord": 177
+ },
+ "https://www.sosichwines.hr": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://www.sanmartino.wine": {
+  "status": "ok",
+  "ord": 381
+ },
+ "https://www.stancija-collis.com/": {
+  "status": "ok",
+  "ord": 2039
+ },
+ "https://www.podrum-vujnovic.hr": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://www.podrum-vineda.hr": {
+  "status": "ok",
+  "ord": 930
+ },
+ "https://www.rural-dubrovnik-neretva.hr/hr/subjekt/7/vinarija-putnikovici": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.suzavallis.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.podrumi-kresic.hr": {
+  "status": "ok",
+  "ord": 180
+ },
+ "https://www.sipun-wine.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.peljeski-vinogradar.hr": {
+  "status": "ok",
+  "ord": 32
+ },
+ "https://www.testament.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.suzabaranje.com": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.soskic.hr": {
+  "status": "ok",
+  "ord": 639
+ },
+ "https://www.spanic.hr/spanic.hr_hr/": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://www.toreta-winery.business.site": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.opg-zelenika.hr": {
+  "status": "ok",
+  "ord": 599
+ },
+ "https://www.utpo-matela.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tomac.hr": {
+  "status": "ok",
+  "ord": 11
+ },
+ "https://www.vila-romana.info": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.villa-dobravac.com/": {
+  "status": "ok",
+  "ord": 87
+ },
+ "https://www.vina-antunovic.hr/.hr": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.rokis.hr": {
+  "status": "ok",
+  "ord": 624
+ },
+ "https://www.stupnicki-dvori.hr": {
+  "status": "ok",
+  "ord": 265
+ },
+ "https://www.vina-buzic.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-casic.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.radanovicwines.com": {
+  "status": "ok",
+  "ord": 514,
+  "provning": "degustaciju",
+  "utdrag": "rezervirajte degustaciju dasak istre u vasoj casi",
+  "provningssida": "https://radanovicwines.com/degustacije/",
+  "bokning": "rezerv"
+ },
+ "https://www.szabokaranac.com": {
+  "status": "ok",
+  "ord": 34
+ },
+ "https://www.trapan.hr": {
+  "status": "ok",
+  "ord": 1692,
+  "provning": "kusanje vina",
+  "utdrag": "e nam se za nasim stolom. u trapanu degustacija nije samo kusanje vina, vec dozivljaj koji spaja okuse, mirise i istinski duh istr",
+  "bokning": "rezerv",
+  "pris": "gustacija vina i hrane vinski dozivljaj premium degustacija 30,00 € 5 vina bazna (sidre"
+ },
+ "https://www.vina-devalentinis.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-brcic.com": {
+  "status": "ok",
+  "ord": 47
+ },
+ "https://www.vina-bernobic.hr": {
+  "status": "ok",
+  "ord": 360
+ },
+ "https://www.pervino.eu": {
+  "status": "ok",
+  "ord": 538,
+  "provning": "degustacije",
+  "utdrag": "lni specijaliteti poput sira, kobasica i maslina. po zelji, degustacije mogu biti nadopunjene vođenom turom po podrumu i vinogradu.",
+  "provningssida": "https://www.pervino.eu/en/wine-blog/pervino-wine-tasting/",
+  "bokning": "reservation"
+ },
+ "https://www.prgin-vina.com": {
+  "status": "ok",
+  "ord": 184,
+  "provning": "wine tasting",
+  "utdrag": "202 primosten mb 50329570 shop wines follow us on instagram wine tasting and sales +385 98 236 885 +385 95 9129 792 © prgin vina 202"
+ },
+ "https://www.vina-kuncic.hr/": {
+  "status": "ok",
+  "ord": 551
+ },
+ "https://www.vina-novak.hr/": {
+  "status": "ok",
+  "ord": 687
+ },
+ "https://www.vina-deklic.com": {
+  "status": "ok",
+  "ord": 338,
+  "provning": "degustacija",
+  "utdrag": "aje, bas poput vina koja pricaju pricu o istri. rezervacija degustacija ostani informiran o novostima iz vinarije deklic prijavi se",
+  "provningssida": "https://vina-deklic.com/degustacije",
+  "bokning": "rezerv",
+  "pris": "vrhunska vina uz selekciju istarskih proizvoda 60min 39,00 € / osoba cijena na 1"
+ },
+ "https://www.valentawines.com": {
+  "status": "ok",
+  "ord": 610,
+  "provning": "degustaciju",
+  "utdrag": "itelji valenta u svakoj boci. istrazi vina rezerviraj degustaciju valenta family wines tri generacije iskustv",
+  "provningssida": "https://valentawines.com/kontakt#upit",
+  "bokning": "rezerv"
+ },
+ "https://www.vina-jarec-kure.com.hr": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://www.vina-pilato.com": {
+  "status": "ok",
+  "ord": 318,
+  "provning": "degustacije",
+  "utdrag": "98 611 914 izbornik vina vinarija degustacije galerija villa pilato kontakt +385 98 611 914",
+  "provningssida": "https://www.vina-pilato.com/degustacije",
+  "bokning": "rezerv"
+ },
+ "https://www.tzgj.hr/hr/sto_kusati/plesivicki_vinari/30-leding_doo.html": {
+  "status": "ok",
+  "ord": 253
+ },
+ "https://www.vina-romeo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vina-gortan.hr": {
+  "status": "ok",
+  "ord": 35
+ },
+ "https://www.vina-prodan.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.vina-pilac.hr": {
+  "status": "ok",
+  "ord": 896
+ },
+ "https://www.vina-rak.hr": {
+  "status": "ok",
+  "ord": 93
+ },
+ "https://www.vina-vivoda.hr": {
+  "status": "ok",
+  "ord": 205
+ },
+ "https://www.vina-zerjavic.com/": {
+  "status": "ok",
+  "ord": 319,
+  "provning": "kusanje vina",
+  "utdrag": "e. obiteljska vinarija u zagorju, s vinogradom i terasom za kusanje vina. rezerviraj posjet posalji vinski upit vinarija nasa vina n",
+  "provningssida": "https://vina-zerjavic.com/degustacija-vina",
+  "bokning": "rezerv"
+ },
+ "https://www.vina-vicinim.hr": {
+  "status": "ok",
+  "ord": 12
+ },
+ "https://www.vina-juricic.hr": {
+  "status": "ok",
+  "ord": 320,
+  "provning": "degustacije",
+  "utdrag": "atite s povjerenjem. vise o eventima o nama eventi smjestaj degustacije kontakt webshop instagram facebook info opg juricic, lari j",
+  "provningssida": "https://vina-juricic.com/degustacije",
+  "pris": "a odabranim zalogajima, te desert uz desertno vino. cijena: 30 €",
+  "bokning": "rezerv"
+ },
+ "https://www.vinabazon.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.stina-vino.hr": {
+  "status": "ok",
+  "ord": 210
+ },
+ "https://www.vina-deskovic.hr": {
+  "status": "ok",
+  "ord": 556
+ },
+ "https://www.vinabenazic.com/en/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vina-poletti.hr": {
+  "status": "ok",
+  "ord": 830,
+  "provning": "degustacije",
+  "utdrag": "na vanjskoj terasi sa pogledom na 30 km obale, organiziramo degustacije nasih vina i maslinovog ulja uz prethodnu najavu.",
+  "bokning": "rezerv"
+ },
+ "https://www.vina-senjkovic.hr": {
+  "status": "ok",
+  "ord": 386,
+  "provning": "tastings",
+  "utdrag": "quick links home all products gallery tastings home all products gallery tastings",
+  "provningssida": "https://vina-senjkovic.hr/tastings/",
+  "pris": "harcuterie and cheese platters dostupno srijedom i subotom 50€ po osobi"
+ },
+ "https://www.vinakrajancic.hr": {
+  "status": "ok",
+  "ord": 17
+ },
+ "https://www.vinademark.weebly.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinamusizza.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinalaguna.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vina-deak.com": {
+  "status": "ok",
+  "ord": 813
+ },
+ "https://www.vinanajman.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.svijetlidvori.hr": {
+  "status": "ok",
+  "ord": 549,
+  "provningssida": "https://svijetlidvori.hr/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije - svijetli dvori",
+  "bokning": "rezerv"
+ },
+ "https://www.vinabelje.hr": {
+  "status": "ok",
+  "ord": 2382
+ },
+ "https://www.vinapulin.hr/#/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinaomo.com": {
+  "status": "ok",
+  "ord": 367
+ },
+ "https://www.vinapapak.com": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://www.vinarija-dragun.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinaperisin.com": {
+  "status": "ok",
+  "ord": 187,
+  "provning": "kusanje vina",
+  "utdrag": "vinariji i s uzbuđenjem vas ocekujemo. kusanje vina je moguce iskljucivo prethodnom rezervacijom.",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarija-bartolovic.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vina-kosutic.hr": {
+  "status": "ok",
+  "ord": 2304
+ },
+ "https://www.vinarija-kopjar.hr": {
+  "status": "ok",
+  "ord": 305
+ },
+ "https://www.vinarija-stampar.hr/vina.html": {
+  "status": "ok",
+  "ord": 657
+ },
+ "https://www.vina-vrbanek.com.hr": {
+  "status": "ok",
+  "ord": 370
+ },
+ "https://www.vinarija-safran.hr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinarija-jagunic.com": {
+  "status": "ok",
+  "ord": 79
+ },
+ "https://www.vinarossi.com/": {
+  "status": "ok",
+  "ord": 267,
+  "provning": "tasting",
+  "utdrag": "ja vinara obitelji rossi nasa prica rossi tasting experience traditional 37 € rezerviraj",
+  "provningssida": "https://www.vinarossi.com/tasting-rossi",
+  "pris": "dna plata privatna degustacija trajanje oko 1,5 h 37,00 € po osobi",
+  "bokning": "rezerv"
+ },
+ "https://www.vina-tomaz.hr": {
+  "status": "ok",
+  "ord": 617,
+  "provning": "tasting room",
+  "utdrag": "rafts exceptional wines. visitors can indulge in a spacious tasting room that offers panoramic views of the family vineyards and the"
+ },
+ "https://www.vinarija-miklauzic.hr": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.veralda.hr": {
+  "status": "ok",
+  "ord": 750,
+  "provningssida": "https://www.veralda.hr/degustacije-i-restaurant/#respond",
+  "provning": "wine tasting",
+  "utdrag": "nedjelja od 10-14 sati. nije potrebna prethodna najava. wine tasting: ponedjeljak, cetvrtak, petak, subota od 13-18 sati. potreb",
+  "bokning": "rezerv",
+  "pris": "i obilazak | broj vina: 3 | trajanje: 60 min | cijena: 20 € / 150,39 hrk vise v"
+ },
+ "https://www.vinasiber.com": {
+  "status": "ok",
+  "ord": 515
+ },
+ "https://www.vinarstvo-provic.hr": {
+  "status": "ok",
+  "ord": 1486,
+  "provning": "wine tasting",
+  "utdrag": "svako vino se toci po 0,05l), minimalno 2 osobe wine tasting – basic (3 vina uz hranu)* marinirana riba maslinovo u",
+  "bokning": "rezerv"
+ },
+ "https://www.vinabedalov.com": {
+  "status": "ok",
+  "ord": 474,
+  "provning": "tasting room",
+  "utdrag": "the sea: reservations only! starting september 29th, our tasting room will be open exclusively by reservation. while we are un",
+  "provningssida": "https://vinabedalov.com/en/kusanje-vina/",
+  "bokning": "reservation",
+  "pris": "the kastela vineyards. summer lights 32€ reference price ("
+ },
+ "https://www.vinaterramadre.com": {
+  "status": "ok",
+  "ord": 1109,
+  "provningssida": "https://www.vinaterramadre.com/kusanje-vina-komarna",
+  "provning": "kusanje vina",
+  "utdrag": "rezervacija posjeta vinariji/kusaoni – kusanje vina s vodstvom clana naseg tima.",
+  "bokning": "rezerv"
+ },
+ "https://www.vino-lovrec.hr/": {
+  "status": "ok",
+  "ord": 1173
+ },
+ "https://www.vinar-ilok.hr": {
+  "status": "ok",
+  "ord": 878,
+  "provning": "wine tasting",
+  "utdrag": "see our offer wine tasting with appetizers 12.00 €",
+  "provningssida": "https://vinar-ilok.hr/en/proizvod/wine-tasting-with-appetizers/",
+  "bokning": "reservation"
+ },
+ "https://www.vinajakob.hr": {
+  "status": "ok",
+  "ord": 399
+ },
+ "https://www.prekraticvino.hr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vino-tomac-bajda.com": {
+  "status": "ok",
+  "ord": 233
+ },
+ "https://www.vinavucinic.com": {
+  "status": "ok",
+  "ord": 126
+ },
+ "https://www.vinarija.hr": {
+  "status": "ok",
+  "ord": 177
+ },
+ "https://www.vina-zigante.hr": {
+  "status": "ok",
+  "ord": 357
+ },
+ "https://www.vinosanmartino.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vino-vuina.hr": {
+  "status": "ok",
+  "ord": 185
+ },
+ "https://www.vinabacac.hr": {
+  "status": "ok",
+  "ord": 644
+ },
+ "https://www.vinia.hr": {
+  "status": "ok",
+  "ord": 1078
+ },
+ "https://www.vinoplod-vinarija.hr": {
+  "status": "ok",
+  "ord": 16
+ },
+ "https://www.vino-sirovica.hr": {
+  "status": "ok",
+  "ord": 77
+ },
+ "https://www.vupik.hr": {
+  "status": "ok",
+  "ord": 470
+ },
+ "https://www.vinohvar.hr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.teraboto.com.hr": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://zigantetartufi.com": {
+  "status": "ok",
+  "ord": 611
+ },
+ "https://www.vuglec-breg.hr": {
+  "status": "ok",
+  "ord": 317
+ },
+ "https://www.vrhunskovukovarsko.hr": {
+  "status": "ok",
+  "ord": 16
+ },
+ "https://www.vinasladic.com": {
+  "status": "ok",
+  "ord": 696,
+  "provningssida": "https://antesladicvino.hr/degustacije/",
+  "provning": "kusanje vina",
+  "utdrag": "vino&ulje 1a kusanje vina i maslinovog ulja s domacim kruhom. nakon degustacije mozet",
+  "bokning": "rezerv",
+  "pris": "inova ulja, domaci kruh. trajanje oko 45 minuta. 20 € po osobi"
+ },
+ "https://www.zlatnobrdo.hr": {
+  "status": "ok",
+  "ord": 296
+ },
+ "https://zlatanotok.hr": {
+  "status": "ok",
+  "ord": 316,
+  "provningssida": "https://zlatanotok.hr/degustacija-i-prodaja-vina/",
+  "provning": "degustaciju",
+  "utdrag": "om na morsko dno. posjetite nas u ljetnoj sezoni, dođite na degustaciju vina, upoznajte pricu o nasoj vinariji, kupite nasa vina po",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarija-krolo.hr": {
+  "status": "ok",
+  "ord": 535,
+  "provning": "wine tasting",
+  "utdrag": "c experience krolo vineyards wine tasting wine is a product of human civilization reach, but also a m"
+ },
+ "https://www.zure.hr": {
+  "status": "ok",
+  "ord": 86
+ },
+ "https://www.vino-matiska.com": {
+  "status": "ok",
+  "ord": 773,
+  "provning": "degustacije",
+  "utdrag": "top pocetna nasa prica vina degustacije darovni program novosti kontakt",
+  "provningssida": "https://vino-matiska.com/wine-tasting-weekend/"
+ },
+ "https://www.vinogradi-volarevic.hr": {
+  "status": "ok",
+  "ord": 241
+ },
+ "https://www.vinarijagrabovac.hr/ff/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinarija-trs.com": {
+  "status": "ok",
+  "ord": 671,
+  "provning": "degustacije",
+  "utdrag": "posjetite trs vinariju organiziramo posjete u vinariju uz degustacije za grupe iskljucivo uz rezervaciju. obilazak podruma, kusan",
+  "bokning": "rezerv"
+ },
+ "https://www.vino-buhac.hr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.pz-vrbnik.hr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ }
+}

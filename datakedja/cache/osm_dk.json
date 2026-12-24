@@ -1,0 +1,1699 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:14:05Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3191652250,
+  "lat": 55.8907826,
+  "lon": 10.1240807,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3745442453,
+  "lat": 54.6930139,
+  "lon": 11.5740837,
+  "tags": {
+    "craft": "winery",
+    "name": "Vester Ulslev Vingaard",
+    "note": "you can order guided tours with wine tasting for groups.",
+    "phone": "+45 24678759",
+    "produce": "wine",
+    "website": "https://www.vesterulslevvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 3799555024,
+  "lat": 55.6410538,
+  "lon": 12.4483737,
+  "tags": {
+    "alt_name": "Dansk Vincenter",
+    "check_date": "2026-05-18",
+    "contact:email": "info@vincenter.dk",
+    "craft": "winery",
+    "name": "Nordlund Vingård",
+    "opening_hours": "Th 13:00-17:00",
+    "website": "https://www.vincenter.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 4421281160,
+  "lat": 55.7957440,
+  "lon": 11.5183560,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "667080",
+    "name": "Godsets Vin",
+    "ref:DK:cvr": "37953105",
+    "ref:DK:cvr:pnummer": "1021691247",
+    "shop": "alcohol",
+    "website": "https://www.godset.dk/vin/"
+  }
+},
+{
+  "type": "node",
+  "id": 4506602227,
+  "lat": 55.2563271,
+  "lon": 9.7398972,
+  "tags": {
+    "alt_name": "Årø Vingård",
+    "craft": "winery",
+    "fvst:navnelbnr": "1409624",
+    "name": "Ø-Butikken",
+    "ref:DK:cvr": "36689854",
+    "ref:DK:cvr:pnummer": "1020253599",
+    "shop": "wine",
+    "website": "https://www.aaro-vin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 4724723307,
+  "lat": 55.4662840,
+  "lon": 8.6249348,
+  "tags": {
+    "craft": "winery",
+    "facebook": "https://www.facebook.com/Sneum-Ving%C3%A5rd-1421428901407037/",
+    "name": "Sneum Vingård",
+    "website": "https://www.sneumvingaard.com/vineri/"
+  }
+},
+{
+  "type": "node",
+  "id": 4895452427,
+  "lat": 56.9374581,
+  "lon": 9.8138239,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1271869",
+    "name": "Café Guldbæk Vingård",
+    "ref:DK:cvr": "36032898",
+    "shop": "alcohol",
+    "website": "https://guldbaekvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 7228479867,
+  "lat": 56.5134981,
+  "lon": 9.7900947,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2025-07-25",
+    "craft": "winery",
+    "fvst:navnelbnr": "921080",
+    "name": "Cold hand Winery Køkkenet",
+    "opening_hours": "12:00-16:00; Fr 12:00-18:00; Su off",
+    "phone": "+45 21642765",
+    "ref:DK:cvr": "33881843",
+    "ref:DK:cvr:pnummer": "1017107336",
+    "website": "https://www.coldhandwinery.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 7734967284,
+  "lat": 54.9403190,
+  "lon": 11.3891870,
+  "tags": {
+    "amenity": "cafe",
+    "craft": "winery",
+    "fvst:navnelbnr": "945808",
+    "name": "Hideaway Traktørsted",
+    "ref:DK:cvr": "28431953",
+    "ref:DK:cvr:pnummer": "1024328542",
+    "website": "https://hideawayvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8786158407,
+  "lat": 55.7569920,
+  "lon": 11.3584240,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "658515",
+    "name": "Agerbo Vingaard",
+    "phone": "+45 23807427",
+    "ref:DK:cvr": "22027883",
+    "ref:DK:cvr:pnummer": "1021081066",
+    "website": "https://www.agerbogaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8786158415,
+  "lat": 55.9282830,
+  "lon": 11.7424690,
+  "tags": {
+    "check_date": "2026-04-01",
+    "craft": "winery",
+    "fvst:navnelbnr": "550928",
+    "name": "Rørmosegård VIN",
+    "phone": "+45 20 49 59 91;+45 53 29 69 69",
+    "ref:DK:cvr": "16268933",
+    "ref:DK:cvr:pnummer": "1001069100",
+    "shop": "farm",
+    "website": "http://www.ukrudtshajen.dk/r%C3%B8rmoseg%C3%A5rd%20VIN.htm"
+  }
+},
+{
+  "type": "node",
+  "id": 8796768275,
+  "lat": 55.7368226,
+  "lon": 10.9217483,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "facebook": "https://www.facebook.com/barfodvin.dk/",
+    "fvst:name": "Barfod",
+    "fvst:navnelbnr": "1486221",
+    "name": "Barfod Vin",
+    "phone": "+45 26 82 96 38",
+    "ref:DK:cvr": "45632547",
+    "ref:DK:cvr:pnummer": "1031362497",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 8809516117,
+  "lat": 55.6099070,
+  "lon": 11.7427920,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "660091",
+    "name": "Vinhuset Gabriel",
+    "ref:DK:cvr": "37384488",
+    "ref:DK:cvr:pnummer": "1021076240",
+    "website": "https://www.vh-gabriel.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8809516145,
+  "lat": 55.3845282,
+  "lon": 11.8852887,
+  "tags": {
+    "craft": "winery",
+    "description": "Apple Wine",
+    "drink:cider": "yes",
+    "drink:wine": "retail",
+    "fvst:navnelbnr": "570077",
+    "name": "Nagelsbjerg Vin",
+    "ref:DK:cvr": "29682178",
+    "ref:DK:cvr:pnummer": "1020674977",
+    "website": "https://nagelsbjergvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8809600517,
+  "lat": 55.6408570,
+  "lon": 11.2625080,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "749049",
+    "name": "Lerbjerg skov & vingård",
+    "ref:DK:cvr": "14641009",
+    "ref:DK:cvr:pnummer": "1000777196",
+    "website": "https://www.lerbjergskov.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8840523050,
+  "lat": 55.4174288,
+  "lon": 9.3311077,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "661231",
+    "name": "Grippingslund",
+    "ref:DK:cvr": "34244219",
+    "ref:DK:cvr:pnummer": "1017826855",
+    "website": "https://grippingslund.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8846458033,
+  "lat": 55.4429270,
+  "lon": 9.3183590,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "549771",
+    "name": "Frøkær Vingaard",
+    "ref:DK:cvr": "28597576",
+    "ref:DK:cvr:pnummer": "1011349907",
+    "website": "https://froekaervingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8856357594,
+  "lat": 55.0500466,
+  "lon": 9.6993724,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "128522",
+    "name": "Holm Vineri",
+    "phone": "+45 20327927",
+    "ref:DK:cvr": "33748728",
+    "ref:DK:cvr:pnummer": "1016884630"
+  }
+},
+{
+  "type": "node",
+  "id": 8856691454,
+  "lat": 54.8600990,
+  "lon": 9.7262910,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "549472",
+    "name": "Domaine Nyballe",
+    "ref:DK:cvr": "32343236",
+    "ref:DK:cvr:pnummer": "1019007479",
+    "website": "https://www.nyballe.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8899169242,
+  "lat": 55.5443070,
+  "lon": 9.5706080,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "71055",
+    "name": "MoDaVi",
+    "ref:DK:cvr": "31086035",
+    "ref:DK:cvr:pnummer": "1013835574",
+    "website": "https://www.modavi.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8907088886,
+  "lat": 54.9105863,
+  "lon": 11.4841333,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "992874",
+    "name": "Lilleø Gårdbutik",
+    "ref:DK:cvr": "41837845",
+    "ref:DK:cvr:pnummer": "1027108535",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 8909868737,
+  "lat": 55.0728188,
+  "lon": 10.6481647,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "532637",
+    "name": "Svendborg Vingård",
+    "ref:DK:cvr": "26574242",
+    "ref:DK:cvr:pnummer": "1009068011",
+    "shop": "farm",
+    "website": "http://svendborgvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8909943001,
+  "lat": 55.5216494,
+  "lon": 11.9293806,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "976402",
+    "name": "Madsen&Jacobsen",
+    "ref:DK:cvr": "40136290",
+    "ref:DK:cvr:pnummer": "1024272717",
+    "wine": "cider"
+  }
+},
+{
+  "type": "node",
+  "id": 8911678147,
+  "lat": 55.1858919,
+  "lon": 11.6196348,
+  "tags": {
+    "alt_name": "Vesterhavegaarden",
+    "craft": "winery",
+    "fvst:navnelbnr": "1009870",
+    "name": "Vesterhave Vingaard",
+    "phone": "+45 40557704",
+    "ref:DK:cvr": "46113713",
+    "ref:DK:cvr:pnummer": "1001877288",
+    "shop": "farm",
+    "website": "https://vesterhave-vingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8912428371,
+  "lat": 55.3017260,
+  "lon": 11.8646707,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "661942",
+    "name": "Tuemosegård Vin",
+    "ref:DK:cvr": "14502106",
+    "ref:DK:cvr:pnummer": "1000754435",
+    "website": "https://tuemosegaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8914844359,
+  "lat": 55.1529800,
+  "lon": 10.7337620,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "954549",
+    "name": "Skelsø",
+    "ref:DK:cvr": "41533382",
+    "ref:DK:cvr:pnummer": "1026055292",
+    "shop": "farm",
+    "website": "https://skelsoe.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8917037101,
+  "lat": 54.9324750,
+  "lon": 12.2525680,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "87856",
+    "name": "Hjelm vingård",
+    "ref:DK:cvr": "28831668",
+    "ref:DK:cvr:pnummer": "1011677106"
+  }
+},
+{
+  "type": "node",
+  "id": 8917137765,
+  "lat": 55.0655798,
+  "lon": 10.2422204,
+  "tags": {
+    "craft": "winery",
+    "fvst:name": "Bjørnø Vingård Bjørnø-Vingård/ Bjørnø-Konsulenten",
+    "fvst:navnelbnr": "712620",
+    "name": "Bjørnø Vingård",
+    "phone": "+45 60130083",
+    "ref:DK:cvr": "29493464",
+    "ref:DK:cvr:pnummer": "1012305180",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 8919786463,
+  "lat": 55.1881806,
+  "lon": 10.0340833,
+  "tags": {
+    "amenity": "bar",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "515675",
+    "name": "Agger Vin",
+    "ref:DK:cvr": "26300827",
+    "ref:DK:cvr:pnummer": "1008751095",
+    "website": "https://agger-vin.dk/agger-vin/vores-vin/"
+  }
+},
+{
+  "type": "node",
+  "id": 8919786465,
+  "lat": 55.0810020,
+  "lon": 10.1687690,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "574277",
+    "name": "Kimesbjerggaard Vingaard",
+    "phone": "+45 30286788",
+    "ref:DK:cvr": "31438071",
+    "ref:DK:cvr:pnummer": "1014459118",
+    "shop": "farm",
+    "website": "https://vinfrafyn.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8920522358,
+  "lat": 55.2130105,
+  "lon": 10.1494240,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "669548",
+    "name": "Langedil Vin og Event",
+    "phone": "+45 64733228",
+    "ref:DK:cvr": "62703555",
+    "ref:DK:cvr:pnummer": "1002158100",
+    "shop": "alcohol",
+    "website": "https://www.brahesdal.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8920544685,
+  "lat": 55.1409590,
+  "lon": 11.9141980,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "87485",
+    "name": "Solbjerggaard Vinproduktion",
+    "phone": "+45 40911427",
+    "ref:DK:cvr": "18322196",
+    "ref:DK:cvr:pnummer": "1016145099",
+    "shop": "farm",
+    "website": "https://solbjerggaard-vin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8922754064,
+  "lat": 55.2832365,
+  "lon": 9.9272333,
+  "tags": {
+    "craft": "winery",
+    "name": "Vestergaard Vinproduktion",
+    "ref:DK:cvr": "33623763",
+    "ref:DK:cvr:pnummer": "1016872047",
+    "website": "https://vestergaardvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8940062478,
+  "lat": 55.2962210,
+  "lon": 10.4977670,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "540564",
+    "name": "Klitgaard Vin",
+    "phone": "+45 40607831",
+    "ref:DK:cvr": "21092746",
+    "ref:DK:cvr:pnummer": "1004824974",
+    "shop": "farm",
+    "website": "https://klitgaardvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8940062492,
+  "lat": 55.3131667,
+  "lon": 10.1478277,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "906737",
+    "name": "Nårupskov Vingård",
+    "phone": "+45 30329396",
+    "website": "https://www.naarupskov.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8941829229,
+  "lat": 55.3978460,
+  "lon": 10.7247890,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "766459",
+    "name": "By Stokkebye",
+    "opening_hours": "11:00-16:00; Su-Tu off",
+    "phone": "+45 51301125",
+    "ref:DK:cvr": "36549351",
+    "ref:DK:cvr:pnummer": "1020179003",
+    "shop": "deli",
+    "website": "https://bystokkebye.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9159362399,
+  "lat": 55.8732720,
+  "lon": 12.1358640,
+  "tags": {
+    "alt_name": "Langelinievin",
+    "craft": "winery",
+    "fvst:navnelbnr": "786590",
+    "name": "Pilegaard",
+    "phone": "+45 20407052",
+    "ref:DK:cvr": "35751025",
+    "ref:DK:cvr:pnummer": "1019287005",
+    "shop": "farm",
+    "website": "https://www.langelinievin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9169309011,
+  "lat": 55.9823035,
+  "lon": 12.1745815,
+  "tags": {
+    "craft": "winery",
+    "fvst:name": "Garbolund I/S",
+    "fvst:navnelbnr": "796208",
+    "name": "Garbolund",
+    "ref:DK:cvr": "39687127",
+    "ref:DK:cvr:pnummer": "1021718730",
+    "website": "https://www.garbolund.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9206219637,
+  "lat": 56.2831300,
+  "lon": 8.9784780,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "983544",
+    "name": "Marys Vin & Bøf",
+    "opening_hours": "Fr 14:00-17:00",
+    "phone": "+45 30899174",
+    "product": "wine;game_meat",
+    "ref:DK:cvr": "32131956",
+    "ref:DK:cvr:pnummer": "1015301364",
+    "shop": "farm",
+    "website": "https://xn--marysvinogbf-5jb.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9206477329,
+  "lat": 55.9811836,
+  "lon": 12.1749415,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "93068",
+    "name": "Annisse Vingård",
+    "opening_hours": "Fr 15:00-18:00; Sa 11:00-14:00; Su-Th off",
+    "phone": "+45 48285804",
+    "ref:DK:cvr": "27164293",
+    "ref:DK:cvr:pnummer": "1009878153",
+    "website": "https://www.annisse-vingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9207580196,
+  "lat": 55.5622670,
+  "lon": 9.4355270,
+  "tags": {
+    "check_date": "2026-01-30",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "facebook": "https://www.facebook.com/skaersoegaard/",
+    "fvst:navnelbnr": "72114",
+    "name": "Skærsøgaard Vin",
+    "opening_hours": "Mo,We 09:00-16:00",
+    "phone": "+45 75554473",
+    "ref:DK:cvr": "18542870",
+    "ref:DK:cvr:pnummer": "1003476771",
+    "shop": "alcohol",
+    "website": "https://dansk-vin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9208011269,
+  "lat": 55.9263926,
+  "lon": 12.2439367,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "95241",
+    "name": "Frederiksborg Vin",
+    "ref:DK:cvr": "25533348",
+    "ref:DK:cvr:pnummer": "1007815723",
+    "website": "https://www.frederiksborg-vin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9210157068,
+  "lat": 56.2887316,
+  "lon": 9.3503982,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "131817",
+    "name": "Neder Kjærsholm Vingaard",
+    "opening_hours": "\"by appointment for pickup\"",
+    "phone": "+45 28582028",
+    "ref:DK:cvr": "25254767",
+    "ref:DK:cvr:pnummer": "1016659653",
+    "shop": "alcohol",
+    "webshop": "alcohol",
+    "website": "https://nkvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9216513788,
+  "lat": 56.0480973,
+  "lon": 12.1561481,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "130313",
+    "name": "Ørbyvingaard Vineri",
+    "ref:DK:cvr": "50123758",
+    "ref:DK:cvr:pnummer": "1004499372",
+    "website": "https://oerbyvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9217106938,
+  "lat": 55.8968563,
+  "lon": 12.4695305,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "955695",
+    "name": "Nielstrupgaard",
+    "phone": "+45 40153152",
+    "ref:DK:cvr": "20163496",
+    "ref:DK:cvr:pnummer": "1004163008"
+  }
+},
+{
+  "type": "node",
+  "id": 9218522881,
+  "lat": 56.0755155,
+  "lon": 12.5348565,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "90627",
+    "name": "Domain Aalsgaard",
+    "ref:DK:cvr": "21891002",
+    "ref:DK:cvr:pnummer": "1006324410",
+    "website": "https://domainaalsgaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9276013492,
+  "lat": 56.2618210,
+  "lon": 10.2119050,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "520964",
+    "name": "Todbjerg Vingård",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+45 93907636",
+    "ref:DK:cvr": "28607636",
+    "ref:DK:cvr:pnummer": "1015386297"
+  }
+},
+{
+  "type": "node",
+  "id": 9284338129,
+  "lat": 56.3990948,
+  "lon": 9.9395291,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "121118",
+    "name": "Skærvadhus Vingård",
+    "ref:DK:cvr": "32876722",
+    "ref:DK:cvr:pnummer": "1016068655",
+    "website": "https://skaervadhus.dk/",
+    "winery:grape": "Rondo;Orion;Solaris"
+  }
+},
+{
+  "type": "node",
+  "id": 9288704517,
+  "lat": 56.2871812,
+  "lon": 10.3193114,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "42399",
+    "name": "Hedegårdens Vinavl",
+    "opening_hours": "16:00-19:00; Th-Fr 10:00-19:00; Sa-Su 10:00-15:00",
+    "ref:DK:cvr": "28531605",
+    "ref:DK:cvr:pnummer": "1011289459",
+    "shop": "alcohol",
+    "website": "https://vinavl.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9291172594,
+  "lat": 56.4141478,
+  "lon": 10.1141108,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "48722",
+    "name": "Højvang vin J.P. Christiansen",
+    "ref:DK:cvr": "16141291",
+    "ref:DK:cvr:pnummer": "1001041768"
+  }
+},
+{
+  "type": "node",
+  "id": 9311908883,
+  "lat": 56.4643930,
+  "lon": 10.8661120,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "567184",
+    "name": "Hylkegaard",
+    "phone": "+45 40542390",
+    "ref:DK:cvr": "15227249",
+    "ref:DK:cvr:pnummer": "1020535756",
+    "shop": "alcohol",
+    "website": "https://www.hylkegaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9315368738,
+  "lat": 56.7573871,
+  "lon": 8.8940325,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "981677",
+    "name": "Tangs vingård",
+    "ref:DK:cvr": "25982460",
+    "ref:DK:cvr:pnummer": "1026037782",
+    "website": "https://tangsvingård.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9315684367,
+  "lat": 56.7357120,
+  "lon": 8.6869120,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "547796",
+    "name": "Sindbjerg Vingård",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+45 29257039",
+    "ref:DK:cvr": "35764186",
+    "ref:DK:cvr:pnummer": "1019349213",
+    "website": "https://www.sindbjergvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9318413005,
+  "lat": 56.7462322,
+  "lon": 10.2714067,
+  "tags": {
+    "alt_name": "Chateau Odde",
+    "craft": "winery",
+    "fvst:navnelbnr": "714220",
+    "name": "OddeKystVineri",
+    "phone": "+45 40377593",
+    "ref:DK:cvr": "38207717",
+    "ref:DK:cvr:pnummer": "1021960043",
+    "website": "https://oddekystvineri.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9318465427,
+  "lat": 56.9130498,
+  "lon": 9.1894069,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "22918",
+    "name": "Glenholm Vingård Vineri",
+    "opening_hours": "12:00-15:00; Su-We off; Jun-Aug 11:00-17:00; Mo off",
+    "phone": "+45 98676966",
+    "ref:DK:cvr": "30718801",
+    "ref:DK:cvr:pnummer": "1022171883",
+    "website": "https://glenholm.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9325446689,
+  "lat": 56.9102670,
+  "lon": 9.1822510,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "503807",
+    "name": "Næsbydale Vingård",
+    "phone": "+45 20921662",
+    "ref:DK:cvr": "26890500",
+    "ref:DK:cvr:pnummer": "1009553246",
+    "website": "https://www.naesbydale.dk/k"
+  }
+},
+{
+  "type": "node",
+  "id": 9334378651,
+  "lat": 57.0935391,
+  "lon": 10.0820447,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "503738",
+    "name": "Stae Vingaard",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+45 40141052",
+    "ref:DK:cvr": "34291993",
+    "ref:DK:cvr:pnummer": "1017957267",
+    "shop": "alcohol",
+    "website": "https://www.staevingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9335903278,
+  "lat": 57.1975840,
+  "lon": 10.2071250,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "22545",
+    "name": "Alderslyst Vingård",
+    "phone": "+45 98857174",
+    "ref:DK:cvr": "92753468",
+    "ref:DK:cvr:pnummer": "1002843002",
+    "website": "http://www.alderslystvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9339143798,
+  "lat": 57.2469970,
+  "lon": 10.0714010,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "797983",
+    "name": "Hebbelstrup Vingård",
+    "ref:DK:cvr": "40458921",
+    "ref:DK:cvr:pnummer": "1024633906",
+    "website": "https://www.hebbelstrupvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9340095663,
+  "lat": 55.1207507,
+  "lon": 10.7655101,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "1111420",
+    "name": "Vrangbækgård Vin",
+    "ref:DK:cvr": "42389285",
+    "ref:DK:cvr:pnummer": "1027162432"
+  }
+},
+{
+  "type": "node",
+  "id": 9341810673,
+  "lat": 57.2805750,
+  "lon": 10.9204555,
+  "tags": {
+    "alt_name": "Mit Helbred",
+    "craft": "winery",
+    "fvst:navnelbnr": "503567",
+    "name": "Læsø Hyldeblomstvin",
+    "ref:DK:cvr": "14596933",
+    "ref:DK:cvr:pnummer": "1000769984",
+    "website": "https://www.hyldeblomstvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9556248802,
+  "lat": 56.1020476,
+  "lon": 12.2668338,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1115881",
+    "name": "Gilleleje Wine",
+    "ref:DK:cvr": "25321812",
+    "ref:DK:cvr:pnummer": "1023929488",
+    "website": "https://gillelejevin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9660412391,
+  "lat": 55.9559217,
+  "lon": 11.4221817,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "1114744",
+    "name": "Ørnberg vin",
+    "opening_hours": "\"when wines available and not sold out\"",
+    "phone": "+45 28777796",
+    "ref:DK:cvr": "41403055",
+    "ref:DK:cvr:pnummer": "1025885976",
+    "shop": "alcohol",
+    "website": "https://www.oernbergvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10050525658,
+  "lat": 55.0588989,
+  "lon": 10.6093448,
+  "tags": {
+    "check_date": "2025-03-15",
+    "craft": "winery",
+    "name": "Vin Specialisten",
+    "opening_hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10712095956,
+  "lat": 55.7157808,
+  "lon": 11.9489379,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1245119",
+    "name": "Holtensminde Vingaard",
+    "ref:DK:cvr": "18403749",
+    "ref:DK:cvr:pnummer": "1001497379",
+    "website": "https://holtensminde.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10723233339,
+  "lat": 55.7054171,
+  "lon": 11.0208307,
+  "tags": {
+    "amenity": "bar",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "802500",
+    "name": "STUB Vintårn",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+45 20 12 66 92",
+    "ref:DK:cvr": "94447259",
+    "ref:DK:cvr:pnummer": "1002851508",
+    "seasonal": "summer",
+    "shop": "alcohol",
+    "website": "https://www.stubwines.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10723233343,
+  "lat": 55.7064689,
+  "lon": 11.0196993,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "802500",
+    "name": "STUB Vingaard",
+    "phone": "+45 42 96 31 91",
+    "ref:DK:cvr": "94447259",
+    "ref:DK:cvr:pnummer": "1002851508",
+    "website": "https://www.stubwines.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10730856298,
+  "lat": 55.7487285,
+  "lon": 11.7380307,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "983115",
+    "name": "Bognæs Vingaard",
+    "ref:DK:cvr": "38313703",
+    "ref:DK:cvr:pnummer": "1022071757"
+  }
+},
+{
+  "type": "node",
+  "id": 10742453450,
+  "lat": 57.4525316,
+  "lon": 9.8324514,
+  "tags": {
+    "alt_name": "Vennebjergvin",
+    "craft": "winery",
+    "fvst:navnelbnr": "1228522",
+    "name": "Vennebjerg Vingård",
+    "ref:DK:cvr": "43859471",
+    "ref:DK:cvr:pnummer": "1029042752"
+  }
+},
+{
+  "type": "node",
+  "id": 10742480045,
+  "lat": 57.5089164,
+  "lon": 10.0357265,
+  "tags": {
+    "craft": "winery",
+    "diet:organic": "only",
+    "fvst:navnelbnr": "1240379",
+    "name": "Saxtrup Vingaard",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+45 51183276",
+    "ref:DK:cvr": "35235221",
+    "ref:DK:cvr:pnummer": "1018461567",
+    "website": "https://www.saxtrup.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10779696846,
+  "lat": 57.2888948,
+  "lon": 9.9418021,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1013317",
+    "name": "Nygårdsminde Vingård",
+    "phone": "+45 26306448",
+    "ref:DK:cvr": "19942775",
+    "ref:DK:cvr:pnummer": "1004186390",
+    "website": "https://nygaardsminde.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10792404287,
+  "lat": 55.7323518,
+  "lon": 10.9797425,
+  "tags": {
+    "craft": "winery",
+    "fvst:name": "Dyrehøj Vingaard 2021",
+    "fvst:navnelbnr": "1250992",
+    "name": "Dyrehøj Vingaard",
+    "ref:DK:cvr": "42735116",
+    "ref:DK:cvr:pnummer": "1027603668",
+    "website": "https://dyrehoj-vingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10801530730,
+  "lat": 55.7433357,
+  "lon": 11.7460178,
+  "tags": {
+    "check_date": "2024-02-03",
+    "contact:facebook": "https://www.facebook.com/tusenvin",
+    "contact:instagram": "https://www.instagram.com/tusen_vin",
+    "contact:linkedin": "https://www.linkedin.com/company/tusen-vin",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "drive_through": "no",
+    "email": "sofie@tusenvin.dk",
+    "fvst:navnelbnr": "974689",
+    "name": "Tusen Vin",
+    "phone": "+45 93884092",
+    "ref:DK:cvr": "40978496",
+    "ref:DK:cvr:pnummer": "1025292266",
+    "shop": "alcohol",
+    "website": "https://www.tusenvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10824017603,
+  "lat": 56.0106730,
+  "lon": 12.2274856,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1145656",
+    "name": "Høbjerggård",
+    "ref:DK:cvr": "39943883",
+    "ref:DK:cvr:pnummer": "1024045451",
+    "website": "https://hoebjerggaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10832041166,
+  "lat": 55.9807762,
+  "lon": 12.5145318,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "97329",
+    "name": "Kelleris Vingård",
+    "phone": "+45 22463930",
+    "ref:DK:cvr": "21152099",
+    "ref:DK:cvr:pnummer": "1004729475",
+    "website": "https://www.kellerisvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 10838061178,
+  "lat": 55.3920847,
+  "lon": 12.2514932,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1275146",
+    "name": "Vallø Vinmark",
+    "ref:DK:cvr": "37418889",
+    "ref:DK:cvr:pnummer": "1021117451"
+  }
+},
+{
+  "type": "node",
+  "id": 11809529179,
+  "lat": 54.9484293,
+  "lon": 11.4248570,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1413389",
+    "name": "Fejø Vingård",
+    "ref:DK:cvr": "20552573",
+    "ref:DK:cvr:pnummer": "1024493136",
+    "website": "https://loevensteinvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12802897044,
+  "lat": 55.6332962,
+  "lon": 11.0935260,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "1257331",
+    "name": "Sønderstrand Vin",
+    "phone": "+45 50 44 47 92",
+    "ref:DK:cvr": "41603623",
+    "ref:DK:cvr:pnummer": "1026188934",
+    "shop": "alcohol",
+    "website": "https://www.soenderstrandvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12806914705,
+  "lat": 56.1022768,
+  "lon": 12.2434592,
+  "tags": {
+    "craft": "winery",
+    "facebook": "https://www.facebook.com/p/Koller%C3%B8dg%C3%A5rd-vin-100063625891115/",
+    "name": "Leopoldsminde",
+    "ref:DK:cvr": "44245000",
+    "ref:DK:cvr:pnummer": "1029563728",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 12818230103,
+  "lat": 55.6221229,
+  "lon": 11.6958980,
+  "tags": {
+    "check_date": "2025-05-07",
+    "craft": "winery",
+    "fvst:navnelbnr": "1468787",
+    "name": "Njord",
+    "phone": "+45 31904180",
+    "ref:DK:cvr": "25719131",
+    "ref:DK:cvr:pnummer": "1015444513",
+    "website": "https://njordvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12834756696,
+  "lat": 54.7772194,
+  "lon": 11.2061102,
+  "tags": {
+    "camp_site": "serviced",
+    "craft": "winery",
+    "fvst:name": "Holmegaard",
+    "fvst:navnelbnr": "1359403",
+    "name": "Holmegaard Vin og Glamping",
+    "phone": "+45 26177332",
+    "ref:DK:cvr": "39487187",
+    "ref:DK:cvr:pnummer": "1023522736",
+    "tourism": "camp_site",
+    "website": "https://www.holmegaardwine.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12834806655,
+  "lat": 55.3145020,
+  "lon": 11.9580643,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1421299",
+    "name": "Haslev Vingård",
+    "opening_hours": "Sa-Su 12:00-16:00; \"by appointment\"",
+    "phone": "+45 71200710",
+    "ref:DK:cvr": "38784986",
+    "ref:DK:cvr:pnummer": "1022644358",
+    "website": "https://haslevvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12836956292,
+  "lat": 55.8025490,
+  "lon": 11.6348660,
+  "tags": {
+    "alt_name": "Ærtebjerg Vingård",
+    "craft": "winery",
+    "email": "Claus@aertebjerg-vin.dk",
+    "fvst:navnelbnr": "1463695",
+    "name": "Ærtebjerg Vin",
+    "ref:DK:cvr": "43154478",
+    "ref:DK:cvr:pnummer": "1028119638",
+    "website": "https://aertebjerg-vin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12894599958,
+  "lat": 54.8501080,
+  "lon": 9.4750579,
+  "tags": {
+    "craft": "winery",
+    "email": "info@østerskovvineri.dk",
+    "fvst:navnelbnr": "1445200",
+    "name": "Østerskov Vineri",
+    "ref:DK:cvr": "44502992",
+    "ref:DK:cvr:pnummer": "1029926774",
+    "website": "https://www.østerskovvineri.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 12902531764,
+  "lat": 54.9260930,
+  "lon": 10.2709575,
+  "tags": {
+    "craft": "winery",
+    "email": "hej@aeroe-vin.com",
+    "fee": "yes",
+    "fvst:navnelbnr": "1350908",
+    "name": "Ærø Vin",
+    "phone": "+45 30476061",
+    "ref:DK:cvr": "42840793",
+    "ref:DK:cvr:pnummer": "1027737788",
+    "reservation": "recommended",
+    "website": "https://da.aeroe-vin.com/",
+    "winetasting": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12902531768,
+  "lat": 54.9388470,
+  "lon": 10.2541711,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1433785",
+    "name": "Vinproduktion",
+    "ref:DK:cvr": "42840793",
+    "ref:DK:cvr:pnummer": "1029927339"
+  }
+},
+{
+  "type": "node",
+  "id": 12913468433,
+  "lat": 55.7133148,
+  "lon": 9.6373694,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "1216211",
+    "name": "Tirsbæk Gods Vineri",
+    "ref:DK:cvr": "29683174",
+    "ref:DK:cvr:pnummer": "1012491251",
+    "shop": "alcohol",
+    "website": "https://www.tirsbaekgods.dk/vineri/"
+  }
+},
+{
+  "type": "node",
+  "id": 12955159288,
+  "lat": 56.3640792,
+  "lon": 9.5408800,
+  "tags": {
+    "craft": "winery",
+    "email": "dalgaardensvin@gmail.com",
+    "fvst:navnelbnr": "1293932",
+    "name": "Dalgårdens Vineri",
+    "opening_hours": "\"by appointment only\"",
+    "phone": "+45 40844736",
+    "ref:DK:cvr": "43980440",
+    "ref:DK:cvr:pnummer": "1029214391",
+    "website": "https://dalvin.nu/"
+  }
+},
+{
+  "type": "node",
+  "id": 12955203229,
+  "lat": 56.4888879,
+  "lon": 9.8246348,
+  "tags": {
+    "craft": "winery",
+    "fvst:name": "Glentebjerg",
+    "fvst:navnelbnr": "1011245",
+    "name": "Glentebjerg Vingård",
+    "phone": "+45 28624218",
+    "ref:DK:cvr": "38391666",
+    "ref:DK:cvr:pnummer": "1022166731",
+    "website": "https://glentebjerg.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13016394602,
+  "lat": 55.1103537,
+  "lon": 12.0525950,
+  "tags": {
+    "craft": "winery",
+    "email": "info@praestoevingaard.dk",
+    "fvst:navnelbnr": "563105",
+    "name": "Præstø vingård Granabri",
+    "phone": "+45 20192204",
+    "ref:DK:cvr": "75762852",
+    "ref:DK:cvr:pnummer": "1002469759",
+    "website": "https://praestoevingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13017210669,
+  "lat": 56.2797802,
+  "lon": 10.7700880,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "568954",
+    "name": "Stenbakke Vin",
+    "phone": "+45 40178378",
+    "ref:DK:cvr": "88480813",
+    "ref:DK:cvr:pnummer": "1005116136",
+    "website": "https://stenbakkevin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13019627800,
+  "lat": 55.4445700,
+  "lon": 10.5362037,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "fvst:navnelbnr": "1409392",
+    "name": "Nor & Fjord",
+    "office": "logistics",
+    "opening_hours:pick_up": "08:00-15:00",
+    "ref:DK:cvr": "27448445",
+    "ref:DK:cvr:pnummer": "1010222725",
+    "website": "https://www.norogfjord.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13060988247,
+  "lat": 56.3758382,
+  "lon": 10.5346240,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1251986",
+    "name": "Koruplund Vingård",
+    "phone": "+45 20109089",
+    "ref:DK:cvr": "36349042",
+    "ref:DK:cvr:pnummer": "1020154493",
+    "tourism": "guest_house",
+    "website": "https://koruplund.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13067738434,
+  "lat": 55.2409304,
+  "lon": 10.7093374,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "fvst:navnelbnr": "1408824",
+    "name": "Frørup Vingård",
+    "ref:DK:cvr": "71669610",
+    "ref:DK:cvr:pnummer": "1003988386",
+    "shop": "alcohol",
+    "website": "https://froerupvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13070930078,
+  "lat": 55.2917278,
+  "lon": 8.6899710,
+  "tags": {
+    "craft": "winery",
+    "name": "Vester Vedsted Vingård - Bryghus",
+    "website": "https://www.vvvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13075059420,
+  "lat": 56.9870700,
+  "lon": 8.6977055,
+  "tags": {
+    "craft": "winery",
+    "email": "Hansjeppesen1965@gmail.com",
+    "facebook": "https://www.facebook.com/Lertoftegaard/",
+    "fvst:navnelbnr": "1356641",
+    "name": "Lertoftegård",
+    "phone": "+45 27245000",
+    "ref:DK:cvr": "43491903",
+    "ref:DK:cvr:pnummer": "1028548199",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 13508896423,
+  "lat": 55.4508306,
+  "lon": 11.3026391,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1503142",
+    "name": "Havrebjerg Vingård",
+    "ref:DK:cvr": "38550306",
+    "ref:DK:cvr:pnummer": "1029296800",
+    "website": "https://havrebjergvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13513522606,
+  "lat": 55.4370748,
+  "lon": 8.9133137,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1494520",
+    "name": "Ribehøj Vingaard",
+    "phone": "+45 75398532",
+    "ref:DK:cvr": "44588528",
+    "ref:DK:cvr:pnummer": "1030035859",
+    "website": "https://ribehoejvingaard.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13593503435,
+  "lat": 55.2366464,
+  "lon": 11.5084644,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1488774",
+    "name": "Tornemark Plantage",
+    "ref:DK:cvr": "37436208",
+    "ref:DK:cvr:pnummer": "1021138009",
+    "website": "https://www.tornemark.vin/"
+  }
+},
+{
+  "type": "node",
+  "id": 13594187319,
+  "lat": 55.9182351,
+  "lon": 12.4645421,
+  "tags": {
+    "craft": "winery",
+    "fvst:navnelbnr": "1509381",
+    "name": "Leopoldsminde",
+    "ref:DK:cvr": "44245000",
+    "ref:DK:cvr:pnummer": "1029563728"
+  }
+},
+{
+  "type": "node",
+  "id": 13596692696,
+  "lat": 55.8711042,
+  "lon": 9.6641500,
+  "tags": {
+    "alt_name": "Christianelund Vin",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "facebook": "https://www.facebook.com/Christianelundvin/",
+    "fvst:navnelbnr": "772729",
+    "name": "Christianelund Vingård",
+    "ref:DK:cvr": "31928826",
+    "ref:DK:cvr:pnummer": "1024025361",
+    "website": "http://christianelundvin.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13689674054,
+  "lat": 56.2372794,
+  "lon": 9.8822089,
+  "tags": {
+    "craft": "winery",
+    "name": "MadViking",
+    "website": "https://madviking.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 14276917133,
+  "lat": 55.8648527,
+  "lon": 11.5555516,
+  "tags": {
+    "check_date": "2026-10-14",
+    "craft": "winery",
+    "name": "Gyldengaard",
+    "website": "https://gyldengaard.dk/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 14325218584,
+  "lat": 55.6838145,
+  "lon": 12.5692072,
+  "tags": {
+    "craft": "winery",
+    "name": "Le Petit Vin & Champagne bar",
+    "opening_hours": "Mo-Th 10:00-19:00; Fr-Sa 10:00-20:00; Su 10:00-18:00",
+    "website": "https://lepetitvinbar.dk"
+  }
+},
+{
+  "type": "way",
+  "id": 174421382,
+  "center": {
+    "lat": 54.9029740,
+    "lon": 11.0381625
+  },
+  "tags": {
+    "building": "commercial",
+    "craft": "winery",
+    "name": "Frederiksdal Vineri",
+    "website": "https://frederiksdal.com/dk"
+  }
+},
+{
+  "type": "way",
+  "id": 363465862,
+  "center": {
+    "lat": 55.5934797,
+    "lon": 8.3037592
+  },
+  "tags": {
+    "alt_name": "Fjordgård Vin",
+    "building": "yes",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "fvst:navnelbnr": "1506772",
+    "name": "Fjordgård Vin & Vadehav",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+45 40174306",
+    "ref:DK:cvr": "45150011",
+    "ref:DK:cvr:pnummer": "1030759989",
+    "shop": "alcohol",
+    "website": "https://www.fjordgaard.dk/"
+  }
+},
+{
+  "type": "way",
+  "id": 479354994,
+  "center": {
+    "lat": 55.4662062,
+    "lon": 8.6248548
+  },
+  "tags": {
+    "building": "yes",
+    "contact:website": "http://sneumvingaard.com",
+    "tourism": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 485329104,
+  "center": {
+    "lat": 55.7840073,
+    "lon": 11.4018679
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "fvst:navnelbnr": "571473",
+    "name": "Vejrhøj Vingård",
+    "ref:DK:cvr": "33919794",
+    "ref:DK:cvr:pnummer": "1017218251",
+    "shop": "craft",
+    "website": "https://vejrhoj.dk/"
+  }
+},
+{
+  "type": "way",
+  "id": 704128302,
+  "center": {
+    "lat": 55.7325790,
+    "lon": 10.9799307
+  },
+  "tags": {
+    "bike_friend": "yes",
+    "building": "yes",
+    "check_date": "2026-10-24",
+    "craft": "winery",
+    "name": "Dyrehøj Vingård",
+    "website": "https://dyrehoj-vingaard.dk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1451198903,
+  "center": {
+    "lat": 55.3910671,
+    "lon": 8.7288142
+  },
+  "tags": {
+    "alt_name": "Jedsted Vinhave",
+    "building": "yes",
+    "craft": "winery",
+    "layer": "-1",
+    "name": "Vinhaven Thrane-Bendorff",
+    "source": "https://lindegaarden.gording.dk/Calendar/3450.aspx;https://rykindribe.dk/artikler/aarets-hoest-af-solaris-er-i-gang-i-thrane-bendorffs-fantastiske-vinhave-i/"
+  }
+}
+
+  ]
+}

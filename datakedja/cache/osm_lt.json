@@ -1,0 +1,53 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:21:03Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3629240838,
+  "lat": 55.7099636,
+  "lon": 21.1359928,
+  "tags": {
+    "addr:city": "Klaipėda",
+    "addr:contact": "yes",
+    "addr:housenumber": "33",
+    "addr:postcode": "91249",
+    "addr:street": "Turgaus g.",
+    "craft": "winery",
+    "name": "Vinvino",
+    "opening_hours": "We-Th 12:00-00:00; Fr-Sa 12:00-02:00; Su 12:00-22:00",
+    "phone": "+370 691 48 842",
+    "website": "https://www.facebook.com/VINVINO-407924629279775/"
+  }
+},
+{
+  "type": "node",
+  "id": 8569582033,
+  "lat": 55.7067414,
+  "lon": 21.1372206,
+  "tags": {
+    "craft": "winery",
+    "name": "Vyno uoga",
+    "phone": "+37046246270",
+    "website": "https://www.vynouoga.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11964950965,
+  "lat": 55.4737116,
+  "lon": 21.5326456,
+  "tags": {
+    "craft": "winery",
+    "name": "UAB \"Česlovo vynas\""
+  }
+}
+
+  ]
+}

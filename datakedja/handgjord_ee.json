@@ -1,0 +1,467 @@
+[
+ {
+  "namn": "Habaja Viinavabrik",
+  "ort": "Habaja",
+  "region": "Harju maakond",
+  "land": "EE",
+  "webb": "https://habaja.ee/",
+  "adress": "Kose mnt 2, Habaja alevik, Kose vald",
+  "lat": 59.102894,
+  "lon": 25.168917,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/habaja-viinavabriku-kulastus-ja-kasitooveinide-degustatsioon/",
+   "https://puhkaeestis.ee/et/habaja-viinavabriku-kulastus-ja-kasitooveinide-degustatsioon"
+  ],
+  "anmarkning": "frukt-/bärvin och mousserande; provning av minst 5 viner efter beställning; gårdskafé helger vid fint väder (sommar), skridskokafé vinter; Eesti Veinitee."
+ },
+ {
+  "namn": "Valgejõe Veinivilla",
+  "ort": "Valgejõe",
+  "region": "Harju maakond",
+  "land": "EE",
+  "webb": "https://www.veinivilla.ee/",
+  "adress": "Valgejõe, Valgejõe küla, Kuusalu vald",
+  "lat": 59.467911,
+  "lon": 25.7869,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/valgejoe-veinivilla-kulastus/",
+   "https://puhkaeestis.ee/et/valgejoe-veinivilla-kulastus"
+  ],
+  "anmarkning": "Frukt-, bär- och druvvin; besök och provning efter beställning; måltid upp till tre rätter efter förbeställning; Lahemaa nationalpark; Eesti Veinitee."
+ },
+ {
+  "namn": "Lüganuse Veinikoda",
+  "ort": "Lüganuse",
+  "region": "Ida-Viru maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Kiviõli tee 17c, Lüganuse alevik, Lüganuse vald",
+  "lat": 59.372814,
+  "lon": 27.051116,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/luganuse-veinikoja-kulastus/",
+   "https://puhkaeestis.ee/et/luganuse-veinikoja-kulastus"
+  ],
+  "anmarkning": "frukt-/bärvin (även druvväxthus); rundtur och provning med pizza efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "RaJuVe Veinimaja",
+  "ort": "Sälliku",
+  "region": "Ida-Viru maakond",
+  "land": "EE",
+  "webb": "https://rajuve.ee",
+  "adress": "Kõrtsi, Sälliku küla, Alutaguse vald",
+  "lat": 59.060293,
+  "lon": 27.300348,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/rajuve-veinimaja-kulastus-ja-kasitooveinide-degustatsioon/",
+   "https://puhkaeestis.ee/et/rajuve-veinimaja-kulastus-ja-kasitooveinide-degustatsioon"
+  ],
+  "anmarkning": "frukt-/bärvin; grupper upp till 25, 1 maj–31 aug efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Källomäe Veinikoda",
+  "ort": "Huuksi",
+  "region": "Järva maakond",
+  "land": "EE",
+  "webb": "https://kallomae.ee/et",
+  "adress": "Källomäe, Huuksi küla, Järva vald",
+  "lat": 58.837115,
+  "lon": 25.815511,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/kallomae-veinikoda/",
+   "https://puhkaeestis.ee/et/kulastuspakett-tule-ja-avasta-kallomae-veinikoda-maitseid-tais-elamus"
+  ],
+  "anmarkning": "Provning av tre viner med snacks efter beställning; vintyp ej specificerad (lokala frukter); Eesti Veinitee."
+ },
+ {
+  "namn": "Ulge Talu",
+  "ort": "Odivere",
+  "region": "Jõgeva maakond",
+  "land": "EE",
+  "webb": "https://ulgetalu.ee/",
+  "adress": "Ulge, Odivere küla, Mustvee vald",
+  "lat": 58.709133,
+  "lon": 26.811844,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/veini-degusteerimine-ulge-talus/",
+   "https://puhkaeestis.ee/et/ulge-veinitalu-kulastus-ja-kasitooveinide-degusteerimine"
+  ],
+  "anmarkning": "frukt-/bärvin; vintur och provning 1 maj–30 sep efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Vaigla Veinitalu",
+  "ort": "Vilina",
+  "region": "Jõgeva maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Vaigla, Vilina küla, Jõgeva vald",
+  "lat": 58.7735,
+  "lon": 26.492877,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://puhkaeestis.ee/et/vaigla-viinamarjaistanduse-kulastus-koos-degustatsiooniga"
+  ],
+  "anmarkning": "Druvvin, frilandsvingård; besök med provning efter beställning."
+ },
+ {
+  "namn": "Aru Mõis",
+  "ort": "Patika",
+  "region": "Lääne-Viru maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Aru mõis, Patika küla, Tapa vald",
+  "lat": 59.263237,
+  "lon": 25.742242,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/aru-mois/",
+   "https://puhkaeestis.ee/et/aru-mois-1"
+  ],
+  "anmarkning": "frukt-/bärvin; provning och herrgårdstur efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Allikukivi Veinimõis",
+  "ort": "Allikukivi",
+  "region": "Pärnu maakond",
+  "land": "EE",
+  "webb": "https://www.allikukivi.ee/",
+  "adress": "Kooli tee 2, Allikukivi küla, Saarde vald",
+  "lat": 58.150745,
+  "lon": 25.021008,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/allikukivi-veinimoisa-kulastus-koos-kasitooveinide-degusteerimisega/",
+   "https://puhkaeestis.ee/et/allikukivi-veinimoisa-kulastus-koos-kasitooveinide-degusteerimisega",
+   "https://www.celotajs.lv/en/e/allikukivi"
+  ],
+  "anmarkning": "frukt-/bärvin; butik; 1 maj–30 aug ons–sön 12–19, övrig tid efter beställning; Eesti Veinitee.",
+  "osm": "n7313150144"
+ },
+ {
+  "namn": "Langemaa",
+  "ort": "Tihemetsa",
+  "region": "Pärnu maakond",
+  "land": "EE",
+  "webb": "https://langemaa.ee/",
+  "adress": "Metsa tee 8, Tihemetsa alevik, Saarde vald",
+  "lat": 58.153077,
+  "lon": 25.045531,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/langemaa-veinikeldri-tuur/",
+   "https://puhkaeestis.ee/et/eksklusiivne-degusteerimine-langemaa-veinimajas"
+  ],
+  "anmarkning": "frukt-/bärvin; vinkällartur och provning efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Tori Jõesuu Siidri- ja Veinitalu",
+  "ort": "Jõesuu",
+  "region": "Pärnu maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Siidritalu, Jõesuu küla, Tori vald",
+  "lat": 58.488216,
+  "lon": 24.910175,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitparnu.com/en/objekt/cider-tour-in-tori-cider-and-wine-farm-at-the-edge-of-soomaa",
+   "https://puhkaeestis.ee/et/siidrituur-soomaa-serval-tori-siidritalus",
+   "https://www.celotajs.lv/en/e/tori_joesuu"
+  ],
+  "anmarkning": "frukt-/bärvin och cider (ekologiskt) samt nordisk vingård; tur och provning endast efter förbeställning; vid Soomaa nationalpark."
+ },
+ {
+  "namn": "Valgeranna Veinitall (Mamm&Frukt)",
+  "ort": "Audru",
+  "region": "Pärnu maakond",
+  "land": "EE",
+  "webb": "https://veinitall.ee/",
+  "adress": "Ringi tn 13a, Audru alevik, Pärnu linn",
+  "lat": 58.405464,
+  "lon": 24.354795,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/veinidegustatsioon-valgeranna-veinitallis/",
+   "https://puhkaeestis.ee/et/veinidegustatsioon-valgeranna-veinitallis",
+   "https://puhkaeestis.ee/et/valgeranna-veinitalli-terrassiresto"
+  ],
+  "anmarkning": "frukt-/bärvin; provning upp till 5 viner efter beställning; terrassrestaurang med egna viner maj–sep ons–sön; Eesti Veinitee."
+ },
+ {
+  "namn": "KODAS",
+  "ort": "Valgjärve",
+  "region": "Põlva maakond",
+  "land": "EE",
+  "webb": "https://kodas.ee/",
+  "adress": "Siidrikoja, Valgjärve küla, Kanepi vald",
+  "lat": 58.079334,
+  "lon": 26.663851,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/kodas-joogi-ja-toidutootmise-kulastus-ja-siidrite-degusteerimine/",
+   "https://puhkaeestis.ee/et/kodas-joogi-ja-toidutootmise-kulastus-ja-siidrite-degusteerimine"
+  ],
+  "anmarkning": "frukt-/bärvin (äppelcider och mousserande); fabrikstur 1,5 h med provning efter beställning; KODAS Restoran på plats; logi; Eesti Veinitee."
+ },
+ {
+  "namn": "Rüüp Veinid & Ala-Juusa talu",
+  "ort": "Ihamaru",
+  "region": "Põlva maakond",
+  "land": "EE",
+  "webb": "https://alajuusa.ee/",
+  "adress": "Ala-Juusa, Ihamaru küla, Kanepi vald",
+  "lat": 58.058235,
+  "lon": 26.888083,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/ruup-veinid-ja-viinamarjad/",
+   "https://puhkaeestis.ee/et/ruup-veinid-ala-juusa-talu"
+  ],
+  "anmarkning": "frukt-/bärvin samt vinstockar planterade 2022; provning efter beställning; stuga med bastu; Eesti Veinitee."
+ },
+ {
+  "namn": "Luscher & Matiesen Muhu Veinitalu",
+  "ort": "Vahtraste",
+  "region": "Saare maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Lõo/1, Vahtraste küla, Muhu vald",
+  "lat": 58.649342,
+  "lon": 23.302349,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/veinidegusteerimine-ja-viinamarjakasvatuse-ja-eesti-veini-ajaloo-tutvustus-muhu-veinitalus/",
+   "https://puhkaeestis.ee/et/luscher-matiesen-muhu-veinitalu-boutique-kulalistemaja",
+   "https://visitestonia.com/lv/ko-darit/igaunijas-labakas-vina-daritavas"
+  ],
+  "anmarkning": "Druvvin, 2000+ vinstockar; tur med provning av 4 viner; restaurang och boutique-gästhus; Eesti Veinitee.",
+  "osm": "n9881235439"
+ },
+ {
+  "namn": "Saaremaa I Veinitehas (Ideafarm)",
+  "ort": "Põripõllu",
+  "region": "Saare maakond",
+  "land": "EE",
+  "webb": "https://www.ideafarm.ee/",
+  "adress": "Kalda, Põripõllu küla, Saaremaa vald",
+  "lat": 58.547215,
+  "lon": 23.096676,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/saaremaa-i-veinitehase-ja-ideafarmi-degustatsioonid-ja-opitoad/",
+   "https://puhkaeestis.ee/et/saaremaa-i-veinitehase-ja-ideafarmi-degustatsioonid-ja-opitoad"
+  ],
+  "anmarkning": "frukt-/bärvin (honung, tomat, gullviva m.m.); provning och workshops efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Alatskivi Mõisamaitsed (Hirveaia veinikelder)",
+  "ort": "Alatskivi",
+  "region": "Tartu maakond",
+  "land": "EE",
+  "webb": "https://www.alatskivimaitsed.ee/",
+  "adress": "Hirveaia tn 4, Alatskivi alevik, Peipsiääre vald",
+  "lat": 58.602173,
+  "lon": 27.132282,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://puhkaeestis.ee/et/alatskivi-moisamaitsed-kohalike-maitsete-pood-ja-veinikoda"
+  ],
+  "anmarkning": "frukt-/bärvin; provning och butik i herrgårdens iskällare; 1 jun–31 aug fre–lör 12–19, övrig tid efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Järiste Veinitalu",
+  "ort": "Aiamaa",
+  "region": "Tartu maakond",
+  "land": "EE",
+  "webb": "https://jaristeveinitalu.com/",
+  "adress": "Kõrtsi, Aiamaa küla, Nõo vald",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/jariste-veinitalu-kulastus-ja-kasitooveinide-degustatsioon/"
+  ],
+  "anmarkning": "Druvvin från egna druvor samt frukt-/bärvin; vingårdsvandring och provning efter beställning; gårdspizzeria serverar grupper; Eesti Veinitee.",
+  "lat": 58.283814,
+  "lon": 26.561932,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kanarbiku Veinitalu",
+  "ort": "Vallapalu",
+  "region": "Tartu maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Kanarbiku, Vallapalu küla, Elva vald",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/ekskursioon-ja-kasitooveinide-degusteerimine-kanarbiku-veinitalus/"
+  ],
+  "anmarkning": "frukt-/bärvin; tur och provning efter beställning; Eesti Veinitee.",
+  "lat": 58.250084,
+  "lon": 26.170531,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nööskeri Mõdukoda",
+  "ort": "Äksi",
+  "region": "Tartu maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Äksi tee 6, Äksi alevik, Tartu vald",
+  "lat": 58.519311,
+  "lon": 26.686911,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/nooskeri-modukoja-tuur-koos-modude-degusteerimisega/",
+   "https://puhkaeestis.ee/et/nooskeri-modukoja-tuur-koos-modude-degusteerimisega"
+  ],
+  "anmarkning": "Mjöd (honungsvin med bär/frukt), ej druvvin; tur 1,5 h med provning efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Rooswald Red (Metsa talu)",
+  "ort": "Reolasoo",
+  "region": "Tartu maakond",
+  "land": "EE",
+  "webb": "https://www.rooswaldred.eu",
+  "adress": "Metsa, Reolasoo küla, Kambja vald",
+  "lat": 58.250233,
+  "lon": 26.753843,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/metsa-talu-mustikaistandiku-kulastus-ja-rooswald-red-veinide-degusteerimine/",
+   "https://puhkaeestis.ee/et/rooswald-red-kasitoo-veinide-degustatsioon-ja-kulastus-metsa-talu-mustikaistandikku"
+  ],
+  "anmarkning": "frukt-/bärvin (blåbärsvin); provning och odlingsbesök 1 maj–30 sep efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Jõeotsa Veiniköök",
+  "ort": "Koorküla",
+  "region": "Valga maakond",
+  "land": "EE",
+  "webb": "",
+  "adress": "Jõeotsa, Koorküla, Tõrva vald",
+  "lat": 57.937242,
+  "lon": 25.869967,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://puhkaeestis.ee/et/eksursioonid-joeotsa-veinikoogis-ja-istanduses"
+  ],
+  "anmarkning": "Druvvin, 1000+ vinstockar; utflykter med provning 1 maj–30 sep efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Murimäe Veinikelder",
+  "ort": "Truuta",
+  "region": "Valga maakond",
+  "land": "EE",
+  "webb": "https://murimaevein.ee/",
+  "adress": "Rehemäe, Truuta küla, Otepää vald",
+  "lat": 57.982783,
+  "lon": 26.565499,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/kulastus-murimae-veinikeldrisse-ja-viinamaele/",
+   "https://puhkaeestis.ee/et/kulastus-murimae-veinikeldrisse-ja-viinamaele",
+   "https://visitestonia.com/lv/ko-darit/igaunijas-labakas-vina-daritavas"
+  ],
+  "anmarkning": "Druvvin (vingård på sluttning nära Otepää); tur 1,5–2 h med provning; 1 maj–1 okt efter beställning; gästlägenhet; Eesti Veinitee."
+ },
+ {
+  "namn": "Pindi Veinitalu",
+  "ort": "Pindi",
+  "region": "Võru maakond",
+  "land": "EE",
+  "webb": "https://pindivein.ee/",
+  "adress": "Liivaku, Pindi küla, Võru vald",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/ekskursioon-ja-degustatsioon-pindi-veinitalus/"
+  ],
+  "anmarkning": "frukt-/bärvin; tur med provning av fem viner; efter beställning; Eesti Veinitee.",
+  "lat": 57.902355,
+  "lon": 27.183462,
+  "lage": "adress"
+ },
+ {
+  "namn": "Seto Siider",
+  "ort": "Vasla",
+  "region": "Võru maakond",
+  "land": "EE",
+  "webb": "https://umatettu.ee/seto-siider/",
+  "adress": "Alaoru, Vasla küla, Setomaa vald",
+  "lat": 57.81839,
+  "lon": 27.407051,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/seto-siider-kasitoojookide-degusteerimine-ning-ekskursioon-vana-sormuse-kindlustalus/",
+   "https://puhkaeestis.ee/et/seto-siider-ajaga-kupsenud-elegantsed-joogid"
+  ],
+  "anmarkning": "frukt-/bärvin och cider (traditionell metod); gårdstur och provning för grupper 1 jun–30 sep efter beställning; gårdsbutik; Eesti Veinitee."
+ },
+ {
+  "namn": "Uue-Saaluse Veinitalu",
+  "ort": "Uue-Saaluse",
+  "region": "Võru maakond",
+  "land": "EE",
+  "webb": "https://uuesaaluse.ee",
+  "adress": "Kõivsaare, Uue-Saaluse küla, Rõuge vald",
+  "lat": 57.747494,
+  "lon": 27.109585,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinitee.ee/veinimajad/uue-saaluse-veinitalu-tuur/",
+   "https://puhkaeestis.ee/et/uue-saaluse-veinitalu-tuur",
+   "https://www.celotajs.lv/en/e/uue_saaluse"
+  ],
+  "anmarkning": "Druv-, bär- och mousserande vin; vintur året runt, vingårdsrundtur maj–okt; grupper upp till 25 (vinter)/50 (sommar); efter beställning; Eesti Veinitee."
+ },
+ {
+  "namn": "Veinimäe talu",
+  "ort": "Kärgula",
+  "region": "Võru maakond",
+  "land": "EE",
+  "webb": "https://veinimae.ee/",
+  "adress": "Kärgula küla, Võru vald",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://veinimae.ee/",
+   "https://visitestonia.com/lv/ko-darit/igaunijas-labakas-vina-daritavas"
+  ],
+  "anmarkning": "Ekologisk druvodling (2500 m² tunnlar, ca 1200 plantor) samt cider; rundtur och provning med anmälan.",
+  "lat": 57.927217,
+  "lon": 26.69957,
+  "lage": "adress"
+ }
+]

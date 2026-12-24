@@ -1,0 +1,221 @@
+[
+ {
+  "namn": "Castel Savina",
+  "ort": "Herceg Novi",
+  "region": "Boka kotorska",
+  "land": "ME",
+  "webb": "https://castelsavina.me/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Vinprovning med havsutsikt nära Savina-klostret; bokningssida https://castelsavina.me/book-tour",
+  "osm": "n13298916460"
+ },
+ {
+  "namn": "Eco Winery Lipovac",
+  "ort": "Građani",
+  "region": "Crmnica/Skadarsjön",
+  "land": "ME",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.thoroughlytravel.com/montenegro-wine-region/"
+  ],
+  "anmarkning": "Provning 4–8 glas, visning av källaren; lägenheter på gården",
+  "lat": 42.274551,
+  "lon": 19.00509,
+  "lage": "ort"
+ },
+ {
+  "namn": "Winery Garnet",
+  "ort": "Godinje",
+  "region": "Crmnica/Skadarsjön",
+  "land": "ME",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.thoroughlytravel.com/montenegro-wine-region/"
+  ],
+  "anmarkning": "Provning efter bokning kl. 12, 14, 16 eller 18; brant tillfartsväg",
+  "lat": 42.217244,
+  "lon": 19.111912,
+  "lage": "namn"
+ },
+ {
+  "namn": "Winery Ivo Ukšanović",
+  "ort": "Boljevići",
+  "region": "Crmnica/Skadarsjön",
+  "land": "ME",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.thoroughlytravel.com/montenegro-wine-region/"
+  ],
+  "anmarkning": "Liten personlig provning",
+  "lat": 42.224637,
+  "lon": 19.084387,
+  "lage": "ort"
+ },
+ {
+  "namn": "Winery Kalimut",
+  "ort": "Boljevići",
+  "region": "Crmnica/Skadarsjön",
+  "land": "ME",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.thoroughlytravel.com/montenegro-wine-region/"
+  ],
+  "anmarkning": "Provning med hemlagad mat; övernattning i Studio Kalimut",
+  "lat": 42.224464,
+  "lon": 19.084387,
+  "lage": "namn"
+ },
+ {
+  "namn": "Winery Tradicija",
+  "ort": "Godinje",
+  "region": "Crmnica/Skadarsjön",
+  "land": "ME",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.thoroughlytravel.com/montenegro-wine-region/"
+  ],
+  "anmarkning": "Provning, även gratis miniprovning",
+  "lat": 42.221869,
+  "lon": 19.111598,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Bogojević",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Buk",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Kopitović",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven",
+  "osm": "w587417632"
+ },
+ {
+  "namn": "Vinarija Krgović",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Mašanović",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven",
+  "lat": 42.24015,
+  "lon": 19.083397,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vinarija Milović",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Mola",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Radević",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Rupice",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Vinarija Sjekloća",
+  "region": "Montenegro (vinvägar)",
+  "land": "ME",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Nämnd som besöksmål längs vinvägarna på montenegro.travel; ort ej angiven"
+ },
+ {
+  "namn": "Plantaže 13. Jul – podrum Šipčanik",
+  "ort": "Podgorica",
+  "region": "Podgorica",
+  "land": "ME",
+  "webb": "https://www.plantaze.com/",
+  "lat": 42.438933,
+  "lon": 19.262235,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montenegro.travel/en/poi/3169-sipcanik",
+   "https://www.montenegro.travel/en/explore-montenegro/food-wine/wine-roads"
+  ],
+  "anmarkning": "Visning efter tidsbokning (\"Call and make an appointment for a tour\"); vinkällare i tunnel; tåg-tur i vingården möjlig enligt montenegro.travel"
+ }
+]

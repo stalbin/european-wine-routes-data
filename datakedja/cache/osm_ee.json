@@ -1,0 +1,41 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:36:20Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 7313150144,
+  "lat": 58.1507740,
+  "lon": 25.0209373,
+  "tags": {
+    "craft": "winery",
+    "name": "Allikukivi veinimõis"
+  }
+},
+{
+  "type": "node",
+  "id": 9881235439,
+  "lat": 58.6493491,
+  "lon": 23.3022751,
+  "tags": {
+    "addr:city": "Vahtraste küla",
+    "addr:postcode": "94765",
+    "addr:street": "Lõo talu",
+    "craft": "winery",
+    "description": "wine tasting tours",
+    "email": "booking@veinitalu.ee",
+    "name": "Luscher & Matiesen Muhu Veinitalu",
+    "phone": "+37253309912",
+    "restaurant": "yes",
+    "website": "https://www.veinitalu.ee/"
+  }
+}
+
+  ]
+}

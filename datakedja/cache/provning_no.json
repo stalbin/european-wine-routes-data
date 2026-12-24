@@ -1,0 +1,48 @@
+{
+ "https://www.facebook.com/tjomevingaard.no": {
+  "status": "andras"
+ },
+ "https://www.instagram.com/husabo_vingard/": {
+  "status": "andras"
+ },
+ "https://lerkekasa.no": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vestavin.no": {
+  "status": "ok",
+  "ord": 240
+ },
+ "https://www.druehagen.no": {
+  "status": "ok",
+  "ord": 882
+ },
+ "https://www.voievin.no": {
+  "status": "ok",
+  "ord": 569
+ },
+ "https://www.norheimgard.no": {
+  "status": "ok",
+  "ord": 1010
+ },
+ "https://www.ytre.vin": {
+  "status": "ok",
+  "ord": 1218
+ },
+ "https://www.villstra.no": {
+  "status": "ok",
+  "ord": 294
+ },
+ "https://hebnesvingard.no": {
+  "status": "ok",
+  "ord": 378
+ },
+ "https://www.grubbestad.no": {
+  "status": "ok",
+  "ord": 345
+ },
+ "https://www.egge.as": {
+  "status": "ok",
+  "ord": 393
+ }
+}

@@ -1,0 +1,183 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:24:08Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3773468669,
+  "lat": 42.2002598,
+  "lon": 19.0931964,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6711644086,
+  "lat": 42.3755196,
+  "lon": 19.3200550,
+  "tags": {
+    "craft": "winery",
+    "name:en": "Sipčanik cellar",
+    "name:fr": "Cave à vins de Sipčanik"
+  }
+},
+{
+  "type": "node",
+  "id": 8884085817,
+  "lat": 42.2172439,
+  "lon": 19.1119117,
+  "tags": {
+    "addr:city": "Virpazar",
+    "addr:postcode": "81305",
+    "addr:street": "Godinje",
+    "craft": "winery",
+    "name": "Garnet",
+    "opening_hours": "Mo-Su 12:00-19:00",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11046089585,
+  "lat": 42.4379558,
+  "lon": 19.2395133,
+  "tags": {
+    "addr:housenumber": "111",
+    "addr:street": "Marka Radovića",
+    "craft": "winery",
+    "name": "World Wines",
+    "name:cnr": "World Wines",
+    "name:cnr-Latn": "World Wines",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-16:00",
+    "website": "https://worldwines.me"
+  }
+},
+{
+  "type": "node",
+  "id": 13298916460,
+  "lat": 42.4525552,
+  "lon": 18.5505496,
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/castelsavina/",
+    "craft": "winery",
+    "name": "Savina",
+    "name:cnr": "Savina",
+    "name:cnr-Cyrl": "Савина",
+    "name:cnr-Latn": "Savina",
+    "name:sr": "Савина",
+    "note": "adding winery in addition to restaurant since primary occupation is wine making",
+    "website": "https://castelsavina.me/"
+  }
+},
+{
+  "type": "node",
+  "id": 13746208101,
+  "lat": 42.3765320,
+  "lon": 18.9692001,
+  "tags": {
+    "addr:postcode": "81250",
+    "addr:street": "Dobrsko Selo",
+    "contact:facebook": "share/16KZGhSDdu",
+    "craft": "winery",
+    "email": "info@vinarijamarkovic.com",
+    "internet_access": "wlan",
+    "name": "Vinarija Markovic",
+    "website": "https://vinarijamarkovic.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13767460802,
+  "lat": 42.2244643,
+  "lon": 19.0843872,
+  "tags": {
+    "craft": "winery",
+    "internet_access": "wlan",
+    "name": "Kalimut"
+  }
+},
+{
+  "type": "node",
+  "id": 13805910541,
+  "lat": 42.4391821,
+  "lon": 19.2401648,
+  "tags": {
+    "addr:housenumber": "21/1",
+    "addr:street": "Ankarski bulevar",
+    "craft": "winery",
+    "name": "Nardino"
+  }
+},
+{
+  "type": "way",
+  "id": 587417632,
+  "center": {
+    "lat": 42.2498792,
+    "lon": 19.0096575
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinarija Kopitović",
+    "phone": "+382 67 212 044"
+  }
+},
+{
+  "type": "way",
+  "id": 1408713673,
+  "center": {
+    "lat": 42.3793335,
+    "lon": 18.7906116
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@storiadipietra.me",
+    "name": "Storia di Pietra",
+    "phone": "+38269301303",
+    "website": "https://www.storiadipietra.me/"
+  }
+},
+{
+  "type": "way",
+  "id": 1420260929,
+  "center": {
+    "lat": 42.3763034,
+    "lon": 18.9696101
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@vinarijamarkovic.com",
+    "name": "vinarija Marković",
+    "name:cnr": "vinarija Marković",
+    "name:cnr-Latn": "vinarija Marković",
+    "name:en": "Markovic Winery & Estate",
+    "name:ru": "винодельня Маркович",
+    "phone": "+38267334333",
+    "website": "https://vinarijamarkovic.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1540771281,
+  "center": {
+    "lat": 42.2318709,
+    "lon": 19.0557867
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winery Dusan"
+  }
+}
+
+  ]
+}

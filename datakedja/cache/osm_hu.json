@@ -1,0 +1,8033 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:18:05Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 879099009,
+  "lat": 46.7932401,
+  "lon": 17.4964685,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "11",
+    "addr:postcode": "8261",
+    "addr:street": "Kisfaludy Sándor utca",
+    "air_conditioning": "no",
+    "amenity": "pub",
+    "brewery": "no",
+    "check_date": "2026-05-24",
+    "check_date:opening_hours": "2026-05-24",
+    "check_date:smoking": "2026-05-24",
+    "drink:beer": "no",
+    "drive_through": "no",
+    "indoor_seating": "yes",
+    "name": "Imre Borpince",
+    "old_addr:housenumber": "28",
+    "old_addr:street": "Szegedy Róza utca",
+    "opening_hours": "May 1-Sep 15 Mo-Su 12:00-19:00",
+    "outdoor_seating": "patio",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "alcohol",
+    "smoking": "outside",
+    "tourism": "wine_cellar",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1112762210,
+  "lat": 47.3557420,
+  "lon": 16.5108763,
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Cáki pincesor",
+    "tourism": "wine_cellar",
+    "website": "https://cak.hu/index.php/latogatoknak-turistaknak"
+  }
+},
+{
+  "type": "node",
+  "id": 1147455738,
+  "lat": 47.6795884,
+  "lon": 16.6680943,
+  "tags": {
+    "addr:city": "Sopron",
+    "contact:email": "pince@fenyszoft.hu",
+    "contact:phone": "+36 99 702 287",
+    "contact:website": "http://fenyespince.hu/",
+    "craft": "winery",
+    "name": "Fényes Pince",
+    "opening_hours": "Apr-Nov: sunrise-sunset",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 1616677895,
+  "lat": 46.3376430,
+  "lon": 18.6874969,
+  "tags": {
+    "amenity": "bar",
+    "craft": "winery",
+    "name": "Heimann Pince",
+    "website": "https://www.heimann.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 2157366180,
+  "lat": 46.8012474,
+  "lon": 17.4527922,
+  "tags": {
+    "addr:postcode": "8264",
+    "amenity": "pub",
+    "craft": "winery",
+    "name": "Szent Antal Pince",
+    "outdoor_seating": "yes",
+    "phone": "+36 30 204 2590",
+    "shop": "wine",
+    "website": "http://szentantalpince.hu"
+  }
+},
+{
+  "type": "node",
+  "id": 2211730040,
+  "lat": 46.7988296,
+  "lon": 17.5136630,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "86",
+    "addr:postcode": "8258",
+    "addr:street": "Római út",
+    "craft": "winery",
+    "name": "Fata Borospince",
+    "name:de": "Fata Weinkeller",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "operator": "Borbarátok Vendéglô, Panzió",
+    "outdoor_seating": "yes",
+    "phone": "+36 87 471 000",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://www.borbaratok.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 2418978888,
+  "lat": 45.8948889,
+  "lon": 18.4365961,
+  "tags": {
+    "addr:city": "Kisjakabfalva",
+    "addr:housenumber": "23",
+    "addr:postcode": "7773",
+    "addr:street": "Fő utca",
+    "craft": "winery",
+    "name": "Jackfall Borászat",
+    "operator": "Jackfall Bormanufaktúra Kft.",
+    "shop": "alcohol",
+    "website": "https://www.jackfall.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2509911851,
+  "lat": 47.6428445,
+  "lon": 18.3135616,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/people/Magyar-P%C3%A1linka-%C3%A9s-Borh%C3%A1z-Lak%C3%A1sfelszerel%C3%A9s-Aj%C3%A1nd%C3%A9k-%C3%9Czlet-TATA/100057656010614/",
+    "craft": "winery",
+    "description": "Magyar Pálinka- és Borház, Lakásfelszerelés Ajándék Üzlet TATA",
+    "name": "Bor, pálinka, lakáskultura",
+    "opening_hours": "Mo-Fr 09:30-17:00; Sa 09:00-12:00"
+  }
+},
+{
+  "type": "node",
+  "id": 2587456615,
+  "lat": 46.3358643,
+  "lon": 18.6771933,
+  "tags": {
+    "craft": "winery",
+    "name": "Illyés-kúria",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 2608863770,
+  "lat": 46.2815357,
+  "lon": 18.6801803,
+  "tags": {
+    "craft": "winery",
+    "name": "Tackler pince"
+  }
+},
+{
+  "type": "node",
+  "id": 2928493182,
+  "lat": 47.5270324,
+  "lon": 18.0682601,
+  "tags": {
+    "craft": "winery",
+    "name": "Deák Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3010712386,
+  "lat": 46.3339316,
+  "lon": 18.6904802,
+  "tags": {
+    "craft": "winery",
+    "name": "Fekete Pince",
+    "operator": "Fekete Mihály",
+    "phone": "+36 30 929 5732",
+    "shop": "wine",
+    "website": "https://www.feketeborpince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3010712387,
+  "lat": 46.3283634,
+  "lon": 18.6925469,
+  "tags": {
+    "craft": "winery",
+    "name": "Gyalog Pince",
+    "operator": "Gyalog Lajos",
+    "phone": "+36 74 317 125",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3010712389,
+  "lat": 46.3317282,
+  "lon": 18.6888062,
+  "tags": {
+    "contact:email": "hello@sebestyenszekszard.hu",
+    "contact:mobile": "+36 30 378 1210",
+    "craft": "winery",
+    "name": "Sebestyén Pince",
+    "website": "https://sebestyen-szekszard.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3010712390,
+  "lat": 46.3285698,
+  "lon": 18.6942884,
+  "tags": {
+    "craft": "winery",
+    "name": "Tüske Pince",
+    "operator": "Halmai Csaba",
+    "phone": "+36 30 215 8774",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.tuskepince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3017347210,
+  "lat": 45.8706436,
+  "lon": 18.4552137,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "1/A",
+    "addr:postcode": "7773",
+    "addr:street": "Deák Ferenc utca",
+    "craft": "winery",
+    "name": "Dolium Pince",
+    "tourism": "wine_cellar",
+    "website": "http://www.doliumpince.hu"
+  }
+},
+{
+  "type": "node",
+  "id": 3021397495,
+  "lat": 45.8679847,
+  "lon": 18.4533644,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "48",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Agancsos Pincészet",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3021397499,
+  "lat": 45.8677414,
+  "lon": 18.4524930,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "43/C",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Csiki Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3021397503,
+  "lat": 45.8679097,
+  "lon": 18.4531594,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "52",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Kecskés Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3021397504,
+  "lat": 45.8679512,
+  "lon": 18.4532645,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "50",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Kemencés Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3021397505,
+  "lat": 45.8676224,
+  "lon": 18.4526193,
+  "tags": {
+    "name": "Linbrunn Pincészet",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3021397506,
+  "lat": 45.8672721,
+  "lon": 18.4517845,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "65",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Kordik Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3021419077,
+  "lat": 45.8677978,
+  "lon": 18.4529379,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "58",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Pólya Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3021419078,
+  "lat": 45.8678250,
+  "lon": 18.4530093,
+  "tags": {
+    "name": "Ricsu-Stier Pincészet",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3021419080,
+  "lat": 45.8675476,
+  "lon": 18.4522060,
+  "tags": {
+    "name": "Il Primo Bar",
+    "opening_hours": "Th 14:00-20:00, Fr 14:00-24:00, Sa 10:00-24:00, Su 10:00-20:00",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3021419081,
+  "lat": 45.8672903,
+  "lon": 18.4521656,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "76/2",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Vintényi Pince Vendégház Pizzeria",
+    "phone": "+36 72 492 095",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://vitenyi-pince.hu/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3021449956,
+  "lat": 45.8736565,
+  "lon": 18.4505572,
+  "tags": {
+    "name": "Bortrezor",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3021450135,
+  "lat": 45.8745782,
+  "lon": 18.4476321,
+  "tags": {
+    "craft": "winery",
+    "name": "Viczencz Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3022473546,
+  "lat": 45.8660837,
+  "lon": 18.4485035,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "107",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "amenity": "restaurant",
+    "name": "Vinátus Pince és Fogadó",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3025815110,
+  "lat": 46.8847107,
+  "lon": 17.5908518,
+  "tags": {
+    "craft": "winery",
+    "name": "Ódon Pince",
+    "name:en": "Ódon Wine Cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3025815111,
+  "lat": 46.8814239,
+  "lon": 17.6019090,
+  "tags": {
+    "craft": "winery",
+    "dog": "yes",
+    "name": "Pálffy Pince",
+    "name:en": "Pálffy Wine Cellar",
+    "note": "A kerthelyiségbe simán be lehetett menni kutyával.",
+    "website": "https://palffypince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3025815112,
+  "lat": 46.8814393,
+  "lon": 17.6079670,
+  "tags": {
+    "craft": "winery",
+    "dog": "yes",
+    "drinking_water:refill": "yes",
+    "email": "qali@freemail.hu",
+    "name": "Káli Kövek Borászat",
+    "owncup": "yes",
+    "owncup:discount": "10%",
+    "phone": "+36 30 842 6995",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-04",
+    "url": "http://turistautak.hu/poi.php?id=168228"
+  }
+},
+{
+  "type": "node",
+  "id": 3029312215,
+  "lat": 45.8683489,
+  "lon": 18.4528029,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "9",
+    "addr:postcode": "7773",
+    "addr:street": "Bem József utca",
+    "name": "Gál Pince",
+    "phone": "+36 30 335 5343",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://www.galpince.hu/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3029561361,
+  "lat": 45.8709845,
+  "lon": 18.4511042,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "15",
+    "addr:postcode": "7773",
+    "addr:street": "Batthyány utca",
+    "name": "Bock Pince Kft Hotel Ermitage",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://pince.bock.hu/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3029561365,
+  "lat": 45.8687691,
+  "lon": 18.4536009,
+  "tags": {
+    "name": "Fritsch Pince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3029561367,
+  "lat": 45.8705690,
+  "lon": 18.4511253,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "19",
+    "addr:postcode": "7773",
+    "addr:street": "Batthyány utca",
+    "craft": "winery",
+    "name": "M. Aurelius Pince Kft.",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3029650769,
+  "lat": 45.8658253,
+  "lon": 18.4489049,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "94",
+    "addr:postcode": "7773",
+    "addr:street": "Baross Gábor utca",
+    "name": "Baumstark Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3029759765,
+  "lat": 45.8724370,
+  "lon": 18.4496769,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "1",
+    "addr:postcode": "7773",
+    "addr:street": "Petőfi Sándor utca",
+    "name": "Froszt Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3029759767,
+  "lat": 45.8700389,
+  "lon": 18.4465295,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "42",
+    "addr:postcode": "7773",
+    "addr:street": "Hunyadi János utca",
+    "name": "Müller Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3029759980,
+  "lat": 45.8690408,
+  "lon": 18.4453098,
+  "tags": {
+    "name": "Róth Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 3029852946,
+  "lat": 45.8604824,
+  "lon": 18.4428216,
+  "tags": {
+    "craft": "winery",
+    "name": "Csillagvölgy Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 3029852947,
+  "lat": 45.8632746,
+  "lon": 18.4454988,
+  "tags": {
+    "craft": "winery",
+    "name": "Günzer Tamás Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 3029852983,
+  "lat": 45.8629641,
+  "lon": 18.4452643,
+  "tags": {
+    "amenity": "recycling",
+    "craft": "winery",
+    "name": "Wunderlich Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 3036913167,
+  "lat": 45.8672183,
+  "lon": 18.4507918,
+  "tags": {
+    "name": "Kordik Pince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3036913187,
+  "lat": 45.8650708,
+  "lon": 18.4440841,
+  "tags": {
+    "craft": "winery",
+    "name": "Tiffán Ede És Zsolt Pincészete"
+  }
+},
+{
+  "type": "node",
+  "id": 3204480918,
+  "lat": 47.3186172,
+  "lon": 19.8744078,
+  "tags": {
+    "craft": "winery",
+    "name": "Józsa Borászat"
+  }
+},
+{
+  "type": "node",
+  "id": 3210483187,
+  "lat": 46.7921571,
+  "lon": 17.4922486,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "1",
+    "addr:postcode": "8261",
+    "addr:street": "Bogyay Lajos út",
+    "addr:suburb": "Badacsony",
+    "contact:facebook": "https://www.facebook.com/pages/Laposa-Birtok/219065061510903",
+    "craft": "winery",
+    "email": "birtok@bazaltbor.hu",
+    "name": "Laposa borpince",
+    "phone": "+36 70 632 1800",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "http://www.bazaltbor.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3242868153,
+  "lat": 47.2361899,
+  "lon": 18.5695660,
+  "tags": {
+    "craft": "winery",
+    "name": "Lics pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 3310103668,
+  "lat": 48.1222804,
+  "lon": 21.4114041,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3351742634,
+  "lat": 47.4471500,
+  "lon": 18.8317270,
+  "tags": {
+    "addr:city": "Biatorbágy",
+    "addr:housenumber": "8/B",
+    "addr:postcode": "2051",
+    "addr:street": "Nyakaskő dűlő",
+    "craft": "winery",
+    "name": "Rigó Pince",
+    "phone": "+3630 9220511",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=83073"
+  }
+},
+{
+  "type": "node",
+  "id": 3372363410,
+  "lat": 46.5584211,
+  "lon": 17.1094917,
+  "tags": {
+    "amenity": "pub",
+    "craft": "winery",
+    "name": "Kilátó Borozó",
+    "opening_hours": "Tu-Su 11:00-22:00",
+    "toilets:wheelchair": "limited",
+    "url": "http://turistautak.hu/poi.php?id=121831",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3417744930,
+  "lat": 46.3490980,
+  "lon": 18.6996017,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "19",
+    "addr:postcode": "7100",
+    "addr:street": "Garay tér",
+    "contact:facebook": "https://www.facebook.com/garayelmenypince/",
+    "craft": "winery",
+    "email": "garaypince@garaypince.hu",
+    "name": "Garay Élménypince, Vinotéka",
+    "name:de": "Garay Erlebniskeller",
+    "opening_hours": "Tu-Th 10:00-17:00; Fr, Sa 10:00-22:00; PH off",
+    "phone": "+36 20 401 4651",
+    "shop": "wine",
+    "source": "turistautak.hu",
+    "survey:date": "2020-06-19",
+    "url": "http://turistautak.hu/poi.php?id=32184",
+    "website": "https://garaypince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3417744953,
+  "lat": 46.3524997,
+  "lon": 18.6984892,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "20",
+    "addr:postcode": "7100",
+    "addr:street": "Fürdőház utca",
+    "craft": "winery",
+    "email": "markvart@freemail.hu",
+    "name": "Márkvárt Pince, kóstolóhely",
+    "phone": "+36 20 492 4311",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=72487"
+  }
+},
+{
+  "type": "node",
+  "id": 3441412038,
+  "lat": 47.5060022,
+  "lon": 17.6226884,
+  "tags": {
+    "craft": "winery",
+    "name": "Törésvár Kft, Borgazdaság"
+  }
+},
+{
+  "type": "node",
+  "id": 3445463631,
+  "lat": 47.9159300,
+  "lon": 20.5380730,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=133270"
+  }
+},
+{
+  "type": "node",
+  "id": 3445463632,
+  "lat": 47.9160520,
+  "lon": 20.5381840,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=133269"
+  }
+},
+{
+  "type": "node",
+  "id": 3445463633,
+  "lat": 47.9161220,
+  "lon": 20.5382920,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=133268"
+  }
+},
+{
+  "type": "node",
+  "id": 3445463634,
+  "lat": 47.9162290,
+  "lon": 20.5384860,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=133267"
+  }
+},
+{
+  "type": "node",
+  "id": 3445463635,
+  "lat": 47.9163000,
+  "lon": 20.5385900,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=133266"
+  }
+},
+{
+  "type": "node",
+  "id": 3445463636,
+  "lat": 47.9163870,
+  "lon": 20.5387040,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=133265"
+  }
+},
+{
+  "type": "node",
+  "id": 3446587169,
+  "lat": 47.8990990,
+  "lon": 20.4247270,
+  "tags": {
+    "fixme": "resurvey",
+    "name": "Pince",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168677"
+  }
+},
+{
+  "type": "node",
+  "id": 3446587170,
+  "lat": 47.8997890,
+  "lon": 20.4233660,
+  "tags": {
+    "fixme": "resurvey",
+    "name": "Pince",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168678"
+  }
+},
+{
+  "type": "node",
+  "id": 3446587171,
+  "lat": 47.9003660,
+  "lon": 20.4237180,
+  "tags": {
+    "fixme": "resurvey",
+    "name": "Pince",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168676"
+  }
+},
+{
+  "type": "node",
+  "id": 3448565474,
+  "lat": 46.8059870,
+  "lon": 17.5343230,
+  "tags": {
+    "check_date": "2026-07-13",
+    "craft": "winery",
+    "description": "Szőlő utca 13-15; 16-20 óra között május 1-től szeptermber 15-ig, illetve igény szerint; (87) 471 153, (30) 959 2744",
+    "name": "Sipos borház",
+    "source": "turistautak.hu",
+    "source:date": "2011-05-26",
+    "url": "http://turistautak.hu/poi.php?id=18428"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463805,
+  "lat": 48.2262460,
+  "lon": 20.4973110,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167604"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463806,
+  "lat": 48.2267080,
+  "lon": 20.4977600,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167601"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463807,
+  "lat": 48.2270490,
+  "lon": 20.4981810,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167610"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463808,
+  "lat": 48.2317140,
+  "lon": 20.5018860,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167613"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463809,
+  "lat": 48.2317990,
+  "lon": 20.5012190,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167603"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463810,
+  "lat": 48.2319760,
+  "lon": 20.5019060,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167612"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463811,
+  "lat": 48.2321250,
+  "lon": 20.5014600,
+  "tags": {
+    "name": "Pincék",
+    "source": "turistautak.hu",
+    "source:date": "2014-04-10",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=167611"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463838,
+  "lat": 48.1902220,
+  "lon": 20.7198020,
+  "tags": {
+    "name": "Romos pincék",
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=131152"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463847,
+  "lat": 48.2239170,
+  "lon": 20.6476530,
+  "tags": {
+    "disused": "yes",
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=136695"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463848,
+  "lat": 48.2242750,
+  "lon": 20.6474310,
+  "tags": {
+    "disused": "yes",
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=136696"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463849,
+  "lat": 48.2244600,
+  "lon": 20.6474210,
+  "tags": {
+    "disused": "yes",
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=136697"
+  }
+},
+{
+  "type": "node",
+  "id": 3454463850,
+  "lat": 48.2264830,
+  "lon": 20.6461610,
+  "tags": {
+    "disused": "yes",
+    "source": "turistautak.hu",
+    "source:date": "2013-12-02",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=137109"
+  }
+},
+{
+  "type": "node",
+  "id": 3454581665,
+  "lat": 47.2868000,
+  "lon": 19.6421600,
+  "tags": {
+    "name": "pincerom",
+    "source": "turistautak.hu",
+    "source:date": "2011-12-29",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=127641"
+  }
+},
+{
+  "type": "node",
+  "id": 3454581686,
+  "lat": 47.2868830,
+  "lon": 19.6420830,
+  "tags": {
+    "description": "Kb. 100 méteres régi borospince, bejáratánál mély kúttal. Vigyázat!",
+    "source": "turistautak.hu",
+    "source:date": "2011-12-26",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=131315"
+  }
+},
+{
+  "type": "node",
+  "id": 3461952739,
+  "lat": 48.3372390,
+  "lon": 21.4582990,
+  "tags": {
+    "source": "turistautak.hu",
+    "source:date": "2013-07-05",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=155961"
+  }
+},
+{
+  "type": "node",
+  "id": 3461952740,
+  "lat": 48.3540270,
+  "lon": 21.5684580,
+  "tags": {
+    "description": "pince",
+    "source": "turistautak.hu",
+    "source:date": "2013-07-05",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=155946"
+  }
+},
+{
+  "type": "node",
+  "id": 3466293410,
+  "lat": 47.1422890,
+  "lon": 17.3765880,
+  "tags": {
+    "amenity": "pub",
+    "name": "Ede bácsi pincéje",
+    "source": "turistautak.hu",
+    "source:date": "2013-04-20",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=57694"
+  }
+},
+{
+  "type": "node",
+  "id": 3466293427,
+  "lat": 47.1422440,
+  "lon": 17.3763390,
+  "tags": {
+    "amenity": "pub",
+    "name": "Puchinger pince (Feri papa pincéje)",
+    "source": "turistautak.hu",
+    "source:date": "2013-04-20",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=80003"
+  }
+},
+{
+  "type": "node",
+  "id": 3469930479,
+  "lat": 48.1262530,
+  "lon": 21.4057720,
+  "tags": {
+    "addr:city": "Tokaj",
+    "addr:housenumber": "2",
+    "addr:postcode": "3910",
+    "addr:street": "Bem József utca",
+    "check_date:opening_hours": "2025-07-14",
+    "contact:facebook": "https://www.facebook.com/Himesudvar/",
+    "contact:website": "http://www.himesudvar.hu",
+    "craft": "winery",
+    "description:en": "\"Historically significant winery\" - Tokaj Guide 2016. \"The most friendly tasting place in Tokaj\" - Lonely Planet 2014",
+    "drink:wine": "yes",
+    "internet_access": "wlan",
+    "name": "Hímesudvar pincészet",
+    "opening_hours": "10:00-18:00",
+    "shop": "wine",
+    "smoking": "outside",
+    "source": "website",
+    "source:date": "2011-05-08"
+  }
+},
+{
+  "type": "node",
+  "id": 3470093842,
+  "lat": 47.9019290,
+  "lon": 20.4334350,
+  "tags": {
+    "fixme": "resurvey",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168669"
+  }
+},
+{
+  "type": "node",
+  "id": 3470093843,
+  "lat": 47.9026010,
+  "lon": 20.4367130,
+  "tags": {
+    "fixme": "resurvey",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168671"
+  }
+},
+{
+  "type": "node",
+  "id": 3470093844,
+  "lat": 47.9033580,
+  "lon": 20.4327230,
+  "tags": {
+    "fixme": "resurvey",
+    "name": "Pince",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168670"
+  }
+},
+{
+  "type": "node",
+  "id": 3470093845,
+  "lat": 47.9048830,
+  "lon": 20.4277450,
+  "tags": {
+    "name": "Pince",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=130287"
+  }
+},
+{
+  "type": "node",
+  "id": 3470093846,
+  "lat": 47.9092480,
+  "lon": 20.4366410,
+  "tags": {
+    "description": "Pince",
+    "fixme": "resurvey",
+    "source": "turistautak.hu",
+    "source:date": "2014-05-17",
+    "tourism": "wine_cellar",
+    "url": "http://turistautak.hu/poi.php?id=168668"
+  }
+},
+{
+  "type": "node",
+  "id": 3471317752,
+  "lat": 48.2743931,
+  "lon": 21.1875568,
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery",
+    "name": "10. Lengyel pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3471317753,
+  "lat": 48.2751428,
+  "lon": 21.1881885,
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery",
+    "name": "11. Flegman pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3471317754,
+  "lat": 48.2755457,
+  "lon": 21.1884725,
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery",
+    "name": "12. Lipták pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3471317755,
+  "lat": 48.2785518,
+  "lon": 21.1892557,
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery",
+    "name": "13. Dr. Angyalos pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3471317761,
+  "lat": 48.2797655,
+  "lon": 21.1907953,
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery",
+    "name": "Randli pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3483531088,
+  "lat": 48.0356740,
+  "lon": 19.3405188,
+  "tags": {
+    "craft": "winery",
+    "name": "Pincesor"
+  }
+},
+{
+  "type": "node",
+  "id": 3553652242,
+  "lat": 45.8670004,
+  "lon": 18.4461867,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "6",
+    "addr:postcode": "7773",
+    "addr:street": "Oportó utca",
+    "craft": "winery",
+    "description": "Előzetesen be kell jelentkezni telefonon",
+    "name": "Günzer Zoltán Pincészete",
+    "operator": "Günzer Zoltán",
+    "phone": "+36 20 965 6849",
+    "website": "http://www.gunzerzoltan.hu"
+  }
+},
+{
+  "type": "node",
+  "id": 3572559395,
+  "lat": 46.3599330,
+  "lon": 19.1100000,
+  "tags": {
+    "craft": "winery",
+    "name": "Hildpusztai pince",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=177609"
+  }
+},
+{
+  "type": "node",
+  "id": 3664715346,
+  "lat": 46.7939295,
+  "lon": 17.4890102,
+  "tags": {
+    "craft": "winery",
+    "name": "Thomay Pince",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=171671"
+  }
+},
+{
+  "type": "node",
+  "id": 3711099187,
+  "lat": 46.8050403,
+  "lon": 17.4572182,
+  "tags": {
+    "craft": "winery",
+    "name": "Güns Pince",
+    "shop": "wine",
+    "website": "http://www.gunspince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3761909997,
+  "lat": 46.8016920,
+  "lon": 17.5149465,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "30",
+    "addr:postcode": "8258",
+    "addr:street": "Római út",
+    "craft": "winery",
+    "name": "Weller Borospince",
+    "name:de": "Weller Weinkeller",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 3775355273,
+  "lat": 46.7942217,
+  "lon": 17.4866241,
+  "tags": {
+    "craft": "winery",
+    "name": "Málik Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3787450293,
+  "lat": 46.0792133,
+  "lon": 17.8447071,
+  "tags": {
+    "craft": "winery",
+    "name": "Novák Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3787452301,
+  "lat": 46.0932955,
+  "lon": 17.8481741,
+  "tags": {
+    "craft": "winery",
+    "name": "Ebner Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 3822354509,
+  "lat": 47.6330211,
+  "lon": 18.8229527,
+  "tags": {
+    "addr:city": "Piliscsaba",
+    "addr:housenumber": "20",
+    "addr:postcode": "2081",
+    "addr:street": "Iskola utca",
+    "check_date": "2023-08-10",
+    "craft": "winery",
+    "name": "Lovas családi udvar"
+  }
+},
+{
+  "type": "node",
+  "id": 3901571023,
+  "lat": 47.1957886,
+  "lon": 18.6049364,
+  "tags": {
+    "craft": "winery",
+    "name": "Csóbor Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 3917418463,
+  "lat": 47.3765258,
+  "lon": 18.2141346,
+  "tags": {
+    "addr:city": "Mór",
+    "addr:housenumber": "3",
+    "addr:postcode": "8060",
+    "addr:street": "Ezerjó utca",
+    "craft": "winery",
+    "name": "Miklós Csabi Pincéje",
+    "opening_hours": "Fr-Sa 16:00-23:00",
+    "operator": "Miklós Pince Kft."
+  }
+},
+{
+  "type": "node",
+  "id": 3950323811,
+  "lat": 46.2693060,
+  "lon": 17.9104170,
+  "tags": {
+    "craft": "winery",
+    "name": "Borkupola pince",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=177070"
+  }
+},
+{
+  "type": "node",
+  "id": 3957305927,
+  "lat": 47.8769610,
+  "lon": 19.9859150,
+  "tags": {
+    "craft": "winery",
+    "name": "Borozó"
+  }
+},
+{
+  "type": "node",
+  "id": 3976546613,
+  "lat": 46.3313598,
+  "lon": 18.6903727,
+  "tags": {
+    "contact:phone": "+36 20 414 5544",
+    "contact:website": "http://njp.hu",
+    "craft": "winery",
+    "dog": "yes",
+    "drinking_water:refill": "yes",
+    "name": "Nèmeth János Pincészet",
+    "owncup": "yes",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=165343"
+  }
+},
+{
+  "type": "node",
+  "id": 4096715252,
+  "lat": 47.8515788,
+  "lon": 20.4124686,
+  "tags": {
+    "craft": "winery",
+    "opening_hours": "Mo-Fr 07:30-14:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4111677602,
+  "lat": 48.1242414,
+  "lon": 21.4095321,
+  "tags": {
+    "addr:city": "Tokaj",
+    "addr:housenumber": "11",
+    "addr:postcode": "3910",
+    "addr:street": "Hajdú köz",
+    "contact:facebook": "https://www.facebook.com/paulayborhaz",
+    "contact:website": "https://www.paulayborhaz.hu/",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Paulay Borház és Vendégház",
+    "opening_hours": "We-Su 15:00-21:00",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 4297209568,
+  "lat": 47.6836423,
+  "lon": 18.8294230,
+  "tags": {
+    "craft": "winery",
+    "name": "Rom pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4365852573,
+  "lat": 47.9443134,
+  "lon": 20.5413402,
+  "tags": {
+    "contact:phone": "+36 30 3995504",
+    "craft": "winery",
+    "name": "Nagy-pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4368219951,
+  "lat": 48.2182282,
+  "lon": 20.4383669,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4391431720,
+  "lat": 47.9230476,
+  "lon": 20.6300420,
+  "tags": {
+    "craft": "winery",
+    "description": "Sándor Csaba pincéje",
+    "name": "Csaba vezér pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4391431721,
+  "lat": 47.9231334,
+  "lon": 20.6301489,
+  "tags": {
+    "craft": "winery",
+    "name": "Homonyik-pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4391431722,
+  "lat": 47.9232248,
+  "lon": 20.6302630,
+  "tags": {
+    "craft": "winery",
+    "name": "Pesti-pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4391431723,
+  "lat": 47.9230172,
+  "lon": 20.6300041,
+  "tags": {
+    "craft": "winery",
+    "name": "Szent Ferenc pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4393628753,
+  "lat": 46.3516399,
+  "lon": 18.6859464,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "22/d",
+    "addr:postcode": "7100",
+    "addr:street": "Bocskai köz",
+    "craft": "winery",
+    "name": "Grünfelder és Czéh Pince",
+    "phone": "+36 74 314 886"
+  }
+},
+{
+  "type": "node",
+  "id": 4401046031,
+  "lat": 46.2894684,
+  "lon": 18.6595214,
+  "tags": {
+    "addr:city": "Szálka",
+    "addr:conscriptionnumber": "07/28",
+    "addr:postcode": "7121",
+    "craft": "winery",
+    "name": "Lajvér Borászat",
+    "operator": "Lajvér Bor Kft."
+  }
+},
+{
+  "type": "node",
+  "id": 4467879316,
+  "lat": 47.3683142,
+  "lon": 19.4534357,
+  "tags": {
+    "addr:city": "Monor",
+    "addr:postcode": "2200",
+    "addr:street": "Diófa dűlő",
+    "craft": "winery",
+    "name": "Csúzi Családi Pincészet",
+    "website": "http://www.csuzipince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 4467879319,
+  "lat": 47.3622330,
+  "lon": 19.4584158,
+  "tags": {
+    "addr:city": "Monor",
+    "addr:postcode": "2200",
+    "addr:street": "Téglagyári Pincesor",
+    "craft": "winery",
+    "name": "Lukácsy Pince",
+    "website": "https://monoripincefalu.eu/pinceink/lukacsy-pince"
+  }
+},
+{
+  "type": "node",
+  "id": 4467879320,
+  "lat": 47.3703295,
+  "lon": 19.4476783,
+  "tags": {
+    "craft": "winery",
+    "dog": "leashed",
+    "drinking_water:refill": "yes",
+    "name": "KétSzabó Pince és Fogadó",
+    "phone": "+36 20 333 9418",
+    "website": "http://www.ketszabo.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 4467879321,
+  "lat": 47.3685451,
+  "lon": 19.4488948,
+  "tags": {
+    "addr:city": "Monor",
+    "addr:postcode": "2200",
+    "addr:street": "Kövidinka sor",
+    "contact:email": "kultpince@kultpince.hu",
+    "contact:phone": "+36 20 570 0449",
+    "contact:website": "https://www.kultpince.hu;https://monoriborbolt.hu",
+    "craft": "winery",
+    "name": "Kult Pince (Cimbora Borház)",
+    "opening_hours": "\"by appointment\"",
+    "operator": "Cimbora Borház Kft.",
+    "product": "food;wine;rendezvények;Kertmozi;KultMozi;esküvők;Étterem;csapatépítés"
+  }
+},
+{
+  "type": "node",
+  "id": 4549037335,
+  "lat": 47.6703241,
+  "lon": 16.5957582,
+  "tags": {
+    "addr:city": "Sopron",
+    "addr:housenumber": "22",
+    "addr:postcode": "9400",
+    "addr:street": "Répcefői sor",
+    "brewery": "yes",
+    "contact:phone": "+36 20 537 3589",
+    "contact:website": "http://ottopince.hu/borozo.php",
+    "craft": "winery",
+    "name": "Ottó Pince Borozó és Panzió",
+    "opening_hours": "Th-Fr 16:00-23:00; Sa 12:00-23:00",
+    "smoking": "separated"
+  }
+},
+{
+  "type": "node",
+  "id": 4711606536,
+  "lat": 47.7130813,
+  "lon": 18.7907414,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4719306531,
+  "lat": 47.7140225,
+  "lon": 18.7937240,
+  "tags": {
+    "access": "private",
+    "craft": "winery",
+    "man_made": "cellar_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4719306532,
+  "lat": 47.7141156,
+  "lon": 18.7942023,
+  "tags": {
+    "access": "private",
+    "craft": "winery",
+    "man_made": "cellar_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4719306534,
+  "lat": 47.7129487,
+  "lon": 18.7923557,
+  "tags": {
+    "craft": "winery",
+    "entrance": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4866868656,
+  "lat": 46.8329494,
+  "lon": 17.5143015,
+  "tags": {
+    "addr:city": "Káptalantóti",
+    "addr:conscriptionnumber": "1531",
+    "addr:place": "Balaton-felvidéki Nemzeti Park",
+    "addr:postcode": "8283",
+    "craft": "winery",
+    "description": "Telefonos foglalás ajánlott",
+    "dinner": "yes",
+    "email": "info@istvandy-pinceszet.hu",
+    "lunch": "yes",
+    "name": "Istvándy Pincészet",
+    "opening_hours": "We-Su 12:00-21:00",
+    "operator": "Istvándy és Társai Kft.",
+    "operator:addr": "8283 Káptalantóti, Rózsadomb Hrsz. 121/3",
+    "phone": "+36 70 361 8421;+36 70 230 4713",
+    "ref:HU:vatin": "11323790-2-19",
+    "ref:vatin": "HU11323790"
+  }
+},
+{
+  "type": "node",
+  "id": 4892869515,
+  "lat": 46.8174126,
+  "lon": 17.5121142,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "19",
+    "addr:postcode": "8258",
+    "addr:street": "Káptalantóti út",
+    "craft": "winery",
+    "dog": "yes",
+    "name": "Borbély Családi Pincészet",
+    "phone": "+36 30 927 1414",
+    "website": "https://www.borbelypince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 4892890615,
+  "lat": 46.9556611,
+  "lon": 17.6117447,
+  "tags": {
+    "craft": "winery",
+    "dog": "yes",
+    "name": "Kata borház",
+    "phone": "+36 30 955 8268",
+    "website": "http://www.kataborhaz.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 4894305904,
+  "lat": 46.7335192,
+  "lon": 17.6755036,
+  "tags": {
+    "craft": "winery",
+    "dog": "yes",
+    "name": "Katona Borház",
+    "phone": "+36 20 221 0871",
+    "website": "http://www.katonaborhaz.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 4894330693,
+  "lat": 46.9872912,
+  "lon": 17.9311949,
+  "tags": {
+    "contact:phone": "+36 20 940 2872",
+    "contact:website": "https://homolapinceszet.hu/",
+    "craft": "winery",
+    "dog": "yes",
+    "name": "Homola Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 4936564858,
+  "lat": 47.1815422,
+  "lon": 18.6326999,
+  "tags": {
+    "craft": "winery",
+    "name": "L. Simon Borászat",
+    "website": "https://www.lsimon.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5068506424,
+  "lat": 46.8249839,
+  "lon": 17.5295658,
+  "tags": {
+    "craft": "winery",
+    "name": "Váli Bor",
+    "website": "https://valibor.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5135401613,
+  "lat": 48.1056495,
+  "lon": 20.7586332,
+  "tags": {
+    "addr:city": "Miskolc",
+    "addr:housenumber": "34",
+    "addr:postcode": "3531",
+    "addr:street": "Bodó sor",
+    "craft": "winery",
+    "name": "Miskolci Italker"
+  }
+},
+{
+  "type": "node",
+  "id": 5167588998,
+  "lat": 46.6411012,
+  "lon": 17.1011853,
+  "tags": {
+    "craft": "winery",
+    "name": "Kányaváry Borbirtok"
+  }
+},
+{
+  "type": "node",
+  "id": 5212248803,
+  "lat": 46.8487371,
+  "lon": 17.5265090,
+  "tags": {
+    "addr:city": "Káptalantóti",
+    "addr:housenumber": "2",
+    "addr:postcode": "8283",
+    "addr:street": "Sabari szőlő",
+    "contact:facebook": "https://www.facebook.com/sabarborhaz",
+    "craft": "winery",
+    "name": "Sabar Borház",
+    "name:en": "Sabar Winery",
+    "operator": "Sabar-dűlő Borház Kft.",
+    "website": "http://sabar.hu/",
+    "wikidata": "Q31092036",
+    "wikipedia": "hu:Sabar Borház"
+  }
+},
+{
+  "type": "node",
+  "id": 5224474899,
+  "lat": 47.5829625,
+  "lon": 17.6737029,
+  "tags": {
+    "craft": "winery",
+    "name": "Cseri Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 5224474900,
+  "lat": 47.5787113,
+  "lon": 17.6789382,
+  "tags": {
+    "craft": "winery",
+    "name": "Hangyál Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 5224474901,
+  "lat": 47.5785568,
+  "lon": 17.6783365,
+  "tags": {
+    "craft": "winery",
+    "name": "Szemenyei Borászat"
+  }
+},
+{
+  "type": "node",
+  "id": 5224515231,
+  "lat": 47.5505239,
+  "lon": 17.7583853,
+  "tags": {
+    "craft": "winery",
+    "name": "Herold pince"
+  }
+},
+{
+  "type": "node",
+  "id": 5324874099,
+  "lat": 47.7921897,
+  "lon": 18.9567979,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882885,
+  "lat": 47.7924442,
+  "lon": 18.9564445,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882886,
+  "lat": 47.7924627,
+  "lon": 18.9563687,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882887,
+  "lat": 47.7924866,
+  "lon": 18.9562842,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882888,
+  "lat": 47.7924240,
+  "lon": 18.9566718,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882889,
+  "lat": 47.7924181,
+  "lon": 18.9565618,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882890,
+  "lat": 47.7895091,
+  "lon": 18.9571525,
+  "tags": {
+    "access": "private",
+    "craft": "winery",
+    "entrance": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882891,
+  "lat": 47.7923397,
+  "lon": 18.9565484,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882897,
+  "lat": 47.7922222,
+  "lon": 18.9568871,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5324882898,
+  "lat": 47.7922055,
+  "lon": 18.9568428,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5380859196,
+  "lat": 46.8396109,
+  "lon": 17.4654534,
+  "tags": {
+    "craft": "winery",
+    "name": "Fischer Borház",
+    "website": "https://fischer-badacsony.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5520187555,
+  "lat": 46.9071735,
+  "lon": 17.7789919,
+  "tags": {
+    "addr:city": "Balatonudvari",
+    "addr:postcode": "8242",
+    "craft": "winery",
+    "email": "info@skrabski.hu",
+    "name": "Skrabski Pince",
+    "phone": "+36 70 590 8626",
+    "website": "https://skrabski.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5522885666,
+  "lat": 46.8348478,
+  "lon": 17.4510878,
+  "tags": {
+    "craft": "winery",
+    "name": "Boksay Pincészet",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5624005762,
+  "lat": 46.8347184,
+  "lon": 17.4484617,
+  "tags": {
+    "craft": "winery",
+    "name": "Gilvesy Pincészet",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5648499623,
+  "lat": 46.8452789,
+  "lon": 17.4397276,
+  "tags": {
+    "craft": "winery",
+    "name": "Kispál Életmód & Borház",
+    "name:de": "Kispál Lebensart & Weinhaus",
+    "name:en": "Kispál Lifestyle & Wine House",
+    "source": "https://www.openstreetmap.org/note/1408550"
+  }
+},
+{
+  "type": "node",
+  "id": 5770470753,
+  "lat": 46.3551637,
+  "lon": 18.7004879,
+  "tags": {
+    "craft": "winery",
+    "description": "Vesztergombi József pincészete",
+    "name": "Remete Borpince"
+  }
+},
+{
+  "type": "node",
+  "id": 5770475424,
+  "lat": 46.3549378,
+  "lon": 18.7002706,
+  "tags": {
+    "craft": "winery",
+    "name": "Dúzsi Tamás Pincészete"
+  }
+},
+{
+  "type": "node",
+  "id": 5770490417,
+  "lat": 46.3522067,
+  "lon": 18.6983676,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "14",
+    "addr:postcode": "7100",
+    "addr:street": "Fürdőház utca",
+    "contact:facebook": "https://www.facebook.com/bormuzeum",
+    "craft": "winery",
+    "description": "Nyitvatartás csak előre egyeztetett időpont alapján!",
+    "email": "info@bormuzeumszekszard.hu",
+    "name": "Bormúzeum",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+36 20 269 9765",
+    "shop": "wine",
+    "website": "https://www.bormuzeumszekszard.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5773575864,
+  "lat": 46.9231416,
+  "lon": 17.0586677,
+  "tags": {
+    "addr:city": "Zalaszentgrót",
+    "addr:housenumber": "70",
+    "addr:postcode": "8795",
+    "addr:street": "Déloldal-lap utca",
+    "contact:email": "pince@medvebor.hu",
+    "contact:facebook": "medvebor",
+    "contact:mobile": "+36 20 223 2368",
+    "contact:website": "https://www.medvebor.hu/",
+    "craft": "winery",
+    "name": "Medvebor",
+    "operator": "Nagy Gábor e. v."
+  }
+},
+{
+  "type": "node",
+  "id": 5775242757,
+  "lat": 48.1255499,
+  "lon": 21.4080432,
+  "tags": {
+    "craft": "winery",
+    "name": "Rákóczi Pince",
+    "website": "http://tokajhetszolo.com/en/rakoczi_cellar_events/"
+  }
+},
+{
+  "type": "node",
+  "id": 5784567020,
+  "lat": 48.1277397,
+  "lon": 21.3495586,
+  "tags": {
+    "addr:city": "Tarcal",
+    "addr:housenumber": "62",
+    "addr:postcode": "3915",
+    "addr:street": "Könyves Kálmán utca",
+    "contact:phone": "+36 30 636 9046",
+    "contact:website": "https://tokajkikelet.hu",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Kikelet Ízműhely",
+    "opening_hours": "Mo-Fr 10:00-15:00; Sa 10:00-17:00",
+    "operator": "Tokaj Kikelet Pince",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5826878503,
+  "lat": 45.8601122,
+  "lon": 18.4389294,
+  "tags": {
+    "addr:city": "Villány",
+    "addr:conscriptionnumber": "048/10",
+    "addr:postcode": "7773",
+    "contact:email": "villany@sauska.hu",
+    "contact:facebook": "Sauska",
+    "contact:instagram": "sauskawines",
+    "contact:phone": "+36 30 220 1339",
+    "contact:tripadvisor": "4114685",
+    "contact:website": "https://sauska.hu/hu/pinceszet/villany",
+    "craft": "winery",
+    "name": "Sauska Villány",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5828786087,
+  "lat": 45.9977860,
+  "lon": 18.5327498,
+  "tags": {
+    "addr:city": "Szajk",
+    "addr:housenumber": "472",
+    "addr:postcode": "7753",
+    "addr:street": "Pincesor",
+    "contact:email": "kapcsolat@harspinceszet.hu",
+    "contact:facebook": "https://www.facebook.com/Harspinceszet/",
+    "contact:phone": "+36 20 992 0288",
+    "craft": "winery",
+    "name": "Hárs családi pincészet",
+    "operator": "Hárs Tibor és József",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "http://harspinceszet.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5840515468,
+  "lat": 47.6820964,
+  "lon": 16.5724771,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5924566624,
+  "lat": 47.1387420,
+  "lon": 17.3786598,
+  "tags": {
+    "amenity": "pub",
+    "name": "Fekete pince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5924566625,
+  "lat": 47.1396579,
+  "lon": 17.3806259,
+  "tags": {
+    "amenity": "pub",
+    "check_date": "2025-02-07",
+    "contact:phone": "+36 20 479 7675",
+    "name": "Varsádi Borászat",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5924566632,
+  "lat": 47.1541623,
+  "lon": 17.3685801,
+  "tags": {
+    "check_date": "2025-02-07",
+    "name": "5 ház borbirtok",
+    "opening_hours": "Mo-We 10:00-16:00; Th-Sa 10:00-20:00; Su 10:00-14:00",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5964860921,
+  "lat": 47.5645549,
+  "lon": 17.7575808,
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Borpince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5964860922,
+  "lat": 47.5676741,
+  "lon": 17.7497958,
+  "tags": {
+    "abandoned:building": "yes",
+    "historic": "building",
+    "name": "Elhagyott Borpince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5964860923,
+  "lat": 47.5708528,
+  "lon": 17.7480389,
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Borpince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5964860924,
+  "lat": 47.5708999,
+  "lon": 17.7480429,
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Borpince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5964860926,
+  "lat": 47.5704217,
+  "lon": 17.7478673,
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Borpince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 6291953122,
+  "lat": 47.8645949,
+  "lon": 20.4675105,
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6291953123,
+  "lat": 47.8645913,
+  "lon": 20.4676647,
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6479015195,
+  "lat": 47.6200121,
+  "lon": 18.9096613,
+  "tags": {
+    "addr:city": "Pilisvörösvár",
+    "addr:housenumber": "9",
+    "addr:postcode": "2085",
+    "addr:street": "Puskin utca",
+    "check_date": "2024-08-23",
+    "craft": "winery",
+    "name": "HedoNick Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 6531397631,
+  "lat": 46.8690799,
+  "lon": 17.5075910,
+  "tags": {
+    "addr:city": "Gyulakeszi",
+    "addr:conscriptionnumber": "564",
+    "addr:postcode": "8286",
+    "check_date": "2025-01-05",
+    "contact:mobile": "+36 30 369 6324 ; +36 30 659 9901",
+    "craft": "winery",
+    "name": "Von Beőthy Pince",
+    "opening_hours": "Mo-Th 08:00-21:00; Fr-Su 08:00-23:00",
+    "operator": "Szűcs Annamária",
+    "ref:HU:vatin": "76284122-1-39"
+  }
+},
+{
+  "type": "node",
+  "id": 6531401086,
+  "lat": 46.8637416,
+  "lon": 17.5018617,
+  "tags": {
+    "craft": "winery",
+    "name": "Villa Tolnay Borház"
+  }
+},
+{
+  "type": "node",
+  "id": 6590104995,
+  "lat": 46.8330786,
+  "lon": 17.4370282,
+  "tags": {
+    "craft": "winery",
+    "dog": "outside",
+    "drinking_water:refill": "yes",
+    "name": "Angyal Pince Szent György-hegy",
+    "note": "A Pince vendéglátóhely, ahol nyitvatartási időben újratöltünk vizespackot, kiszolgálunk saját bögrébe kávét.",
+    "owncup": "yes",
+    "phone": "+36 20 981 1037",
+    "website": "http://www.angyalpince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 6606616711,
+  "lat": 47.7837355,
+  "lon": 19.9313400,
+  "tags": {
+    "contact:phone": "+36 37 301 015",
+    "contact:website": "http://www.dubicz.hu/",
+    "craft": "winery",
+    "dog": "yes",
+    "drinking_water:refill": "yes",
+    "name": "Dubicz Borászat & Szőlőbirtok",
+    "opening_hours": "Mo-Sa 08:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6617256094,
+  "lat": 48.2357617,
+  "lon": 21.2309250,
+  "tags": {
+    "addr:city": "Tállya",
+    "addr:housenumber": "49",
+    "addr:postcode": "3907",
+    "addr:street": "Rákóczi utca",
+    "check_date": "2026-09-19",
+    "craft": "winery",
+    "name": "Homoky Pincészet",
+    "phone": "+36 47 398 028;+36 30 249 1888",
+    "website": "https://www.homokypinceszet.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 6672574178,
+  "lat": 46.9217017,
+  "lon": 17.7236469,
+  "tags": {
+    "addr:city": "Dörgicse",
+    "addr:housenumber": "67",
+    "addr:postcode": "8244",
+    "addr:street": "Fő utca",
+    "amenity": "restaurant",
+    "contact:email": "pantlikamarketing@gmail.com",
+    "contact:facebook": "https://www.facebook.com/pantlikapinceszet",
+    "contact:mobile": "+36 70 636 3967",
+    "contact:phone": "+36 87 444 379",
+    "contact:website": "http://pantlikapinceszet.hu/",
+    "craft": "winery",
+    "cuisine": "regional",
+    "name": "Pántlika vendéglő",
+    "opening_hours": "Fr-Su 12:00-22:00",
+    "operator": "Dörgicse Bor Kft.; Töröcskei István",
+    "start_date": "1993",
+    "tourism": "wine_cellar",
+    "url": "https://borespiac.hu/boraszatok/pantlika-pinceszet/"
+  }
+},
+{
+  "type": "node",
+  "id": 6672574179,
+  "lat": 46.9219902,
+  "lon": 17.7233800,
+  "tags": {
+    "addr:city": "Dörgicse",
+    "addr:housenumber": "67",
+    "addr:postcode": "8244",
+    "addr:street": "Fő utca",
+    "contact:email": "dorgicse@pantlikapinceszet.hu",
+    "contact:facebook": "https://www.facebook.com/pantlikapinceszet",
+    "contact:mobile": "+36 70 636 3967",
+    "contact:phone": "+36 87 444 379",
+    "contact:website": "http://pantlikapinceszet.hu/",
+    "craft": "winery",
+    "name": "Pántlika pincészet",
+    "operator": "Dörgicse Bor Kft.; Töröcskei István",
+    "start_date": "1993",
+    "tourism": "wine_cellar",
+    "url": "https://borespiac.hu/boraszatok/pantlika-pinceszet/"
+  }
+},
+{
+  "type": "node",
+  "id": 6717927728,
+  "lat": 48.1258427,
+  "lon": 21.4057700,
+  "tags": {
+    "craft": "winery",
+    "name": "Borostyán pince"
+  }
+},
+{
+  "type": "node",
+  "id": 6797076711,
+  "lat": 47.4446370,
+  "lon": 18.7590936,
+  "tags": {
+    "name": "Kecskegödör pincesor",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 6817158935,
+  "lat": 47.4319802,
+  "lon": 18.9183176,
+  "tags": {
+    "craft": "winery",
+    "mapillary": "475691850160656",
+    "name": "Törökbálinti egyesületek pincéje",
+    "operator": "Faluszépítő egyesület"
+  }
+},
+{
+  "type": "node",
+  "id": 6821294600,
+  "lat": 47.4601116,
+  "lon": 18.9583035,
+  "tags": {
+    "addr:city": "Budaörs",
+    "addr:housenumber": "4",
+    "addr:postcode": "2040",
+    "addr:street": "Károly király utca",
+    "craft": "winery",
+    "email": "budaors@borhalo.com",
+    "name": "Borháló",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa 10:00-18:00",
+    "payment:cash": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+36 30 951 0182",
+    "shop": "wine",
+    "website": "https://www.borhalo.com/budaors"
+  }
+},
+{
+  "type": "node",
+  "id": 6912068934,
+  "lat": 47.4577486,
+  "lon": 18.9403241,
+  "tags": {
+    "craft": "winery",
+    "name": "Zsiborgó",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-12:00",
+    "payment:cash": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7227480770,
+  "lat": 46.7558602,
+  "lon": 19.5242965,
+  "tags": {
+    "addr:city": "Orgovány",
+    "addr:housenumber": "224",
+    "addr:place": "Alsójárás tanya",
+    "addr:postcode": "6077",
+    "craft": "winery",
+    "name": "Orgovány és Térsége Szőlő-Bortermelők Szövetkezet"
+  }
+},
+{
+  "type": "node",
+  "id": 7299827838,
+  "lat": 47.9351023,
+  "lon": 18.8256640,
+  "tags": {
+    "craft": "winery",
+    "description": "pince",
+    "mapillary": "222607399628539"
+  }
+},
+{
+  "type": "node",
+  "id": 7474302453,
+  "lat": 47.4286616,
+  "lon": 19.0314437,
+  "tags": {
+    "addr:city": "Budapest",
+    "addr:housenumber": "39",
+    "addr:postcode": "1221",
+    "addr:street": "Péter Pál utca",
+    "amenity": "restaurant",
+    "contact:email": "orszagcimer@gmail.com",
+    "contact:mobile": "+36 70 313 2978",
+    "contact:website": "https://www.seybold-garab.com/",
+    "craft": "winery",
+    "name": "Seybold-Garab Pince",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7491234743,
+  "lat": 46.3395872,
+  "lon": 18.6610986,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:postcode": "7100",
+    "addr:street": "Baranya völgy",
+    "contact:email": "info@schieberwine.hu",
+    "contact:mobile": "+36 30 200 4335",
+    "contact:website": "https://schieberwine.hu/",
+    "craft": "winery",
+    "name": "Schieber borászat",
+    "operator": "Schieber pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 7752026317,
+  "lat": 46.8375697,
+  "lon": 17.4509481,
+  "tags": {
+    "craft": "winery",
+    "name": "Nyári pince",
+    "opening_hours": "Mo-Su 14:00-20:00",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 7804481199,
+  "lat": 46.8899442,
+  "lon": 17.6577828,
+  "tags": {
+    "addr:city": "Zánka",
+    "addr:conscriptionnumber": "2407",
+    "addr:postcode": "8251",
+    "addr:street": "Tagyonhegy dűlő",
+    "contact:email": "tanczospince@gmail.com",
+    "contact:facebook": "https://www.facebook.com/tanczospince",
+    "contact:mobile": "+36 20 344 7300",
+    "craft": "winery",
+    "name": "Tánczos Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 7813419462,
+  "lat": 47.7866118,
+  "lon": 18.9552272,
+  "tags": {
+    "access": "private",
+    "craft": "winery",
+    "entrance": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7813419467,
+  "lat": 47.7865935,
+  "lon": 18.9552091,
+  "tags": {
+    "access": "private",
+    "craft": "winery",
+    "entrance": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7813419475,
+  "lat": 47.7865753,
+  "lon": 18.9551908,
+  "tags": {
+    "access": "private",
+    "craft": "winery",
+    "entrance": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7832575306,
+  "lat": 48.0984131,
+  "lon": 20.7838435,
+  "tags": {
+    "craft": "winery",
+    "name": "János Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 7879554915,
+  "lat": 47.7844356,
+  "lon": 18.8736098,
+  "tags": {
+    "craft": "winery",
+    "name": "Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 7962699289,
+  "lat": 47.1513975,
+  "lon": 17.3839436,
+  "tags": {
+    "addr:city": "Doba",
+    "addr:postcode": "8482",
+    "addr:street": "Kovács Birtok",
+    "craft": "winery",
+    "name": "Kovács Birtok",
+    "operator": "Kovács Birtok"
+  }
+},
+{
+  "type": "node",
+  "id": 8176814399,
+  "lat": 47.5088876,
+  "lon": 18.8269367,
+  "tags": {
+    "contact:email": "elmenypince@gmail.com",
+    "contact:phone": "+36-30-972-1455",
+    "craft": "winery",
+    "name": "Élménypince"
+  }
+},
+{
+  "type": "node",
+  "id": 8176814414,
+  "lat": 47.5060281,
+  "lon": 18.8256633,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 8202067152,
+  "lat": 46.2309964,
+  "lon": 18.4644972,
+  "tags": {
+    "addr:city": "Mecseknádasd",
+    "addr:conscriptionnumber": "1716",
+    "addr:postcode": "7695",
+    "addr:street": "Schlawaker Grund",
+    "craft": "winery",
+    "email": "hudak.weingarten@gmail.com",
+    "name": "Hudák Pince Weingarten",
+    "operator": "Hudák István",
+    "phone": "+36304492216"
+  }
+},
+{
+  "type": "node",
+  "id": 8254502736,
+  "lat": 47.4661367,
+  "lon": 18.9540916,
+  "tags": {
+    "addr:city": "Budaörs",
+    "addr:housenumber": "32",
+    "addr:postcode": "2040",
+    "addr:street": "Máriavölgy utca",
+    "contact:website": "http://diszesuveg.hu/",
+    "craft": "winery",
+    "description": "Borászati Manufaktúra, díszüveggyártás",
+    "name": "Völgy-2000 Kft.",
+    "office": "company"
+  }
+},
+{
+  "type": "node",
+  "id": 8284122593,
+  "lat": 46.9653235,
+  "lon": 17.8703034,
+  "tags": {
+    "amenity": "restaurant",
+    "craft": "winery",
+    "name": "Figula Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 8374845523,
+  "lat": 46.5914732,
+  "lon": 16.5485362,
+  "tags": {
+    "contact:website": "http://kovacs-borhaz.hu/",
+    "craft": "winery",
+    "name": "Kovács Borház"
+  }
+},
+{
+  "type": "node",
+  "id": 8473514176,
+  "lat": 47.4620865,
+  "lon": 18.9472264,
+  "tags": {
+    "addr:city": "Budaörs",
+    "addr:housenumber": "32",
+    "addr:postcode": "2040",
+    "addr:street": "Mátra utca",
+    "contact:email": "jszentesi@gmail.com",
+    "contact:phone": "+36 20 466-6490",
+    "contact:website": "https://www.szentesipince.hu/",
+    "craft": "winery",
+    "name": "Szentesi Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 8564492421,
+  "lat": 47.2174822,
+  "lon": 19.7081879,
+  "tags": {
+    "contact:website": "https://www.benifamilywinefarm.com/",
+    "craft": "winery",
+    "name": "Béni családi borászat",
+    "name:en": "Béni family wine farm"
+  }
+},
+{
+  "type": "node",
+  "id": 8600430139,
+  "lat": 47.4957484,
+  "lon": 17.6377076,
+  "tags": {
+    "craft": "winery",
+    "name": "Kapus Borház - Kocsis Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 8614567397,
+  "lat": 47.5079970,
+  "lon": 18.9199051,
+  "tags": {
+    "addr:city": "Budakeszi",
+    "addr:housenumber": "1",
+    "addr:postcode": "2092",
+    "addr:street": "Ady Endre utca",
+    "contact:website": "https://www.borhalo.hu/budakeszi",
+    "craft": "winery",
+    "name": "Borháló"
+  }
+},
+{
+  "type": "node",
+  "id": 8639592882,
+  "lat": 46.6958175,
+  "lon": 17.3513430,
+  "tags": {
+    "addr:city": "Balatonkeresztúr",
+    "addr:postcode": "8648",
+    "craft": "winery",
+    "name": "Facsiga Birtok",
+    "website": "https://www.facsigabirtok.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 8688065046,
+  "lat": 46.3283909,
+  "lon": 18.6933929,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "29",
+    "addr:postcode": "7100",
+    "addr:street": "Istifán Gödre utca",
+    "contact:mobile": "+36 30 235 5256",
+    "contact:phone": "+36 74 417 076",
+    "craft": "winery",
+    "name": "Ribling Pince",
+    "operator": "Ribling Ferenc",
+    "shop": "wine",
+    "survey:date": "2021-04-24",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 8737100291,
+  "lat": 46.8604881,
+  "lon": 17.5473064,
+  "tags": {
+    "craft": "winery",
+    "name": "Kaal Villa Szőlőbirtok és Borház"
+  }
+},
+{
+  "type": "node",
+  "id": 8737100292,
+  "lat": 46.8607880,
+  "lon": 17.5477101,
+  "tags": {
+    "craft": "winery",
+    "name": "Kőróka Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 8737204655,
+  "lat": 46.8320696,
+  "lon": 17.4424589,
+  "tags": {
+    "craft": "winery",
+    "name": "Bencze Családi Birtok",
+    "shop": "wine",
+    "url": "http://www.benczebirtok.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 8780541753,
+  "lat": 46.7880547,
+  "lon": 17.5015091,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "212",
+    "addr:postcode": "8261",
+    "addr:street": "Római út",
+    "contact:website": "https://www.borbelypince.hu/",
+    "craft": "winery",
+    "name": "Borbély Családi Pincészet",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8781810927,
+  "lat": 47.5695988,
+  "lon": 17.7485794,
+  "tags": {
+    "building": "yes",
+    "historic": "building",
+    "name": "Borpince",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 8919794584,
+  "lat": 47.0481201,
+  "lon": 18.0121681,
+  "tags": {
+    "craft": "winery",
+    "name": "Vollain Pincészet",
+    "opening_hours": "Mo-Fr 09:00-12:00, 13:00-17:00; Sa 09:00-12:00",
+    "operator": "Vollain Ferenc"
+  }
+},
+{
+  "type": "node",
+  "id": 8928674603,
+  "lat": 47.0439183,
+  "lon": 18.0016583,
+  "tags": {
+    "addr:city": "Balatonalmádi",
+    "addr:housenumber": "8",
+    "addr:postcode": "8220",
+    "addr:street": "Kert utca",
+    "craft": "winery",
+    "name": "Lugas Borpince"
+  }
+},
+{
+  "type": "node",
+  "id": 8976419143,
+  "lat": 47.8119845,
+  "lon": 20.2354238,
+  "tags": {
+    "craft": "winery",
+    "name": "Hárs Pincészet",
+    "start_date": "1995"
+  }
+},
+{
+  "type": "node",
+  "id": 8990716420,
+  "lat": 46.7430091,
+  "lon": 18.9590233,
+  "tags": {
+    "craft": "winery",
+    "name": "Tomolik Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 9067416608,
+  "lat": 46.4763083,
+  "lon": 16.7620233,
+  "tags": {
+    "craft": "winery",
+    "description": "A földműveléssel, állattenyésztéssel, szőlő-, és gyümölcstermesztéssel foglalkozó lakosság a térségben megszokott módon egyfajta kétlaki életet élt.",
+    "image": "https://drive.google.com/drive/folders/1ICdFXlzDU42CosaMykQClSbRbYNK3aDC?usp=sharing",
+    "name": "Szőlőhegy"
+  }
+},
+{
+  "type": "node",
+  "id": 9067932973,
+  "lat": 46.3353336,
+  "lon": 18.6544404,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:postcode": "7100",
+    "addr:street": "Baranya völgy",
+    "contact:email": "bea@attilabirtok.hu",
+    "contact:phone": "+36 30 578 1722",
+    "contact:website": "https://attilabirtok.hu",
+    "craft": "winery",
+    "name": "Attila Birtok Borászat és Vendégház",
+    "opening_hours": "\"by appointment\""
+  }
+},
+{
+  "type": "node",
+  "id": 9068712505,
+  "lat": 46.8236550,
+  "lon": 17.8480092,
+  "tags": {
+    "craft": "winery",
+    "name": "Dézsmapince"
+  }
+},
+{
+  "type": "node",
+  "id": 9094848910,
+  "lat": 46.3275832,
+  "lon": 18.6937709,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "74",
+    "addr:postcode": "7100",
+    "addr:street": "Sárköz utca",
+    "contact:email": "toronyigyorgy@freemail.hu",
+    "contact:mobile": "+36 30 406 8614",
+    "contact:website": "http://toronyipince.hu/",
+    "craft": "winery",
+    "name": "Toronyi pince",
+    "operator": "Toronyi György",
+    "shop": "wine",
+    "survey:date": "2021-09-10",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 9216727484,
+  "lat": 47.4373795,
+  "lon": 19.1013916,
+  "tags": {
+    "craft": "winery",
+    "name": "Borháló"
+  }
+},
+{
+  "type": "node",
+  "id": 9218898020,
+  "lat": 46.5288452,
+  "lon": 19.7395535,
+  "tags": {
+    "addr:city": "Kiskunmajsa",
+    "addr:housenumber": "37/A",
+    "addr:postcode": "6120",
+    "addr:street": "Ötfa",
+    "contact:email": "hello@dosaipince.hu",
+    "contact:facebook": "DosaiPince",
+    "contact:phone": "+36 30 925 9531",
+    "craft": "winery",
+    "name": "Dósai Pince",
+    "opening_hours": "Mo-Sa 16:00-18:00",
+    "operator": "Dósai Imre"
+  }
+},
+{
+  "type": "node",
+  "id": 9268354618,
+  "lat": 47.0220657,
+  "lon": 17.9594417,
+  "tags": {
+    "addr:city": "Felsőörs",
+    "addr:postcode": "8227",
+    "addr:street": "Vadszőlő köz",
+    "craft": "winery",
+    "name": "Pocca Pince",
+    "phone": "+36 30 9211914",
+    "website": "https://pocca.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 9268461147,
+  "lat": 46.9988570,
+  "lon": 17.9564546,
+  "tags": {
+    "addr:city": "Lovas",
+    "addr:postcode": "8227",
+    "addr:street": "Kishegy dűlő",
+    "contact:facebook": "https://www.facebook.com/levendulapince/",
+    "contact:phone": "+36 30 493 7478",
+    "craft": "winery",
+    "name": "Levendula Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 9344679130,
+  "lat": 47.7945313,
+  "lon": 18.9584730,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 9442961590,
+  "lat": 47.6037433,
+  "lon": 17.6494396,
+  "tags": {
+    "craft": "winery",
+    "name": "Babarczi Szőlőbirtok és Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 9443021819,
+  "lat": 47.6099823,
+  "lon": 17.6388878,
+  "tags": {
+    "craft": "winery",
+    "name": "Ács Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 9477100872,
+  "lat": 46.8998196,
+  "lon": 17.7627720,
+  "tags": {
+    "craft": "winery",
+    "name": "Meszleny pince (műemlék)"
+  }
+},
+{
+  "type": "node",
+  "id": 9506019412,
+  "lat": 47.5552968,
+  "lon": 17.6458722,
+  "tags": {
+    "craft": "winery",
+    "name": "Tar Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 9514815951,
+  "lat": 47.5791446,
+  "lon": 17.6736764,
+  "tags": {
+    "craft": "winery",
+    "name": "Szent Donát Borház Kft - Soós Családi Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 9577358792,
+  "lat": 47.5472120,
+  "lon": 17.5999421,
+  "tags": {
+    "contact:mobile": "+36 20 342 8128",
+    "contact:website": "https://csaladipinceszet.hu/",
+    "craft": "winery",
+    "name": "Kiss Családi pincészet",
+    "opening_hours": "We 16:00-18:00; Fr 16:00-19:00; Sa 09:00-14:00",
+    "operator": "Kiss Boldizsár"
+  }
+},
+{
+  "type": "node",
+  "id": 9597790315,
+  "lat": 46.7988495,
+  "lon": 17.3713261,
+  "tags": {
+    "contact:email": "szabopincevendeghaz@gmail.com",
+    "contact:phone": "+36 70 389 0299",
+    "craft": "winery",
+    "name": "Szabó Pince",
+    "tourism": "apartment",
+    "website": "https://szabopince.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 9708962137,
+  "lat": 46.9920453,
+  "lon": 16.7721061,
+  "tags": {
+    "contact:email": "transda@gmx.net",
+    "craft": "winery",
+    "wine:grape": "Solaris Cabernet Jura",
+    "wine:type": "red;white"
+  }
+},
+{
+  "type": "node",
+  "id": 9722540861,
+  "lat": 46.6979736,
+  "lon": 17.6823427,
+  "tags": {
+    "craft": "winery",
+    "name": "Koltai pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 9722540862,
+  "lat": 46.6974732,
+  "lon": 17.6824801,
+  "tags": {
+    "craft": "winery",
+    "name": "Trunkó pincészet",
+    "phone": "06302140196",
+    "website": "https://www.delbalatonibor.hu/del-balatoni-borut/szolosgyorok/trunko-pinceszet/"
+  }
+},
+{
+  "type": "node",
+  "id": 9775266510,
+  "lat": 46.7418409,
+  "lon": 17.6690541,
+  "tags": {
+    "craft": "winery",
+    "name": "Országh pince"
+  }
+},
+{
+  "type": "node",
+  "id": 9791144259,
+  "lat": 47.6632894,
+  "lon": 18.7236324,
+  "tags": {
+    "addr:city": "Dág",
+    "addr:postcode": "2522",
+    "addr:street": "Petőfi Sándor utca",
+    "craft": "winery",
+    "name": "Tabányi Pincesor"
+  }
+},
+{
+  "type": "node",
+  "id": 9791169540,
+  "lat": 47.6640783,
+  "lon": 18.7170239,
+  "tags": {
+    "addr:city": "Dág",
+    "addr:postcode": "2522",
+    "addr:street": "Rákóczi Ferenc utca",
+    "craft": "winery",
+    "name": "Borászat"
+  }
+},
+{
+  "type": "node",
+  "id": 9801433583,
+  "lat": 47.8904594,
+  "lon": 20.4059973,
+  "tags": {
+    "craft": "winery",
+    "name": "Gróf Buttler"
+  }
+},
+{
+  "type": "node",
+  "id": 9834370989,
+  "lat": 47.6862924,
+  "lon": 18.7146294,
+  "tags": {
+    "addr:city": "Csolnok",
+    "addr:postcode": "2521",
+    "addr:street": "Mély út",
+    "craft": "winery",
+    "name": "Pincesor"
+  }
+},
+{
+  "type": "node",
+  "id": 9839491686,
+  "lat": 45.8670907,
+  "lon": 18.2966244,
+  "tags": {
+    "addr:city": "Siklós",
+    "addr:conscriptionnumber": "3534",
+    "addr:postcode": "7800",
+    "addr:street": "Akasztófa dűlő",
+    "contact:phone": "+36 20 367 4131",
+    "contact:website": "https://www.biborbirtok.com/kapcsolat/",
+    "craft": "winery",
+    "fixme": "position",
+    "name": "Bíbor Birtok"
+  }
+},
+{
+  "type": "node",
+  "id": 9884428378,
+  "lat": 47.6499178,
+  "lon": 18.3766958,
+  "tags": {
+    "addr:city": "Baj",
+    "addr:postcode": "2836",
+    "addr:street": "Pincedűlő",
+    "craft": "winery",
+    "email": "info@borboleta.hu",
+    "name": "Borboléta Pincekert",
+    "phone": "+36 30 972 2546",
+    "product": "wine;jam;dried_fruit",
+    "website": "https://borboleta.hu"
+  }
+},
+{
+  "type": "node",
+  "id": 9884428379,
+  "lat": 47.6448544,
+  "lon": 18.3788838,
+  "tags": {
+    "addr:city": "Baj",
+    "addr:housenumber": "39",
+    "addr:postcode": "2836",
+    "addr:street": "Szent András út",
+    "craft": "winery",
+    "email": "turaycsaladipinceszet@gmail.com",
+    "name": "Turay Családi Pincészet",
+    "phone": "+36 20 958 4264",
+    "website": "https://www.turaypince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 9884428380,
+  "lat": 47.6477543,
+  "lon": 18.3765793,
+  "tags": {
+    "addr:city": "Baj",
+    "addr:postcode": "2836",
+    "addr:street": "Szent András út",
+    "craft": "winery",
+    "email": "hauzer.bormanufaktura@gmail.com",
+    "name": "Hauzer Pincészet",
+    "phone": "+36 30 640 3487",
+    "website": "https://hauzer-bormanufaktura.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 10048070353,
+  "lat": 48.1216317,
+  "lon": 21.3529495,
+  "tags": {
+    "addr:city": "Tarcal",
+    "addr:postcode": "3915",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Majoros Birtok és Borbár",
+    "shop": "wine",
+    "website": "https://www.majorosbirtok.hu"
+  }
+},
+{
+  "type": "node",
+  "id": 10082094776,
+  "lat": 46.9107666,
+  "lon": 17.6969938,
+  "tags": {
+    "craft": "winery",
+    "name": "Borospince - Wine cellar",
+    "payment:cash": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10103709704,
+  "lat": 47.3975706,
+  "lon": 16.5440318,
+  "tags": {
+    "craft": "winery",
+    "name": "Alasz pince"
+  }
+},
+{
+  "type": "node",
+  "id": 10123862463,
+  "lat": 46.0374243,
+  "lon": 18.2340272,
+  "tags": {
+    "craft": "winery",
+    "name": "Borkatlan"
+  }
+},
+{
+  "type": "node",
+  "id": 10141738142,
+  "lat": 46.3715470,
+  "lon": 18.6912149,
+  "tags": {
+    "craft": "winery",
+    "email": "prantnerbor@gmail.com",
+    "name": "Prantner pince",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "shop": "alcohol",
+    "website": "https://prantnerpince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 10143539735,
+  "lat": 47.0151004,
+  "lon": 17.9887857,
+  "tags": {
+    "contact:email": "boraszat@veszpremiersekseg.hu",
+    "contact:facebook": "https://www.facebook.com/erseksegiboraszat",
+    "craft": "winery",
+    "name": "Veszprémi Érsekségi Pincészet",
+    "opening_hours": "Th,Fr 09:00-16:00",
+    "payment:debit_cards": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10208126861,
+  "lat": 46.7891216,
+  "lon": 17.5026302,
+  "tags": {
+    "craft": "winery",
+    "name": "BDCSNY",
+    "outdoor_seating": "yes",
+    "website": "http://www.raposabor.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 10262850199,
+  "lat": 48.1904310,
+  "lon": 21.2809440,
+  "tags": {
+    "addr:city": "Mád",
+    "addr:housenumber": "13",
+    "addr:postcode": "3909",
+    "addr:street": "Árpád utca",
+    "contact:website": "https://holdvolgy.com/",
+    "craft": "winery",
+    "name": "Holdvölgy",
+    "name:en": "Moon Valley",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 10262850200,
+  "lat": 48.1892812,
+  "lon": 21.2780151,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:website": "https://kardos-tokaj.com",
+    "craft": "winery",
+    "name": "Kardos",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 10570199669,
+  "lat": 46.3418349,
+  "lon": 18.6797134,
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:conscriptionnumber": "9923",
+    "addr:postcode": "7100",
+    "addr:street": "Porkolábvölgy",
+    "craft": "winery",
+    "email": "danielpince@danielpince.hu",
+    "name": "Dániel Pince",
+    "operator": "Dániel Pince Bt.",
+    "phone": "+36 20 333 5459",
+    "website": "https://www.danielpince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 10586370088,
+  "lat": 46.6293489,
+  "lon": 18.8574189,
+  "tags": {
+    "addr:city": "Paks",
+    "addr:postcode": "7030",
+    "addr:street": "Liliom utca",
+    "contact:phone": "+36 30 657 0582",
+    "craft": "winery",
+    "name": "Torma Présház"
+  }
+},
+{
+  "type": "node",
+  "id": 10677827113,
+  "lat": 47.6765103,
+  "lon": 16.6052016,
+  "tags": {
+    "addr:city": "Sopron",
+    "addr:housenumber": "21",
+    "addr:postcode": "9400",
+    "addr:street": "Lóki sor",
+    "contact:phone": "+36 20 470 9086;+36 99 324 441",
+    "contact:website": "http://ottopince.hu/",
+    "craft": "winery",
+    "name": "Ottó Pince Termelői Borkimérés",
+    "opening_hours": "Mo 09:00-10:00,17:00-19:00; We 09:00-10:00,17:00-18:00; Th 17:00-19:00; Fr 09:00-10:00,17:00-19:00; Sa 09:00-10:00",
+    "operator": "Németh Ottó",
+    "product": "rosé_wine;wine;red_wine;w;white_wine"
+  }
+},
+{
+  "type": "node",
+  "id": 10712236548,
+  "lat": 46.9949707,
+  "lon": 17.9762562,
+  "tags": {
+    "check_date": "2023-03-05",
+    "craft": "winery",
+    "name": "Uzinger Borászat"
+  }
+},
+{
+  "type": "node",
+  "id": 10726326321,
+  "lat": 45.8639980,
+  "lon": 18.4448323,
+  "tags": {
+    "craft": "winery",
+    "name": "Gere Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 10726326326,
+  "lat": 45.8587999,
+  "lon": 18.4291632,
+  "tags": {
+    "craft": "winery",
+    "name": "Weiss Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 10845334208,
+  "lat": 46.7901461,
+  "lon": 17.4820877,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine Edegger"
+  }
+},
+{
+  "type": "node",
+  "id": 10861346551,
+  "lat": 47.4451401,
+  "lon": 18.8282047,
+  "tags": {
+    "craft": "winery",
+    "name": "Lipka-pince",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 10976328426,
+  "lat": 48.1941647,
+  "lon": 21.2775631,
+  "tags": {
+    "craft": "winery",
+    "email": "pelle@pelle.hu",
+    "name": "Pelle Pince",
+    "phone": "+36 302899200",
+    "website": "http://madikor.hu/tagok/pelle-pince/"
+  }
+},
+{
+  "type": "node",
+  "id": 10981948003,
+  "lat": 45.8679960,
+  "lon": 18.4534679,
+  "tags": {
+    "craft": "winery",
+    "name": "Czigler Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 10981950921,
+  "lat": 45.8683537,
+  "lon": 18.4537883,
+  "tags": {
+    "craft": "winery",
+    "name": "rejiji wines",
+    "opening_hours": "Fr,Sa 15:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10982692541,
+  "lat": 47.7233398,
+  "lon": 19.0887332,
+  "tags": {
+    "addr:city": "Leányfalu",
+    "addr:housenumber": "199",
+    "addr:postcode": "2016",
+    "addr:street": "Móricz Zsigmond út",
+    "check_date": "2026-08-17",
+    "craft": "winery",
+    "name": "Richter-pince",
+    "website": "http://richter-pince.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 11033833374,
+  "lat": 47.9058822,
+  "lon": 19.8109862,
+  "tags": {
+    "addr:city": "Pásztó",
+    "addr:housenumber": "11",
+    "addr:postcode": "3082",
+    "addr:street": "Óvár utca",
+    "addr:suburb": "Mátrakeresztes",
+    "check_date": "2026-11-01",
+    "contact:phone": "+36 20 482 9020;+36 70 364 4268",
+    "craft": "winery",
+    "name": "Habók Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 11055543892,
+  "lat": 46.7932277,
+  "lon": 17.4988595,
+  "tags": {
+    "craft": "winery",
+    "name": "Szépkilátó Badacsony"
+  }
+},
+{
+  "type": "node",
+  "id": 11055543893,
+  "lat": 46.7945689,
+  "lon": 17.5007231,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "1",
+    "addr:postcode": "8261",
+    "addr:street": "Radnóti Miklós utca",
+    "craft": "winery",
+    "name": "Éliás Birtok"
+  }
+},
+{
+  "type": "node",
+  "id": 11101582591,
+  "lat": 45.8663694,
+  "lon": 18.4511751,
+  "tags": {
+    "craft": "winery",
+    "name": "Gere Tamás & Zsolt pincészete"
+  }
+},
+{
+  "type": "node",
+  "id": 11132149583,
+  "lat": 47.3692756,
+  "lon": 18.2499111,
+  "tags": {
+    "addr:city": "Mór",
+    "addr:housenumber": "3",
+    "addr:postcode": "8060",
+    "addr:street": "Ezerjó út",
+    "contact:email": "mikloscsabi@gmail.com",
+    "contact:phone": "+36 20 315 2003;+36 30 690 3380",
+    "contact:website": "https://mikloscsabi.com/",
+    "craft": "winery",
+    "name": "Miklóscsabi pincéje"
+  }
+},
+{
+  "type": "node",
+  "id": 11134103582,
+  "lat": 46.8751767,
+  "lon": 17.9494017,
+  "tags": {
+    "addr:city": "Zamárdi",
+    "addr:housenumber": "50",
+    "addr:postcode": "8621",
+    "addr:street": "Rétföldi utca",
+    "contact:mobile": "+36 20 283 8558",
+    "craft": "winery",
+    "name": "Peti Pincészet Zamárdi"
+  }
+},
+{
+  "type": "node",
+  "id": 11164357314,
+  "lat": 47.8689675,
+  "lon": 20.3825727,
+  "tags": {
+    "addr:city": "Eger",
+    "addr:housenumber": "65",
+    "addr:postcode": "3300",
+    "addr:street": "Kőlyuktetői pincesor",
+    "craft": "winery",
+    "email": "info@goncziboraszat.hu",
+    "name": "Gönczi Borászat",
+    "opening_hours": "Mo-Su 09:00-17:00; PH off",
+    "owner": "Gönczi Gábor",
+    "phone": "+36 20 240 4921",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11203770085,
+  "lat": 47.8697492,
+  "lon": 20.3275314,
+  "tags": {
+    "addr:city": "Egerszalók",
+    "addr:housenumber": "19/A",
+    "addr:postcode": "3394",
+    "addr:street": "Sáfrány utca",
+    "contact:email": "hablikantal@gmail.com",
+    "contact:mobile": "+36 30 625 9975",
+    "craft": "winery",
+    "description": "termelői borkimérés",
+    "name": "Hablik pince",
+    "operator": "Hablik Antal"
+  }
+},
+{
+  "type": "node",
+  "id": 11239772176,
+  "lat": 47.3479610,
+  "lon": 18.2987755,
+  "tags": {
+    "addr:city": "Csákberény",
+    "addr:housenumber": "169",
+    "addr:postcode": "8073",
+    "addr:street": "Orond utca",
+    "contact:phone": "+36 70 367 1175",
+    "craft": "winery",
+    "name": "Napsugár Birtok"
+  }
+},
+{
+  "type": "node",
+  "id": 11415851531,
+  "lat": 48.2723469,
+  "lon": 21.3745558,
+  "tags": {
+    "addr:city": "Erdőbénye",
+    "addr:conscriptionnumber": "085/18",
+    "addr:postcode": "3932",
+    "contact:email": "info@berestokaj.hu",
+    "contact:phone": "+36 47 536 000",
+    "contact:website": "https://berestokaj.hu/",
+    "craft": "winery",
+    "ele": "180",
+    "name": "Béres Borászat",
+    "official_name": "Béres Szőlőbirtok és Pincészet",
+    "operator": "Béres Szőlőbirtok és Pincészet Kft."
+  }
+},
+{
+  "type": "node",
+  "id": 11711945647,
+  "lat": 46.6985307,
+  "lon": 17.6826456,
+  "tags": {
+    "craft": "winery",
+    "name": "Nádas pince",
+    "phone": "06302047181"
+  }
+},
+{
+  "type": "node",
+  "id": 11737070469,
+  "lat": 47.7112572,
+  "lon": 18.7836137,
+  "tags": {
+    "contact:mobile": "+36 70 388 7776",
+    "contact:website": "https://szivekpince.hu/",
+    "craft": "winery",
+    "name": "Szivek Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 11753624271,
+  "lat": 47.7217415,
+  "lon": 18.6217853,
+  "tags": {
+    "addr:city": "Tokod",
+    "addr:housenumber": "23",
+    "addr:postcode": "2531",
+    "addr:street": "Nagyvölgy dűlő",
+    "contact:email": "maguskapince@gmail.com",
+    "contact:facebook": "https://www.facebook.com/maguskapince/",
+    "craft": "winery",
+    "name": "Máguska pince",
+    "phone": "+36205846809"
+  }
+},
+{
+  "type": "node",
+  "id": 11758346559,
+  "lat": 46.1865454,
+  "lon": 18.6908555,
+  "tags": {
+    "addr:city": "Bátaszék",
+    "addr:conscriptionnumber": "0256/48",
+    "addr:postcode": "7140",
+    "contact:email": "furt.trade@gmail.com",
+    "contact:mobile": "+36 20 575 6706",
+    "contact:website": "https://borbenyiboraszat.hu/",
+    "craft": "winery",
+    "name": "Borbényi borászat",
+    "nohousenumber": "yes",
+    "operator": "Borbényi László"
+  }
+},
+{
+  "type": "node",
+  "id": 11811048746,
+  "lat": 47.3695681,
+  "lon": 16.5152076,
+  "tags": {
+    "craft": "winery",
+    "name": "Alasz Pince",
+    "phone": "+36308454597"
+  }
+},
+{
+  "type": "node",
+  "id": 11883553597,
+  "lat": 47.6491880,
+  "lon": 18.3797441,
+  "tags": {
+    "addr:city": "Baj",
+    "addr:housenumber": "15-17",
+    "addr:postcode": "2836",
+    "addr:street": "Uradalmi út",
+    "contact:email": "kisbakabor@gmail.com",
+    "contact:mobile": "+36 30 825 2908",
+    "craft": "winery",
+    "name": "Kisbaka Családi Borbirtok"
+  }
+},
+{
+  "type": "node",
+  "id": 11883573763,
+  "lat": 47.6493281,
+  "lon": 18.3795564,
+  "tags": {
+    "craft": "winery",
+    "name": "Schwáb pince"
+  }
+},
+{
+  "type": "node",
+  "id": 11953847731,
+  "lat": 46.9130046,
+  "lon": 17.5685913,
+  "tags": {
+    "craft": "winery",
+    "email": "erika.dolezsar@gmail.com",
+    "facebook": "https://www.facebook.com/somodizsoltboraszat",
+    "name": "Somodi Zsolt",
+    "opening_hours": "Su-Th off; Fr 14:00-20:00; Sa 14:00-21:00",
+    "phone": "+36 70 423 1375"
+  }
+},
+{
+  "type": "node",
+  "id": 11955572166,
+  "lat": 46.8125725,
+  "lon": 17.4741688,
+  "tags": {
+    "craft": "winery",
+    "name": "Skizo Borászat"
+  }
+},
+{
+  "type": "node",
+  "id": 12108501647,
+  "lat": 47.5124212,
+  "lon": 17.9915041,
+  "tags": {
+    "addr:city": "Ászár",
+    "addr:housenumber": "64",
+    "addr:postcode": "2881",
+    "addr:street": "Petőfi Sándor utca",
+    "contact:email": "info@petocz.hu",
+    "contact:phone": "+36 30 411 3912",
+    "contact:website": "https://petocz.hu/",
+    "craft": "winery",
+    "name": "Petőcz Pincészet",
+    "opening_hours": "Mo-Fr 16:00-19:00; Sa-Su 09:00-12:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12166857474,
+  "lat": 47.0316635,
+  "lon": 17.7938041,
+  "tags": {
+    "addr:city": "Tótvázsony",
+    "addr:conscriptionnumber": "776/14",
+    "addr:place": "Kövesgyür puszta",
+    "addr:postcode": "8246",
+    "contact:phone": "+36 88 266 038",
+    "craft": "winery",
+    "name": "MC-Bauchemie",
+    "office": "company",
+    "operator": "MC-Bauchemie Kft.",
+    "website": "https://www.mc-bauchemie.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 12224170438,
+  "lat": 48.2681673,
+  "lon": 21.3559089,
+  "tags": {
+    "addr:city": "Erdőbénye",
+    "addr:housenumber": "1",
+    "addr:postcode": "3932",
+    "addr:street": "Kossuth Lajos utca",
+    "contact:phone": "+36 30 239 1018",
+    "contact:website": "https://illespince.hu",
+    "craft": "winery",
+    "name": "Illés Pince",
+    "opening_hours": "Mo-Su 10:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12234612265,
+  "lat": 47.5985011,
+  "lon": 19.0574136,
+  "tags": {
+    "check_date": "2024-10-08",
+    "craft": "winery",
+    "name": "Borkút"
+  }
+},
+{
+  "type": "node",
+  "id": 12248807274,
+  "lat": 46.9815832,
+  "lon": 17.9416248,
+  "tags": {
+    "addr:city": "Paloznak",
+    "addr:housenumber": "1",
+    "addr:postcode": "8229",
+    "addr:street": "Királydombi utca",
+    "craft": "winery",
+    "name": "Király Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 12250584527,
+  "lat": 47.3872951,
+  "lon": 16.5418715,
+  "tags": {
+    "craft": "winery",
+    "name": "Tóth Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 12393489097,
+  "lat": 47.5477623,
+  "lon": 17.7553949,
+  "tags": {
+    "craft": "winery",
+    "name": "Németh Borház"
+  }
+},
+{
+  "type": "node",
+  "id": 12500582205,
+  "lat": 47.1481085,
+  "lon": 17.3586496,
+  "tags": {
+    "craft": "winery",
+    "name": "Kőfejtő Pince",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "phone": "+36704898740",
+    "website": "https://kofejtopince.hu/kofejto-pince-en/"
+  }
+},
+{
+  "type": "node",
+  "id": 12565074193,
+  "lat": 47.1514890,
+  "lon": 17.3641004,
+  "tags": {
+    "check_date": "2025-02-07",
+    "craft": "winery",
+    "name": "Inhauser Pincészet",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12565074194,
+  "lat": 47.1427878,
+  "lon": 17.3639126,
+  "tags": {
+    "check_date": "2025-02-07",
+    "contact:phone": "+36 30 946 5160",
+    "contact:website": "https://www.barathbormuhely.hu",
+    "craft": "winery",
+    "name": "Baráth Borműhely"
+  }
+},
+{
+  "type": "node",
+  "id": 12565074195,
+  "lat": 47.1411176,
+  "lon": 17.3642628,
+  "tags": {
+    "check_date": "2025-02-07",
+    "craft": "winery",
+    "name": "Csetvei Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 12565226888,
+  "lat": 47.1400454,
+  "lon": 17.3664593,
+  "tags": {
+    "check_date": "2025-02-07",
+    "craft": "winery",
+    "name": "Matting Pince",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12565226890,
+  "lat": 47.1412751,
+  "lon": 17.3715987,
+  "tags": {
+    "check_date": "2025-02-07",
+    "craft": "winery",
+    "name": "Berci Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 12565321005,
+  "lat": 47.1428419,
+  "lon": 17.3769370,
+  "tags": {
+    "check_date": "2025-02-07",
+    "craft": "winery",
+    "name": "St. Margit Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 12565321006,
+  "lat": 47.1430665,
+  "lon": 17.3786897,
+  "tags": {
+    "check_date": "2025-02-07",
+    "contact:phone": "+36 20 537 1949",
+    "craft": "winery",
+    "name": "Barnabás Kézműves Pince",
+    "operator": "Tóth Barnabás"
+  }
+},
+{
+  "type": "node",
+  "id": 12565321007,
+  "lat": 47.1436713,
+  "lon": 17.3783744,
+  "tags": {
+    "check_date": "2025-02-07",
+    "craft": "winery",
+    "name": "Hegedűs-Szabó Pincészet"
+  }
+},
+{
+  "type": "node",
+  "id": 12643686849,
+  "lat": 46.2240453,
+  "lon": 18.6918382,
+  "tags": {
+    "addr:city": "Alsónyék",
+    "addr:conscriptionnumber": "878",
+    "addr:postcode": "7148",
+    "contact:email": "garaipince@gmail.com",
+    "contact:facebook": "https://www.facebook.com/GaraiPince",
+    "contact:instagram": "https://www.instagram.com/garaipince/",
+    "contact:phone": "+36 20 264 4640;+36 20 915 9671;+36 20 945 4377;+36 20 951 8843;+36 30 216 7307;+36 30 444 8594;+36 30 510 6363;+36 70 385 0138;+36 70 612 8101",
+    "contact:website": "https://garaipince.hu/",
+    "contact:youtube": "https://www.youtube.com/@garaipinceszet1925",
+    "craft": "winery",
+    "fixme": "position",
+    "name": "Garai Pince",
+    "operator": "Garai Pincészet Kft.",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 12648302101,
+  "lat": 47.2622123,
+  "lon": 18.6263484,
+  "tags": {
+    "contact:website": "https://szentesipince.hu/",
+    "craft": "winery",
+    "fixme": "position",
+    "name": "Szentesi Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 12770815939,
+  "lat": 46.4443610,
+  "lon": 17.0389468,
+  "tags": {
+    "addr:city": "Nagykanizsa",
+    "addr:housenumber": "5",
+    "addr:postcode": "8800",
+    "addr:street": "Rizling út",
+    "craft": "winery",
+    "name": "Cika"
+  }
+},
+{
+  "type": "node",
+  "id": 12839549605,
+  "lat": 47.5095068,
+  "lon": 18.8300326,
+  "tags": {
+    "addr:conscriptionnumber": "1468",
+    "addr:street": "Pincesor",
+    "contact:email": "gaborokhaza@gmail.com",
+    "contact:facebook": "facebook.com/gaborok haza",
+    "contact:mobile": "+36 20 239 4422",
+    "craft": "winery",
+    "name": "Gáborok háza"
+  }
+},
+{
+  "type": "node",
+  "id": 12899114946,
+  "lat": 46.9767269,
+  "lon": 17.9234044,
+  "tags": {
+    "contact:phone": "+36 20 957 2425",
+    "craft": "winery",
+    "name": "Tóth Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 12951929451,
+  "lat": 48.2641849,
+  "lon": 21.3523963,
+  "tags": {
+    "addr:city": "Erdőbénye",
+    "addr:housenumber": "65",
+    "addr:postcode": "3932",
+    "addr:street": "Kossuth Lajos utca",
+    "craft": "winery",
+    "email": "info@csite.wine",
+    "image": "https://images.squarespace-cdn.com/content/v1/56aca73bf699bbf7c7c0a3a0/1454183654071-USQC06NG7OGC38V5JR9J/head_logo2.jpg",
+    "name": "Csite családi birtok",
+    "name:en": "Csite Family Estate",
+    "phone": "+36 70 229 9767",
+    "product": "wine",
+    "short_name": "Csite",
+    "website": "https://csite.wine"
+  }
+},
+{
+  "type": "node",
+  "id": 13009508631,
+  "lat": 46.8091511,
+  "lon": 17.5396249,
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "69",
+    "addr:postcode": "8257",
+    "addr:street": "Hegyalja út",
+    "addr:suburb": "Badacsonyörs",
+    "craft": "winery",
+    "name": "Csendes Dűlő Borterasz és vinotéka",
+    "name:en": "Csendes Dűlő Wine Garden and Bar",
+    "website": "https://csendes-dulo.hu/"
+  }
+},
+{
+  "type": "node",
+  "id": 13089172501,
+  "lat": 46.8698960,
+  "lon": 17.4926606,
+  "tags": {
+    "craft": "winery",
+    "name": "Horváth Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 13116242070,
+  "lat": 46.5775731,
+  "lon": 19.3998720,
+  "tags": {
+    "addr:city": "Soltvadkert",
+    "addr:housenumber": "5",
+    "addr:postcode": "6230",
+    "addr:street": "Eötvös utca",
+    "contact:email": "info@frittmann.hu",
+    "contact:facebook": "frittmannboraszat",
+    "contact:instagram": "frittmannboraszat",
+    "contact:phone": "+36 30 311 4033",
+    "craft": "winery",
+    "name": "Frittmann Vinotéka",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-12:00",
+    "shop": "wine",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13254618092,
+  "lat": 47.8938053,
+  "lon": 20.3609862,
+  "tags": {
+    "craft": "winery",
+    "name": "Szépasszony-völgy"
+  }
+},
+{
+  "type": "node",
+  "id": 13795691226,
+  "lat": 46.5096702,
+  "lon": 16.6261871,
+  "tags": {
+    "addr:city": "Csörnyeföld",
+    "addr:housenumber": "2",
+    "addr:postcode": "8873",
+    "addr:street": "Hegyi út",
+    "craft": "winery",
+    "name": "Bussay borterasz",
+    "note": "Előre bejelentkezés szükséges! Borvásárlás és limitált borkóstolás lehetséges (aktuális kereskedelmi forgalomban levő tételeinkből) Előzetes egyeztetéssel (nyitvatartási időn kívül is) szervezett borkóstolásra szeretettel várunk mindenkit",
+    "opening_hours": "Mo-Fr 08:00-12:00",
+    "phone": "+36703869168",
+    "website": "https://bussaypince.hu"
+  }
+},
+{
+  "type": "node",
+  "id": 13970049401,
+  "lat": 46.9047933,
+  "lon": 17.8868068,
+  "tags": {
+    "addr:city": "Tihany",
+    "addr:postcode": "8237",
+    "addr:street": "Cserhegyi dűlő",
+    "contact:email": "szabaduljki@gmail.com",
+    "contact:phone": "+36 20 381 4825;+36 20 326 1206",
+    "contact:website": "https://szabaduljki.wordpress.com",
+    "leisure": "escape_game",
+    "name": "Szabadulj Ki Kaland- és Borpince",
+    "opening_hours": "\"by appointment\"",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 14005961758,
+  "lat": 46.9256939,
+  "lon": 18.1662950,
+  "tags": {
+    "craft": "winery",
+    "name": "Papp Pince"
+  }
+},
+{
+  "type": "node",
+  "id": 14005961760,
+  "lat": 46.8949977,
+  "lon": 18.1350463,
+  "tags": {
+    "addr:city": "Balatonszabadi",
+    "addr:housenumber": "26",
+    "addr:postcode": "8651",
+    "addr:street": "Petőfi Sándor utca",
+    "craft": "winery",
+    "name": "Papp Pince Vinotéka",
+    "operator": "Papp-Vin Bt."
+  }
+},
+{
+  "type": "node",
+  "id": 14040252826,
+  "lat": 48.1928637,
+  "lon": 21.2777200,
+  "tags": {
+    "addr:city": "Mád",
+    "addr:housenumber": "35",
+    "addr:postcode": "3909",
+    "addr:street": "Rákóczi utca",
+    "craft": "winery",
+    "name": "Royal Bor Vendéglátás",
+    "ref:HU:vatin": "33024516-2-05",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 14040252827,
+  "lat": 48.1929173,
+  "lon": 21.2777536,
+  "tags": {
+    "addr:city": "Mád",
+    "addr:housenumber": "35",
+    "addr:postcode": "3909",
+    "addr:street": "Rákóczi utca",
+    "craft": "winery",
+    "name": "Royal Tokaji Borászat Zrt",
+    "ref:HU:vatin": "13648659-2-05",
+    "wikidata": "Q58102585",
+    "wikipedia": "hu:Royal Tokaji Borászat"
+  }
+},
+{
+  "type": "node",
+  "id": 14189709301,
+  "lat": 47.5300389,
+  "lon": 21.6240371,
+  "tags": {
+    "addr:city": "Debrecen",
+    "addr:housenumber": "19",
+    "addr:postcode": "4025",
+    "addr:street": "Piac utca",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 137086920,
+  "center": {
+    "lat": 47.4753321,
+    "lon": 18.8299078
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Fodróczy Pince",
+    "opening_hours": "Mo-Fr 17:00-19:00; Sa 10:00-14:00"
+  }
+},
+{
+  "type": "way",
+  "id": 203633584,
+  "center": {
+    "lat": 48.1665960,
+    "lon": 21.3022972
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Disznókő pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 222735280,
+  "center": {
+    "lat": 47.8689053,
+    "lon": 20.3818016
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735281,
+  "center": {
+    "lat": 47.8688810,
+    "lon": 20.3817370
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735282,
+  "center": {
+    "lat": 47.8688418,
+    "lon": 20.3816708
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735283,
+  "center": {
+    "lat": 47.8688049,
+    "lon": 20.3816071
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735284,
+  "center": {
+    "lat": 47.8687696,
+    "lon": 20.3815503
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735285,
+  "center": {
+    "lat": 47.8687367,
+    "lon": 20.3814926
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735286,
+  "center": {
+    "lat": 47.8686997,
+    "lon": 20.3814323
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735287,
+  "center": {
+    "lat": 47.8686709,
+    "lon": 20.3813885
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735288,
+  "center": {
+    "lat": 47.8686351,
+    "lon": 20.3813334
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 222735289,
+  "center": {
+    "lat": 47.8686115,
+    "lon": 20.3812860
+  },
+  "tags": {
+    "addr:city": "Eger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 231674671,
+  "center": {
+    "lat": 46.9164459,
+    "lon": 17.6890583
+  },
+  "tags": {
+    "addr:city": "Balatoncsicsó",
+    "addr:street": "Szent Balázs hegy dűlő",
+    "building": "yes",
+    "contact:name": "Szabó Gergely",
+    "contact:phone": "+36 30 266 7528",
+    "contact:website": "http://gergelyborhaz.hu/",
+    "craft": "winery",
+    "name": "Gergely Borház"
+  }
+},
+{
+  "type": "way",
+  "id": 235987421,
+  "center": {
+    "lat": 45.8742260,
+    "lon": 18.3881730
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2018-12-07",
+    "craft": "winery",
+    "name": "Vylyan Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 279491333,
+  "center": {
+    "lat": 47.8795073,
+    "lon": 20.4036670
+  },
+  "tags": {
+    "check_date": "2023-09-25",
+    "craft": "winery",
+    "name": "Bolyki-völgy"
+  }
+},
+{
+  "type": "way",
+  "id": 284701895,
+  "center": {
+    "lat": 47.7244903,
+    "lon": 18.3781501
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 289511096,
+  "center": {
+    "lat": 46.9220053,
+    "lon": 17.7234982
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "craft": "winery",
+    "height": "5",
+    "source": "Bing;survey"
+  }
+},
+{
+  "type": "way",
+  "id": 295291888,
+  "center": {
+    "lat": 46.9033665,
+    "lon": 17.6817957
+  },
+  "tags": {
+    "addr:city": "Tagyon",
+    "addr:housenumber": "26",
+    "addr:postcode": "8272",
+    "addr:street": "Petőfi utca",
+    "building": "house",
+    "craft": "winery",
+    "name": "Brazsil Cseppek"
+  }
+},
+{
+  "type": "way",
+  "id": 295753346,
+  "center": {
+    "lat": 46.9903446,
+    "lon": 17.9409716
+  },
+  "tags": {
+    "addr:city": "Paloznak",
+    "addr:conscriptionnumber": "252/3",
+    "addr:postcode": "8229",
+    "addr:street": "Mandula út",
+    "building": "yes",
+    "contact:email": "haibachpince@gmail.com",
+    "contact:phone": "+36 30 250 0958",
+    "contact:website": "https://haibachpince.hu/",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 295984584,
+  "center": {
+    "lat": 46.9896561,
+    "lon": 17.9501100
+  },
+  "tags": {
+    "addr:city": "Lovas",
+    "addr:housenumber": "6",
+    "addr:postcode": "8228",
+    "addr:street": "Vincellér köz",
+    "building": "yes",
+    "contact:email": "nadasy.pinceszet@gmail.com",
+    "contact:facebook": "https://facebook.com/nadasy.pince",
+    "contact:website": "https://www.nadasy-pince.com",
+    "craft": "winery",
+    "name": "Nádasy Pincészet",
+    "name:en": "Nádasy winery"
+  }
+},
+{
+  "type": "way",
+  "id": 296949423,
+  "center": {
+    "lat": 47.9658938,
+    "lon": 19.3445767
+  },
+  "tags": {
+    "attraction": "winery",
+    "building": "yes",
+    "name": "Pincesor",
+    "tourism": "wine_cellar",
+    "wikimedia_commons": "File:Magyarnándor pincesor panorámakép.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 297687886,
+  "center": {
+    "lat": 46.9984192,
+    "lon": 17.9561199
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Levendula Pince",
+    "shop": "alcohol",
+    "website": "http://www.levendulapince.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 299818446,
+  "center": {
+    "lat": 46.3117139,
+    "lon": 18.2478308
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Bandi pince"
+  }
+},
+{
+  "type": "way",
+  "id": 299819356,
+  "center": {
+    "lat": 46.3125926,
+    "lon": 18.2478560
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vince pince"
+  }
+},
+{
+  "type": "way",
+  "id": 314962240,
+  "center": {
+    "lat": 46.8052384,
+    "lon": 17.5363909
+  },
+  "tags": {
+    "addr:city": "Badacsonytomaj",
+    "addr:housenumber": "49",
+    "addr:postcode": "8257",
+    "addr:street": "Füredi út",
+    "addr:suburb": "Badacsonyörs",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Varga Pincészet",
+    "phone": "+36 87 471 211",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://www.vargabor.hu/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 317837613,
+  "center": {
+    "lat": 47.1393026,
+    "lon": 17.3640928
+  },
+  "tags": {
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/BogdanBirtok",
+    "craft": "winery",
+    "email": "bogdanbirtok@bogdanbirtok.hu",
+    "name": "Bogdán birtok pincészete",
+    "phone": "+36 30 682 1385",
+    "tourism": "wine_cellar",
+    "website": "https://bogdanbirtok.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 363376756,
+  "center": {
+    "lat": 47.3693465,
+    "lon": 16.5249999
+  },
+  "tags": {
+    "addr:city": "Kőszegdoroszló",
+    "addr:housenumber": "28-29",
+    "addr:place": "Pogányok szőlőhegy",
+    "addr:postcode": "9725",
+    "building": "yes",
+    "contact:mobile": "+36 20 824 8862",
+    "name": "Kampits családi pince",
+    "tourism": "wine_cellar",
+    "website": "https://www.kampitspince.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 368941205,
+  "center": {
+    "lat": 46.6335382,
+    "lon": 17.3936228
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "dog": "yes",
+    "name": "Kristinus borbirtok"
+  }
+},
+{
+  "type": "way",
+  "id": 369237525,
+  "center": {
+    "lat": 46.9062340,
+    "lon": 17.7350541
+  },
+  "tags": {
+    "alt_name": "Szilassy pince",
+    "architect": "Dulácska Zsolt",
+    "building": "barn",
+    "craft": "winery",
+    "name": "Szilassy-pince",
+    "operator": "Dr. Szilassy László"
+  }
+},
+{
+  "type": "way",
+  "id": 369237526,
+  "center": {
+    "lat": 46.9065929,
+    "lon": 17.7350366
+  },
+  "tags": {
+    "building": "barn",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 369237532,
+  "center": {
+    "lat": 46.9085981,
+    "lon": 17.7396091
+  },
+  "tags": {
+    "addr:city": "Dörgicse",
+    "addr:street": "Bece dűlő",
+    "alt_name": "Lang pince",
+    "architect": "Váncza László",
+    "building": "barn",
+    "craft": "winery",
+    "name": "Lang-pince",
+    "operator": "Dr. Lang György",
+    "ref": "7,12 magnitúdó égbolt-határfényesség",
+    "start_date": "1745",
+    "url": "http://egkep.com/?wdea"
+  }
+},
+{
+  "type": "way",
+  "id": 381014554,
+  "center": {
+    "lat": 47.3348785,
+    "lon": 18.9433218
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pincesor",
+    "opening_hours": "Sa-Su"
+  }
+},
+{
+  "type": "way",
+  "id": 384317264,
+  "center": {
+    "lat": 47.3590712,
+    "lon": 16.5178257
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Mándli Borház",
+    "operator": "Mándli Tibor",
+    "operator:addr": "9764 CSEMPESZKOPÁCS HUNYADI UTCA 14.",
+    "ref:HU:vatin": "65751862-2-38",
+    "ref:vatin": "HU65751862"
+  }
+},
+{
+  "type": "way",
+  "id": 385619777,
+  "center": {
+    "lat": 47.3545776,
+    "lon": 18.9326082
+  },
+  "tags": {
+    "addr:city": "Érd",
+    "addr:housenumber": "8",
+    "addr:postcode": "2030",
+    "addr:street": "Mély út",
+    "building": "house",
+    "craft": "winery",
+    "name": "Balogh pince"
+  }
+},
+{
+  "type": "way",
+  "id": 385619892,
+  "center": {
+    "lat": 47.3540517,
+    "lon": 18.9318629
+  },
+  "tags": {
+    "addr:city": "Érd",
+    "addr:housenumber": "19",
+    "addr:postcode": "2030",
+    "addr:street": "Mély út",
+    "building": "house",
+    "craft": "winery",
+    "name": "Buki Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 397558603,
+  "center": {
+    "lat": 46.3637929,
+    "lon": 18.7041793
+  },
+  "tags": {
+    "alt_name": "Baron von Twickel",
+    "building": "yes",
+    "building:levels": "2",
+    "craft": "winery",
+    "name": "Twickel Szőlőbirtok"
+  }
+},
+{
+  "type": "way",
+  "id": 397800837,
+  "center": {
+    "lat": 46.8432478,
+    "lon": 17.6096163
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Szakálvin Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 405022414,
+  "center": {
+    "lat": 47.1410300,
+    "lon": 17.3662658
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Somlói vándor pince"
+  }
+},
+{
+  "type": "way",
+  "id": 405022531,
+  "center": {
+    "lat": 47.1469735,
+    "lon": 17.3616284
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Szabó pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 405022677,
+  "center": {
+    "lat": 47.1408079,
+    "lon": 17.3672290
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kőfejtő pince"
+  }
+},
+{
+  "type": "way",
+  "id": 405022790,
+  "center": {
+    "lat": 47.1425435,
+    "lon": 17.3645178
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "3Hegy pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 405777738,
+  "center": {
+    "lat": 47.7148191,
+    "lon": 18.8017239
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894814,
+  "center": {
+    "lat": 47.7129601,
+    "lon": 18.7917679
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "craft": "winery",
+    "roof:colour": "red",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 405894819,
+  "center": {
+    "lat": 47.7130947,
+    "lon": 18.7905618
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894822,
+  "center": {
+    "lat": 47.7131885,
+    "lon": 18.7904664
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894829,
+  "center": {
+    "lat": 47.7130116,
+    "lon": 18.7907826
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "gray",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894833,
+  "center": {
+    "lat": 47.7129575,
+    "lon": 18.7910009
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "red",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894836,
+  "center": {
+    "lat": 47.7129215,
+    "lon": 18.7912472
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "orange",
+    "building:material": "plaster",
+    "craft": "winery",
+    "roof:colour": "red",
+    "roof:material": "roof_tiles",
+    "roof:orientation": "across",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 405894848,
+  "center": {
+    "lat": 47.7131453,
+    "lon": 18.7905106
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894853,
+  "center": {
+    "lat": 47.7129980,
+    "lon": 18.7908602
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "pink",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894854,
+  "center": {
+    "lat": 47.7129774,
+    "lon": 18.7922283
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "gray",
+    "building:material": "concrete",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 405894866,
+  "center": {
+    "lat": 47.7129767,
+    "lon": 18.7909420
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 406153794,
+  "center": {
+    "lat": 47.1310442,
+    "lon": 17.3727902
+  },
+  "tags": {
+    "addr:street": "Somlóhegy",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Csordás-Fodor"
+  }
+},
+{
+  "type": "way",
+  "id": 406153913,
+  "center": {
+    "lat": 47.1330730,
+    "lon": 17.3769203
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Marton Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 418390222,
+  "center": {
+    "lat": 47.7148315,
+    "lon": 18.8015625
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "yellow",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 419552795,
+  "center": {
+    "lat": 46.6462398,
+    "lon": 18.8583524
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 420321191,
+  "center": {
+    "lat": 46.7738143,
+    "lon": 17.6621885
+  },
+  "tags": {
+    "building": "detached",
+    "building:levels": "2",
+    "colour": "#FFCCCC",
+    "craft": "winery",
+    "name": "Légli borászat",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 421829908,
+  "center": {
+    "lat": 46.0349409,
+    "lon": 18.9372992
+  },
+  "tags": {
+    "addr:city": "Csátalja",
+    "addr:housenumber": "66",
+    "addr:postcode": "6523",
+    "addr:street": "Kossuth Lajos utca",
+    "building": "yes",
+    "craft": "winery",
+    "description": "Pincészetünk Csátalján található. A földbe süllyesztett 1600 négyzetméteres pince 1976-ban épült, 2014-ben elnyert pályázat segítségével épült egy szabadtéri vendéglátásra alkalmas borkóstoló helység, ahol előre bejelentkező csoportokat várnak boraink.",
+    "email": "kadarka@naphegypinceszet.hu;kadarkakft@gmail.com",
+    "name": "Naphegy",
+    "operator": "Kadarka Kft.",
+    "phone": "+36 79 361 006;+36 30 466 2280",
+    "product": "wine",
+    "start_date": "1976",
+    "website": "http://www.naphegypinceszet.hu"
+  }
+},
+{
+  "type": "way",
+  "id": 424436874,
+  "center": {
+    "lat": 47.7129621,
+    "lon": 18.7920606
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "orange",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 424436879,
+  "center": {
+    "lat": 47.7129582,
+    "lon": 18.7916309
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "red",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 424436881,
+  "center": {
+    "lat": 47.7129557,
+    "lon": 18.7918351
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "yellow",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 424436887,
+  "center": {
+    "lat": 47.7129216,
+    "lon": 18.7914761
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "beige",
+    "building:material": "plaster",
+    "craft": "winery",
+    "roof:colour": "red",
+    "roof:material": "roof_tiles",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 424436890,
+  "center": {
+    "lat": 47.7129187,
+    "lon": 18.7914049
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "pink",
+    "building:material": "plaster",
+    "craft": "winery",
+    "roof:colour": "red",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "half-hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 424436903,
+  "center": {
+    "lat": 47.7129180,
+    "lon": 18.7913249
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "building:material": "plaster",
+    "craft": "winery",
+    "roof:colour": "gray",
+    "roof:material": "eternit",
+    "roof:orientation": "across",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 427790766,
+  "center": {
+    "lat": 45.8934041,
+    "lon": 18.3937114
+  },
+  "tags": {
+    "addr:city": "Palkonya",
+    "addr:housenumber": "26",
+    "addr:postcode": "7771",
+    "addr:street": "Pincesor",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Varga Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 431896683,
+  "center": {
+    "lat": 46.2541567,
+    "lon": 19.2397525
+  },
+  "tags": {
+    "addr:city": "Borota",
+    "addr:housenumber": "5",
+    "addr:place": "V. kerület",
+    "addr:postcode": "6445",
+    "craft": "winery",
+    "email": "info@kochboraszat.hu",
+    "landuse": "industrial",
+    "name": "Koch Borászat és Panzió",
+    "opening_hours": "24/7",
+    "operator": "Koch Borászat Kft.",
+    "phone": "+3630 475 7174",
+    "source": "Bing",
+    "website": "https://www.kochboraszat.hu"
+  }
+},
+{
+  "type": "way",
+  "id": 433290447,
+  "center": {
+    "lat": 46.8058470,
+    "lon": 17.4802580
+  },
+  "tags": {
+    "addr:city": "Badacsonytördemic",
+    "addr:housenumber": "16",
+    "addr:place": "Újhegy",
+    "addr:postcode": "8263",
+    "building": "apartments",
+    "building:colour": "white",
+    "building:levels": "1",
+    "craft": "winery",
+    "name": "Borászat",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 439738603,
+  "center": {
+    "lat": 46.6970688,
+    "lon": 17.3558021
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Balla pince"
+  }
+},
+{
+  "type": "way",
+  "id": 441391018,
+  "center": {
+    "lat": 47.9240623,
+    "lon": 20.6303646
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Igazmondó Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 454872524,
+  "center": {
+    "lat": 46.3516262,
+    "lon": 18.6801714
+  },
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "1",
+    "addr:postcode": "7100",
+    "addr:street": "Hosszúvölgy utca",
+    "building": "yes",
+    "craft": "winery",
+    "email": "frankosborhaz@tolna.net",
+    "name": "Frankos Borház",
+    "operator": "Pethő Lászlóné",
+    "phone": "+36 20 977 9979",
+    "website": "https://www.frankosborhaz.hu/index.html"
+  }
+},
+{
+  "type": "way",
+  "id": 454872642,
+  "center": {
+    "lat": 46.3510014,
+    "lon": 18.6627886
+  },
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:conscriptionnumber": "01367/55",
+    "addr:postcode": "7100",
+    "addr:street": "Kerékhegy",
+    "building": "yes",
+    "building:levels": "2",
+    "contact:email": "tringa@tringaborpince.hu",
+    "contact:mobile": "+36 30 959 9861",
+    "contact:website": "http://www.tringaborpince.hu/",
+    "craft": "winery",
+    "name": "Tringa Borpince",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 454872677,
+  "center": {
+    "lat": 46.3279100,
+    "lon": 18.6908015
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Gyűszű birtok",
+    "old_name": "Kerámiaüzem"
+  }
+},
+{
+  "type": "way",
+  "id": 460177431,
+  "center": {
+    "lat": 47.4299073,
+    "lon": 18.9980130
+  },
+  "tags": {
+    "addr:city": "Budapest",
+    "addr:housenumber": "27",
+    "addr:postcode": "1223",
+    "addr:street": "Elza utca",
+    "building": "house",
+    "contact:email": "kemendy.pezsgomuhely@gmail.com",
+    "contact:mobile": "+36 20 280 9452",
+    "contact:website": "https://kemendypezsgomuhely.hu/",
+    "craft": "winery",
+    "name": "Kemendy Tradícionális Pezsgőműhely"
+  }
+},
+{
+  "type": "way",
+  "id": 477867664,
+  "center": {
+    "lat": 47.7129369,
+    "lon": 18.7910873
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "red",
+    "building:material": "plaster",
+    "craft": "winery",
+    "roof:colour": "red",
+    "roof:material": "roof_tiles",
+    "roof:orientation": "across",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 477867665,
+  "center": {
+    "lat": 47.7129266,
+    "lon": 18.7911643
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "building:material": "plaster",
+    "craft": "winery",
+    "roof:colour": "red",
+    "roof:material": "roof_tiles",
+    "roof:orientation": "across",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 477867666,
+  "center": {
+    "lat": 47.7130887,
+    "lon": 18.7906522
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "yellow",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 487980085,
+  "center": {
+    "lat": 46.0241216,
+    "lon": 18.4644869
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Rott-pince"
+  }
+},
+{
+  "type": "way",
+  "id": 489059150,
+  "center": {
+    "lat": 47.5791544,
+    "lon": 17.6736612
+  },
+  "tags": {
+    "addr:city": "Nyúl",
+    "addr:housenumber": "41",
+    "addr:postcode": "9082",
+    "addr:street": "Kápolna utca",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Szent Donát Borház Kft - Soós Családi Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 492863866,
+  "center": {
+    "lat": 47.5723701,
+    "lon": 18.7352534
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "mapillary": "581126883276264",
+    "name": "Kovács pince",
+    "opening_hours": "Mo-Fr 15:00-19:00; Sa 09:00-13:00",
+    "shop": "beverages",
+    "website": "http://kovacspince.hu"
+  }
+},
+{
+  "type": "way",
+  "id": 496418040,
+  "center": {
+    "lat": 47.5499224,
+    "lon": 17.7649928
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Apátsági Pincészet",
+    "name:de": "Abteikellerei",
+    "name:en": "Abbey Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 496891661,
+  "center": {
+    "lat": 47.4493495,
+    "lon": 18.7530707
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891665,
+  "center": {
+    "lat": 47.4494409,
+    "lon": 18.7529435
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891668,
+  "center": {
+    "lat": 47.4493239,
+    "lon": 18.7531623
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891669,
+  "center": {
+    "lat": 47.4493036,
+    "lon": 18.7532707
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891670,
+  "center": {
+    "lat": 47.4492780,
+    "lon": 18.7533693
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891671,
+  "center": {
+    "lat": 47.4492743,
+    "lon": 18.7534458
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891672,
+  "center": {
+    "lat": 47.4492486,
+    "lon": 18.7535400
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891673,
+  "center": {
+    "lat": 47.4492100,
+    "lon": 18.7536259
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891674,
+  "center": {
+    "lat": 47.4493830,
+    "lon": 18.7530065
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891675,
+  "center": {
+    "lat": 47.4494969,
+    "lon": 18.7529153
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891676,
+  "center": {
+    "lat": 47.4497072,
+    "lon": 18.7532577
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891678,
+  "center": {
+    "lat": 47.4496958,
+    "lon": 18.7531983
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891679,
+  "center": {
+    "lat": 47.4496734,
+    "lon": 18.7531240
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891680,
+  "center": {
+    "lat": 47.4496444,
+    "lon": 18.7530418
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891681,
+  "center": {
+    "lat": 47.4496069,
+    "lon": 18.7529577
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891685,
+  "center": {
+    "lat": 47.4497155,
+    "lon": 18.7533165
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891689,
+  "center": {
+    "lat": 47.4497422,
+    "lon": 18.7533822
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891694,
+  "center": {
+    "lat": 47.4496444,
+    "lon": 18.7538640
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "name": "körpince",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891698,
+  "center": {
+    "lat": 47.4497124,
+    "lon": 18.7537450
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891700,
+  "center": {
+    "lat": 47.4497357,
+    "lon": 18.7536645
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891701,
+  "center": {
+    "lat": 47.4497459,
+    "lon": 18.7535726
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 496891702,
+  "center": {
+    "lat": 47.4497491,
+    "lon": 18.7534757
+  },
+  "tags": {
+    "building": "manufacture",
+    "building:levels": "1",
+    "craft": "winery",
+    "level": "-1",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 504395712,
+  "center": {
+    "lat": 46.9060008,
+    "lon": 17.7358794
+  },
+  "tags": {
+    "building": "barn",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 506266336,
+  "center": {
+    "lat": 46.0662887,
+    "lon": 18.9264809
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Gilián"
+  }
+},
+{
+  "type": "way",
+  "id": 511294047,
+  "center": {
+    "lat": 47.8253538,
+    "lon": 20.0501001
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Hadobás Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 539017683,
+  "center": {
+    "lat": 47.2451588,
+    "lon": 18.6265942
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Bence-hegyi borkert és bormúzeum"
+  }
+},
+{
+  "type": "way",
+  "id": 542370322,
+  "center": {
+    "lat": 46.8963801,
+    "lon": 17.3391282
+  },
+  "tags": {
+    "addr:city": "Uzsa",
+    "addr:housenumber": "9",
+    "addr:postcode": "8321",
+    "addr:street": "Lázhegy utca",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nagy&Nagy Borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 551349045,
+  "center": {
+    "lat": 46.3726787,
+    "lon": 18.6195540
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lics Pincészet & Szőlészet",
+    "operator": "Lics Pincészet & Szőlészet"
+  }
+},
+{
+  "type": "way",
+  "id": 551349046,
+  "center": {
+    "lat": 46.3725764,
+    "lon": 18.6188162
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lics Pincészet & Szőlészet",
+    "operator": "Lics Pincészet & Szőlészet"
+  }
+},
+{
+  "type": "way",
+  "id": 560336642,
+  "center": {
+    "lat": 46.9914822,
+    "lon": 16.7734128
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560336645,
+  "center": {
+    "lat": 46.9921570,
+    "lon": 16.7733073
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560358033,
+  "center": {
+    "lat": 46.9928141,
+    "lon": 16.7666226
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560358034,
+  "center": {
+    "lat": 46.9931423,
+    "lon": 16.7658727
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560359026,
+  "center": {
+    "lat": 46.9937813,
+    "lon": 16.7676862
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560552656,
+  "center": {
+    "lat": 46.9911202,
+    "lon": 16.7711190
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560552657,
+  "center": {
+    "lat": 46.9903400,
+    "lon": 16.7729460
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560659864,
+  "center": {
+    "lat": 46.9922773,
+    "lon": 16.7714104
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560659865,
+  "center": {
+    "lat": 46.9923194,
+    "lon": 16.7705870
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560670092,
+  "center": {
+    "lat": 46.9923108,
+    "lon": 16.7722667
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560670093,
+  "center": {
+    "lat": 46.9923194,
+    "lon": 16.7724940
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560680918,
+  "center": {
+    "lat": 46.9908631,
+    "lon": 16.7705434
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560680919,
+  "center": {
+    "lat": 46.9905667,
+    "lon": 16.7717142
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560680920,
+  "center": {
+    "lat": 46.9926835,
+    "lon": 16.7721320
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 560734019,
+  "center": {
+    "lat": 48.4688156,
+    "lon": 20.9723302
+  },
+  "tags": {
+    "building": "yes",
+    "contact:phone": "+36-20-567-5190",
+    "craft": "winery",
+    "name": "Kisüsti Pálinkafőzde"
+  }
+},
+{
+  "type": "way",
+  "id": 563051042,
+  "center": {
+    "lat": 46.9936257,
+    "lon": 16.7751642
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 563051043,
+  "center": {
+    "lat": 46.9934288,
+    "lon": 16.7756480
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 563051044,
+  "center": {
+    "lat": 46.9930744,
+    "lon": 16.7751966
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 563051045,
+  "center": {
+    "lat": 46.9920137,
+    "lon": 16.7657100
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 563051046,
+  "center": {
+    "lat": 46.9902027,
+    "lon": 16.7730170
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 563051047,
+  "center": {
+    "lat": 46.9905356,
+    "lon": 16.7728722
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 568578976,
+  "center": {
+    "lat": 46.8461171,
+    "lon": 19.2926591
+  },
+  "tags": {
+    "addr:city": "Fülöpszállás",
+    "addr:housenumber": "24/A",
+    "addr:place": "Kurjantópuszta tanya",
+    "addr:postcode": "6085",
+    "barrier": "fence",
+    "contact:email": "birkasborhaz@gmail.com",
+    "contact:facebook": "https://www.facebook.com/birkasborhaz",
+    "contact:instagram": "https://instagram.com/birkasborhaz",
+    "contact:mobile": "+36 20 912 4368",
+    "contact:website": "https://birkasborhaz.hu/",
+    "craft": "winery",
+    "name": "Birkás Borház & Bisztró",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-15:00",
+    "product": "wine",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 569003854,
+  "center": {
+    "lat": 47.8625153,
+    "lon": 20.3203746
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Juhász testvérek pincészete"
+  }
+},
+{
+  "type": "way",
+  "id": 570498503,
+  "center": {
+    "lat": 45.8710979,
+    "lon": 18.2933122
+  },
+  "tags": {
+    "contact:mobile": "+36 30 362 4962",
+    "contact:phone": "+36 72 579 432",
+    "contact:website": "https://fontanyiboraszat.hu/",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Fontányi Borászat",
+    "opening_hours": "Mo-Fr 07:00-12:00,13:00-16:00"
+  }
+},
+{
+  "type": "way",
+  "id": 572528201,
+  "center": {
+    "lat": 47.3777404,
+    "lon": 18.6850884
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Haraszthy birtok"
+  }
+},
+{
+  "type": "way",
+  "id": 573123368,
+  "center": {
+    "lat": 47.8134283,
+    "lon": 19.8675909
+  },
+  "tags": {
+    "addr:city": "Gyöngyöstarján",
+    "addr:street": "Aradi utca",
+    "craft": "winery",
+    "landuse": "orchard",
+    "name": "Haller pince"
+  }
+},
+{
+  "type": "way",
+  "id": 573127605,
+  "center": {
+    "lat": 47.8177598,
+    "lon": 19.8637935
+  },
+  "tags": {
+    "addr:city": "Gyöngyöstarján",
+    "addr:housenumber": "68",
+    "addr:postcode": "3036",
+    "addr:street": "Széchenyi István utca",
+    "contact:email": "info@szokematyas.hu",
+    "contact:phone": "+36 37 372 539",
+    "contact:website": "http://szokematyas.hu",
+    "craft": "winery",
+    "name": "Szőke Mátyás pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 573270458,
+  "center": {
+    "lat": 47.6802857,
+    "lon": 16.6033288
+  },
+  "tags": {
+    "addr:city": "Sopron",
+    "addr:housenumber": "58",
+    "addr:postcode": "9400",
+    "addr:street": "Lehár Ferenc utca",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100063703290930",
+    "craft": "winery",
+    "email": "ganglbor@gmail.com",
+    "name": "Gangl Borászat",
+    "website": "https://www.ganglbor.hu/",
+    "wikidata": "Q20437201",
+    "wikipedia": "hu:Gangl Borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 574677719,
+  "center": {
+    "lat": 47.6765335,
+    "lon": 16.6052427
+  },
+  "tags": {
+    "addr:city": "Sopron",
+    "addr:housenumber": "21",
+    "addr:postcode": "9400",
+    "addr:street": "Lóki sor",
+    "building": "yes",
+    "contact:mobile": "+36 20 470 9086",
+    "contact:phone": "+36 99 324 441",
+    "contact:website": "http://ottopince.hu/",
+    "craft": "winery",
+    "name": "Ottó Pince Termelői Borkimérés",
+    "opening_hours": "Mo 09:00-10:00,17:00-19:00; We 09:00-10:00,17:00-18:00; Th 17:00-19:00; Fr 09:00-10:00,17:00-19:00; Sa 09:00-10:00",
+    "operator": "Németh Ottó",
+    "product": "wine;white_wine;red_wine;rosé_wine"
+  }
+},
+{
+  "type": "way",
+  "id": 610634716,
+  "center": {
+    "lat": 46.5585399,
+    "lon": 16.5987456
+  },
+  "tags": {
+    "building": "bungalow",
+    "craft": "winery",
+    "name": "Tuboly Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 615711492,
+  "center": {
+    "lat": 46.4996091,
+    "lon": 18.4013666
+  },
+  "tags": {
+    "building": "yes",
+    "contact:mobile": "+36 30 378 3441",
+    "contact:website": "https://oregpreshaz.eu",
+    "craft": "winery",
+    "email": "info@oregpreshaz.eu",
+    "name": "Öregprés présház",
+    "phone": "+36 30 378 3441",
+    "tourism": "wine_cellar",
+    "website": "https://oregpreshaz.eu/"
+  }
+},
+{
+  "type": "way",
+  "id": 621429171,
+  "center": {
+    "lat": 47.2489508,
+    "lon": 18.9623041
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Gál Szőlőbirtok és Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 622143536,
+  "center": {
+    "lat": 46.9565581,
+    "lon": 17.8535750
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Koczor pince"
+  }
+},
+{
+  "type": "way",
+  "id": 627607980,
+  "center": {
+    "lat": 47.1418638,
+    "lon": 17.3836464
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Somló Apátsági Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 627607983,
+  "center": {
+    "lat": 47.1413724,
+    "lon": 17.3759997
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Spiegelberg kézműves borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 627607984,
+  "center": {
+    "lat": 47.1397707,
+    "lon": 17.3729738
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-02-07",
+    "contact:phone": "+36 30 583 3700",
+    "craft": "winery",
+    "email": "info@somloi.hu",
+    "name": "Somlói borok boltja"
+  }
+},
+{
+  "type": "way",
+  "id": 627607985,
+  "center": {
+    "lat": 47.1417297,
+    "lon": 17.3723453
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Barcza Bálint, Kőkonyha borterasz"
+  }
+},
+{
+  "type": "way",
+  "id": 653737502,
+  "center": {
+    "lat": 47.4512996,
+    "lon": 18.7618189
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 665163505,
+  "center": {
+    "lat": 47.5945648,
+    "lon": 17.6176055
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pécsinger Szőlőbirtok"
+  }
+},
+{
+  "type": "way",
+  "id": 675759951,
+  "center": {
+    "lat": 46.0269624,
+    "lon": 18.3983421
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Hásságyi borászat (Belvárdgyulai Zrt.)"
+  }
+},
+{
+  "type": "way",
+  "id": 685373647,
+  "center": {
+    "lat": 46.0206139,
+    "lon": 18.4720974
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Dobosy-pince"
+  }
+},
+{
+  "type": "way",
+  "id": 685373648,
+  "center": {
+    "lat": 46.0257502,
+    "lon": 18.4739101
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Csép-pince"
+  }
+},
+{
+  "type": "way",
+  "id": 710561804,
+  "center": {
+    "lat": 46.3296582,
+    "lon": 18.6887644
+  },
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "31",
+    "addr:postcode": "7100",
+    "addr:street": "Sárköz utca",
+    "building": "yes",
+    "craft": "winery",
+    "email": "halmai@tuskepince.hu",
+    "name": "Tüske pince",
+    "phone": "+36 30 215 8774",
+    "website": "https://www.tuskepince.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 724751421,
+  "center": {
+    "lat": 47.4379730,
+    "lon": 18.7402752
+  },
+  "tags": {
+    "addr:city": "Etyek",
+    "addr:conscriptionnumber": "3108",
+    "addr:postcode": "2091",
+    "addr:street": "Öreghegy",
+    "barrier": "fence",
+    "craft": "winery",
+    "name": "Haraszthy Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 725945875,
+  "center": {
+    "lat": 46.4805220,
+    "lon": 20.4909879
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard"
+  }
+},
+{
+  "type": "way",
+  "id": 816984208,
+  "center": {
+    "lat": 46.9414575,
+    "lon": 17.6826166
+  },
+  "tags": {
+    "addr:city": "Óbudavár",
+    "addr:conscriptionnumber": "233",
+    "addr:postcode": "8272",
+    "addr:street": "Irtás dűlő",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Aranyló Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 832329601,
+  "center": {
+    "lat": 46.3607964,
+    "lon": 18.7026376
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "commercial",
+    "name": "Patina borkúria, Schieber pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 839349305,
+  "center": {
+    "lat": 48.0982286,
+    "lon": 20.7841094
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Hajdú Borház"
+  }
+},
+{
+  "type": "way",
+  "id": 841383306,
+  "center": {
+    "lat": 48.1736555,
+    "lon": 21.3558693
+  },
+  "tags": {
+    "addr:city": "Bodrogkisfalud",
+    "addr:housenumber": "35",
+    "addr:postcode": "3917",
+    "addr:street": "Klapka György utca",
+    "building": "yes",
+    "craft": "winery",
+    "email": "hangavari@gmail.com",
+    "name": "Hangavári Pincészet",
+    "old_name": "Hudácskó Pincészet",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+36 20 542 4600",
+    "website": "https://hangavari.hu"
+  }
+},
+{
+  "type": "way",
+  "id": 844587917,
+  "center": {
+    "lat": 46.3002147,
+    "lon": 18.9993735
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 849200760,
+  "center": {
+    "lat": 46.7675603,
+    "lon": 17.6984100
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Garamvári Szőlőbirtok"
+  }
+},
+{
+  "type": "way",
+  "id": 870504732,
+  "center": {
+    "lat": 47.3623626,
+    "lon": 16.5207842
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Stefanich Pincészet",
+    "operator": "Stefanich Kornél"
+  }
+},
+{
+  "type": "way",
+  "id": 875848132,
+  "center": {
+    "lat": 46.2749302,
+    "lon": 18.2120084
+  },
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Pince",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 888708068,
+  "center": {
+    "lat": 46.8336046,
+    "lon": 19.4059392
+  },
+  "tags": {
+    "addr:city": "Izsák",
+    "addr:housenumber": "204",
+    "addr:place": "Gedeon dűlő",
+    "addr:postcode": "6070",
+    "contact:email": "info@gedeonbirtok.com",
+    "contact:facebook": "https://www.facebook.com/gedeonbirtok/",
+    "contact:mobile": "+36 70 398 3469",
+    "contact:website": "http://gedeonbirtok.com/",
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Gedeon Birtok",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "product": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 931930579,
+  "center": {
+    "lat": 46.6957230,
+    "lon": 17.3516567
+  },
+  "tags": {
+    "addr:city": "Balatonkeresztúr",
+    "addr:conscriptionnumber": "1424/3",
+    "addr:postcode": "8648",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Facsiga Birtok",
+    "website": "https://www.facsigabirtok.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 969934956,
+  "center": {
+    "lat": 47.8063574,
+    "lon": 20.2296352
+  },
+  "tags": {
+    "contact:website": "https://vargabor.hu/",
+    "craft": "winery",
+    "name": "Varga Pincészet Feldebrő",
+    "start_date": "2014"
+  }
+},
+{
+  "type": "way",
+  "id": 974113602,
+  "center": {
+    "lat": 46.9761994,
+    "lon": 17.9150500
+  },
+  "tags": {
+    "addr:city": "Csopak",
+    "addr:housenumber": "4",
+    "addr:postcode": "8229",
+    "addr:street": "Ördöngös utca",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Grósz Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 975208485,
+  "center": {
+    "lat": 46.9805277,
+    "lon": 17.9080070
+  },
+  "tags": {
+    "addr:city": "Csopak",
+    "addr:housenumber": "2",
+    "addr:postcode": "8229",
+    "addr:street": "Fülemüle utca",
+    "amenity": "restaurant",
+    "building": "yes",
+    "craft": "winery",
+    "cuisine": "regional",
+    "name": "Petrányi borterasz",
+    "opening_hours": "Th-Sa 12:00-21:00; Su 12:00-19:00"
+  }
+},
+{
+  "type": "way",
+  "id": 983664427,
+  "center": {
+    "lat": 46.3707024,
+    "lon": 18.7061984
+  },
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "8",
+    "addr:postcode": "7100",
+    "addr:street": "Bor utca",
+    "building": "yes",
+    "contact:email": "info@eszterbauer-bor.hu",
+    "contact:mobile": "+36 30 650 8596",
+    "contact:website": "https://eszterbauer-bor.hu/",
+    "craft": "winery",
+    "name": "Eszterbauer borászat",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "operator": "ESZTERBAUER BORÁSZATI ÉS SZŐLÉSZETI Kft",
+    "operator:addr": "7100 SZEKSZÁRD BOR UTCA 2.",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "ref:HU:vatin": "22979120-2-17"
+  }
+},
+{
+  "type": "way",
+  "id": 989292721,
+  "center": {
+    "lat": 46.9089207,
+    "lon": 17.7315615
+  },
+  "tags": {
+    "addr:city": "Kisdörgicse",
+    "addr:postcode": "8244",
+    "addr:street": "Külterület dülő 0283/13",
+    "building": "shed",
+    "craft": "winery",
+    "name": "Dörgicsélő",
+    "opening_hours": "Mo-Fr 12:00-20:00",
+    "phone": "+36 30 396 4904",
+    "website": "https://dorgicselo.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1002565350,
+  "center": {
+    "lat": 47.6044541,
+    "lon": 18.5197493
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels": "1",
+    "craft": "winery",
+    "description": "borospincék"
+  }
+},
+{
+  "type": "way",
+  "id": 1011009227,
+  "center": {
+    "lat": 47.1431580,
+    "lon": 17.3874677
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "1st-farm"
+  }
+},
+{
+  "type": "way",
+  "id": 1021421299,
+  "center": {
+    "lat": 47.4279439,
+    "lon": 18.5216053
+  },
+  "tags": {
+    "addr:city": "Vértesboglár",
+    "addr:postcode": "8085",
+    "addr:street": "Friedensplatz",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nágl - Szelle Pince ( Weinkeller / Traditional Winecellar / borospince )",
+    "phone": "+36203536231"
+  }
+},
+{
+  "type": "way",
+  "id": 1030187540,
+  "center": {
+    "lat": 47.4384131,
+    "lon": 18.7483271
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Füzik Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 1064367321,
+  "center": {
+    "lat": 46.7742435,
+    "lon": 17.6518901
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "AEB Hungária Kft."
+  }
+},
+{
+  "type": "way",
+  "id": 1071828080,
+  "center": {
+    "lat": 45.8775371,
+    "lon": 18.2727237
+  },
+  "tags": {
+    "addr:city": "Siklós",
+    "addr:housenumber": "35",
+    "addr:postcode": "7800",
+    "addr:street": "Járó Péter utca",
+    "addr:suburb": "Máriagyűd",
+    "building": "yes",
+    "contact:phone": "+36 72 579 296",
+    "contact:website": "https://www.gergen.hu/",
+    "craft": "winery",
+    "name": "Gergen Birtok",
+    "noref:vatin": "yes",
+    "opening_hours": "Mo-We 08:00-16:00; Th,Fr 08:00-18:00; Sa 09:00-18:00; Su 10:00-18:00",
+    "operator": "Borkert Kft.",
+    "operator:addr": "7800 Siklós, Járó Péter utca 35.",
+    "ref:HU:vatin": "11361732-2-02",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 1073395143,
+  "center": {
+    "lat": 46.7734822,
+    "lon": 19.7318732
+  },
+  "tags": {
+    "craft": "winery",
+    "crop": "wine",
+    "landuse": "farmyard",
+    "name": "Polyák Borbirtok",
+    "website": "https://polyakborbirtok.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1073862920,
+  "center": {
+    "lat": 46.8998606,
+    "lon": 17.7627322
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1073862923,
+  "center": {
+    "lat": 46.9006467,
+    "lon": 17.7619752
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1086197938,
+  "center": {
+    "lat": 46.8380937,
+    "lon": 17.4526328
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Angyal Pince",
+    "shop": "wine",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1086256143,
+  "center": {
+    "lat": 46.6452816,
+    "lon": 17.3246517
+  },
+  "tags": {
+    "building": "farm",
+    "craft": "winery",
+    "name": "Nádfedeles pince",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1088950601,
+  "center": {
+    "lat": 46.7689644,
+    "lon": 17.7614594
+  },
+  "tags": {
+    "addr:city": "Látrány",
+    "addr:housenumber": "1",
+    "addr:postcode": "8681",
+    "addr:street": "Szent Borbála utca",
+    "building": "yes",
+    "contact:email": "info@ikonboraszat.hu",
+    "contact:mobile": "+36 30 454 9431;+36 30 511 8375",
+    "contact:website": "https://www.ikonboraszat.hu/",
+    "craft": "winery",
+    "name": "Ikon Borászat",
+    "opening_hours": "Mo-Fr 08:00-12:00, 12:30-16:00",
+    "operator": "Rád-Ikon Kft."
+  }
+},
+{
+  "type": "way",
+  "id": 1091956362,
+  "center": {
+    "lat": 47.0149550,
+    "lon": 18.1991619
+  },
+  "tags": {
+    "addr:city": "Balatonfőkajár",
+    "addr:conscriptionnumber": "0166/7",
+    "addr:postcode": "8164",
+    "addr:street": "Vásártér utca",
+    "building": "yes",
+    "contact:website": "https://feind.hu/",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1093790933,
+  "center": {
+    "lat": 46.9933518,
+    "lon": 16.7723967
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Bedics család pincéje"
+  }
+},
+{
+  "type": "way",
+  "id": 1093802426,
+  "center": {
+    "lat": 46.9890701,
+    "lon": 16.7664818
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kiss Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1099368758,
+  "center": {
+    "lat": 46.3775831,
+    "lon": 18.6889920
+  },
+  "tags": {
+    "addr:city": "Szekszárd",
+    "addr:housenumber": "3",
+    "addr:postcode": "7100",
+    "addr:street": "Borkút utca",
+    "building": "yes",
+    "building:levels": "2",
+    "contact:facebook": "https://www.facebook.com/vesztergombipince.szekszard/",
+    "contact:fax": "+36 74 511 576",
+    "craft": "winery",
+    "email": "vesztergombi@t-online.hu",
+    "name": "Vesztergombi pince",
+    "phone": "+36 74 511 846",
+    "roof:levels": "1",
+    "website": "https://vesztergombi.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1111105773,
+  "center": {
+    "lat": 47.3777758,
+    "lon": 16.7554440
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Polgár borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 1125740040,
+  "center": {
+    "lat": 46.9801466,
+    "lon": 17.9184817
+  },
+  "tags": {
+    "addr:city": "Csopak",
+    "addr:housenumber": "6",
+    "addr:postcode": "8229",
+    "addr:street": "Simoga köz",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Varga Borház"
+  }
+},
+{
+  "type": "way",
+  "id": 1138330567,
+  "center": {
+    "lat": 46.2577073,
+    "lon": 19.2325358
+  },
+  "tags": {
+    "building": "yes",
+    "contact:email": "info@kochboraszat.hu;webshop@kochboraszat.hu",
+    "contact:mobile": "+36 30 475 7174",
+    "contact:website": "https://www.kochboraszat.hu/",
+    "craft": "winery",
+    "name": "Koch borászat",
+    "opening_hours": "Mo-Fr 08:00-16:00; PH off"
+  }
+},
+{
+  "type": "way",
+  "id": 1156134640,
+  "center": {
+    "lat": 47.4740534,
+    "lon": 17.4586105
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Valamikori Bedecs Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1156134641,
+  "center": {
+    "lat": 47.4735912,
+    "lon": 17.4591751
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Polgár Miklós Pincéje"
+  }
+},
+{
+  "type": "way",
+  "id": 1174659205,
+  "center": {
+    "lat": 46.8964250,
+    "lon": 19.9665655
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Magyar Borok Katedrálisa",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 1204790400,
+  "center": {
+    "lat": 46.4183206,
+    "lon": 16.8197977
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vlasics pince",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1204790432,
+  "center": {
+    "lat": 46.4139380,
+    "lon": 16.8225962
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tislér borászat",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1230972213,
+  "center": {
+    "lat": 48.2869065,
+    "lon": 21.4436671
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tokaj-Oremus Kft."
+  }
+},
+{
+  "type": "way",
+  "id": 1231914113,
+  "center": {
+    "lat": 45.8675311,
+    "lon": 18.4455289
+  },
+  "tags": {
+    "addr:city": "Villány",
+    "addr:housenumber": "10",
+    "addr:postcode": "7773",
+    "addr:street": "Oportó utca",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Streit-Zagonyi",
+    "operator": "Celerus Bt.",
+    "url": "https://streit-zagonyi.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1233025547,
+  "center": {
+    "lat": 48.4079993,
+    "lon": 21.6503869
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "craft": "winery",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "name": "Ungvári pincék",
+    "protect_class": "98",
+    "protection_title": "World Heritage Convention",
+    "ref:whc": "1063",
+    "source": "485/2016. (XII. 28.) Korm. rendelet a Tokaj-hegyaljai történelmi borvidék kultúrtáj világörökségi kezelési tervéről",
+    "source:url": "https://njt.hu/jogszabaly/2016-485-20-22.3",
+    "tourism": "attraction",
+    "url": "https://whc.unesco.org/en/list/1063/",
+    "whc:inscription_date": "2002"
+  }
+},
+{
+  "type": "way",
+  "id": 1233025548,
+  "center": {
+    "lat": 48.3391390,
+    "lon": 21.5248047
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "craft": "winery",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "name": "Kőporosi pincék",
+    "protect_class": "98",
+    "protection_title": "World Heritage Convention",
+    "ref:whc": "1063",
+    "source": "485/2016. (XII. 28.) Korm. rendelet a Tokaj-hegyaljai történelmi borvidék kultúrtáj világörökségi kezelési tervéről",
+    "source:url": "https://njt.hu/jogszabaly/2016-485-20-22.3",
+    "tourism": "attraction",
+    "url": "https://whc.unesco.org/en/list/1063/",
+    "whc:inscription_date": "2002"
+  }
+},
+{
+  "type": "way",
+  "id": 1233025550,
+  "center": {
+    "lat": 48.3302143,
+    "lon": 21.5364337
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "craft": "winery",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "yes",
+    "name": "Gomboshegyi pince",
+    "protect_class": "98",
+    "protection_title": "World Heritage Convention",
+    "ref:whc": "1063",
+    "source": "485/2016. (XII. 28.) Korm. rendelet a Tokaj-hegyaljai történelmi borvidék kultúrtáj világörökségi kezelési tervéről",
+    "source:url": "https://njt.hu/jogszabaly/2016-485-20-22.3",
+    "tourism": "attraction",
+    "url": "https://whc.unesco.org/en/list/1063/",
+    "whc:inscription_date": "2002",
+    "wikidata": "Q64559954"
+  }
+},
+{
+  "type": "way",
+  "id": 1233025551,
+  "center": {
+    "lat": 48.2873093,
+    "lon": 21.4423647
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "craft": "winery",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "name": "Oremus pince",
+    "protect_class": "98",
+    "protection_title": "World Heritage Convention",
+    "ref:whc": "1063",
+    "source": "485/2016. (XII. 28.) Korm. rendelet a Tokaj-hegyaljai történelmi borvidék kultúrtáj világörökségi kezelési tervéről",
+    "source:url": "https://njt.hu/jogszabaly/2016-485-20-22.3",
+    "tourism": "attraction",
+    "url": "https://whc.unesco.org/en/list/1063/",
+    "whc:inscription_date": "2002"
+  }
+},
+{
+  "type": "way",
+  "id": 1253530583,
+  "center": {
+    "lat": 47.7056300,
+    "lon": 19.6973535
+  },
+  "tags": {
+    "building": "yes",
+    "contact:website": "https://nagygombos.com",
+    "craft": "winery",
+    "name": "Nagygombosi Borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 1253887165,
+  "center": {
+    "lat": 47.8140197,
+    "lon": 19.8665913
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Régi szőlőfeldolgozó"
+  }
+},
+{
+  "type": "way",
+  "id": 1279667198,
+  "center": {
+    "lat": 46.9522858,
+    "lon": 17.7933157
+  },
+  "tags": {
+    "addr:city": "Pécsely",
+    "addr:housenumber": "17",
+    "addr:postcode": "8245",
+    "addr:street": "Balatoni utca",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Balogh Pincészet",
+    "opening_hours": "Mo-Fr 10:00-15:00",
+    "operator": "Baloghné Király Mónika EV.",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "phone": "+36 70 451 4216",
+    "product": "wine",
+    "website": "https://baloghpinceszet.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1279667200,
+  "center": {
+    "lat": 46.9523080,
+    "lon": 17.7935024
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Balogh Pincészet és Borterasz"
+  }
+},
+{
+  "type": "way",
+  "id": 1282246983,
+  "center": {
+    "lat": 46.6579182,
+    "lon": 17.3294959
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1282246984,
+  "center": {
+    "lat": 46.6573174,
+    "lon": 17.3295570
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nádfedeles pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1282253684,
+  "center": {
+    "lat": 46.6463755,
+    "lon": 17.3258430
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Futó-pince",
+    "note": "Somogy megye egyik legrégebbi pincéje"
+  }
+},
+{
+  "type": "way",
+  "id": 1282264396,
+  "center": {
+    "lat": 46.6561536,
+    "lon": 17.3288488
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nádfedeles pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1285943727,
+  "center": {
+    "lat": 46.5916978,
+    "lon": 19.3937215
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lantos Borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 1296685189,
+  "center": {
+    "lat": 46.8267289,
+    "lon": 17.8366017
+  },
+  "tags": {
+    "building": "yes",
+    "contact:website": "https://dezsmapince.hu/balatoni-borkostolo/",
+    "craft": "winery",
+    "name": "Eszencia ház",
+    "noref:vatin": "yes",
+    "opening_hours": "Fr 15:00-20:00; Sa 09:00-20:00",
+    "operator": "Dézsma pince",
+    "ref:HU:vatin": "79199317-1-34"
+  }
+},
+{
+  "type": "way",
+  "id": 1305951164,
+  "center": {
+    "lat": 47.1307503,
+    "lon": 17.3701048
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/pages/Kreinbacher-Birtok-Soml%C3%B3/110732915649491",
+    "contact:fax": "+36 88 516 269",
+    "craft": "winery",
+    "email": "somlo@kreinbacher.hu",
+    "landuse": "recreation_ground",
+    "name": "Kreinbacher Birtok",
+    "phone": "+36 88 516 250",
+    "tourism": "wine_cellar",
+    "website": "https://www.kreinbacher.hu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1311081831,
+  "center": {
+    "lat": 46.9046339,
+    "lon": 17.7763865
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1311081832,
+  "center": {
+    "lat": 46.9060552,
+    "lon": 17.7796577
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "műemlék pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1326427108,
+  "center": {
+    "lat": 48.1952978,
+    "lon": 21.2794235
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Szarka pince",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1379170033,
+  "center": {
+    "lat": 46.3225609,
+    "lon": 16.8785006
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1379170034,
+  "center": {
+    "lat": 46.3225233,
+    "lon": 16.8783132
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1379170035,
+  "center": {
+    "lat": 46.3223787,
+    "lon": 16.8786346
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1386945558,
+  "center": {
+    "lat": 47.5079777,
+    "lon": 18.8246246
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1386945559,
+  "center": {
+    "lat": 47.5079796,
+    "lon": 18.8244785
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1411153947,
+  "center": {
+    "lat": 47.1310433,
+    "lon": 17.3752085
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Clements Pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639084,
+  "center": {
+    "lat": 47.6029829,
+    "lon": 18.5223729
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639110,
+  "center": {
+    "lat": 47.6031178,
+    "lon": 18.5222143
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639111,
+  "center": {
+    "lat": 47.6030790,
+    "lon": 18.5222614
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639112,
+  "center": {
+    "lat": 47.6034919,
+    "lon": 18.5216341
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "colour": "#CCFFCC",
+    "craft": "winery",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639113,
+  "center": {
+    "lat": 47.6034387,
+    "lon": 18.5217429
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels": "1",
+    "craft": "winery",
+    "roof:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639114,
+  "center": {
+    "lat": 47.6033696,
+    "lon": 18.5218431
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels": "1",
+    "craft": "winery",
+    "roof:levels": "1",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639115,
+  "center": {
+    "lat": 47.6033015,
+    "lon": 18.5219107
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1418639116,
+  "center": {
+    "lat": 47.6031683,
+    "lon": 18.5221253
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1422463289,
+  "center": {
+    "lat": 46.8051258,
+    "lon": 18.9839686
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Krammer pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1422463366,
+  "center": {
+    "lat": 46.8071441,
+    "lon": 18.9891477
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Báslána borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 1422481119,
+  "center": {
+    "lat": 46.8031269,
+    "lon": 18.9841154
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Epresi pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1422481120,
+  "center": {
+    "lat": 46.8032228,
+    "lon": 18.9843567
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Török pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1422481122,
+  "center": {
+    "lat": 46.8095216,
+    "lon": 18.9813798
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Szabó pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1426832072,
+  "center": {
+    "lat": 46.5777530,
+    "lon": 19.4007036
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Frittmann Testvérek Kft. Borászat"
+  }
+},
+{
+  "type": "way",
+  "id": 1435609641,
+  "center": {
+    "lat": 47.8698942,
+    "lon": 20.3844536
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1447559633,
+  "center": {
+    "lat": 47.8694928,
+    "lon": 20.3771000
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1452184982,
+  "center": {
+    "lat": 48.2795281,
+    "lon": 21.1913569
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery",
+    "name": "Borház",
+    "source": "turistautak.hu",
+    "url": "http://turistautak.hu/poi.php?id=94041"
+  }
+},
+{
+  "type": "way",
+  "id": 1459309795,
+  "center": {
+    "lat": 47.2438906,
+    "lon": 18.5956747
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Borostyán Pince"
+  }
+},
+{
+  "type": "way",
+  "id": 1537723826,
+  "center": {
+    "lat": 47.4492374,
+    "lon": 18.7352233
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "ZOAD pincészet"
+  }
+},
+{
+  "type": "way",
+  "id": 1543076006,
+  "center": {
+    "lat": 48.1937536,
+    "lon": 21.2780741
+  },
+  "tags": {
+    "addr:city": "Mád",
+    "addr:housenumber": "45",
+    "addr:postcode": "3909",
+    "addr:street": "Rákóczi utca",
+    "building": "yes",
+    "contact:phone": "+36-20-323-4467",
+    "craft": "winery",
+    "name": "Tokaj Classic vinotéka",
+    "operator": "TOKAJ CLASSIC BORÁSZATI KFT",
+    "ref:HU:vatin": "11564162-2-05"
+  }
+},
+{
+  "type": "way",
+  "id": 1547366544,
+  "center": {
+    "lat": 46.8490406,
+    "lon": 16.9035860
+  },
+  "tags": {
+    "addr:city": "Zalaegerszeg",
+    "addr:postcode": "8900",
+    "building": "yes",
+    "craft": "winery",
+    "name": "László Pince – Kézműves Borház",
+    "website": "https://www.laszlopince.hu/"
+  }
+},
+{
+  "type": "relation",
+  "id": 4285868,
+  "center": {
+    "lat": 47.1374905,
+    "lon": 17.3644182
+  },
+  "tags": {
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/TornaiPinceszet",
+    "craft": "winery",
+    "email": "info@tornaipince.hu",
+    "name": "Tornai pincészet",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa,Su 09:00-17:00",
+    "phone": "+36 70 339 9822",
+    "tourism": "wine_cellar",
+    "type": "multipolygon",
+    "website": "https://www.tornaipince.hu/"
+  }
+},
+{
+  "type": "relation",
+  "id": 17416139,
+  "center": {
+    "lat": 46.7723879,
+    "lon": 17.7048828
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Bujdosó Szőlőbirtok és Pincészet",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 21917991,
+  "center": {
+    "lat": 47.9266676,
+    "lon": 19.7539775
+  },
+  "tags": {
+    "check_date": "2026-11-04",
+    "contact:email": "info@balassiborpince.hu",
+    "contact:phone": "+36 70 242 7627",
+    "contact:website": "https://balassiborpince.hu/",
+    "craft": "winery",
+    "name": "Balassi Borpince",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

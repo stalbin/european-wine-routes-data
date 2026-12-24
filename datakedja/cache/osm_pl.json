@@ -1,0 +1,1195 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:27:16Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2232352576,
+  "lat": 52.7913600,
+  "lon": 19.1246600,
+  "tags": {
+    "addr:city:simc": "0864545",
+    "addr:housenumber": "17",
+    "addr:place": "Krzyżówki",
+    "addr:postcode": "87-600",
+    "craft": "winery",
+    "name": "Winnica Bona Terra",
+    "source:addr": "lipno_lipnowski.e-mapa.net",
+    "website": "https://btwino.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2500526793,
+  "lat": 52.4080001,
+  "lon": 16.9215349,
+  "tags": {
+    "addr:city": "Poznań",
+    "addr:housenumber": "10",
+    "addr:postcode": "61-703",
+    "addr:street": "Gwarna",
+    "amenity": "bar",
+    "contact:instagram": "https://www.instagram.com/szklo.poznan/",
+    "craft": "winery",
+    "dog": "yes",
+    "drink:soft_drink": "yes",
+    "drink:tea": "yes",
+    "drink:wine": "yes",
+    "food": "yes",
+    "name": "SZKŁO natural wine bar",
+    "opening_hours": "Mo-Th 16:00-24:00; Fr-Sa 16:00-01:00; Su 16:00-22:00",
+    "outdoor_seating": "yes",
+    "payment:cards": "yes",
+    "payment:contactless": "yes",
+    "source:addr": "EMUiA (emuia.geoportal.gov.pl)",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3624754496,
+  "lat": 49.7021870,
+  "lon": 21.8666369,
+  "tags": {
+    "craft": "winery",
+    "name": "Salon Win Karpackich",
+    "phone": "+48 13 435 42 89",
+    "website": "https://www.dworkombornia.pl/pl/wino-i-czekolada/salon-win-karpackich"
+  }
+},
+{
+  "type": "node",
+  "id": 3762737899,
+  "lat": 49.9573485,
+  "lon": 19.9040983,
+  "tags": {
+    "addr:city": "Gaj",
+    "addr:housenumber": "5",
+    "addr:postcode": "32-031",
+    "addr:street": "Latochówki",
+    "craft": "winery",
+    "name": "Winnica Gaj"
+  }
+},
+{
+  "type": "node",
+  "id": 4366337027,
+  "lat": 49.7183519,
+  "lon": 19.5472990,
+  "tags": {
+    "addr:housenumber": "815",
+    "addr:place": "Stryszawa",
+    "addr:postcode": "34-205",
+    "contact:email": "office@winnica-szawapier.com",
+    "contact:phone": "+48 791 872 443;+48 33 874 74 55",
+    "craft": "winery",
+    "name": "Winnica Szawapier",
+    "website": "http://winnica-szawapier.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4817908883,
+  "lat": 51.9099723,
+  "lon": 15.3497351,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Krucza",
+    "website": "https://winnicakrucza.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 5228452746,
+  "lat": 50.0669727,
+  "lon": 19.9715138,
+  "tags": {
+    "addr:city": "Kraków",
+    "addr:housenumber": "86",
+    "addr:postcode": "31-546",
+    "addr:street": "Mogilska",
+    "craft": "winery",
+    "email": "krakowmogilska@wina-mp.pl",
+    "name": "M&P Alkohole i Wina Świata",
+    "opening_hours": "Mo-Sa 10:00-21:00",
+    "operator": "M&P Pavlina Sp. z o. o. Sp. k.",
+    "phone": "+48 690 489 586",
+    "shop": "wine",
+    "website": "https://wina-mp.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 5810681909,
+  "lat": 50.7830412,
+  "lon": 23.1591283,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Zamojska",
+    "phone": "+48507116606",
+    "website": "http://www.winnicazamojska.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 5908764518,
+  "lat": 51.9508149,
+  "lon": 20.6127439,
+  "tags": {
+    "addr:city": "Dwórzno",
+    "addr:housenumber": "43",
+    "addr:postcode": "96-320",
+    "addr:street": "Spokojna",
+    "craft": "winery",
+    "name": "Winnica Dwórzno",
+    "website": "https://winnica.dworzno.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 6176301875,
+  "lat": 51.1961103,
+  "lon": 16.7371000,
+  "tags": {
+    "addr:city": "Miękinia",
+    "addr:housenumber": "48A",
+    "addr:street": "Tadeusza Kościuszki",
+    "craft": "winery",
+    "name": "Winnice Jaworek",
+    "restaurant": "yes",
+    "shop": "wine",
+    "tourism": "hotel",
+    "website": "https://www.winnicejaworek.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 6883631743,
+  "lat": 49.9843067,
+  "lon": 22.0299410,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Łany",
+    "start_date": "2007",
+    "website": "https://www.karpackiszlakwina.pl/pl/winnica-lany"
+  }
+},
+{
+  "type": "node",
+  "id": 7046384511,
+  "lat": 49.7817459,
+  "lon": 21.4239610,
+  "tags": {
+    "craft": "winery",
+    "email": "bartek@golesz.pl",
+    "name": "Winnica Golesz",
+    "phone": "+48 503193392",
+    "website": "www.winnica.golesz.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 7694141983,
+  "lat": 49.7314457,
+  "lon": 21.8600029,
+  "tags": {
+    "contact:email": "winnica.widokowa@gmail.com",
+    "contact:phone": "+48 50 174 32 51",
+    "contact:website": "https://www.winnicawidokowa.pl/",
+    "craft": "winery",
+    "name": "Winnica Widokowa"
+  }
+},
+{
+  "type": "node",
+  "id": 8275176210,
+  "lat": 52.3347348,
+  "lon": 23.0394369,
+  "tags": {
+    "addr:city": "Mielnik",
+    "addr:country": "PL",
+    "addr:housenumber": "3",
+    "addr:postcode": "17-307",
+    "addr:street": "Popław",
+    "contact:email": "winnicakorol@gmail.com",
+    "contact:mobile": "+48604273338",
+    "contact:website": "http://winnicakorol.pl/",
+    "craft": "winery",
+    "name": "Winnica Korol"
+  }
+},
+{
+  "type": "node",
+  "id": 8617328188,
+  "lat": 52.1826916,
+  "lon": 21.5577203,
+  "tags": {
+    "craft": "winery",
+    "name": "M & P"
+  }
+},
+{
+  "type": "node",
+  "id": 8759566634,
+  "lat": 52.0848171,
+  "lon": 20.1147939,
+  "tags": {
+    "addr:housenumber": "63",
+    "addr:place": "Łasieczniki",
+    "addr:postcode": "99-417",
+    "craft": "winery",
+    "email": "%20winnica@winnicanatale.pl",
+    "name": "Winnica Natale",
+    "phone": "+48608816582",
+    "website": "https://winnicanatale.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8763507707,
+  "lat": 49.8327640,
+  "lon": 21.5787031,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Sztukówka"
+  }
+},
+{
+  "type": "node",
+  "id": 9162535838,
+  "lat": 50.4644238,
+  "lon": 17.0008892,
+  "tags": {
+    "alt_name": "Winnica Poraj Paczków",
+    "contact:facebook": "https://www.facebook.com/www.hople.eu",
+    "craft": "winery",
+    "email": "winnica@hople.pl",
+    "name": "Hople - Winnica Poraj Paczków",
+    "opening_hours": "Mo-Fr 07:00-15:00",
+    "operator": "Poraj-Paczków J. Biernacka Spółka Jawna",
+    "phone": "+48 693 552 443",
+    "shop": "wine",
+    "website": "https://www.hople.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9484363618,
+  "lat": 51.5182591,
+  "lon": 20.2249031,
+  "tags": {
+    "check_date": "2026-01-06",
+    "craft": "winery",
+    "name": "Winnica VITE"
+  }
+},
+{
+  "type": "node",
+  "id": 9660891970,
+  "lat": 50.0869551,
+  "lon": 19.9317834,
+  "tags": {
+    "addr:city": "Kraków",
+    "addr:housenumber": "48/3U",
+    "addr:postcode": "31-271",
+    "addr:street": "Kluczborska",
+    "craft": "winery",
+    "name": "Lane Wino",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00",
+    "phone": "+48 501 315 737",
+    "website": "https://www.facebook.com/LaneWino/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9773454360,
+  "lat": 50.2601809,
+  "lon": 19.0167921,
+  "tags": {
+    "craft": "winery",
+    "name": "Burgundia",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "phone": "+48 32 253 75 19; +48 608 300 429",
+    "website": "http://burgundia.com.pl/start"
+  }
+},
+{
+  "type": "node",
+  "id": 9835407593,
+  "lat": 50.0811346,
+  "lon": 20.3167770,
+  "tags": {
+    "contact:email": "winnica.magdalena@gmail.com",
+    "contact:phone": "+48 728 445 048",
+    "craft": "winery",
+    "name": "Winnica Magdalena",
+    "opening_hours": "Mo-Fr 16:00-20:00; Sa-Su10:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10314981308,
+  "lat": 49.9257041,
+  "lon": 21.0862182,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Jakubowa"
+  }
+},
+{
+  "type": "node",
+  "id": 10578937393,
+  "lat": 49.5235199,
+  "lon": 22.2477695,
+  "tags": {
+    "addr:city": "Zagórz",
+    "addr:city:simc": "0953881",
+    "addr:housenumber": "99",
+    "addr:postcode": "38-540",
+    "addr:street": "Wolności",
+    "craft": "winery",
+    "image": "http://www.winajarosz.pl/galeria/#bwg1/5",
+    "min_age": "18",
+    "name": "Winiarnia JAROSZ",
+    "opening_hours": "Mo-Su 11:00-18:00",
+    "phone": "+48 601162723",
+    "ref:vatin": "687 11 13 414",
+    "source:addr": "gugik.gov.pl",
+    "website": "https://www.winajarosz.pl/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10823653059,
+  "lat": 49.7965789,
+  "lon": 20.6074754,
+  "tags": {
+    "contact:email": "winnicanowizny@op.pl",
+    "contact:facebook": "https://www.facebook.com/winnicanowizny",
+    "contact:phone": "+48 607 578 156",
+    "craft": "winery",
+    "name": "Winnica Nowizny",
+    "website": "http://winnicanowizny.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 11063649243,
+  "lat": 51.2650976,
+  "lon": 16.7227114,
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pozostałości winiarni",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11078482091,
+  "lat": 49.6396491,
+  "lon": 21.7694378,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnice Czajkowski",
+    "website": "https://winniceczajkowski.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 11132575172,
+  "lat": 50.0449929,
+  "lon": 19.9491691,
+  "tags": {
+    "check_date": "2026-02-09",
+    "craft": "winery",
+    "inscription": "Miro Winiarnia i Sklep",
+    "name": "Miro"
+  }
+},
+{
+  "type": "node",
+  "id": 11197486798,
+  "lat": 51.9508605,
+  "lon": 15.6936827,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Żelazny"
+  }
+},
+{
+  "type": "node",
+  "id": 11592805107,
+  "lat": 50.0585303,
+  "lon": 19.9207756,
+  "tags": {
+    "craft": "winery",
+    "name": "Winoteka Krakowska"
+  }
+},
+{
+  "type": "node",
+  "id": 11784621600,
+  "lat": 50.1982110,
+  "lon": 21.2782696,
+  "tags": {
+    "addr:city": "Radomyśl Wielki",
+    "addr:housenumber": "19",
+    "addr:postcode": "39-310",
+    "addr:street": "Mikołaja Firleja",
+    "craft": "winery",
+    "email": "winnica.amelie@gmail.com",
+    "name": "Winnica Amelie",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "phone": "+48 576 456 506",
+    "shop": "wine",
+    "website": "https://winnicaamelie.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 11945833615,
+  "lat": 50.6639346,
+  "lon": 21.5663909,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Nobilis",
+    "phone": "+48602777117",
+    "website": "https://www.winnicanobilis.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 11947682017,
+  "lat": 53.0833268,
+  "lon": 21.5829701,
+  "tags": {
+    "check_date": "2025-06-24",
+    "craft": "winery",
+    "name": "Al.Capone"
+  }
+},
+{
+  "type": "node",
+  "id": 12062568739,
+  "lat": 54.1588530,
+  "lon": 19.3935330,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinoteka",
+    "website": "https://www.facebook.com/vinoteka.elblag/"
+  }
+},
+{
+  "type": "node",
+  "id": 12152149148,
+  "lat": 52.1843789,
+  "lon": 21.1877802,
+  "tags": {
+    "craft": "winery",
+    "level": "1",
+    "name": "WIna Gruzińskie"
+  }
+},
+{
+  "type": "node",
+  "id": 12157400773,
+  "lat": 52.2595481,
+  "lon": 20.9727211,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/winnastolica/",
+    "contact:instagram": "https://www.instagram.com/winnastolica",
+    "craft": "winery",
+    "email": "biuro@winnastolica.pl",
+    "name": "Winna Stolica",
+    "opening_hours": "Mo-Fr 12:00-22:00; Sa-Su 10:00-22:00",
+    "phone": "+48 784 270 841"
+  }
+},
+{
+  "type": "node",
+  "id": 12202210028,
+  "lat": 50.2896731,
+  "lon": 18.6555144,
+  "tags": {
+    "craft": "winery",
+    "email": "info@winebar-lofty.pl",
+    "name": "Wine Bar Lofty",
+    "opening_hours": "Mo-Sa 12:00-22:00; Su 12:00-18:00",
+    "phone": "+48 32 233 09 50;+48 603 449 664",
+    "website": "https://winebar-lofty.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 12458532597,
+  "lat": 52.6226721,
+  "lon": 16.3164187,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Orle",
+    "website": "https://winnica-orle.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 12531401081,
+  "lat": 52.3981952,
+  "lon": 16.2105359,
+  "tags": {
+    "craft": "winery",
+    "email": "biuro@winnicanapolanie.pl",
+    "name": "Winnica na polanie",
+    "phone": "+48 511 321 927",
+    "start_date": "2021",
+    "website": "https://winnicanapolanie.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 12550934326,
+  "lat": 50.0556112,
+  "lon": 19.9207405,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Filarecka",
+    "craft": "winery",
+    "name": "2 Bratanki Węgierskie Wina",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00",
+    "website": "https://2bratanki.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 13070393339,
+  "lat": 49.7172750,
+  "lon": 21.6466437,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Wiarus",
+    "website": "http://www.winnicawiarus.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 13509279174,
+  "lat": 50.1485915,
+  "lon": 19.7240454,
+  "tags": {
+    "craft": "winery",
+    "email": "winnicapoczatek@gmail.com",
+    "name": "Winnica Początek",
+    "phone": "+48604770845"
+  }
+},
+{
+  "type": "node",
+  "id": 13584997004,
+  "lat": 52.6586118,
+  "lon": 19.2106484,
+  "tags": {
+    "addr:city": "Tulibowo",
+    "addr:housenumber": "2A",
+    "addr:postcode": "87-610",
+    "addr:street": "Tulibowo",
+    "craft": "winery",
+    "name": "Winnica Tulibowo"
+  }
+},
+{
+  "type": "node",
+  "id": 13730813227,
+  "lat": 54.6030456,
+  "lon": 18.3629950,
+  "tags": {
+    "craft": "winery",
+    "name": "winne pola"
+  }
+},
+{
+  "type": "node",
+  "id": 13810228762,
+  "lat": 51.2140313,
+  "lon": 23.7349245,
+  "tags": {
+    "addr:city": "Świerże",
+    "addr:housenumber": "53A",
+    "addr:postcode": "22-175",
+    "addr:street": "Jana Pawła II",
+    "craft": "winery",
+    "name": "Winnica Giedz",
+    "operator": "Marcin Giedz",
+    "phone": "+48 606673977",
+    "website": "https://giedz.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13986224122,
+  "lat": 49.9201431,
+  "lon": 21.2319751,
+  "tags": {
+    "craft": "winery",
+    "name": "Winnica Kosmos"
+  }
+},
+{
+  "type": "node",
+  "id": 13986226829,
+  "lat": 49.9196104,
+  "lon": 21.1985126,
+  "tags": {
+    "craft": "winery",
+    "name": "Piwnica Antoniego"
+  }
+},
+{
+  "type": "node",
+  "id": 14477121466,
+  "lat": 51.2823749,
+  "lon": 17.1318308,
+  "tags": {
+    "addr:housenumber": "61",
+    "addr:place": "Głuchów Dolny",
+    "addr:postcode": "55-106",
+    "contact:instagram": "https://www.instagram.com/winnica_pana_wina/",
+    "craft": "winery",
+    "email": "info@panawina.com",
+    "name": "Winnica Pana Wina",
+    "opening_hours": "May-Oct Sa,Su 12:00-18:00 \"po umówieniu\"",
+    "phone": "+48 607 104 404",
+    "website": "https://panawina.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14497673801,
+  "lat": 50.8083058,
+  "lon": 19.1317349,
+  "tags": {
+    "craft": "winery",
+    "name": "Dom Wina"
+  }
+},
+{
+  "type": "way",
+  "id": 130229457,
+  "center": {
+    "lat": 49.9592460,
+    "lon": 20.0646008
+  },
+  "tags": {
+    "addr:city:simc": "0341155",
+    "addr:housenumber": "1A",
+    "addr:place": "Pawlikowice",
+    "addr:postcode": "32-020",
+    "building": "commercial",
+    "craft": "winery",
+    "name": "Winnica Wieliczka",
+    "source:addr": "wieliczka.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 171869084,
+  "center": {
+    "lat": 51.0051417,
+    "lon": 15.6287389
+  },
+  "tags": {
+    "addr:city:simc": "0193097",
+    "addr:housenumber": "42",
+    "addr:place": "Klecza",
+    "addr:postcode": "59-610",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Klecza",
+    "source:addr": "wlen.e-mapa.net",
+    "source:geometry": "geoportal.gov.pl:Orto/ISOK_CIEŃ-laser/EGB"
+  }
+},
+{
+  "type": "way",
+  "id": 240815197,
+  "center": {
+    "lat": 49.9007938,
+    "lon": 21.0856558
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 241258770,
+  "center": {
+    "lat": 51.6396240,
+    "lon": 19.2461542
+  },
+  "tags": {
+    "addr:city": "Dobroń",
+    "addr:housenumber": "68",
+    "addr:postcode": "95-082",
+    "addr:street": "Henryka Sienkiewicza",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "JNT Group S.A. Sp.K.",
+    "office": "company",
+    "phone": "+48 43 676 82 00",
+    "source:addr": "dobron.e-mapa.net",
+    "website": "https://jntgroup.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 247920405,
+  "center": {
+    "lat": 49.9871207,
+    "lon": 21.8448216
+  },
+  "tags": {
+    "addr:city:simc": "0645330",
+    "addr:housenumber": "621b",
+    "addr:place": "Zgłobień",
+    "addr:postcode": "36-046",
+    "building": "yes",
+    "craft": "winery",
+    "email": "sowinski@winnicagranice.pl",
+    "name": "Winnica Granice",
+    "phone": "+48606648528",
+    "source:addr": "boguchwala.e-mapa.net",
+    "website": "https://www.winnicagranice.pl/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 320244375,
+  "center": {
+    "lat": 50.6855930,
+    "lon": 21.7922643
+  },
+  "tags": {
+    "addr:housenumber": "18B",
+    "addr:place": "Kamień Łukawski",
+    "addr:postcode": "27-600",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica z Gór Pieprzowych"
+  }
+},
+{
+  "type": "way",
+  "id": 321404103,
+  "center": {
+    "lat": 50.0575790,
+    "lon": 19.6560541
+  },
+  "tags": {
+    "addr:city": "Rybna",
+    "addr:city:simc": "0316217",
+    "addr:housenumber": "4",
+    "addr:postcode": "32-061",
+    "addr:street": "Miodowa",
+    "addr:street:sym_ul": "12991",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Zagrabie",
+    "source:addr": "emuia.gugik.gov.pl",
+    "start_date": "2009",
+    "website": "https://winnicazagrabie.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 333514095,
+  "center": {
+    "lat": 51.6109448,
+    "lon": 15.3407849
+  },
+  "tags": {
+    "addr:housenumber": "1c",
+    "addr:place": "Bożnów",
+    "addr:postcode": "68-100",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Saganum",
+    "website": "https://winnicasaganum.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 350448922,
+  "center": {
+    "lat": 53.3100091,
+    "lon": 14.6472296
+  },
+  "tags": {
+    "addr:housenumber": "31a",
+    "addr:place": "Binowo",
+    "addr:postcode": "74-106",
+    "building": "residential",
+    "building:levels": "1",
+    "craft": "winery",
+    "name": "Winnica Binowo",
+    "source": "stareczarnowo.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 368023524,
+  "center": {
+    "lat": 50.6132361,
+    "lon": 23.2133595
+  },
+  "tags": {
+    "addr:city:simc": "0885122",
+    "addr:housenumber": "4A",
+    "addr:place": "Czarnowoda",
+    "addr:postcode": "22-442",
+    "building": "outbuilding",
+    "building:levels": "1",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "shop": "alcohol",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 400858742,
+  "center": {
+    "lat": 51.0845784,
+    "lon": 15.6945960
+  },
+  "tags": {
+    "addr:city:simc": "0190785",
+    "addr:housenumber": "5",
+    "addr:place": "Dłużec",
+    "addr:postcode": "59-600",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Jaspis",
+    "source:addr": "lwowekslaski.e-mapa.net",
+    "source:geometry": "geoportal.gov.pl, GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 421962410,
+  "center": {
+    "lat": 50.3295703,
+    "lon": 22.1559740
+  },
+  "tags": {
+    "addr:city:simc": "0652145",
+    "addr:housenumber": "140",
+    "addr:place": "Nowy Kamień",
+    "addr:postcode": "36-053",
+    "building": "house",
+    "building:levels": "1",
+    "craft": "winery",
+    "email": "info@winnicamichel.pl",
+    "mobile": "+48 519 737 831",
+    "name": "Winnica Michel",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 12:00-18:00",
+    "operator": "Chowaniec Wladyslaw",
+    "phone": "+48 690 264 255",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "kamienrzeszowski.e-mapa.net",
+    "website": "https://winnicamichel.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 431622631,
+  "center": {
+    "lat": 50.2843197,
+    "lon": 20.6007169
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Charbinowice",
+    "website": "https://winnica-charbinowice.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 440666426,
+  "center": {
+    "lat": 50.6864377,
+    "lon": 21.7966543
+  },
+  "tags": {
+    "addr:city": "Kamień Łukawski",
+    "addr:housenumber": "4",
+    "addr:place": "Kamień Łukawski",
+    "addr:postcode": "27-600",
+    "building": "detached",
+    "craft": "winery",
+    "name": "Winnica Nadwiślańska",
+    "source:addr": "dwikozy.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 440674088,
+  "center": {
+    "lat": 50.7365867,
+    "lon": 21.7658932
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Sandomierska",
+    "website": "https://winnicasandomierska.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 455031846,
+  "center": {
+    "lat": 52.7417611,
+    "lon": 14.7141478
+  },
+  "tags": {
+    "abandoned": "yes",
+    "addr:city": "Dębno",
+    "addr:city:simc": "0935305",
+    "addr:housenumber": "5",
+    "addr:postcode": "74-400",
+    "addr:street": "Gorzowska",
+    "addr:street:sym_ul": "05839",
+    "building": "warehouse",
+    "building:levels": "1",
+    "craft": "winery",
+    "source:addr": "debno.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 508936239,
+  "center": {
+    "lat": 53.0776053,
+    "lon": 14.6023056
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Winnica Turnau"
+  }
+},
+{
+  "type": "way",
+  "id": 518357806,
+  "center": {
+    "lat": 51.9505114,
+    "lon": 15.7098139
+  },
+  "tags": {
+    "addr:city": "Zabór",
+    "addr:housenumber": "1",
+    "addr:postcode": "66-003",
+    "addr:street": "Winiarska",
+    "building": "commercial",
+    "craft": "winery",
+    "email": "zabor@lubuskie.pl",
+    "facebook": "https://www.facebook.com/LubuskieCentrumWiniarstwa/",
+    "fee": "no",
+    "image": "https://photos.app.goo.gl/GemZm8Gbb5Q3B89L8",
+    "mapillary": "489410795824351",
+    "name": "Lubuskie Centrum Winiarstwa",
+    "phone": "+48 68 320 01 12;+48 693 40 12 42",
+    "start_date": "2015",
+    "tourism": "museum",
+    "url": "https://www.youtube.com/watch?v=YhT3lIR72Uw",
+    "website": "https://centrumwiniarstwa.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 523493940,
+  "center": {
+    "lat": 51.3119605,
+    "lon": 21.9947633
+  },
+  "tags": {
+    "addr:housenumber": "35",
+    "addr:place": "Wylągi",
+    "addr:postcode": "24-120",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kazimierskie wzgórza",
+    "shop": "wine",
+    "source:addr": "EMUiA@iMPA (kazimierzdolny.e-mapa.net)",
+    "website": "https://kazimierskiewzgorza.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 528829284,
+  "center": {
+    "lat": 51.0846988,
+    "lon": 19.4171977
+  },
+  "tags": {
+    "building": "warehouse",
+    "craft": "winery",
+    "source": "BING"
+  }
+},
+{
+  "type": "way",
+  "id": 528829287,
+  "center": {
+    "lat": 51.0850023,
+    "lon": 19.4190474
+  },
+  "tags": {
+    "building": "warehouse",
+    "building:levels": "1",
+    "craft": "winery",
+    "source": "BING"
+  }
+},
+{
+  "type": "way",
+  "id": 565499345,
+  "center": {
+    "lat": 51.9531339,
+    "lon": 15.6934818
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "fedorowiczkrzysztof@wp.pl",
+    "facebook": "https://www.facebook.com/WinnicaMilosz/",
+    "name": "Winnica Miłosz",
+    "phone": "+48 609 882 325",
+    "phone_1": "660 509 307",
+    "url": "https://www.youtube.com/watch?v=LVJvQ0xdsZI",
+    "website": "https://winnicamilosz.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 608728023,
+  "center": {
+    "lat": 51.9529922,
+    "lon": 15.6914663
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@winnicaingrid.pl",
+    "name": "Winnica Ingrid",
+    "phone": "+48 504 712 312",
+    "phone_1": "+48 697 515 113",
+    "tourism": "guest_house",
+    "website": "https://winnicaingrid.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 766557273,
+  "center": {
+    "lat": 50.1780086,
+    "lon": 19.8798246
+  },
+  "tags": {
+    "addr:city": "Świńczów",
+    "addr:housenumber": "69",
+    "addr:postcode": "32-043",
+    "addr:street": "Świńczów",
+    "building": "commercial",
+    "craft": "winery",
+    "name": "Winnica Słońce i Wiatr",
+    "operator": "Winnica Słońce i Wiatr",
+    "phone": "+48 668668621",
+    "website": "https://www.slonceiwiatr.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 840298231,
+  "center": {
+    "lat": 50.1148029,
+    "lon": 19.9197404
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Stacja Winiarska"
+  }
+},
+{
+  "type": "way",
+  "id": 982925061,
+  "center": {
+    "lat": 49.7043677,
+    "lon": 20.6727046
+  },
+  "tags": {
+    "contact:email": "biuro@winnicagrodek.pl",
+    "contact:phone": "+48 667 942 105",
+    "contact:website": "https://www.winnicagrodek.pl/",
+    "craft": "winery",
+    "name": "Winnica Gródek",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su 12:00-20:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1056763969,
+  "center": {
+    "lat": 50.7717470,
+    "lon": 21.5138759
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Terra",
+    "website": "https://www.winnicaterra.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 1190150139,
+  "center": {
+    "lat": 54.0485694,
+    "lon": 23.1304496
+  },
+  "tags": {
+    "building": "farm_auxiliary",
+    "building:levels": "0",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 1553399546,
+  "center": {
+    "lat": 51.9020736,
+    "lon": 15.4032675
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winnica Słoneczne Tarasy"
+  }
+}
+
+  ]
+}

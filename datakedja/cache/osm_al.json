@@ -1,0 +1,187 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:09:01Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3737018364,
+  "lat": 40.7779961,
+  "lon": 19.8584638,
+  "tags": {
+    "craft": "winery",
+    "name": "Çobo Winery",
+    "phone": "+355 3612 2088",
+    "website": "http://www.cobowineryonline.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4911491735,
+  "lat": 41.3009751,
+  "lon": 19.6260719,
+  "tags": {
+    "addr:city": "Eminas i Vogel",
+    "craft": "winery",
+    "email": "info@kokomaniwinery.com",
+    "name": "Kantina Kokomani Vineyard",
+    "phone": "+355 692050870",
+    "website": "http://www.kokomani-winery.com/winery/"
+  }
+},
+{
+  "type": "node",
+  "id": 5237135010,
+  "lat": 41.4140704,
+  "lon": 19.5452773,
+  "tags": {
+    "craft": "winery",
+    "name": "Kantina e Veres \"Enisa\"",
+    "phone": "+355 69 2073700",
+    "website": "http://wineroad.al/?page_id=527"
+  }
+},
+{
+  "type": "node",
+  "id": 5237182570,
+  "lat": 41.3749451,
+  "lon": 19.6061252,
+  "tags": {
+    "craft": "winery",
+    "name": "Kantina e Veres Herta"
+  }
+},
+{
+  "type": "node",
+  "id": 6617204339,
+  "lat": 40.7284137,
+  "lon": 19.5610048,
+  "tags": {
+    "craft": "winery",
+    "name": "Isabel Wine Shop",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 6617478019,
+  "lat": 40.7302286,
+  "lon": 19.5597261,
+  "tags": {
+    "craft": "winery",
+    "name": "Kantina Faba",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+355692951806",
+    "shop": "wine",
+    "website": "https://www.fabakantina.al/"
+  }
+},
+{
+  "type": "node",
+  "id": 9836734804,
+  "lat": 40.6470262,
+  "lon": 20.0407091,
+  "tags": {
+    "craft": "winery",
+    "name": "Nurellari Vinery"
+  }
+},
+{
+  "type": "node",
+  "id": 10214388295,
+  "lat": 40.1745401,
+  "lon": 20.5815845,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/people/Max-Mavrud-Wine/100063506352595/",
+    "craft": "winery",
+    "email": "florianperi@yahoo.com",
+    "name": "Max Wine",
+    "phone": "+355 67 461 3445",
+    "website": "https://maxmavrud.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 422639373,
+  "center": {
+    "lat": 41.8545728,
+    "lon": 19.6943194
+  },
+  "tags": {
+    "addr:city": "Kallmet",
+    "addr:housenumber": "5",
+    "addr:postcode": "4507",
+    "addr:street": "Rruga Kallemet i Vogel",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kantina Kallmet",
+    "operator": "Kantina Kallmet"
+  }
+},
+{
+  "type": "way",
+  "id": 460315152,
+  "center": {
+    "lat": 40.7782391,
+    "lon": 19.8585683
+  },
+  "tags": {
+    "addr:city": "Ura Vajgurore",
+    "building": "no",
+    "craft": "winery",
+    "name": "Kantina e Veres ÇOBO"
+  }
+},
+{
+  "type": "way",
+  "id": 750651913,
+  "center": {
+    "lat": 41.3310356,
+    "lon": 19.4975863
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kantina e Pijeve Gjergj Kastrioti Skënderbeu"
+  }
+},
+{
+  "type": "way",
+  "id": 1201364375,
+  "center": {
+    "lat": 40.7288083,
+    "lon": 20.0412709
+  },
+  "tags": {
+    "addr:city": "Roshnik",
+    "addr:housenumber": "4012",
+    "addr:street": "Qendër",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Alpeta Agrotourism & Winery",
+    "operator": "Alp",
+    "phone": "+355682091617"
+  }
+},
+{
+  "type": "way",
+  "id": 1226135569,
+  "center": {
+    "lat": 41.3141908,
+    "lon": 19.5255553
+  },
+  "tags": {
+    "contact:phone": "+355 68 890 0160",
+    "craft": "winery",
+    "name": "Abaia winery",
+    "website": "https://abaiawinery.al/"
+  }
+}
+
+  ]
+}

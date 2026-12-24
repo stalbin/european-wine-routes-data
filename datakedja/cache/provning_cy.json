@@ -1,0 +1,300 @@
+{
+ "http://www.lambouri.com": {
+  "status": "ok",
+  "ord": 838,
+  "provning": "tasting room",
+  "utdrag": "mation summer opening & closing times april–october tasting room · tue–sat 10:00–20:00 last relaxed tasting 18:30 tasting",
+  "provningssida": "https://lionspirit.eu/visit",
+  "bokning": "booking",
+  "pris": "much does wine tasting cost? the three-wine introduction is €10 per person, the six"
+ },
+ "https://linoswinery.com/": {
+  "status": "ok",
+  "ord": 346,
+  "provning": "wine tasting",
+  "utdrag": "isit our winery, in the village of omodos, to have a unique wine tasting experience, to see up close and take a tour of our wine pro"
+ },
+ "http://www.ayiamavri.com/": {
+  "status": "ok",
+  "ord": 415
+ },
+ "http://hchwinery.com": {
+  "status": "ok",
+  "ord": 438,
+  "provning": "tasting",
+  "utdrag": ", by visiting us at the heart of stroumbi village! enjoy a tasting experience in a majestic scenery, and capture the essence o"
+ },
+ "https://ktimagerolemo.com": {
+  "status": "ok",
+  "ord": 546,
+  "provning": "wine tasting",
+  "utdrag": "zivania about us services wine tasting experiences weddings & private events wine brunching su",
+  "provningssida": "https://www.ktimagerolemo.com/wine-tastings-masterclasses/",
+  "bokning": "book now"
+ },
+ "https://kamanterena.com.cy/": {
+  "status": "fel",
+  "fel": "HTTP 525"
+ },
+ "http://www.monolithos.eu/": {
+  "status": "ok",
+  "ord": 11
+ },
+ "http://www.tsangarideswinery.com": {
+  "status": "ok",
+  "ord": 426,
+  "provning": "wine tasting",
+  "utdrag": "experience stay with us join us for a wine tasting or tour and enjoy the true taste of cyprus. book now",
+  "provningssida": "https://www.tsangarideswinery.com/who-we-are/",
+  "bokning": "book now"
+ },
+ "https://photiadesgroup.com/kyperounda/": {
+  "status": "ok",
+  "ord": 453
+ },
+ "https://linoswines.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://erimoudeswinery.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vlassideswinery.com/": {
+  "status": "ok",
+  "ord": 269
+ },
+ "https://michaelideswinery.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://makkaswinery.com.cy": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://oenouyi.wine": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.commandaria.wine/": {
+  "status": "ok",
+  "ord": 144,
+  "provning": "wine tasting",
+  "utdrag": "2011\" we are re-innovate our website.schedule your free wine tasting from mon - sat 10 a.m - 4 p.m groups and organised tours a",
+  "bokning": "reservation"
+ },
+ "https://argyrideswinery.com": {
+  "status": "ok",
+  "ord": 638,
+  "provning": "wine tastings",
+  "utdrag": "e invested in each vintage. read more signature wine tastings tasting and tours argyrides winery offers a limited num",
+  "provningssida": "https://argyrideswinery.com/wine-tasting-tours-argyrides-winery-cyprus/",
+  "bokning": "reservation"
+ },
+ "https://antoniadeswinery.com": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://aesambelis.com": {
+  "status": "ok",
+  "ord": 598,
+  "provning": "tasting tours",
+  "utdrag": "are available, and we do undertake to organize such events. tasting tours events receptions conferences winery visits discover our wi"
+ },
+ "https://reveccawinery.com": {
+  "status": "ok",
+  "ord": 600,
+  "provning": "tasting",
+  "utdrag": "tion shed, the cellar, and whatever work the season brings, tasting wines rarely bottled and seldom shared beyond the family. b",
+  "bokning": "reservation",
+  "pris": "~1 hour €10/pers."
+ },
+ "https://www.ezousa.com": {
+  "status": "ok",
+  "ord": 586,
+  "provning": "tastings",
+  "utdrag": "pe, vineyards, and philosophy behind ezousa through guided tastings and intimate winery experiences. from cellar visits to"
+ },
+ "https://avacasw.weebly.com": {
+  "status": "ok",
+  "ord": 286
+ },
+ "https://keo.com.cy": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.instagram.com/lagria_winery1991": {
+  "status": "andras"
+ },
+ "https://papaioannouwinery.com": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.hadjiantonas.com.cy": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.commandariakarseras.com": {
+  "status": "ok",
+  "ord": 41
+ },
+ "https://vounipanayiawinery.com": {
+  "status": "ok",
+  "ord": 6
+ },
+ "https://www.makarounaswinery.com": {
+  "status": "ok",
+  "ord": 118,
+  "provning": "wine tasting",
+  "utdrag": "ions. come visit us tuesday to friday, 10:00–15:00 – wine tasting and bites saturday, 11:00–17:00 – lunch, wine tasting an",
+  "bokning": "reservation"
+ },
+ "https://www.marathasawines.com/": {
+  "status": "ok",
+  "ord": 641,
+  "provning": "tastings",
+  "utdrag": "ence vouchers homepage visit us tours & tastings wine club private events our story our vineyards",
+  "provningssida": "https://www.marathasawines.com/wine-tours/",
+  "bokning": "reservation",
+  "pris": "now culture & wine €315 per person* marat"
+ },
+ "https://www.dafermouwinery.com": {
+  "status": "ok",
+  "ord": 346,
+  "provning": "wine tasting",
+  "utdrag": "ook a tasting events wines winery dafermou winery · lefkara wine tasting contact el ελληνικα en english menu close home events wines",
+  "provningssida": "https://www.dafermouwinery.com/en/visit/#book",
+  "bokning": "book now",
+  "pris": "e most of your visit. tasting experiences wine tasting from €7 per person 3–8 wine"
+ },
+ "https://www.fikardoswines.com.cy": {
+  "status": "ok",
+  "ord": 445,
+  "provning": "tasting",
+  "utdrag": "home book a tasting or tour history awards wines classic wines medi",
+  "provningssida": "https://www.fikardoswines.com.cy/paphos-wine-tour-and-tasting-bookings/",
+  "pris": "wine tasting six wines selected by the winemaker €10 per person wines"
+ },
+ "https://www.ekfraseis.com": {
+  "status": "ok",
+  "ord": 505,
+  "provning": "γευσιγνωσια",
+  "utdrag": "ξεναγηση στους αμπελωνες και το οινοποιειο 02 καθοδηγουμενη γευσιγνωσια 03 επιλογες διαρκειας απο 1 εως 3 ωρες δειτε τα πακετα επισ"
+ },
+ "https://www.nikolettino.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.sterna-winery.com": {
+  "status": "ok",
+  "ord": 592,
+  "provning": "tasting room",
+  "utdrag": "contact experiences museum the cave tasting room menu contact experiences museum",
+  "provningssida": "https://sterna-winery.com/experiences/tasting-room/#wines"
+ },
+ "https://www.theanamaconcept.com": {
+  "status": "ok",
+  "ord": 337,
+  "provning": "wine tastings",
+  "utdrag": "experiences ~ authentic hospitality wine tastings intimate tasting sessions",
+  "provningssida": "https://www.theanamaconcept.com/en/experiences-and-events#wine-tasting-experiences",
+  "bokning": "reservation"
+ },
+ "https://yiaskouriswines.net": {
+  "status": "ok",
+  "ord": 285,
+  "provning": "wine tastings",
+  "utdrag": "visit our vineyards wine tastings event hosting",
+  "provningssida": "https://yiaskouriswines.net/tasting-and-tours/"
+ },
+ "https://vasilikon.com": {
+  "status": "ok",
+  "ord": 351
+ },
+ "https://nicolaideswinery.com": {
+  "status": "ok",
+  "ord": 61
+ },
+ "https://ktimatheophanous.com.cy": {
+  "status": "ok",
+  "ord": 675,
+  "provning": "winery tour",
+  "utdrag": "toggle navigation home services & activities winery tour & tasting guided vineyard tour & tasting soultanina trail -",
+  "provningssida": "https://ktimatheophanous.com.cy/winerytour-tasting/en/"
+ },
+ "https://www.shoufas.com": {
+  "status": "ok",
+  "ord": 303
+ },
+ "https://www.kalamoswinery.com": {
+  "status": "ok",
+  "ord": 115
+ },
+ "https://www.lazarou.wine": {
+  "status": "ok",
+  "ord": 408
+ },
+ "https://zambartaswineries.com": {
+  "status": "ok",
+  "ord": 524,
+  "provning": "tastings",
+  "utdrag": "visit us tours & tastings private events wines our wines melusine comma",
+  "provningssida": "https://zambartaswineries.com/visit-us/",
+  "bokning": "reservation",
+  "pris": "emaker’s selection duration: 60-90 min charge: 20.00€ per person"
+ },
+ "https://www.nelionwinery.com": {
+  "status": "ok",
+  "ord": 1354,
+  "provning": "wine tastings",
+  "utdrag": "nelion winery | organic winery & wine tastings in paphos, cyprus",
+  "provningssida": "https://www.nelionwinery.com/booking-calendar/discovery-tasting",
+  "pris": "r vineyards and the different expressions of our winemaking €20 per person · availa",
+  "bokning": "reservation"
+ },
+ "https://www.mysteswinery.com": {
+  "status": "ok",
+  "ord": 218,
+  "provning": "wine tasting",
+  "utdrag": "“secrets” of wine. visitors have the opportunity to do some wine tasting while enjoying spectacular views of the valley."
+ },
+ "https://www.kolioswinery.com.cy": {
+  "status": "ok",
+  "ord": 332,
+  "provning": "wine tasting",
+  "utdrag": "ds, overlooking paphos from 3000 feet high. the wine tasting room the wine cellar wines age in oak barrels i"
+ },
+ "https://santairenewinery.com": {
+  "status": "ok",
+  "ord": 115
+ },
+ "https://www.ktimagerolemo.com": {
+  "status": "ok",
+  "ord": 546,
+  "provning": "wine tasting",
+  "utdrag": "zivania about us services wine tasting experiences weddings & private events wine brunching su",
+  "provningssida": "https://www.ktimagerolemo.com/wine-tastings-masterclasses/",
+  "bokning": "book now"
+ },
+ "https://www.chatzicharalampouswinery.com": {
+  "status": "ok",
+  "ord": 231
+ },
+ "https://tsiakkaswinery.com": {
+  "status": "ok",
+  "ord": 372
+ },
+ "https://www.christoudia.com": {
+  "status": "ok",
+  "ord": 713,
+  "provning": "tasting tour",
+  "utdrag": "the secrets of cyprus wines, while offering you a wonderful tasting tour to our specially designed facilities. discover the wonderfu",
+  "provningssida": "https://www.christoudia.com/wine-tours-tastings",
+  "bokning": "reservation",
+  "pris": "servation. wine tasting options wine tasting for 2 wines – € 5 per person wine tas"
+ },
+ "https://www.etkowines.com": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ }
+}

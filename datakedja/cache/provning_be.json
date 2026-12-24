@@ -1,0 +1,592 @@
+{
+ "http://%20https://www.sarments.be/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://http//:www.terresduval.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://domainedelabouhouille.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ww.cuveedesboscailles.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.boismarie.be": {
+  "status": "ok",
+  "ord": 582
+ },
+ "http://closdeszouaves.org": {
+  "status": "ok",
+  "ord": 818
+ },
+ "http://compagnonvignoblesaintdenis.wordpress.com": {
+  "status": "ok",
+  "ord": 276,
+  "provning": "degustation",
+  "utdrag": "st specialise dans l’approche pedagogique du vin : cours de degustation (initiation et perfectionnement), voyages, decouvertes de v"
+ },
+ "http://vinsdegenval.be": {
+  "status": "ok",
+  "ord": 6060,
+  "provning": "degustations",
+  "utdrag": ", qui concretise des mois de travail et annonce les futures degustations lors des aperos ou visites au vignoble. vous remarquerez"
+ },
+ "http://domainedeshetres.com": {
+  "status": "ok",
+  "ord": 428
+ },
+ "http://www.chateaudebioul.be": {
+  "status": "ok",
+  "ord": 1044,
+  "provning": "wine tastings",
+  "utdrag": "story of a unique place and their passion for wine. tours, wine tastings, picnics, private and professional events... each experienc",
+  "provningssida": "http://www.chateaudebioul.be/en_US/visites-et-degustations",
+  "bokning": "reservation"
+ },
+ "http://mes6terres@gmail.com": {
+  "status": "ok",
+  "ord": 132
+ },
+ "http://www.chapitre.vin/": {
+  "status": "ok",
+  "ord": 766
+ },
+ "http://www.beekborne.be": {
+  "status": "ok",
+  "ord": 578
+ },
+ "http://www.covae.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://lapommeraie.be": {
+  "status": "ok",
+  "ord": 455
+ },
+ "http://www.closdupontois.be": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://memovino.com": {
+  "status": "ok",
+  "ord": 407
+ },
+ "http://www.closdelafouchere.be": {
+  "status": "ok",
+  "ord": 797
+ },
+ "http://www.domaine-eclipse.be": {
+  "status": "ok",
+  "ord": 63
+ },
+ "http://www.coteaux-des-avelines.be": {
+  "status": "ok",
+  "ord": 363
+ },
+ "http://vivardent.be/vitioenotech/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.domainedelvie.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://septem-triones.com": {
+  "status": "ok",
+  "ord": 72,
+  "provning": "visites et degustations",
+  "utdrag": "eil l'origine le vignoble quelle taille faites-vous ? tarif visites et degustations newsletter contact presse plus use tab to navigate through",
+  "provningssida": "https://www.septem-triones.com/visites-et-degustations",
+  "pris": "tee du vignoble + degustation de plusieurs vins ( 2h30 ) : 35€/personne. de",
+  "bokning": "reservation"
+ },
+ "http://www.closdetemme.be": {
+  "status": "ok",
+  "ord": 396
+ },
+ "http://www.fr.chateaubonbaron.be/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainededoriemont.be/": {
+  "status": "ok",
+  "ord": 61,
+  "provning": "oenotourisme",
+  "utdrag": "top of page bienvenue le vignoble oenotourisme nos vins nous contacter mes adresses more use tab to naviga",
+  "provningssida": "https://www.domainededoriemont.be/oenotourisme",
+  "bokning": "sur rendez-vous"
+ },
+ "http://montdesanges.be": {
+  "status": "ok",
+  "ord": 449
+ },
+ "http://www.domainedelaportelette.be": {
+  "status": "ok",
+  "ord": 417
+ },
+ "http://www.chateaudebousval.be": {
+  "status": "ok",
+  "ord": 1261
+ },
+ "http://www.domainedelonguesault.be": {
+  "status": "ok",
+  "ord": 217,
+  "provning": "oenotourisme",
+  "utdrag": "anisation d'evenements teambulding, evenement d'entreprise, oenotourisme, rallye auto, visite privee... discutons-en suivez-nous :"
+ },
+ "http://www.domainedurydargent.com": {
+  "status": "ok",
+  "ord": 143,
+  "provning": "visites et degustations",
+  "utdrag": "18 ans ? oui non contactez-nous ventes, visites et degustations possibles toute l’annee sur rendez-vous prealable, par for",
+  "bokning": "sur rendez-vous"
+ },
+ "http://www.huizetimmermans.be": {
+  "status": "ok",
+  "ord": 312
+ },
+ "http://www.chateaudefumal.com": {
+  "status": "ok",
+  "ord": 476,
+  "provning": "degustation gratuite",
+  "utdrag": "l les actualites de votre vignoble belge tout accueil degustation gratuite & vente comptoir le samedi 5 decembre de 11h a 13h et de 15",
+  "provningssida": "https://www.chateaudefumal.com/project/degustation-gratuite-vente-comptoir-le-samedi-05-decembre-et-le-samedi-20-decembre-horaire-a-determiner/",
+  "bokning": "sur rendez-vous"
+ },
+ "http://www.coeurvigneron.com": {
+  "status": "ok",
+  "ord": 450,
+  "provning": "oenotourisme",
+  "utdrag": "ron c’est : une expertise unique en eco-oenotourisme la mise en valeur des domaines integres dans le"
+ },
+ "http://www.leclosdugermi.be": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.domaine-du-chenoy.com": {
+  "status": "ok",
+  "ord": 2856,
+  "provning": "visites et degustations",
+  "utdrag": "nisons au cœur du domaine du chenoy a emines, de nombreuses visites et degustations. sur reservation uniquement , nous vous accueillons par pe",
+  "provningssida": "https://www.domaine-du-chenoy.com/fr/visites-et-degustations-451",
+  "bokning": "reservation"
+ },
+ "http://www.levignobledoccarius.be": {
+  "status": "ok",
+  "ord": 21
+ },
+ "http://www.schorpion.be/": {
+  "status": "ok",
+  "ord": 116
+ },
+ "http://www.anobli.be": {
+  "status": "ok",
+  "ord": 8741
+ },
+ "http://www.chateaudhamont.be": {
+  "status": "ok",
+  "ord": 106,
+  "provning": "wijnproeverijen",
+  "utdrag": "ontdek als eerste onze exclusieve evenementen, wijnproeverijen, picknicks tussen de druivenranken, seizoensactiviteiten en"
+ },
+ "http://www.kitsberg.be": {
+  "status": "ok",
+  "ord": 965
+ },
+ "http://www.lesherosdelavigne.be": {
+  "status": "ok",
+  "ord": 513
+ },
+ "http://www.leditvin.wordpress.com": {
+  "status": "ok",
+  "ord": 705,
+  "provning": "degustation",
+  "utdrag": "ns. au programme : animations, concert, show et surtout... degustation du dit-vin ! retenez la date 🙂 en partenariat avec mar"
+ },
+ "http://www.optimbulles.be": {
+  "status": "ok",
+  "ord": 139
+ },
+ "http://www.vignobleboisdesdames.be": {
+  "status": "ok",
+  "ord": 478
+ },
+ "http://www.chateaudannevoie.be": {
+  "status": "ok",
+  "ord": 613,
+  "provning": "venez deguster",
+  "utdrag": "s, le chateau d’annevoie et un paysage naturel pittoresque. venez deguster le fruit de notre travail et decouvrez notre passion pour l"
+ },
+ "http://www.vignes.be": {
+  "status": "ok",
+  "ord": 519
+ },
+ "http://www.domaineweris.com": {
+  "status": "ok",
+  "ord": 240,
+  "provning": "wine tasting",
+  "utdrag": "we are a family who always had a love for wine making and wine tasting. instead of looking at others producing quality products,"
+ },
+ "http://www.vignobledumartinet.be": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.pietershofwijn.be": {
+  "status": "ok",
+  "ord": 177
+ },
+ "http://www.loperle.be": {
+  "status": "ok",
+  "ord": 1973
+ },
+ "http://www.domaine-w.be/": {
+  "status": "ok",
+  "ord": 697,
+  "provning": "degustation",
+  "utdrag": "se connecter inscription - visite & degustation (un dimanche par mois) decouvrez notre nouv"
+ },
+ "http://www.ozelevignoble.be": {
+  "status": "ok",
+  "ord": 356,
+  "provning": "deguster nos vins",
+  "utdrag": "e, c'est possible ! j'oze deguster nos vins un moment privilegie et chaleureux au coeur du vignoble",
+  "provningssida": "https://www.ozelevignoble.be/ateliers-de-degustation/",
+  "bokning": "reservation",
+  "pris": "par l'incontournable qwizz nombres de places limites prix : 65 € / personne reservat"
+ },
+ "http://www.vindegoffin.be": {
+  "status": "ok",
+  "ord": 17
+ },
+ "http://wwwvignobledesirault.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://coteauxdelince.be/": {
+  "status": "ok",
+  "ord": 305
+ },
+ "https://cruysem.be/": {
+  "status": "ok",
+  "ord": 615
+ },
+ "http://www.vignoblelepoirierduloup.be": {
+  "status": "ok",
+  "ord": 1595,
+  "provning": "visite de la cave",
+  "utdrag": "nsi que du ratafia (3 € pour tout verre supplementaire). la visite de la cave est precedee d'une visite du vignoble. la duree totale de l",
+  "pris": "u vignoble et de la cave. le prix de la visite est de 12 €/adulte; celle-ci co",
+  "bokning": "reserver"
+ },
+ "http://www.zwaeneberg.com": {
+  "status": "ok",
+  "ord": 239
+ },
+ "http://www.wijnkasteel.com": {
+  "status": "ok",
+  "ord": 264
+ },
+ "https://elenqvino.be/": {
+  "status": "ok",
+  "ord": 2478
+ },
+ "https://gudule-winery.brussels/": {
+  "status": "ok",
+  "ord": 1846,
+  "provning": "visite et degustation",
+  "utdrag": "navigation nos vins visite et degustation notre histoire nos points de vente"
+ },
+ "http://www.crutzberg.be/": {
+  "status": "ok",
+  "ord": 204
+ },
+ "https://leshautsdecorbie.be/node/1": {
+  "status": "ok",
+  "ord": 2414
+ },
+ "http://www.lafalize.com": {
+  "status": "ok",
+  "ord": 362
+ },
+ "http://www.vignobledebellefontaine.be": {
+  "status": "ok",
+  "ord": 436,
+  "provning": "degustation",
+  "utdrag": "dre visite et savourez notre savoir-faire unique lors d'une degustation inoubliable. reserver nos cuvees decouv",
+  "bokning": "reserver"
+ },
+ "https://sites.google.com/view/sentier74/home": {
+  "status": "andras"
+ },
+ "https://lesivseigneurs.com": {
+  "status": "ok",
+  "ord": 671
+ },
+ "https://wijndomein-aldeneyck.be/": {
+  "status": "ok",
+  "ord": 918
+ },
+ "https://www.chantdeole.be/": {
+  "status": "ok",
+  "ord": 683
+ },
+ "https://www.chappel.be/": {
+  "status": "ok",
+  "ord": 207
+ },
+ "http://www.vindupaysdeherve.be": {
+  "status": "ok",
+  "ord": 612,
+  "provning": "degustation",
+  "utdrag": "oire, terroir et savoir‐faire, la visite se termine par une degustation qui revele toute la personnalite de nos vins. boutiqu"
+ },
+ "https://www.clos-d-opleeuw.be": {
+  "status": "ok",
+  "ord": 372
+ },
+ "https://domainedequantole.be/": {
+  "status": "ok",
+  "ord": 650,
+  "provning": "degustations",
+  "utdrag": "03 — decouverte visites & degustations decouvrez notre vignoble,"
+ },
+ "https://www.closdargenteuil.be": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vindeliege.be": {
+  "status": "ok",
+  "ord": 395
+ },
+ "https://www.decaybergh.com/": {
+  "status": "ok",
+  "ord": 411
+ },
+ "https://www.deranker.be/": {
+  "status": "ok",
+  "ord": 492
+ },
+ "https://montepertini.be": {
+  "status": "ok",
+  "ord": 849
+ },
+ "http://www.villers-la-vigne.be": {
+  "status": "ok",
+  "ord": 1143,
+  "provning": "degustation",
+  "utdrag": "une visite guidee du vignoble et de son chai, suivie d'une degustation et ce, pendant toute l’annee. cette visite peut etre couple",
+  "bokning": "reserver"
+ },
+ "http://www.wijndomein-thilesna.be": {
+  "status": "ok",
+  "ord": 72
+ },
+ "https://www.domainedebiamont.be/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.domainedublanccaillou.be/": {
+  "status": "ok",
+  "ord": 479
+ },
+ "https://vinipeermontesi.be/": {
+  "status": "ok",
+  "ord": 224
+ },
+ "https://www.domainedemellemont.be": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domeincuvelier.be/": {
+  "status": "ok",
+  "ord": 37
+ },
+ "https://www.facebook.com/domainedegavre/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/domainedeglabais/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/domainedelafeuille": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/jadoulbruno/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/p/Clos-Lognay-61551351004444/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61589806104250&locale=nl_BE": {
+  "status": "andras"
+ },
+ "https://www.feromonto.be/": {
+  "status": "ok",
+  "ord": 45
+ },
+ "https://www.fleurdefranchimont.be/": {
+  "status": "ok",
+  "ord": 499,
+  "provning": "degustations",
+  "utdrag": "nnaitre ? nous organisons des visites de notre entrepot et degustations de nos produits !! n'hesitez pas a nous contacter. contact"
+ },
+ "https://www.closlesramiers.be": {
+  "status": "ok",
+  "ord": 3190,
+  "provning": "degustation sur",
+  "utdrag": "vrez les tresors viticoles au salon du vin. notre espace de degustation sur tongeren-borgloon est une experience unique proposee par l",
+  "provningssida": "https://www.closlesramiers.be/fr/salon-du-vin"
+ },
+ "https://www.domainevertmonts.be/": {
+  "status": "ok",
+  "ord": 615
+ },
+ "https://www.koudekot.be": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lavigneestbelle.com/": {
+  "status": "ok",
+  "ord": 106,
+  "provning": "venez deguster",
+  "utdrag": "vendredi 18 decembre 2026, venez deguster et decouvrir nos 4 cuvees directement a la cuverie entre 16"
+ },
+ "https://www.crompechine.be/": {
+  "status": "ok",
+  "ord": 612
+ },
+ "https://www.merulawines.com": {
+  "status": "ok",
+  "ord": 387
+ },
+ "https://www.diedrenoir.be": {
+  "status": "ok",
+  "ord": 631,
+  "provning": "degustation",
+  "utdrag": "te decouverte avec un bon cadeau. vignes · chai · degustation visite guidee une heure environ pour suivre le parcours d",
+  "provningssida": "https://www.diedrenoir.be/le-domaine/visiteguidee/",
+  "bokning": "reservation",
+  "pris": "environ 1 heure vignes, chai et degustation 18 € / personne trois cu"
+ },
+ "https://www.tourdetilice.be/en_GB": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vignoble3rois.be/": {
+  "status": "ok",
+  "ord": 789,
+  "provning": "degustations",
+  "utdrag": "es au domaine visites & ateliers visites du chai, degustations commentees et ateliers d’assemblage. reserver une visite",
+  "provningssida": "https://www.vignoble3rois.be/visites/",
+  "bokning": "reserver",
+  "pris": "nos formules choisissez votre visite 20 € par personne deco"
+ },
+ "http://www.vignobledeslacs.be": {
+  "status": "ok",
+  "ord": 911
+ },
+ "https://www.domainedelanglee.be": {
+  "status": "ok",
+  "ord": 230
+ },
+ "https://domainerocherbayard.be": {
+  "status": "ok",
+  "ord": 428
+ },
+ "https://www.wijndomein-ravenstein.be/nl/": {
+  "status": "ok",
+  "ord": 759
+ },
+ "https://domainebf.be/": {
+  "status": "ok",
+  "ord": 617
+ },
+ "https://www.wijndomeinwaes.be/": {
+  "status": "ok",
+  "ord": 506
+ },
+ "https://www.wijngoedthurholt.be": {
+  "status": "ok",
+  "ord": 386
+ },
+ "https://www.vignobledestempliers.be/vignobledestempliers.be": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.winetime.be": {
+  "status": "ok",
+  "ord": 504
+ },
+ "https://xxv.be/nl/wijndomein-vins-des-cinq/": {
+  "status": "ok",
+  "ord": 420
+ },
+ "https://www.strouvenbosch.be": {
+  "status": "ok",
+  "ord": 133,
+  "provning": "wijnproeverij",
+  "utdrag": "strouvenbosch | vergaderlocatie en wijnproeverij in voeren, limburg",
+  "provningssida": "https://www.strouvenbosch.be/wijnproeverij"
+ },
+ "https://www.holliguette.com": {
+  "status": "ok",
+  "ord": 560
+ },
+ "https://www.visittongeren-borgloon.be/wat-te-doen/fruitbeleving/haspengouwse-wijndomeinen/wijndomein-het-heuvels-wijnhuisje": {
+  "status": "ok",
+  "ord": 283
+ },
+ "https://www.warredal.be/faciliteiten/wijnbeleving": {
+  "status": "ok",
+  "ord": 880
+ },
+ "https://www.wijndomeinsassenbroek.be/winegrowers-garden": {
+  "status": "ok",
+  "ord": 556
+ },
+ "https://www.willems-david.be": {
+  "status": "ok",
+  "ord": 225
+ },
+ "https://www.chateaudeberlieren.be/": {
+  "status": "ok",
+  "ord": 410,
+  "provning": "degustation",
+  "utdrag": "aque dimanche en decembre 13h: visite - 14h a 16h degustation - c'est gratuit ;-) purete du fru"
+ },
+ "http://www.wijndomein-wideux.be": {
+  "status": "ok",
+  "ord": 287
+ },
+ "https://krayenberg.be/": {
+  "status": "ok",
+  "ord": 863
+ },
+ "http://www.wijndomein-vlijtingen.be": {
+  "status": "ok",
+  "ord": 725
+ },
+ "https://www.domeinmarsnil.be/wijndomein": {
+  "status": "ok",
+  "ord": 694
+ },
+ "https://www.mehaignoul.com/about-6": {
+  "status": "ok",
+  "ord": 792
+ },
+ "http://www.ruffus.be": {
+  "status": "ok",
+  "ord": 230
+ },
+ "https://www.gloirededuras.be": {
+  "status": "ok",
+  "ord": 725
+ },
+ "http://www.wijngildeborgloon.be": {
+  "status": "ok",
+  "ord": 322
+ }
+}

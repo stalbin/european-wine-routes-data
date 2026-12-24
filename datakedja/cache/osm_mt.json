@@ -1,0 +1,39 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:22:01Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 6122211819,
+  "lat": 35.9224657,
+  "lon": 14.4915287,
+  "tags": {
+    "craft": "winery",
+    "name": "Chalice Bar and Lounge"
+  }
+},
+{
+  "type": "way",
+  "id": 401797078,
+  "center": {
+    "lat": 35.8993261,
+    "lon": 14.4187524
+  },
+  "tags": {
+    "building": "farm_auxiliary",
+    "contact:email": "info@meridiana.com.mt",
+    "contact:phone": "+356 2141 3550",
+    "craft": "winery",
+    "name": "Meridiana Wine Estates",
+    "website": "http://meridiana.com.mt/"
+  }
+}
+
+  ]
+}

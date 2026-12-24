@@ -1,0 +1,292 @@
+[
+ {
+  "namn": "Mal Sv. Kliment",
+  "ort": "Ohrid (vingårdar i Klimeštani)",
+  "region": "Ohrid",
+  "land": "MK",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Provning under båttur på Ohridsjön, picknick i vingården (begränsat antal); boende vid vineriet möjligt",
+  "lat": 41.11702,
+  "lon": 20.801772,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ezimit Winery",
+  "ort": "Štip",
+  "region": "Ovče Pole/Štip",
+  "land": "MK",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Besök inom Iter Vitis-rutten",
+  "lat": 41.737472,
+  "lon": 22.193586,
+  "lage": "ort"
+ },
+ {
+  "namn": "Čiflik Winery",
+  "ort": "Bitola",
+  "region": "Pelagonija",
+  "land": "MK",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Besök och degustation",
+  "lat": 41.031601,
+  "lon": 21.330251,
+  "lage": "ort"
+ },
+ {
+  "namn": "Chateau Kamnik",
+  "ort": "Skopje",
+  "region": "Skopje",
+  "land": "MK",
+  "webb": "https://chateaukamnik.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Besök dag 1 på Iter Vitis-rutten",
+  "osm": "w476221803"
+ },
+ {
+  "namn": "Bovin Winery",
+  "ort": "Negotino",
+  "region": "Tikveš",
+  "land": "MK",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.thebudgetsavvytravelers.com/best-wineries-visit-povardarie-wine-region-macedonia/"
+  ],
+  "anmarkning": "Turer mån–fre, 10 EUR/person, provning extra; förhandsbokning obligatorisk (wine.tastings@bovin.com.mk)",
+  "lat": 41.49437,
+  "lon": 22.091515,
+  "lage": "namn"
+ },
+ {
+  "namn": "Eros Winery",
+  "ort": "Marena",
+  "region": "Tikveš",
+  "land": "MK",
+  "adress": "Marshal Tito 59, Marena",
+  "lat": 41.46666,
+  "lon": 22.03013,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.thebudgetsavvytravelers.com/best-wineries-visit-povardarie-wine-region-macedonia/"
+  ],
+  "anmarkning": "Källarprovning med vinmakarna; kontakta i förväg för att boka tid"
+ },
+ {
+  "namn": "GD Tikveš",
+  "ort": "Kavadarci",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "https://mk.gdtikveswinery.com",
+  "adress": "ул. Шишка бр.5, Кавадарци",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/goce-delchev-tikvesh-rosoman-gd-tikvesh/"
+  ],
+  "anmarkning": "Kyrilliskt: Гоце Делчев Тиквеш Росоман (ГД Тиквеш); Främst bulkvin för export",
+  "lat": 41.43328,
+  "lon": 22.012259,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kralica Marija (Queen Maria)",
+  "ort": "Demir Kapija",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "https://wineryqueenmaria.com/mk",
+  "adress": "Маршал Тито бр. 63, Демир Капија",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/kralica-marija-demir-kapija/",
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Kyrilliskt: Кралица Марија Демир Капија; Provning, middag och övernattning på vineriet enligt Iter Vitis-rutten",
+  "lat": 41.414207,
+  "lon": 22.233577,
+  "lage": "namn"
+ },
+ {
+  "namn": "Lazar Winery",
+  "ort": "Rosoman",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "https://www.lazarwinery.mk",
+  "adress": "1444 Росоман",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/lazar-rosoman/"
+  ],
+  "anmarkning": "Kyrilliskt: Лазар Росоман; Beskrivs som \"perfekt kombination för vinturism\" av tikveswineroute.com; vid Stobi/E75",
+  "osm": "w1503971063"
+ },
+ {
+  "namn": "Movino",
+  "ort": "Rosoman",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "https://www.movino.mk",
+  "adress": "Росоман",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/movino/"
+  ],
+  "anmarkning": "Kyrilliskt: Мовино; Främst bulkvin",
+  "lat": 41.516522,
+  "lon": 21.942301,
+  "lage": "adress"
+ },
+ {
+  "namn": "Popova Kula",
+  "ort": "Demir Kapija",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "http://www.popovakula.com.mk/",
+  "adress": "Булевар на виното бр. 1, Демир Капија 1442",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/popova-kula/"
+  ],
+  "anmarkning": "Kyrilliskt: Попова Кула; Vinhotell",
+  "lat": 41.410588,
+  "lon": 22.22627,
+  "lage": "namn"
+ },
+ {
+  "namn": "Stobi Winery",
+  "ort": "Gradsko",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "http://stobiwinery.mk",
+  "adress": "1420 Градско",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/stobi/",
+   "https://www.thebudgetsavvytravelers.com/best-wineries-visit-povardarie-wine-region-macedonia/"
+  ],
+  "anmarkning": "Kyrilliskt: Стоби; Guidad tur och provning; bokning obligatorisk för vinturer; restaurang öppen dagligen",
+  "osm": "w533757101"
+ },
+ {
+  "namn": "Tikveš",
+  "ort": "Kavadarci",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "https://www.tikves.com.mk",
+  "adress": "29 ноември 5, Кавадарци 1430",
+  "lat": 41.435504,
+  "lon": 22.000478,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/tikvesh/",
+   "https://itervitis.eu/north-macedonia-wine-route/",
+   "https://www.thebudgetsavvytravelers.com/best-wineries-visit-povardarie-wine-region-macedonia/"
+  ],
+  "anmarkning": "Kyrilliskt: Тиквеш; Guidad tur följd av restaurangmåltid; bokning rekommenderas"
+ },
+ {
+  "namn": "Vinarija Badi",
+  "ort": "Kavadarci",
+  "region": "Tikveš",
+  "land": "MK",
+  "adress": "Пере Тошев 3 1430 Кавадарци",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/badi-kavadarci/",
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Kyrilliskt: Бади Кавадарци; Unik provningstur enligt tikveswineroute.com; ekologiska viner",
+  "lat": 41.43328,
+  "lon": 22.012259,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Maksimilijan",
+  "ort": "Pepelište",
+  "region": "Tikveš",
+  "land": "MK",
+  "adress": "с. Пепелиште, Неготино",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/maksimilijan-negotino/"
+  ],
+  "anmarkning": "Kyrilliskt: Максимилијан Неготино; Liten familjevingård som erbjuder alternativ turism",
+  "lat": 41.518942,
+  "lon": 22.128355,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Naumčev",
+  "ort": "Kavadarci",
+  "region": "Tikveš",
+  "land": "MK",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Liten ekologisk vingård; provning ordnad i Kavadarci inom rutten",
+  "lat": 41.43328,
+  "lon": 22.012259,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Pivka",
+  "ort": "Negotino",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "http://www.winerypivka.com.mk",
+  "adress": "Индустриска зона бб 1440 Неготино",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/pivka-negotino/"
+  ],
+  "anmarkning": "Kyrilliskt: Пивка Неготино",
+  "lat": 41.484423,
+  "lon": 22.09059,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinarija Venec",
+  "ort": "Dolni Disan",
+  "region": "Tikveš",
+  "land": "MK",
+  "webb": "https://venec.mk",
+  "adress": "Дисан 1440 Долни Дисан",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://tikveswineroute.com/vinarii/venec-disan/",
+   "https://itervitis.eu/north-macedonia-wine-route/"
+  ],
+  "anmarkning": "Kyrilliskt: Венец Дисан; Besök ingår i Iter Vitis-rutten",
+  "lat": 41.392566,
+  "lon": 22.107363,
+  "lage": "adress"
+ }
+]

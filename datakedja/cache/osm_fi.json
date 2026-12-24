@@ -1,0 +1,471 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:17:06Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 773490422,
+  "lat": 61.2490306,
+  "lon": 24.3519768,
+  "tags": {
+    "addr:city": "Pälkäne",
+    "addr:housenumber": "270",
+    "addr:postcode": "36660",
+    "addr:street": "Hämeenlinnantie",
+    "craft": "winery",
+    "name": "Rönnvikin viinitila",
+    "operator": "Rönnvikin viinitila",
+    "tourism": "attraction",
+    "website": "https://www.ronnvik.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 1367725308,
+  "lat": 61.3251614,
+  "lon": 26.7542125,
+  "tags": {
+    "addr:city": "Mäntyharju",
+    "addr:housenumber": "118",
+    "addr:postcode": "52700",
+    "addr:street": "Pekkojärventie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Tyryn Viini",
+    "name:fi": "Tyryn Viini",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "operator": "Tyryn Viini Oy",
+    "phone": "+358 40 0752710",
+    "shop": "alcohol",
+    "website": "https://www.tyrynviini.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 2368183530,
+  "lat": 61.5979207,
+  "lon": 27.5287955,
+  "tags": {
+    "addr:city": "Mikkeli",
+    "addr:housenumber": "1640",
+    "addr:postcode": "52100",
+    "addr:street": "Anttolantie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Ollinmäen Viinitila",
+    "name:en": "Ollinmäki Winery",
+    "name:fi": "Ollinmäen Viinitila",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "operator": "Ollinmäen Viinitila",
+    "phone": "+358 40 0657275",
+    "shop": "alcohol",
+    "website": "https://www.ollinmaenviinitila.fi/ollinmaenviinitila/"
+  }
+},
+{
+  "type": "node",
+  "id": 2636985864,
+  "lat": 61.6257469,
+  "lon": 23.8817239,
+  "tags": {
+    "addr:city": "Tampere",
+    "addr:housenumber": "76",
+    "addr:postcode": "34240",
+    "addr:street": "Sääksniementie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "email": "info@teiskonviini.fi",
+    "name": "Teiskon Viini",
+    "opening_hours": "Th-Su 11:00-18:00; Mo-We off",
+    "operator": "Teiskon Viini",
+    "phone": "+358 40 721 7446",
+    "shop": "alcohol",
+    "website": "https://www.teiskonviini.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 3666883464,
+  "lat": 61.2959982,
+  "lon": 25.6825948,
+  "tags": {
+    "addr:city": "Kalkkinen",
+    "addr:housenumber": "12",
+    "addr:postcode": "17240",
+    "addr:street": "Siltatie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Viini- ja Puutarhatila Pihamaa",
+    "operator": "Viini- ja Puutarhatila Pihamaa",
+    "phone": "+358 50 5651212",
+    "shop": "alcohol",
+    "website": "https://viini-pihamaa.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 4592501042,
+  "lat": 60.2361447,
+  "lon": 23.8939312,
+  "tags": {
+    "addr:city": "Lohja",
+    "addr:housenumber": "138",
+    "addr:postcode": "08800",
+    "addr:street": "Pietiläntie",
+    "craft": "winery",
+    "name": "Ciderberg",
+    "phone": "+358 50 3712342",
+    "shop": "alcohol",
+    "website": "https://www.ciderberg.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 5082352044,
+  "lat": 61.1141721,
+  "lon": 24.3428906,
+  "tags": {
+    "addr:city": "Hattula",
+    "addr:housenumber": "12",
+    "addr:postcode": "14610",
+    "addr:street": "Viinitilantie",
+    "alt_name": "Lepaan viinitila",
+    "craft": "winery",
+    "drink:beer": "yes",
+    "drink:cider": "yes",
+    "drink:wine": "yes",
+    "facebook": "https://www.facebook.com/lepaanviinitila/",
+    "level": "0",
+    "name": "Lepaan viini- ja puutarhatila",
+    "operator": "Hämeen ammatti-instituutti",
+    "shop": "alcohol",
+    "start_date": "1995",
+    "website": "https://hami.fi/viinitila/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6007389977,
+  "lat": 61.2491833,
+  "lon": 24.3509271,
+  "tags": {
+    "addr:city": "Pälkäne",
+    "addr:housenumber": "270",
+    "addr:postcode": "36660",
+    "addr:street": "Hämeenlinnantie",
+    "craft": "winery",
+    "name": "Rönnvikin viinipuoti ja kahvila",
+    "operator": "Rönnvikin viinitila",
+    "shop": "alcohol",
+    "website": "https://www.ronnvik.com/palvelut-ja-tuotteet/viinipuoti-ja-kahvila/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345515403,
+  "lat": 60.2798893,
+  "lon": 22.3576177,
+  "tags": {
+    "addr:city": "Pargas",
+    "addr:housenumber": "255",
+    "addr:postcode": "21630",
+    "addr:street": "Tammiluoto",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Tammiluodon Viinitila",
+    "operator": "Tammiluodon Viinitila Oy",
+    "phone": "+358 40 0227298",
+    "shop": "alcohol",
+    "website": "https://tammiluoto.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345568803,
+  "lat": 60.9117299,
+  "lon": 25.6247638,
+  "tags": {
+    "addr:city": "Hollola",
+    "addr:housenumber": "65",
+    "addr:postcode": "15700",
+    "addr:street": "Rekolanpolku",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Ainoa Winery",
+    "name:en": "Ainoa Winery",
+    "name:fi": "Ainoa Winery",
+    "operator": "Ainoa Winery",
+    "phone": "+358 40 322 2959",
+    "shop": "alcohol",
+    "website": "https://ainoawinery.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345583678,
+  "lat": 61.2314986,
+  "lon": 22.6599153,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Mattilan Marjatila",
+    "name:fi": "Mattilan Marjatila",
+    "operator": "Mattilan Marjatila",
+    "phone": "+358 40 7552850",
+    "shop": "alcohol",
+    "website": "https://mattilanmarjatila.fi/viinitila/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345603575,
+  "lat": 61.2327003,
+  "lon": 26.0459032,
+  "tags": {
+    "addr:city": "Heinola",
+    "addr:housenumber": "35",
+    "addr:postcode": "18200",
+    "addr:street": "Työmiehentie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Viiniheila",
+    "operator": "Viiniheila",
+    "phone": "+358 10 2392399",
+    "shop": "alcohol",
+    "website": "https://www.heilan.fi/i/viinitila-ja-panimo/21/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345622494,
+  "lat": 61.8136177,
+  "lon": 22.1718650,
+  "tags": {
+    "addr:city": "Kankaanpää",
+    "addr:housenumber": "1005",
+    "addr:postcode": "38760",
+    "addr:street": "Venesjärventie",
+    "contact:facebook": "https://www.facebook.com/meggalaoy/",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Meggala Oy",
+    "operator": "Meggala Oy",
+    "shop": "alcohol",
+    "website": "https://viinitilameggala.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345661876,
+  "lat": 62.9805071,
+  "lon": 23.7581888,
+  "tags": {
+    "addr:city": "Alajärvi",
+    "addr:housenumber": "337",
+    "addr:postcode": "62900",
+    "addr:street": "Koskenvarrentie",
+    "contact:facebook": "https://www.facebook.com/punaisentuvanviinitila/",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Punaisen Tuvan Viinitila",
+    "name:fi": "Punaisen Tuvan Viinitila",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "operator": "Punaisen Tuvan Viinitila",
+    "phone": "+35865574540",
+    "shop": "alcohol",
+    "website": "https://www.punaisentuvanviinitila.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345681678,
+  "lat": 62.9027237,
+  "lon": 27.7949692,
+  "tags": {
+    "addr:city": "Kortejoki",
+    "addr:housenumber": "236",
+    "addr:postcode": "71130",
+    "addr:street": "Alahovintie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Alahovin viinitila",
+    "name:fi": "Alahovin viinitila",
+    "operator": "Alahovin viinitila",
+    "phone": "+358 17 3621129",
+    "shop": "alcohol",
+    "website": "https://alahovi.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345683116,
+  "lat": 61.8933880,
+  "lon": 25.3083824,
+  "tags": {
+    "addr:city": "Jämsä",
+    "addr:housenumber": "848",
+    "addr:postcode": "42100",
+    "addr:street": "Jyväskyläntie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Uusi-Yijälän Tila",
+    "name:fi": "Uusi-Yijälän Tila",
+    "operator": "Uusi-Yijälän Tila",
+    "phone": "+358 45 6511405",
+    "shop": "alcohol",
+    "website": "https://www.patapirtti.fi/viinitila-uusi-yijala-patapirtti-keski-suomi/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345702983,
+  "lat": 62.5635223,
+  "lon": 28.7906449,
+  "tags": {
+    "addr:city": "Heinävesi",
+    "addr:housenumber": "42",
+    "addr:postcode": "79850",
+    "addr:street": "Valamontie",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Valamon Viiniherman",
+    "name:fi": "Valamon Viiniherman",
+    "operator": "Valamon Viiniherman",
+    "phone": "+358 44 4259222",
+    "shop": "alcohol",
+    "website": "https://viiniherman.valamo.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 8345732117,
+  "lat": 62.6656026,
+  "lon": 30.9268953,
+  "tags": {
+    "addr:city": "Ilomantsi",
+    "addr:housenumber": "1",
+    "addr:postcode": "82900",
+    "addr:street": "Käymiskuja",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Hermannin Viinitila Oy",
+    "name:fi": "Hermannin Viinitila Oy",
+    "operator": "Hermannin Viinitila Oy",
+    "phone": "+358 20 7789230",
+    "shop": "alcohol",
+    "website": "https://hermannin.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 10727539644,
+  "lat": 60.1703916,
+  "lon": 22.9625264,
+  "tags": {
+    "addr:city": "Ylönkylä",
+    "addr:housenumber": "1008",
+    "addr:postcode": "25610",
+    "addr:street": "Kemiöntie",
+    "alcohol": "cider",
+    "craft": "winery",
+    "name": "Lepola Drinks",
+    "operator": "Lepola Drinks",
+    "phone": "+358 40 7250233",
+    "shop": "farm",
+    "website": "https://lepoladrinks.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 12147856670,
+  "lat": 60.1310298,
+  "lon": 23.5505971,
+  "tags": {
+    "addr:city": "Fiskars",
+    "addr:housenumber": "7",
+    "addr:postcode": "10470",
+    "addr:street": "Åkerraden",
+    "craft": "winery",
+    "email": "info@veitsitehdas.fi",
+    "name": "Noita Winery",
+    "operator": "Noita Winery",
+    "phone": "+358 43 201 0833",
+    "website": "https://www.noitawinery.fi/"
+  }
+},
+{
+  "type": "node",
+  "id": 12991275389,
+  "lat": 62.3311274,
+  "lon": 27.0966981,
+  "tags": {
+    "addr:housenumber": "522",
+    "addr:street": "Pieksämäentie",
+    "craft": "winery",
+    "name": "Vedenjakajan Viinitila",
+    "operator": "Vedenjakajan Viinitila Oy",
+    "phone": "+358 50 5124636",
+    "website": "https://www.anolakeskus.fi/"
+  }
+},
+{
+  "type": "way",
+  "id": 898009066,
+  "center": {
+    "lat": 61.8134056,
+    "lon": 22.1716428
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1032908567,
+  "center": {
+    "lat": 60.7313912,
+    "lon": 26.4296060
+  },
+  "tags": {
+    "addr:city": "Elimäki",
+    "addr:housenumber": "21",
+    "addr:postcode": "47200",
+    "addr:street": "Mustilantie",
+    "building": "retail",
+    "building:levels": "1",
+    "craft": "winery",
+    "description": "Mustila viini, myymälä",
+    "drink:wine": "retail",
+    "email": "mustila.viini@co.inet.fi",
+    "name": "Mustila Viini",
+    "name:fi": "Mustila Viini",
+    "name:sv": "Mustila Vin",
+    "operator": "Mustila Viini",
+    "phone": "+358 53777466",
+    "shop": "alcohol",
+    "website": "https://mustilaviini.fi/"
+  }
+},
+{
+  "type": "way",
+  "id": 1410952063,
+  "center": {
+    "lat": 61.8136354,
+    "lon": 22.1722968
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:19:06Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 7541703685,
+  "lat": 42.3870175,
+  "lon": 20.6476302,
+  "tags": {
+    "addr:housenumber": "150",
+    "addr:postcode": "21000",
+    "addr:street": "Vëllezërit Haradinaj",
+    "contact:email": "kosovawine@live.com",
+    "contact:phone": "+38349999901",
+    "contact:website": "https://kosova.wine",
+    "craft": "winery",
+    "name": "Kosova Wine",
+    "name:en": "Kosova Wine",
+    "name:sq": "Kosova Wine",
+    "opening_hours": "Mo-Sa 08:00-15:00",
+    "start_date": "2011",
+    "winery": "Kosova Wine"
+  }
+},
+{
+  "type": "node",
+  "id": 8551034808,
+  "lat": 42.3689655,
+  "lon": 20.6169875,
+  "tags": {
+    "craft": "winery",
+    "name": "Besa Wine"
+  }
+},
+{
+  "type": "node",
+  "id": 8551034891,
+  "lat": 42.3690805,
+  "lon": 20.6192774,
+  "tags": {
+    "craft": "winery",
+    "name": "Stone Castle"
+  }
+},
+{
+  "type": "node",
+  "id": 8551552306,
+  "lat": 42.4017284,
+  "lon": 20.6431540,
+  "tags": {
+    "craft": "winery",
+    "name": "ILLYRIAN Winery and Vineyards"
+  }
+},
+{
+  "type": "node",
+  "id": 8551562820,
+  "lat": 42.4023258,
+  "lon": 20.6435524,
+  "tags": {
+    "craft": "winery",
+    "name": "Eko Wine"
+  }
+},
+{
+  "type": "way",
+  "id": 275261271,
+  "center": {
+    "lat": 42.3669712,
+    "lon": 20.6155144
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Stone Castle Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1033230694,
+  "center": {
+    "lat": 42.3830921,
+    "lon": 20.6766627
+  },
+  "tags": {
+    "addr:city": "Hoçë e Madhe - Velika Hoča",
+    "addr:street": "Dejan Večević",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Winery Sveti Sava"
+  }
+},
+{
+  "type": "way",
+  "id": 1088420730,
+  "center": {
+    "lat": 42.5566053,
+    "lon": 21.4441178
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+}
+
+  ]
+}

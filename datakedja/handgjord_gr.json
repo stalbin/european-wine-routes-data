@@ -1,0 +1,5209 @@
+[
+ {
+  "namn": "Alpha Estate",
+  "ort": "Amyndeon",
+  "region": "Amyndeon",
+  "land": "GR",
+  "webb": "http://alpha-estate.com/",
+  "adress": "2ο χλμ. Αμυνταίου-Αγίου Παντελεήμονα, Τ.Κ. 53200, Αμύνταιο",
+  "lat": 40.694301,
+  "lon": 21.706478,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-alpha/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/alpha-estate/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΑΛΦΑ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min",
+  "osm": "w1021127025"
+ },
+ {
+  "namn": "Amoenos Vineyards",
+  "ort": "Amyndeon",
+  "region": "Amyndeon",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ampelones-amoinos/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΑΜΠΕΛΩΝΕΣ ΑΜΟIΝΟΣ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού"
+ },
+ {
+  "namn": "Domaine Karanika",
+  "ort": "Amyndeo",
+  "region": "Amyndeon",
+  "land": "GR",
+  "webb": "https://karanika.com/",
+  "adress": "Between the villages of Amyndeo, Vegora and Levea, at lake Vegoritis",
+  "lat": 40.658203,
+  "lon": 21.706817,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karanika.com/contact/",
+   "https://gastronomytours.com/tours/domaine-karanika/"
+  ],
+  "anmarkning": "Besök, vingårdstur och provning; förbokning krävs; mousserande viner, ekologiskt/biodynamiskt; koordinat från gastronomytours; gastronomytours-adress: 2nd km. Lebaia-Vegora, Amyntaio, 532 00 Florina",
+  "osm": "w446824784"
+ },
+ {
+  "namn": "Kir-Yianni Estate (Amyndeon)",
+  "ort": "Agios Panteleimonas",
+  "region": "Amyndeon",
+  "land": "GR",
+  "webb": "http://www.kiryianni.gr/",
+  "adress": "Άγιος Παντελεήμων, ΤΚ 53200",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-kyr-gianni-amynteo/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΚΥΡ ΓΙΑΝΝΗ ΑΜΥΝΤΑΙΟ; Besök (ENOAB): Τα Οινοποιεία δέχονται επισκέψεις κατόπιν ραντεβού",
+  "osm": "n9797265812"
+ },
+ {
+  "namn": "Vegoritis Winery",
+  "ort": "Agios Panteleimonas",
+  "region": "Amyndeon",
+  "land": "GR",
+  "webb": "https://vegoritis.com/",
+  "adress": "Μπόσκος Χρήστος και ΣΙΑ, Αγ. Παντελεήμονας 532 00, Αμύνταιο",
+  "lat": 40.733949,
+  "lon": 21.739174,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vegoritis.com/episkepseis/",
+   "https://gastronomytours.com/tours/vegoritis-winery/"
+  ],
+  "anmarkning": "Öppet mån-lör 10:00-16:00, sön efter kontakt; guidning, provning, försäljning; grupper >5 bokas; tel +30 2386061120, 6946508512; Grekiska: Βεγορίτις; koordinat från gastronomytours",
+  "osm": "n13322961332"
+ },
+ {
+  "namn": "Danaon Wines",
+  "ort": "Argos",
+  "region": "Argolida",
+  "land": "GR",
+  "webb": "http://danaonwines.gr/",
+  "adress": "212 00, Argos, Argolida, Greece",
+  "lat": 37.6614,
+  "lon": 22.711,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "http://danaonwines.gr/",
+   "http://danaonwines.gr/contact"
+  ],
+  "anmarkning": "ΔΑΝΑΩΝ ΓΗ. Tel +30 27510 24908. Inget om besök på sajten. Koordinater från kartinbäddning.",
+  "osm": "n9860611343"
+ },
+ {
+  "namn": "Kontovrakis Winery",
+  "ort": "Kranidi",
+  "region": "Argolida",
+  "land": "GR",
+  "webb": "https://ktimakontovraki.gr/",
+  "adress": "Κρανίδι Αργολίδος 21300",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktimakontovraki.gr/"
+  ],
+  "anmarkning": "Κτήμα Κοντοβράκη, sorten Rokaniaris. Tel +30 27540 29444, mob +30 697 712 1381. Ingen besöksinfo på startsidan.",
+  "lat": 37.380537,
+  "lon": 23.160139,
+  "lage": "adress"
+ },
+ {
+  "namn": "Jima Winery",
+  "ort": "Kalamodia (Arta)",
+  "region": "Arta (Epirus)",
+  "land": "GR",
+  "webb": "https://jimawinery.com/",
+  "adress": "Επαρ.Οδ. Σαλαώρας - Αγίας Παρασκευής 88, Καλομόδια 471 00",
+  "lat": 39.0974532,
+  "lon": 20.9811436,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://jimawinery.com/visit/",
+   "https://gastronomytours.com/tours/jima-winery/"
+  ],
+  "anmarkning": "Guidade turer (vingård vid Amvrakikos-viken, även Konitsa- och Zitsa-turer) efter bokning tel +30 2681098029, +30 6948002255; adress/koordinat från gastronomytours"
+ },
+ {
+  "namn": "Lamprakis Winery",
+  "ort": "Kounies (Tzoumerka)",
+  "region": "Arta (Epirus)",
+  "land": "GR",
+  "adress": "Κούνιες, Ράμιας 12, Άρτα 47100",
+  "lat": 39.40128011312433,
+  "lon": 21.083078463085936,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/item/oinopoieio-lampraki-arta/"
+  ],
+  "anmarkning": "Lokalbor besöker vingården (GGG); tel 6977 537493; Grekiska: Λαμπράκη Οινοποιείο"
+ },
+ {
+  "namn": "Zeyki (Taverna-Oinopoieio Zeyki)",
+  "ort": "Vathykampos",
+  "region": "Arta (Epirus)",
+  "land": "GR",
+  "webb": "http://www.zeyki.gr/",
+  "adress": "Βαθύκαμπο Άρτας",
+  "lat": 39.34844601741319,
+  "lon": 21.047301344964573,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/item/taverna-oinopoieio-farma-zeyki-arta/"
+  ],
+  "anmarkning": "Gård, liten vingård och taverna vid Arachthos-floden, egna viner (GGG); zeyki.gr svarade inte; Grekiska: Ζεύκι"
+ },
+ {
+  "namn": "Domaine Hatzimichalis",
+  "ort": "Atalanti",
+  "region": "Atalanti (Fthiotida)",
+  "land": "GR",
+  "webb": "https://www.hatzimichalis.com/",
+  "adress": "Houlevena, Atalanti, Greece 352 00",
+  "lat": 38.6731,
+  "lon": 23.02265,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hatzimichalis.com/en/contact",
+   "https://winesofgreece.org/wineries/hatzimichalis-atalanti/",
+   "https://gastronomytours.com/tours/domaine-hatzimichalis/"
+  ],
+  "anmarkning": "Winery tour, vineyards tour (min 6 - max 12 pers), wine tasting; besökstider mån-fre 08:30-15:00, lör-sön 09:00-17:00; tel +30 22330 23172, +30 6937842366; Grekiska: Κτήμα Χατζημιχάλη; koordinat från gastronomytours; gastronomytours-adress: 2nd km Atalanti- Livanaton Provincial Road, 352 00 Atalanti"
+ },
+ {
+  "namn": "Ktima Papoutsi",
+  "ort": "Atalanti",
+  "region": "Atalanti (Fthiotida)",
+  "land": "GR",
+  "webb": "https://ktimapapoutsi.gr/",
+  "adress": "Οινοποιείο: 2° χλμ επαρχ. οδού Αταλάντης – Λιβανατών; Γραφεία: Οδυσσέα Ανδρούτσου 10, 35200 Αταλάντη",
+  "lat": 38.6680625,
+  "lon": 23.0096875,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktimapapoutsi.gr/",
+   "https://gastronomytours.com/tours/ktima-papoutsi/"
+  ],
+  "anmarkning": "Ekologiska viner; tel +30 6977097728, +30 2233022508; besök/provning via gastronomytours; Grekiska: Κτήμα Παπούτση"
+ },
+ {
+  "namn": "Allagiannis Winery",
+  "ort": "Paiania",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.allagiannis.gr",
+  "adress": "27th km Paianias – Markopoulou Ave.",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/allagiannis/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)",
+  "lat": 37.953712,
+  "lon": 23.852393,
+  "lage": "ort"
+ },
+ {
+  "namn": "Anastasia Fragou",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.fragouwines.gr",
+  "adress": "Marathonos Av. & Makedonomachon",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/anastasia-fragou/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)",
+  "lat": 41.084577,
+  "lon": 23.551475,
+  "lage": "adress"
+ },
+ {
+  "namn": "Angelou Wines",
+  "ort": "Keratea",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.angelou-wines.gr",
+  "adress": "3 Athinas str. 19001  Keratea",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/angelou-wines/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)",
+  "lat": 37.808382,
+  "lon": 23.977666,
+  "lage": "ort"
+ },
+ {
+  "namn": "Aoton Winery",
+  "ort": "Peania",
+  "region": "Attica",
+  "land": "GR",
+  "adress": "Ioannou Chatzikiriakou 13, Peania, 190 02, Attica",
+  "lat": 37.9519302,
+  "lon": 23.84769119,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/aoton-winery/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Bassis Estate",
+  "ort": "Athens",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.bassiswines.gr",
+  "adress": "50 km Athens – Lamia",
+  "lat": 38.28410909,
+  "lon": 23.6761218,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/bassis-estate/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Cecrops Wines",
+  "ort": "Koropi",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://cecropswines.gr",
+  "adress": "Spirou Dima 8, Koropi Attiki, 19400",
+  "lat": 37.90188229,
+  "lon": 23.87458679,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/cecrops-wines/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Chateau Kaniaris",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://chateaukaniaris.com",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/chateau-kaniaris/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Davaris Estate",
+  "ort": "Koropi",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://davarisestate.com",
+  "adress": "Agioi Asomatoi, 19400 Koropi, Attica",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/davaris-estate/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:",
+  "lat": 37.907128,
+  "lon": 23.855874,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domaine Papagiannakos",
+  "ort": "Pousi",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://papagiannakos.gr",
+  "adress": "Pousi – Kalogeri, 19 003",
+  "lat": 37.90461129,
+  "lon": 23.9834527,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/domaine-papagiannakos/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "EADP (Agricultural University of Athens winery)",
+  "ort": "Athens",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://etaireia.aua.gr",
+  "adress": "Iera Odos 75, Athens",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/eadp/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:; universitetets vinproduktion",
+  "lat": 37.983132,
+  "lon": 23.703881,
+  "lage": "adress"
+ },
+ {
+  "namn": "Georga's Family",
+  "ort": "Spata",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.geowines.gr",
+  "adress": "6, R. Feraiou, Spata, GR-190 04",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/georgas-family/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Website:",
+  "lat": 37.9614,
+  "lon": 23.915915,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gikas Winery",
+  "ort": "Spata",
+  "region": "Attica",
+  "land": "GR",
+  "adress": "Kiafas Avenue, Spata Athens, Attica",
+  "lat": 37.96654771,
+  "lon": 23.92831921,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/gikas-winery/",
+   "https://www.winedering.com/winery-gikas-winery_d3893"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Källan: The winery is open to visitors who would like to taste or buy Gikas wines every weekday, as well as on weekends by appointment.; Tel: +302106634595 | Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Kellari Papachristou",
+  "ort": "Palini",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.kellari.gr",
+  "adress": "Spaton Av. 16th kil. Palini, 15351",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/kellari-papachristou/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Källan: The winery is open upon reservation for tours and tastings.; Tel: Email:",
+  "lat": 38.003968,
+  "lon": 23.881085,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kokotos Estate",
+  "ort": "Stamata",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://kokotosestate.gr",
+  "adress": "Stamata 14575, Attiki",
+  "lat": 38.12311249,
+  "lon": 23.89178749,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/kokotos-estate/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:"
+ },
+ {
+  "namn": "Ktima Evinos",
+  "ort": "Spata",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://evinoswines.gr",
+  "adress": "2nd km of Spata Artemis, Spata 19004",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/ktima-evinos/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: :",
+  "lat": 37.9614,
+  "lon": 23.915915,
+  "lage": "ort"
+ },
+ {
+  "namn": "Liepouris Winery",
+  "ort": "Keratea",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://liepouriswines.gr",
+  "adress": "Athinon Souniou 113, Keratea 190 01, Athens",
+  "lat": 37.8048172,
+  "lon": 23.9862408,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/liepouris/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Källan: At the same time, the first wines are bottled and the tasting room is set up."
+ },
+ {
+  "namn": "Marko",
+  "ort": "Markopoulo",
+  "region": "Attica",
+  "land": "GR",
+  "adress": "I. Prifti 2, Markopoulo",
+  "lat": 37.8838288,
+  "lon": 23.92700729,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/marko/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Facebook:"
+ },
+ {
+  "namn": "Markou Vineyards",
+  "ort": "Markopoulo",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.markouvineyards.gr",
+  "adress": "1o km of Markopoulou Ave., Peania 19002",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/markou-vineyards/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)",
+  "lat": 37.882831,
+  "lon": 23.932345,
+  "lage": "ort"
+ },
+ {
+  "namn": "Matsa Estate",
+  "ort": "Leontari",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.roxanematsaestate.com",
+  "adress": "Leontariou 61, Leontari 153 51",
+  "lat": 37.98665909,
+  "lon": 23.8632147,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/matsa-estate/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:"
+ },
+ {
+  "namn": "Mylonas Winery",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.mylonas-wines.gr",
+  "adress": "Ippokratous 3",
+  "lat": 37.810757,
+  "lon": 23.97526099,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/mylonas-winery/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Nikolakopoulos Winery",
+  "ort": "Lavrio",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.nikolakopoulos.com.gr",
+  "adress": "Lavriou Av. 20, Glyka Nera",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/nikolakopoulos/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:",
+  "lat": 37.988149,
+  "lon": 23.850441,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nikolou Winery",
+  "region": "Attica",
+  "land": "GR",
+  "adress": "Nikolaou Ntouni 8",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/nikolou-winery/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Panagiotou Winery",
+  "ort": "Markopoulo",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://panagiotouwinery.gr",
+  "adress": "Hasioti 7, Markopoulo, Attica, 19003",
+  "lat": 37.88414039,
+  "lon": 23.9282861,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/panagiotou-winery/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:"
+ },
+ {
+  "namn": "Papagiannis Winery",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://papagianniswinery.gr",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/papagiannis/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Pyrgos Petreza",
+  "ort": "Spata",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://pyrgospetreza.gr",
+  "adress": "3rd klm Spata – Pikermi / PO 112, 19004 Spata",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/pyrgos-petreza/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Källan: An affair and a small scale production, which we share with select friends and visitors –but we do not distribute massively in the market.; Tel: Email:",
+  "lat": 37.9614,
+  "lon": 23.915915,
+  "lage": "ort"
+ },
+ {
+  "namn": "Sinis Wines",
+  "ort": "Keratea",
+  "region": "Attica",
+  "land": "GR",
+  "adress": "8 Kekropos Street, 19001 Keratea",
+  "lat": 37.80840589,
+  "lon": 23.9720504,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/sinis-wines/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Contact"
+ },
+ {
+  "namn": "Sokos",
+  "ort": "Erythres",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://sokoswines.gr",
+  "adress": "Ag. Dimitriou, 19008 Erythres",
+  "lat": 38.2249563,
+  "lon": 23.31883979,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/sokos/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:"
+ },
+ {
+  "namn": "Tsouris Wines",
+  "ort": "Spata",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.tsouriswinery.gr",
+  "adress": "Ploutarchou 14, Spata 190 04",
+  "lat": 37.96359679,
+  "lon": 23.91189449,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/tsouris-wines/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA); Tel: Email:"
+ },
+ {
+  "namn": "Zeginis Winery",
+  "region": "Attica",
+  "land": "GR",
+  "webb": "https://www.zeginiswinery.com",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winemakersofattica.com/en/member/zeginis-winery/"
+  ],
+  "anmarkning": "Medlem i Winemakers of Attica (ENOAA)"
+ },
+ {
+  "namn": "Vourvoukeli Estate",
+  "ort": "Avdira",
+  "region": "Avdira (Thrace)",
+  "land": "GR",
+  "webb": "https://vourvoukeli.gr/",
+  "adress": "Άβδηρα, 20ο χλμ. Ξάνθης-Αβδήρων",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vourvoukeli.gr/"
+  ],
+  "anmarkning": "'Το επισκέψιμο οινοποιείο μας'; vintage shop (äldre årgångar säljs direkt på vingården); tel 0030 25410 51580, 25410 51937; Grekiska: Κτήμα Βουρβουκέλη",
+  "lat": 40.981556,
+  "lon": 24.951537,
+  "lage": "ort"
+ },
+ {
+  "namn": "Akrathos Newlands Winery",
+  "ort": "Chalkidiki (Mt Athos area)",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/akrathos-newlands-winery/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: Akrathos Newlands Winery; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan",
+  "lat": 40.330993,
+  "lon": 23.362172,
+  "lage": "ort"
+ },
+ {
+  "namn": "Athytos Gaia",
+  "ort": "Afytos",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://afytaiongaia.weebly.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Besök och provning efter bokning (visitsithonia); ekologiskt sedan 2012; tel +306932232737",
+  "lat": 40.098884,
+  "lon": 23.436445,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domaine Agrovision",
+  "ort": "Ierissos",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://agrovision-dk.gr/",
+  "adress": "Ξηροπόταμος, Ιερισσός Χαλκιδικής 630 75",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://agrovision-dk.gr/oinotourismos-ktima/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Guidad tur i produktion och provning; bokning i förväg krävs; tel +30 23770 23122",
+  "lat": 40.398931,
+  "lon": 23.881649,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domaine Claudia Papayianni",
+  "ort": "Arnaia",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://cp-domaine.gr/",
+  "adress": "63074 Arnaia, Chalkidiki",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/",
+   "https://cp-domaine.gr/"
+  ],
+  "anmarkning": "Visitsithonia anger guidade turer; OBS domänen cp-domaine.gr är till salu (sajt nere) – verksamheten kan ha upphört; tel +302372023120",
+  "lat": 40.503246,
+  "lon": 23.590558,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domaine Porto Carras",
+  "ort": "Neos Marmaras, Chalkidiki",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "http://www.portocarraswines.gr/",
+  "adress": "Νέος Μαρμαράς, Χαλκιδικής",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-porto-karras/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΠΟΡΤΟ ΚΑΡΡΑΣ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan",
+  "lat": 40.091561,
+  "lon": 23.787106,
+  "lage": "adress"
+ },
+ {
+  "namn": "Konstantara Wines",
+  "ort": "Nea Propontida (Portaria)",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://www.konstantarawines.com/",
+  "adress": "Οινοποιείο Κωνσταντάρα, Πορταριά, Χαλκιδική Τ.Κ. 63200 Νέα Μουδανιά",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.konstantarawines.com/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Besök efter bokning (visitsithonia); ekologiskt; tel +30 23737 71092",
+  "lat": 40.314076,
+  "lon": 23.180478,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ktima Iatridi",
+  "ort": "Lakkoma",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://ktima-iatridi.gr/",
+  "adress": "Lakkoma 630 80",
+  "lat": 40.390389,
+  "lon": 23.057028,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktima-iatridi.gr/contact",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Enligt visitsithonia: besök i vingårdarna och matparning; tel (+30) 698 770 7549; koordinat från kartpin på egen kontaktsida; Grekiska: Κτήμα Ιατρίδη"
+ },
+ {
+  "namn": "Ktima Koutsoumpakis",
+  "ort": "Nea Kallikratia",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://koutsoumpakis.gr/",
+  "adress": "Νέα Καλλικράτεια Χαλκιδικής",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://koutsoumpakis.gr/contact-us/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Besök efter bokning (visitsithonia); 'wine garage' mikrovingård; tel 6974905518",
+  "lat": 40.311957,
+  "lon": 23.066469,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ktima Papathanasiou",
+  "ort": "Ormylia",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://ktimapapathanasiou.gr/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktimapapathanasiou.gr/en/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "tel +302310307847; ingen besöksinfo hittad",
+  "lat": 40.292891,
+  "lon": 23.54437,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ktima Tarazas",
+  "ort": "Megali Panagia",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://tarazas.gr/",
+  "adress": "Μεγάλη Παναγιά Χαλκιδικής, τ.κ. 63076",
+  "lat": 40.432358,
+  "lon": 23.6738557,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://tarazas.gr/",
+   "https://tarazas.gr/contact/",
+   "https://gastronomytours.com/tours/ktima-tarazas/"
+  ],
+  "anmarkning": "Besöksvingård med provningssal 250 m2; vinbutik; tel 2372032157, 6944964564; Grekiska: Κτήμα Ταραζάς"
+ },
+ {
+  "namn": "Livadiotis Estate",
+  "ort": "Marathousa",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://ktima-livadioti.gr/",
+  "adress": "Μαραθούσσα 570 12",
+  "lat": 40.5561099,
+  "lon": 23.4655472,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/livadioti-estate/",
+   "https://ktima-livadioti.gr/el/homepage"
+  ],
+  "anmarkning": "Besöksvänlig vingård sedan 2008; tur och provning 1 h via gastronomytours; Grekiska: Κτήμα Λιβαδιώτη; egen sajt: besöksvingård (2008), guidningar, evenemang/bröllop; tel 2371095455"
+ },
+ {
+  "namn": "Oinos Grigoriadi",
+  "ort": "Nea Silata",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://oinosgrigoriadi.gr/",
+  "adress": "Ν. Σίλατα, Χαλκιδικής, Τ.Κ 63080",
+  "lat": 40.34054418801611,
+  "lon": 23.124651891356365,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://oinosgrigoriadi.gr/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Besök efter bokning (visitsithonia); ekologiska viner; tel +306936521018"
+ },
+ {
+  "namn": "Petralona Winery (Petra Wine)",
+  "ort": "Petralona",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://petrawine.gr/",
+  "adress": "Δρόμος Τρίγλιας/Πετραλώνων, ca 500 m från byns infart",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://petrawine.gr/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Ekologiska viner/gård; tel (+30) 23730 71463, 6944 787637; Grekiska: Οινοποιείο Πετραλώνων; finns i OSM",
+  "osm": "w303728761"
+ },
+ {
+  "namn": "Tsantali (Agios Pavlos)",
+  "ort": "Agios Pavlos, Chalkidiki",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://www.tsantali.com/",
+  "adress": "Άγιος Παύλος, Χαλκιδικής",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/tsantalis/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΤΣΑΝΤΑΛΗΣ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan",
+  "lat": 40.314989,
+  "lon": 24.014976,
+  "lage": "namn"
+ },
+ {
+  "namn": "Tzikas Family Winery",
+  "ort": "Kassandreia",
+  "region": "Chalkidiki",
+  "land": "GR",
+  "webb": "https://www.tzikaswinery.gr/",
+  "adress": "1ο χλμ. Κασσανδρεία – Σίβηρη, Κασσανδρεία, Χαλκιδική, 63077",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.tzikaswinery.gr/",
+   "https://www.tzikaswinery.gr/contact/"
+  ],
+  "anmarkning": "Besöksvingård med guidning; apr-okt dagligen 10:00-20:00, nov-mar endast efter bokning; tel +306979002016, +302374025353; Grekiska: Κτήμα Τζήκα",
+  "lat": 40.020088,
+  "lon": 23.393903,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ariousios Winery",
+  "ort": "Egrigoros (Volissos)",
+  "region": "Chios",
+  "land": "GR",
+  "webb": "https://ariousios.gr/",
+  "adress": "Θέση Σοφού, Εγρηγόρος, 821 03 Βολισσός, Χίος",
+  "lat": 38.363876,
+  "lon": 26.13736,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://ariousios.gr/el/",
+   "https://ariousios.gr/el/epikoinonia"
+  ],
+  "anmarkning": "ΑΡΙΟΥΣΙΟΣ Α.Ε. 'Επισκέψιμο Οινοποιείο' sedan 2016; guidning, källare, provning (efter överenskommelse). Öppet juli-aug 11:00-15:00; från 1 sept endast grupper efter bokning. Tel 2271095815. Koordinater från kartan på kontaktsidan."
+ },
+ {
+  "namn": "Ambelonas Corfu",
+  "ort": "Karoumpatika",
+  "region": "Corfu",
+  "land": "GR",
+  "webb": "https://ambelonas-corfu.gr/",
+  "adress": "Karoumpatika, 49100",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://ambelonas-corfu.gr/"
+  ],
+  "anmarkning": "Gård med vin från egna druvor, restaurang med lokala rätter och gårdens vin, Shared Wine Tasting, matlagningskurser, liten butik; bokning. Restaurang: mån–lör 12–15 (1 mar–31 maj), sön 13–16:30, tis–fre 19–22:30 (1 maj–31 okt); provning av vin och lokala produkter måndagar 10:00. Tel +30 69 321 58 888.",
+  "lat": 39.606218,
+  "lon": 19.851143,
+  "lage": "namn"
+ },
+ {
+  "namn": "Grammenos Family Winery",
+  "ort": "Aerostato, Sinarades",
+  "region": "Corfu",
+  "land": "GR",
+  "webb": "https://grammenosfamily-wines.com/",
+  "adress": "Αερόστατο Σιναράδες Κέρκυρα",
+  "lat": 39.565235267892724,
+  "lon": 19.83609287573902,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://grammenosfamily-wines.com/",
+   "https://grammenosfamily-wines.com/index.php?route=information/contact"
+  ],
+  "anmarkning": "'Σας περιμένουμε για ξενάγηση στους χώρους του Οινοποιείου μας' (rundtur i vineriet). Tel 2661054484. Utsikt över Agios Gordios. Koordinater från kartinbäddning på kontaktsidan."
+ },
+ {
+  "namn": "Nicoluzo",
+  "ort": "Ano Korakiana",
+  "region": "Corfu",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "lat": 39.70893646186528,
+  "lon": 19.798157215118408,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/ionian/corfu/eat-drink/wineries/ano-korakiana/nicoluzo/"
+  ],
+  "anmarkning": "Vingård med inhemska korfiotiska sorter (greeka). Ingen besöksinfo. Koordinater från greeka.com."
+ },
+ {
+  "namn": "Pontiglio Winery",
+  "ort": "Kaboulia, Neochori (Lefkimmi)",
+  "region": "Corfu",
+  "land": "GR",
+  "webb": "https://pontiglio.gr/",
+  "adress": "Kaboulia Neohoriou Lefkimmi 49080",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://pontiglio.gr/"
+  ],
+  "anmarkning": "Guidade turer för små grupper med provning och snacks, vinmuseum; bokning via sajten. Säsong 1/4–31/10, alla dagar utom sön och mån 08–16. Tel +30 266 20 22 866, +30 697 97 66 006.",
+  "osm": "n12118423976"
+ },
+ {
+  "namn": "Theotoky Estate",
+  "ort": "Corfu",
+  "region": "Corfu",
+  "land": "GR",
+  "webb": "https://www.theotoky.gr/",
+  "adress": "Ropa Valley, 49100",
+  "lat": 39.627953,
+  "lon": 19.786345,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-theotoky-estate_d3875",
+   "https://www.theotoky.gr/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Redan känd; sajten har 'Wine tasting'. Tel +30 6945 593016."
+ },
+ {
+  "namn": "Boubas wines",
+  "ort": "Corinth",
+  "region": "Corinthia",
+  "land": "GR",
+  "lat": 37.793785,
+  "lon": 22.800394,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-boubas-wines_d7189"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Domaine Gioulis",
+  "ort": "Klimenti",
+  "region": "Corinthia (Klimenti/Stymfalia)",
+  "land": "GR",
+  "webb": "https://www.domainegioulis.gr/",
+  "adress": "Winery: Klimenti, Korinthos, GR 200 17",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.domainegioulis.gr/",
+   "https://www.domainegioulis.gr/history.html",
+   "https://www.domainegioulis.gr/contact.html"
+  ],
+  "anmarkning": "Vandring i vingårdarna, vineritur och provning efter förfrågan, vardagar och helger. Tel +30 27420 33223, mob +30 697 373 5401. Ovanför Stymfaliasjön, PGI Klimenti. Kontor: Dimotikou Sholiou 4, Velo."
+ },
+ {
+  "namn": "Aggelakis Winery",
+  "ort": "Thrapsano",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Thrapsano, Heraklion, Crete, 70006 Heraklion",
+  "lat": 35.1862065,
+  "lon": 25.2867837,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/aggelakis-winery/",
+   "https://www.winesofcrete.gr/wineries/aggelakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Αγγελάκη; Tel: +30 28910 41235; E-post: agelakiswinery@gmail.com"
+ },
+ {
+  "namn": "Alexakis Winery",
+  "ort": "Peridi Metohi",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "104-106 Irinis & Filias, 71500 Heraklion",
+  "lat": 35.302245,
+  "lon": 25.115982,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/alexakis-winery/",
+   "https://www.winesofcrete.gr/wineries/alexakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Αλεξάκη; Besökstider (Wines of Crete): Monday to Friday: 09.00-16.00 Visits outside the scheduled days and hours by prior arrangement. Languages Tour: GR, EN, RU, FR; Tel: +30 2810252019-20; E-post: info@alexakiswines.com"
+ },
+ {
+  "namn": "Amargiotakis Winery",
+  "ort": "Dafnes",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Dafnes, 70011 Heraklion",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/amargiotakis-winery/"
+  ],
+  "anmarkning": "Besökstider (Wines of Crete): Upon request; Tel: 0030 694 874 6822; E-post: info@amargiotakis.gr",
+  "lat": 35.216299,
+  "lon": 25.050755,
+  "lage": "adress"
+ },
+ {
+  "namn": "Anoskeli Winery",
+  "ort": "Anoskeli",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Anoskeli, 73002 Municipality of Platanias",
+  "lat": 35.4601384,
+  "lon": 23.7757886,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/anoskeli-winery/",
+   "https://www.winesofcrete.gr/wineries/anoskeli-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Ανώσκελη; Besökstider (Wines of Crete): Monday to Saturday from 10 am to 6 pm from mid-March to mid-October. During the rest of the year, please contact us in advance by email to arrange an appointment; Tel: +30 28240 83127; E-post: tastingtour@anoskeli.gr",
+  "osm": "n4282115838"
+ },
+ {
+  "namn": "Boutaris Wines",
+  "ort": "Skalani",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Skalani, Fantazometoxo, 70100 Herakleion",
+  "lat": 35.2755106,
+  "lon": 25.1930599,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/boutaris-wines/",
+   "https://www.winesofcrete.gr/wineries/boutaris-wines/"
+  ],
+  "anmarkning": "Grekiska: Μπουτάρης & Υιός - Οινοποιητική Α.Ε.; Besökstider (Wines of Crete): The winery is open: May – October: Monday – Friday 09.00 – 17.00 Weekend: Booking first November – April: Booking first; Tel: +30 2810731617; E-post: crete.winery@boutari.gr"
+ },
+ {
+  "namn": "DAF Wines",
+  "ort": "Dafnes",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Dafnes, 70011 Heraklion",
+  "lat": 35.2168911,
+  "lon": 25.0520599,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/daf-wines/",
+   "https://www.winesofcrete.gr/wineries/daf-wines/",
+   "https://www.winedering.com/winery-daf-wines_d6846"
+  ],
+  "anmarkning": "Grekiska: DAF Wines by Douloufaki Fereniki; Besökstider (Wines of Crete): Upon request; Tel: +30 2810791009; E-post: dafwines@gmail.com | Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Diamantakis Winery",
+  "ort": "Kato Asites",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Kato Asites, 70013 Heraklion",
+  "lat": 35.21197,
+  "lon": 24.992715,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/diamantakis-winery/",
+   "https://www.winesofcrete.gr/wineries/diamantakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Διαμαντάκης; Besökstider (Wines of Crete): After telephone confirmation; Tel: +30 2810 861137; E-post: info@diamantakiswines.gr"
+ },
+ {
+  "namn": "Digenakis Quality Wines",
+  "ort": "Kalloni",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Kalloni, 70100 Heraklion",
+  "lat": 35.203854,
+  "lon": 25.1928569,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/digenakis-quality-wines/",
+   "https://www.winesofcrete.gr/wineries/digenakis-quality-wines/"
+  ],
+  "anmarkning": "Grekiska: Διγενάκης Κρασιά; Besökstider (Wines of Crete): Visit hours: Monday-Friday 10:00-17:00 Saturday 10:00:15:00 Booking info: www.digenakis.gr/wine-tasting/; Tel: +30 2810 23399; E-post: info@digenakis.gr",
+  "osm": "n6225728402"
+ },
+ {
+  "namn": "Domaine Paterianakis",
+  "ort": "Melesses",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Melesses, 71001 N. Kazantzakis",
+  "lat": 35.1810196,
+  "lon": 25.1968027,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/domaine-paterianakis/",
+   "https://www.winesofcrete.gr/wineries/domaine-paterianakis/",
+   "https://www.winedering.com/winery-domaine-paterianakis_d3886"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Πατεριανάκη; Tel: +30 2810 226674; E-post: info@paterianakis.gr | Winedering säljer bokningsbara provningar/upplevelser här",
+  "osm": "n4899089669"
+ },
+ {
+  "namn": "Domaine Zacharioudakis",
+  "ort": "Plouti Moires",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Plouti Moires, 70400 Faistos",
+  "lat": 35.0773737,
+  "lon": 24.941528,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/domaine-zacharioudakis/",
+   "https://www.winesofcrete.gr/wineries/domaine-zacharioudakis/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Ζαχαριουδάκη; Besökstider (Wines of Crete): The winery is open to visitors from April until October Monday to Saturday and between the hours of 10:00 until 17:00. During the winter months after contact.; Tel: +30 28920 96226; E-post: info@zacharioudakis.com"
+ },
+ {
+  "namn": "Douloufakis Winery",
+  "ort": "Dafnes",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Dafnes, 70011 Herakleion",
+  "lat": 35.2151704,
+  "lon": 25.0495876,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/douloufakis-winery/",
+   "https://www.winesofcrete.gr/wineries/douloufakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Δουλουφάκης Οινοποιείο; Besökstider (Wines of Crete): Opening hours: Monday to Friday, 10:00-15:30, after appointment. The winery is closed during weekends and Greek National Holidays. There are scheduled tours at 10:00, 12:00 and 14:00, so if you select one of these we would be able to guide you in a better way.; Tel: +30 2810 792017; E-post: info@douloufakis.wine"
+ },
+ {
+  "namn": "Dourakis Winery",
+  "ort": "Alikampos",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Alikampos, 73007 Krionerida",
+  "lat": 35.3491131,
+  "lon": 24.2027022,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/dourakis-winery/",
+   "https://www.winesofcrete.gr/wineries/dourakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Ντουράκη; Besökstider (Wines of Crete): Καθημερινά κατόπιν συννενόησης; Tel: +30 28250 51761; E-post: info@dourakiswinery.gr",
+  "osm": "w232531851"
+ },
+ {
+  "namn": "FOURNARAKIS WINERY & TRADITIONAL DISTILLERY",
+  "ort": "Chersonisos",
+  "region": "Crete",
+  "land": "GR",
+  "lat": 35.261173,
+  "lon": 25.233656,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-fournarakis-winery-traditional-distillery_d7058"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Fragospito Winery",
+  "ort": "Vorias Monofatsi",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Vorias Monofatsi, 70010",
+  "lat": 35.0999991,
+  "lon": 25.1171916,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/fragospitowinery/",
+   "https://www.winesofcrete.gr/wineries/fragospitowinery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Φραγκόσπιτο; Tel: +30 2894051060"
+ },
+ {
+  "namn": "Idaia Winery",
+  "ort": "Venerato",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Venerato, 70011 Heraklio",
+  "lat": 35.3103945,
+  "lon": 25.1595947,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/idaia-winery/",
+   "https://www.winesofcrete.gr/wineries/idaia-winery/",
+   "https://www.winedering.com/winery-idaia-winery_d5917"
+  ],
+  "anmarkning": "Grekiska: Ιδαία Οινοποιητική; Tel: +30 2810792156; E-post: info@idaiawinery.com | Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Karavitakis Winery",
+  "ort": "Pontikiana",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Pontikiana, 73100 Platanias",
+  "lat": 35.5019775,
+  "lon": 23.7911938,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/karavitakis-winery/",
+   "https://www.winesofcrete.gr/wineries/karavitakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Αμπελώνες Καραβιτάκη; Besökstider (Wines of Crete): Contact first; Tel: +30 28210 333326; E-post: karavitakiswines@hotmail.com",
+  "osm": "w511207686"
+ },
+ {
+  "namn": "Klados Winery",
+  "ort": "Skepasti",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Skepasti, 74057 Mylopotamos",
+  "lat": 35.4170735,
+  "lon": 24.707281,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/klados-winery/",
+   "https://www.winesofcrete.gr/wineries/klados-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Κλάδου; Besökstider (Wines of Crete): 15 of April – 15 of October. Visiting hours: Monday – Friday 10:00 – 18:00. Saturday: 10:00 – 15:00; Tel: +30 2834051589; E-post: info@kladoswinery.gr"
+ },
+ {
+  "namn": "Louloudis Winery",
+  "ort": "Dafnes",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Dafnes, 70011 Heraklion",
+  "lat": 35.2341128,
+  "lon": 25.0653879,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/louloudis-winery/"
+  ],
+  "anmarkning": "E-post: louloudiswinery@gmail.com"
+ },
+ {
+  "namn": "Lyrarakis Wines - GEA SA",
+  "ort": "Alagni",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Alagni, 70300 Heraklion",
+  "lat": 35.1842036,
+  "lon": 25.2085369,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/lyrarakis-wines-gea-sa/"
+  ],
+  "anmarkning": "Besökstider (Wines of Crete): OPENING HOURS for APRIL – OCTOBER Mon-Sat. 11.00-19.00 (scheduled tours at 12:00, 13:00, 15:00 and 17:00); Tel: +30 2810 289814 (int.9420); E-post: visit@lyrarakis.com",
+  "osm": "n4245280089"
+ },
+ {
+  "namn": "MINOS CRETAN WINES SA – Miliarakis Winery",
+  "ort": "Peza village",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Peza village, 70100 Archanes-Asterousia",
+  "lat": 35.2162804,
+  "lon": 25.194371,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/miliarakis-winery-minos-creatan-wines-s-a/",
+   "https://www.winesofcrete.gr/wineries/miliarakis-winery-minos-creatan-wines-s-a/"
+  ],
+  "anmarkning": "Grekiska: ΜΙΝΩΣ Κρασιά Κρήτης ΑΕ – Οινοποιείο Μηλιαράκη; Besökstider (Wines of Crete): Wine tasting Hall: 1st April – 31 October, M-F 09.00 – 16:00 / Saturday 10.30-15.00. , 1st November– 31 March after call date; Tel: +30 2810 741213; E-post: info@minoswines.gr",
+  "osm": "n4899077119"
+ },
+ {
+  "namn": "Manousakis Winery",
+  "ort": "Vatolakkos",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Vatolakkos, 73014 Platanias",
+  "lat": 35.4492843,
+  "lon": 23.8871419,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/manousakiswinery/",
+   "https://www.winesofcrete.gr/wineries/manousakiswinery/"
+  ],
+  "anmarkning": "Grekiska: Μανουσάκη Οινοποιία; Besökstider (Wines of Crete): You can visit Manousakis winery all through the year. You can visit the following web site: www.manousakiswinery.com and see the different types of tours offered to the visitors. In the winter months, the winery is open Monday to Friday, only by appointment at the e-mail info@manousakiswinery.com or at 0030 28210 78787. Wine tours program: 11:00, 13:00 και 15:00 April: Monday to Saturday: 11:00 – 17:00 May to October: Monday to Sunday: 11:00 – 22:00 1 -15 November: 11:00 – 17:00 15 November – 31 March: Monday to Friday: upon request www.manousakiswinery.com at the BOOK YOUR TOUR section or through e-mail at info@manousakiswinery.com . In all cases an advance booking is required.; Tel: +30 28210 78787; E-post: info@manousakiswinery.com",
+  "osm": "w1171298542"
+ },
+ {
+  "namn": "Maragakis Winery",
+  "ort": "Heraklion",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "13 klm National Road Heraklion - Moires, 70013 Heraklion",
+  "lat": 35.2531949,
+  "lon": 25.0688917,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/maragakis-winery/",
+   "https://www.winesofcrete.gr/wineries/maragakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Αφοί Σπ. Μαραγκάκη; Tel: +30 2810 721260"
+ },
+ {
+  "namn": "Menexes Winery",
+  "ort": "Heraklion - Pretorias str 95",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Heraklion - Pretorias str 95, Kampos, 71500 Heraklion",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/winerymenexes/",
+   "https://www.winesofcrete.gr/wineries/winerymenexes/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Μενεξές; Besökstider (Wines of Crete): Upon request; Tel: 2810881309; E-post: winerymenexes@gmail.com"
+ },
+ {
+  "namn": "Metaxaris Winery",
+  "ort": "Heraklion",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "17th km Heraklion–Moires road, Heraklion",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.heraklionwines.gr/οινοποιείο-μεταξάρη/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Μεταξάρη; listad under \"Περιηγηθείτε στα οινοποιεία\" på Heraklion Wine Roads (heraklionwines.gr); Tel: +30 6973 900376",
+  "lat": 35.33908,
+  "lon": 25.133284,
+  "lage": "ort"
+ },
+ {
+  "namn": "Michalakis Estate",
+  "ort": "Partheni",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Partheni, 70100 Acharnon - Asterousion",
+  "lat": 35.1569309,
+  "lon": 25.155266,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/michalakis-estate/",
+   "https://www.winesofcrete.gr/wineries/michalakis-estate/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Μιχαλάκη; Besökstider (Wines of Crete): Upon request; Tel: +30 2810381303, +30 2810381182; E-post: info@michalakis.gr"
+ },
+ {
+  "namn": "Monastery of Agia Triada",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "73100",
+  "lat": 35.5607446,
+  "lon": 24.1351447,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/monastery-of-agia-triada/",
+   "https://www.winesofcrete.gr/wineries/monastery-of-agia-triada/"
+  ],
+  "anmarkning": "Grekiska: Μονή Αγίας Τριάδος; Besökstider (Wines of Crete): Ώρες επίσκεψης (Θερινό ωράριο): Καθημερινά, 8:00-Δύση ηλίου. Ώρες επίσκεψης (Χειμερινό ωράριο): Καθημερινά, 8:00-14:00 και 16:00-Δύση ηλίου. Είμαστε πάντα στη διάθεσή σας για οποιαδήποτε πληροφορία που αφορά στα προϊόντα μας ή την επίσκεψη στην Ι. Μ. Αγίας Τριάδος.; Tel: +30 2821063571; E-post: info@vinolio.gr"
+ },
+ {
+  "namn": "Paraskevas Winery",
+  "ort": "Sarchos",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Sarchos, 70013 Heraklion",
+  "lat": 35.2246838,
+  "lon": 24.9978081,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/paraskevas-winery/",
+   "https://www.winesofcrete.gr/wineries/paraskevas-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Παρασκευά; Tel: +30 6942792787"
+ },
+ {
+  "namn": "Petrakis Artisan Wines",
+  "ort": "Siteia",
+  "region": "Crete",
+  "land": "GR",
+  "lat": 35.157001,
+  "lon": 25.970715,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-petrakis-artisan-wines_d6609"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Pneumatikakis Winery",
+  "ort": "Drapanias",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Drapanias, 73400 Kissamos",
+  "lat": 35.4925119,
+  "lon": 23.6531048,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/pneumatikakis-winery/",
+   "https://www.winesofcrete.gr/wineries/pneumatikakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Πνευματικάκη; Besökstider (Wines of Crete): Contact first; Tel: +30 2822031740; E-post: info@pnevmatikakis.com.gr"
+ },
+ {
+  "namn": "Silva Daskalaki",
+  "ort": "Siva",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Siva, 70010 Palianis",
+  "lat": 35.2089171,
+  "lon": 25.0360359,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/silva-daskalaki/",
+   "https://www.winesofcrete.gr/wineries/silva-daskalaki/"
+  ],
+  "anmarkning": "Grekiska: Silva Δασκαλάκη; Besökstider (Wines of Crete): Contact before visit; Tel: +30 2810 792021; E-post: silva_wine@yahoo.gr",
+  "osm": "n12251379223"
+ },
+ {
+  "namn": "Sinadinakis Winery",
+  "ort": "Archanes-Asterousia",
+  "region": "Crete",
+  "land": "GR",
+  "lat": 35.232449,
+  "lon": 25.157804,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-sinadinakis-winery_d3906"
+  ],
+  "anmarkning": "Listad som besöksvingård på Winedering"
+ },
+ {
+  "namn": "Strataridakis Bros Winery",
+  "ort": "Agioi Apostoloi",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Agioi Apostoloi, 70010 Arkaloxori",
+  "lat": 35.042975,
+  "lon": 25.23971,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/strataridakis-bros-winery/",
+   "https://www.winesofcrete.gr/wineries/strataridakis-bros-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Στραταριδάκη; Besökstider (Wines of Crete): APRIL-NOVEMBER EVERYDAY 10.00 – 18.00; Tel: +30 28910 71275; E-post: vinfo@strataridakis.gr"
+ },
+ {
+  "namn": "Titakis Wines",
+  "ort": "Kounavoi",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Kounavoi, 70100 Acharnon - Asterousion",
+  "lat": 35.233327,
+  "lon": 25.1841459,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/titakis-wines/",
+   "https://www.winesofcrete.gr/wineries/titakis-wines/"
+  ],
+  "anmarkning": "Grekiska: Κρασιά Τιτάκης; Besökstider (Wines of Crete): April-November, Monday-Friday, 12:00-16:00; Tel: +30 2810 743 630; E-post: info@titakis.gr",
+  "osm": "w568736131"
+ },
+ {
+  "namn": "Toplou Monastery",
+  "ort": "Toplou Monastery",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Toplou Monastery, 72300 Sitia",
+  "lat": 35.2214921,
+  "lon": 26.2160043,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/toplou-monastery/",
+   "https://www.winesofcrete.gr/wineries/toplou-monastery/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Τοπλού Α.Ε.; Besökstider (Wines of Crete): From April to October Daily 10:30 to 17:00; Tel: +30 28430 29636-37; E-post: winetasting@ktimatoplou.gr"
+ },
+ {
+  "namn": "Union of Agricultural Cooperatives of Iraklion",
+  "ort": "Avgeniki",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Avgeniki, 70011 Heraklion",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/union-of-agricultural-cooperatives-of-iraklion/",
+   "https://www.winesofcrete.gr/wineries/union-of-agricultural-cooperatives-of-iraklion/"
+  ],
+  "anmarkning": "Grekiska: Ε.Α.Σ. Ηρακλείου; Besökstider (Wines of Crete): MONDAY TO FRIDAY 07:30 – 14:30 AFTER APPOINTMENT; Tel: +302810250164; E-post: info@agrunion.gr",
+  "lat": 35.188805,
+  "lon": 25.028321,
+  "lage": "adress"
+ },
+ {
+  "namn": "Winery Efrosini",
+  "ort": "Kerasia",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Kerasia, 70011 Herakleion",
+  "lat": 35.2003199,
+  "lon": 25.0317502,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/winery-efrosini/",
+   "https://www.winesofcrete.gr/wineries/winery-efrosini/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Ευφροσύνη; Besökstider (Wines of Crete): Κατόπιν συνεννόησης; Tel: 2810 791989; E-post: tylaki@kosmadakis.gr"
+ },
+ {
+  "namn": "Zoumperakis Winery",
+  "ort": "Kali Sikia",
+  "region": "Crete",
+  "land": "GR",
+  "adress": "Kali Sikia, 74060 Agios Vasilios",
+  "lat": 35.2360395,
+  "lon": 24.3813781,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winesofcrete.gr/en/wineries/zoumperakis-winery/",
+   "https://www.winesofcrete.gr/wineries/zoumperakis-winery/"
+  ],
+  "anmarkning": "Grekiska: Αμπελώνες Ζουμπεράκη; Besökstider (Wines of Crete): Contact first; Tel: 2832051075; E-post: zoumwine@yahoo.gr"
+ },
+ {
+  "namn": "Château Nico Lazaridi",
+  "ort": "Agora (Doxato)",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "https://chateau-lazaridi.com/",
+  "adress": "Δράμα, Δήμος Δοξάτου, Τοπική Κοινότητα Αγοράς, T.Θ. 101, Τ.Κ. 66 032",
+  "lat": 41.129254,
+  "lon": 24.277957,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://chateau-lazaridi.com/oinotourismos/",
+   "https://chateau-lazaridi.com/epikoinonia/",
+   "https://gastronomytours.com/tours/nico-lazaridi/"
+  ],
+  "anmarkning": "Besök mån-fre 09:00-15:00 (sista guidning 14:00), bokning krävs; guidning 45 min 5 EUR, guidning+provning 6 paket; tel +30 25210 82049-50, 6976 333740; konstgalleri 'Magiko Vouno'; koordinat från gastronomytours",
+  "osm": "w1552947714"
+ },
+ {
+  "namn": "Domaine Costa Lazaridi",
+  "ort": "Adriani, Drama",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "https://www.domaine-lazaridi.gr/",
+  "adress": "Αδριανή, Δράμας",
+  "lat": 41.1313578,
+  "lon": 24.2617567,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-kosta-lazaridi/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/domaine-costa-lazaridi-drama/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΚΩΣΤΑ ΛΑΖΑΡΙΔΗ; Besök (ENOAB): Υπεύθυνη επισκέψιμου : Μάιρα Τσίμπα Email : drama@estates-costalazaridi.gr Ημέρες και Ωράριο επισκέψιμου οινοποιείου : Καθημερινά 10:00, 11:30, 13:00, 14:30 Σαββατοκύριακα 11:00, 12:30, 14:00, 15:30 | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 90 min",
+  "osm": "w1552947715"
+ },
+ {
+  "namn": "Domaine Michaelidi",
+  "ort": "Agios Athanasios",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "https://www.domaine-michaelidi.gr/",
+  "adress": "66 300 Agios Athanassios Drama",
+  "lat": 41.07517301368327,
+  "lon": 24.244875455172178,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.domaine-michaelidi.gr/",
+   "https://www.greekgastronomyguide.gr/item/ktima-michaelidis-iordanis-drama/"
+  ],
+  "anmarkning": "Greek Gastronomy Guide beskriver guidning och provning i den lilla vingården; tel +30 25210 68394; Grekiska: Κτήμα Μιχαηλίδη; koordinat från GGG-kartan"
+ },
+ {
+  "namn": "Ktima Manolesaki (Estate Manolesakis)",
+  "ort": "Drama",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "https://manolesakis.gr/",
+  "lat": 41.137734,
+  "lon": 24.270058,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://manolesakis.gr/xenagiseis/",
+   "https://gastronomytours.com/tours/manolesakis-estate/"
+  ],
+  "anmarkning": "Provningar och guidningar dagligen efter bokning; guidning 30-45 min; 3 viner + ost 18 EUR; tel 2521082010, 6934113994; Grekiska: Κτήμα Μανωλεσάκη; koordinat från gastronomytours; adress enligt gastronomytours: Adriani, 661 00 Drama",
+  "osm": "n14129035416"
+ },
+ {
+  "namn": "Ktima Pavlidis",
+  "ort": "Kokkinogeia, Drama",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "http://www.ktima-pavlidis.gr/",
+  "adress": "Κοκκινόγεια, Δράμας",
+  "lat": 41.20069,
+  "lon": 23.952157,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-pavlidi/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/ktima-pavlidis/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΠΑΥΛΙΔΗ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 45 min, månader [1, 2, 3, 4, 5, 6, 7, 10, 11, 12]"
+ },
+ {
+  "namn": "Oenogenesis",
+  "ort": "Doxato",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "https://oenogenesis.gr/",
+  "adress": "Επί επαρχιακής οδού Δοξάτο-Αδριανή, Δράμα 661 00",
+  "lat": 41.11656,
+  "lon": 24.244269,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://oenogenesis.gr/",
+   "https://oenogenesis.gr/contact-us/"
+  ],
+  "anmarkning": "'Επισκέψιμο Οινοποιείο', provningar och evenemang, bokning; tel +30 2521 301 048; Grekiska: Οινογένεσις",
+  "osm": "n12491882101"
+ },
+ {
+  "namn": "Oenops Wines",
+  "ort": "Prosotsani, Drama",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "http://www.oenopswines.gr/",
+  "adress": "Προσοτσάνη, Δράμας",
+  "lat": 41.1871537,
+  "lon": 23.9451269,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/oinops/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/oenops-wines/"
+  ],
+  "anmarkning": "Grekiska: ΟΙΝΩΨ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min"
+ },
+ {
+  "namn": "Wine Art Estate",
+  "ort": "Mikrochori, Drama",
+  "region": "Drama",
+  "land": "GR",
+  "webb": "http://www.wineart.gr/",
+  "adress": "Μικροχώρι, Δράμας",
+  "lat": 41.102675,
+  "lon": 24.173111,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-texni-oinou/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/wine-art-estate/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΤΕΧΝΗ ΟΙΝΟΥ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 90 min, månader [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12]"
+ },
+ {
+  "namn": "Domaine Gerovassiliou",
+  "ort": "Epanomi, Thessaloniki",
+  "region": "Epanomi",
+  "land": "GR",
+  "webb": "https://www.gerovassiliou.gr/",
+  "adress": "Παπαμόλα, Επανομή, Θεσσαλονίκης",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-gerovasiliou/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΓΕΡΟΒΑΣΙΛΕΙΟΥ; Besök (ENOAB): Δευτέρα, Πέμπτη, Παρασκευή: 10:00 - 16:00 Τετάρτη: 13:00 - 19:00 Σάββατο - Κυριακή: 11:00 - 17:00 Τρίτη: Κλειστά",
+  "osm": "w918357275"
+ },
+ {
+  "namn": "Avantis Estate Ltd",
+  "ort": "Chalcis",
+  "region": "Evia",
+  "land": "GR",
+  "adress": "Mytikas Lilantio, Chalkis, 341 00 Evia",
+  "lat": 38.440575,
+  "lon": 23.649935,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-avantis-estate-ltd_d3880",
+   "https://gastronomytours.com/tours/avantis-estate/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 90 min"
+ },
+ {
+  "namn": "Domaine Mitzifiris Bio Wines",
+  "ort": "Mytikas Lilantiou",
+  "region": "Evia",
+  "land": "GR",
+  "adress": "Two Trees, Mytikas Lilandiou, Chalkida, Evia 341 00",
+  "lat": 38.458771,
+  "lon": 23.640573,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/domaine-mitzifiris-bio-wines/"
+  ],
+  "anmarkning": "Ekologisk familjevingård; guidad tur och provning 1 h via gastronomytours"
+ },
+ {
+  "namn": "Montofoli Wine Estate",
+  "ort": "Palaia Chora, Karystos",
+  "region": "Evia",
+  "land": "GR",
+  "webb": "https://www.montofoliwineestate.com/",
+  "adress": "Palaia Chora, Karystos, Evia, 34001",
+  "lat": 38.026687,
+  "lon": 24.428866,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.montofoliwineestate.com/experience/",
+   "https://www.montofoliwineestate.com/contact-and-access-montofoli-wine-estate/",
+   "https://gastronomytours.com/tours/montofoli-wine-estate/"
+  ],
+  "anmarkning": "Endast efter bokning; guidad tur 1 h 10 EUR med provning av dessertvin; lunch/middag efter bokning; villor för uthyrning; tel +30 22240 23951; koordinat från gastronomytours"
+ },
+ {
+  "namn": "Skoumpris Winery",
+  "ort": "Chalcis",
+  "region": "Evia",
+  "land": "GR",
+  "lat": 38.417671,
+  "lon": 23.659117,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-skoumpris-winery_d6945"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Tzivani Bio Wines",
+  "ort": "Ritsona (Avlida)",
+  "region": "Evia",
+  "land": "GR",
+  "adress": "Kamileza Area, 341 00 Ritsona Avlida, Chalkida, Evia",
+  "lat": 38.403411,
+  "lon": 23.528158,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/tzivani-bio-wines/"
+  ],
+  "anmarkning": "Biodynamisk; tur och provning 2 h via gastronomytours; skördeaktivitet erbjuds"
+ },
+ {
+  "namn": "Vriniotis Winery",
+  "ort": "Gialtra (Aidipsos)",
+  "region": "Evia",
+  "land": "GR",
+  "webb": "https://www.vriniotiswinery.gr/",
+  "adress": "Γιάλτρα Αιδηψού Ευβοία T.K:34300",
+  "lat": 38.867421,
+  "lon": 22.973418,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vriniotiswinery.gr/winetourism/",
+   "https://www.vriniotiswinery.gr/contact/"
+  ],
+  "anmarkning": "Öppet för besök alla dagar året runt, 12:00-15:00 och 18:00-21:00; guidning + provning, försäljning; wine bar (bokning tel +30 2226032429, 6944694082)",
+  "osm": "w1086455576"
+ },
+ {
+  "namn": "lykos winery",
+  "ort": "Eretria",
+  "region": "Evia",
+  "land": "GR",
+  "adress": "Malakondas, Eretria, 340 08 Evia",
+  "lat": 38.403538,
+  "lon": 23.75173,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-lykos-winery_d5862",
+   "https://gastronomytours.com/tours/lykos-winery/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min",
+  "osm": "w1571017442"
+ },
+ {
+  "namn": "Evritika Kellaria (Cellars of Evros)",
+  "ort": "Marasia (Orestiada)",
+  "region": "Evros (Thrace)",
+  "land": "GR",
+  "adress": "Marasia, 680 07 Evros, Orestiada",
+  "lat": 41.672503,
+  "lon": 26.437809,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/evritika-kellaria/"
+  ],
+  "anmarkning": "Tur och provning 1 h via gastronomytours; även retsina, ouzo, tsipouro; Grekiska: Εβρίτικα Κελλάρια"
+ },
+ {
+  "namn": "Pantou Winery",
+  "ort": "Ydroussa, Florina",
+  "region": "Florina",
+  "land": "GR",
+  "webb": "http://www.ktima-pantou.gr/",
+  "adress": "Υδρούσσα, Φλώρινας",
+  "lat": 40.727263,
+  "lon": 21.454752,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/oinopoieio-pantou/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/pantou-winery/"
+  ],
+  "anmarkning": "Grekiska: ΟΙΝΟΠΟΙΕΙΟ ΠΑΝΤΟΥ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min, månader [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]"
+ },
+ {
+  "namn": "La Tour Melas",
+  "ort": "Achinos (Stylida)",
+  "region": "Fthiotida",
+  "land": "GR",
+  "webb": "https://www.latourmelas.com/",
+  "adress": "Achinos, 353 00 Stylida",
+  "lat": 38.908103,
+  "lon": 22.72195,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.latourmelas.com/",
+   "https://gastronomytours.com/tours/la-tour-melas/"
+  ],
+  "anmarkning": "Biodynamisk egendom med lodges; tur och provning 1 h via gastronomytours (ej aug-okt)"
+ },
+ {
+  "namn": "Vaios Ganis Organic Wines",
+  "ort": "Vardali (Domokos)",
+  "region": "Fthiotida",
+  "land": "GR",
+  "adress": "Βαρδαλή 350 10",
+  "lat": 39.2015391,
+  "lon": 22.3159173,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/vaios-ganis-organic-wines/"
+  ],
+  "anmarkning": "8 ha ekologisk vingård vid borgen Proerna; vingårdstur och provning 1 h via gastronomytours"
+ },
+ {
+  "namn": "Aidarinis Winery",
+  "ort": "Goumenissa",
+  "region": "Goumenissa",
+  "land": "GR",
+  "adress": "1st km. Provincial road Goumenissa-Polykastro, Goumenissa, 613 00 Kilkis",
+  "lat": 40.945874,
+  "lon": 22.4643,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/aidarini-winery/"
+  ],
+  "anmarkning": "Guidad tur av källare och anläggning + provning (1 h) via gastronomytours; Grekiska: Οινοποιείο Αϊδαρίνη"
+ },
+ {
+  "namn": "Chatzivaritis Estate",
+  "ort": "Goumenissa",
+  "region": "Goumenissa",
+  "land": "GR",
+  "webb": "https://chatzivaritis.gr/",
+  "adress": "1st klm Filyria-Giannitsa, 61300, Goumenissa, Kilkis",
+  "lat": 40.889358,
+  "lon": 22.47749,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://chatzivaritis.gr/contact-chatzivaritis-estate/"
+  ],
+  "anmarkning": "Öppet för turer efter bokning, tel +302310 215259; ekologiska/naturviner; Grekiska: Κτήμα Χατζηβαρύτη"
+ },
+ {
+  "namn": "Domaine Tatsis",
+  "ort": "Goumenissa",
+  "region": "Goumenissa",
+  "land": "GR",
+  "webb": "https://ktimatatsis.gr/",
+  "adress": "2ο χλμ Επαρχιακής Οδού Γουμένισσας-Φιλυριάς",
+  "lat": 40.934064,
+  "lon": 22.465002,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktimatatsis.gr/el/reservation/",
+   "https://ktimatatsis.gr/el/106-2/",
+   "https://gastronomytours.com/tours/domaine-tatsis/"
+  ],
+  "anmarkning": "Guidning + provning 3/5/7 viner 10/12/15 EUR; mån-fre 10:00-15:00, lör 10:00-14:00; bokning; tel 2343043060; Grekiska: Κτήμα Τάτση; koordinat från gastronomytours",
+  "osm": "n10601029631"
+ },
+ {
+  "namn": "Jostela Winery",
+  "ort": "Paionia",
+  "region": "Goumenissa",
+  "land": "GR",
+  "lat": 41.135597,
+  "lon": 22.48337,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-jostela-winery_d6624"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Mikro Ktima Titou",
+  "ort": "Goumenissa",
+  "region": "Goumenissa",
+  "land": "GR",
+  "webb": "https://www.mikroktimatitos.com/",
+  "adress": "Γουμένισσα 61 300, Κιλκίς",
+  "lat": 40.9574722,
+  "lon": 22.4456545,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/mikro-ktima-titoy/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/mikro-ktima-titos/"
+  ],
+  "anmarkning": "Grekiska: ΜΙΚΡΟ ΚΤΗΜΑ ΤΙΤΟΥ; Besök (ENOAB): Ξεναγήσεις και γευστικές δοκιμές στους ειδικά διαμορφωμένους χώρους του Κτήματος γίνονται κατόπιν συνεννόησης. Ωράριο: Δε-Πα 09:00-15:00 Το Κτήμα παραμένει κλειστό τις εξής μέρες κατά τη διάρκεια του έτους: 1 και 6 Ιανουαρίου, 25 Μαρτίου, Καθαρά Δευτέρα, Κυριακή και δεύτερη μέρα του Πάσχα, 1 Μαΐου, 15 Αυγούστου, 23 Οκτωβρίου(Ημέρα Απελευθέρωσης Γουμένισσας), 28 Οκτωβρίου, 25 και 26 Δεκεμβρίου. Υπε | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 45 min"
+ },
+ {
+  "namn": "Afianes Wines",
+  "ort": "Profitis Ilias (Raches)",
+  "region": "Ikaria",
+  "land": "GR",
+  "webb": "https://afianeswines.gr/",
+  "adress": "Προφ. Ηλίας, Ράχες, Ικαρία τκ 83301",
+  "lat": 37.5918221,
+  "lon": 26.0701451,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://afianeswines.gr/",
+   "https://www.visitikaria.gr/en/node/1283",
+   "https://www.greeka.com/eastern-aegean/ikaria/eat-drink/wineries/profitis-ilias/afianes-wines/"
+  ],
+  "anmarkning": "Κτήμα Αφιανές. Provning & guidning efter bokning; vintern 2026/27 dagligen 10:30-20:00, meddela besök i förväg; helger efter kontakt (WhatsApp/Viber 6977893731). Biljett för guidning säljs online. Litet antikt teater, folkloresamling, evenemang. Koordinater från kartlänk på sajten."
+ },
+ {
+  "namn": "Karimalis Winery (Ikarian Wine)",
+  "ort": "Pigi",
+  "region": "Ikaria",
+  "land": "GR",
+  "webb": "https://www.ikarianwine.gr/en",
+  "adress": "Pigi Ikaria 83302 Evdilos",
+  "lat": 37.6207902,
+  "lon": 26.1428114,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.ikarianwine.gr/en/epikoinonia",
+   "https://www.ikarianwine.gr/en"
+  ],
+  "anmarkning": "Οινοποιείο Καρίμαλη. Öppet året runt, boka besök: +302275031945 / +306975748490. Agroturism med boende.",
+  "osm": "n4987805109"
+ },
+ {
+  "namn": "Mercouri Estate",
+  "ort": "Korakochori (Katakolo)",
+  "region": "Ilia",
+  "land": "GR",
+  "webb": "http://www.mercouri.gr/",
+  "adress": "GR-271 00 Korakohori Ilias",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "http://www.mercouri.gr/",
+   "http://www.mercouri.gr/brochure_en.pdf",
+   "https://winesofgreece.org/wineries/domaine-mercouri/"
+  ],
+  "anmarkning": "Κτήμα Μερκούρη. Turer för större och mindre grupper: vinproduktion, vingårdar, olivlundar, litet folkloremuseum; avslutas med provning under pinjeträden; försäljning av gårdens produkter. Gamla maskinrummet är provningsrum. Tel 0030 26210 41601. 2 km från Katakolo.",
+  "osm": "w131619859"
+ },
+ {
+  "namn": "Olympia Land (Olympia Gi)",
+  "ort": "Ancient Olympia",
+  "region": "Ilia",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "lat": 37.66408783005656,
+  "lon": 21.633849665522575,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/peloponnese/olympia/eat-drink/wineries/ancient-olympia/olympia-gi/"
+  ],
+  "anmarkning": "Greeka: två byggnader, underjordisk lagringskällare och stort provningsrum. Tel 0030 26240 23021. Koordinater från greeka.com.",
+  "osm": "n2981152094"
+ },
+ {
+  "namn": "Taralas Estate",
+  "ort": "Fyteia, Imathia",
+  "region": "Imathia",
+  "land": "GR",
+  "webb": "https://www.taralasestate.com",
+  "adress": "Φυτεία , Ημαθίας",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-taralas/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΤΑΡΑΛΑΣ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού",
+  "lat": 40.562964,
+  "lon": 22.109438,
+  "lage": "ort"
+ },
+ {
+  "namn": "Filia Gi Winery",
+  "ort": "Filia (Sofades)",
+  "region": "Karditsa (Thessaly)",
+  "land": "GR",
+  "webb": "https://filiagi.com/",
+  "adress": "Σοφάδες, Φίλια Καρδίτσας 43300",
+  "lat": 39.240525,
+  "lon": 22.077236,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://filiagi.com/",
+   "https://gastronomytours.com/tours/filia-gi/"
+  ],
+  "anmarkning": "Öppettider mån, tors, fre 09:00-16:00; lör-sön 11:00-18:00; tis-ons stängt; besök/guidningar; koordinat från gastronomytours; Grekiska: Φίλια Γη"
+ },
+ {
+  "namn": "MONSIEUR NICOLAS by G. KARAMITROS",
+  "ort": "Lake Plastiras",
+  "region": "Karditsa (Thessaly)",
+  "land": "GR",
+  "adress": "Epar.Od. Mersenikola - Filakti, Limni Plastira 430 67, Ελλάδα",
+  "lat": 39.345207,
+  "lon": 21.757809,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-monsieur-nicolas-by-g-karamitros_d6964",
+   "https://gastronomytours.com/tours/winery-monsieur-nicolas-by-g-karamitros/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min",
+  "osm": "w1545042915"
+ },
+ {
+  "namn": "Ampeloeis Winery",
+  "ort": "Folia, Kavala",
+  "region": "Kavala",
+  "land": "GR",
+  "webb": "https://ampeloeis.gr/",
+  "adress": "Φωλιά ,67 004, Καβάλα",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ampeloeis/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: Αμπελόεις; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan",
+  "lat": 40.809434,
+  "lon": 24.156729,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ktima Apostolidi",
+  "ort": "Dialekto (Chrysoupoli)",
+  "region": "Kavala",
+  "land": "GR",
+  "adress": "Διάλεκτο, Χρυσούπολη 642 00",
+  "lat": 41.0617461,
+  "lon": 24.729403,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/ktima-apostolidi/"
+  ],
+  "anmarkning": "Besöksvänlig vingård (sedan 2007), biodynamiska vingårdar; tur och provning 1 h via gastronomytours; Grekiska: Κτήμα Αποστολίδη"
+ },
+ {
+  "namn": "Tsikrikonis Winery",
+  "ort": "Nea Iraklitsa",
+  "region": "Kavala",
+  "land": "GR",
+  "adress": "Μεγάλου Αλεξάνδρου 5, Νέα Ηρακλείτσα 640 07",
+  "lat": 40.8654363,
+  "lon": 24.3190591,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/wine-and-sailing-with-tsikrikonis-winery/"
+  ],
+  "anmarkning": "Gastronomytours erbjuder vinprovning till sjöss (seglats, jun-sep) med vingårdens team; adressen kan vara avgångsplats; ingen egen besöksinfo hittad"
+ },
+ {
+  "namn": "Divino Wines & Vinegar",
+  "ort": "Pessada",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "lat": 38.11323996175122,
+  "lon": 20.57855799794197,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/ionian/kefalonia/eat-drink/wineries/pessada/divino-wines-vinegar/"
+  ],
+  "anmarkning": "Enligt greeka: försäljning, vinmuseum, provning i museet, turer för grupper och individer. Egen webb ej hittad. Koordinater från greeka.com.",
+  "osm": "n12064577722"
+ },
+ {
+  "namn": "Foivos Winery",
+  "ort": "Vouni",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.discovergreece.com/experiences/enjoy-vineyard-and-wine-tour-kefalonia"
+  ],
+  "anmarkning": "Listad av Discover Greece bland Kefalonias vinerier att besöka (Vouni, 39,8 km). Ingen egen besöksinfo hittad.",
+  "lat": 38.622639,
+  "lon": 20.668391,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gentilini Winery & Vineyards",
+  "ort": "Minies (Argostoli)",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": "https://gentilini.gr/",
+  "adress": "Minies 281 00",
+  "lat": 38.13692731371656,
+  "lon": 20.495723485784463,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gentilini.gr/",
+   "https://gentilini.gr/visit-us/",
+   "https://www.greeka.com/ionian/kefalonia/eat-drink/wineries/minies/gentilini/"
+  ],
+  "anmarkning": "Öppet påsk–slutet av oktober för turer och provningar i trädgården, lätta snacks, butik, picknick. 19 apr–2 okt dagligen 11–20 (sista tur 18:45); 4–9 okt mån–lör 11–19; 11–23 okt mån–lör 10–18. Bokning: +30 6932 718 730, visit@gentilini.gr. På vägen Argostoli–flygplatsen, 2 km efter Lassi. Koordinater från kartinbäddning på besökssidan."
+ },
+ {
+  "namn": "Haritatos Vineyard",
+  "ort": "Kladata (Lixouri)",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": "https://www.haritatosvineyard.com/",
+  "adress": "Κλαδάτα, Ληξούρι 28200, Κεφαλλονιά",
+  "lat": 38.22470607368688,
+  "lon": 20.39360851060337,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haritatosvineyard.com/",
+   "https://www.haritatosvineyard.com/visit/",
+   "https://www.haritatosvineyard.com/contact/",
+   "https://www.greeka.com/ionian/kefalonia/eat-drink/wineries/paliki/haritatos-vineyard/"
+  ],
+  "anmarkning": "Κτήμα Χαριτάτου. Wine tours & tastings, food & wine, vincocktails; t.ex. provning 4 viner 20 €/person, 45 min; bokning. Greeka: öppet mån–lör 11–13 och 17–20 under högsäsong. Tel +30 697 6108768. Koordinater från greeka.com (schema.org geo)."
+ },
+ {
+  "namn": "Orealios Gaea (Robola Cooperative of Kefalonia)",
+  "ort": "Omala (Valsamata)",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": "https://www.orealios.gr/",
+  "adress": "Οινοποιείο Ομαλά",
+  "lat": 38.163015122419914,
+  "lon": 20.59029022597406,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.orealios.gr/",
+   "https://www.orealios.gr/visit-us/",
+   "https://www.orealios.gr/contact/",
+   "https://www.greeka.com/ionian/kefalonia/eat-drink/wineries/valsamata/orealios/"
+  ],
+  "anmarkning": "Ορεάλιος Γη / Αμπελουργοί Ρομπόλας Κεφαλληνίας (Robola-kooperativet). Provning året runt; vinturism mån–fre 10–14 efter kontakt. Tel 26710 86301. E-shop. robola.gr är kapad (spelreklam). Koordinater från greeka.com."
+ },
+ {
+  "namn": "Petrakopoulos Wines",
+  "ort": "Thiramonas (Elios)",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": "https://petrakopouloswines.gr/",
+  "adress": "Θηράμονας Ελειός, Κεφαλονιά 28086",
+  "lat": 38.0772686,
+  "lon": 20.7094573,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://petrakopouloswines.gr/",
+   "https://petrakopouloswines.gr/contact/",
+   "https://petrakopouloswines.gr/%ce%b5%cf%80%ce%b9%cf%83%ce%ba%ce%b5%cf%88%ce%b9%ce%bc%ce%bf/"
+  ],
+  "anmarkning": "Början maj–början okt öppet mån–sön 11–20 (sista inträde 19:30) för provning; turer 15 € (20 min) och 26 € (1 h, bokning rekommenderas); provningar från 25 €. Tel +30 2671029716. Butik (Πωλητήριο). Koordinater från kartskript på kontaktsidan."
+ },
+ {
+  "namn": "Sarris Winery",
+  "ort": "Avithos (Kaligata)",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": "https://sarriswinery.com/",
+  "adress": "Avithos Beach, 28100 Kaligata, Kefalonia",
+  "lat": 38.10833811583019,
+  "lon": 20.586110686777964,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://sarriswinery.com/",
+   "https://sarriswinery.com/contact/",
+   "https://www.discovergreece.com/experiences/enjoy-vineyard-and-wine-tour-kefalonia"
+  ],
+  "anmarkning": "Provning och turer (boka besök), fungerar även som vinbar. Säsong 2027: 26 apr–9 okt, mån–lör 12–20, sön stängt. Tel +30 2671041638. Webbshop. Koordinater från kartinbäddning på kontaktsidan.",
+  "osm": "n12064534346"
+ },
+ {
+  "namn": "Sclavos Wines",
+  "ort": "Kechrionas (Lixouri)",
+  "region": "Kefalonia",
+  "land": "GR",
+  "webb": "https://sclavoswines.gr/",
+  "adress": "Κεχριώνας, Κεφαλληνίας, Τ.Κ. 28200",
+  "lat": 38.2261438,
+  "lon": 20.4298797,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://sclavoswines.gr/",
+   "https://sclavoswines.gr/el/oinopoieio-kefalonia-krasia-kefalonia-Epikoinonia",
+   "https://www.greeka.com/ionian/kefalonia/eat-drink/wineries/lixouri/sclavos-wines/"
+  ],
+  "anmarkning": "Sajten har sida 'Γευσιγνωσία' (provning). Tel +30 26710 92215. Biodynamisk odling på Paliki. Koordinater från Google Maps-platslänk på sajten (greeka anger 38.199362, 20.436847)."
+ },
+ {
+  "namn": "Hatziemmanouil Winery",
+  "ort": "Asfendiou",
+  "region": "Kos",
+  "land": "GR",
+  "webb": "https://hatziemmanouil.gr/",
+  "adress": "Kos - Kefalos main road, Asfendiou",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hatziemmanouil.gr/"
+  ],
+  "anmarkning": "Χατζηεμμανουήλ. Maj-okt mån-lör 09:00-18:00; nov-apr efter bokning. Provning, guidade turer, butik på plats. Tel +30 22420 68888.",
+  "lat": 36.852889,
+  "lon": 27.211281,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ktima Akrani (Triantafyllopoulos Winery)",
+  "ort": "Asfendiou",
+  "region": "Kos",
+  "land": "GR",
+  "webb": "https://www.ktimakrani.gr/",
+  "adress": "Aσφενδιού, Κως 85300",
+  "lat": 36.86905921660253,
+  "lon": 27.188485264778137,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.ktimakrani.gr/el",
+   "https://www.ktimakrani.gr/el/oinike%CF%83-%CE%B5%CE%BC%CF%80%CE%B5%CE%B9%CF%81%CE%B9%CE%B5%CF%83",
+   "https://www.ktimakrani.gr/el/philoxenia",
+   "https://www.greeka.com/dodecanese/kos/eat-drink/wineries/town/triantafyllopoulos-winery/"
+  ],
+  "anmarkning": "Κτήμα Ακράνι; Greeka listar samma telefon under namnet Triantafyllopoulos Winery. Tar emot besökare sedan 2004; guidning i vingård och produktion, konstutställning, provningsmenyer, sommelier. Tel +302242069860. Koordinater från Greeka."
+ },
+ {
+  "namn": "Mesariano Organic Winery",
+  "ort": "Mesaria",
+  "region": "Kos",
+  "land": "GR",
+  "lat": 36.88194628519765,
+  "lon": 27.240837290883064,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/dodecanese/kos/eat-drink/wineries/mesaria/mesariano/"
+  ],
+  "anmarkning": "Ekologiskt vineri. Greeka tel 0030 22420 25971. Koordinater från Greeka."
+ },
+ {
+  "namn": "Belidis Vineyards",
+  "ort": "Melissia",
+  "region": "Kozani",
+  "land": "GR",
+  "adress": "Melissia, 501 00 Kozani",
+  "lat": 40.333317,
+  "lon": 21.805261,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/belidis-vineyards/"
+  ],
+  "anmarkning": "Vingårdstur (575 m ö.h., Vathylakkos) och provning 1,5 h via gastronomytours; Voulgariko-druvan"
+ },
+ {
+  "namn": "Kythira Stratigou Winery (Oinopoieio Kythiron N. Stratigos)",
+  "ort": "Markesakia (Livadi)",
+  "region": "Kythira",
+  "land": "GR",
+  "webb": null,
+  "adress": "Markesakia, Livadi, Kythira",
+  "lat": 36.196947,
+  "lon": 22.958514,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.kithera.gr/en/kythira/stratigou-winery/",
+   "https://www.kithera.gr/en/the-wines-of-kythira/"
+  ],
+  "anmarkning": "Οινοποιείο Κυθήρων Ν. Στρατηγός. Guidad visning av vineriet med provning av lokala sorter och försäljning. Tel 27360 38250. Koordinater från kithera.gr (sidan anger 36.196947, 22.958514; schema 36.196601, 22.958615)."
+ },
+ {
+  "namn": "Porfyrousa Estate",
+  "ort": "Mylopotamos (Paleopoli)",
+  "region": "Kythira",
+  "land": "GR",
+  "webb": "https://porfyrousa.gr/",
+  "adress": "Μυλοπόταμος, 80100 Κύθηρα",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://porfyrousa.gr/",
+   "https://www.kithera.gr/en/the-wines-of-kythira/"
+  ],
+  "anmarkning": "Πορφυρούσα: gästhus, vinrestaurangen 'Άμπελος' serverar gårdens viner och ekologiska produkter; besök på den ekologiska gården. kithera.gr: besöksbar gård i Paleopolis med ekologiska viner av lokala sorter. Tel +30 2736038281, +30 6977013370.",
+  "lat": 36.2424,
+  "lon": 22.945215,
+  "lage": "ort"
+ },
+ {
+  "namn": "Estate Theodorakakos",
+  "ort": "Sparti–Gythio road",
+  "region": "Laconia",
+  "land": "GR",
+  "webb": "https://www.estatetheodorakakos.gr/",
+  "adress": "17ο χλμ. Εθν. Οδού Σπάρτης - Γυθείου",
+  "lat": 36.94124809502303,
+  "lon": 22.511575743556023,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.estatetheodorakakos.gr/",
+   "https://winesofgreece.org/wineries/estate-theodorakakos/",
+   "https://www.greeka.com/peloponnese/gythio/eat-drink/wineries/town/estate-theodorakakos/"
+  ],
+  "anmarkning": "Κτήμα Θεοδωρακάκου, ekologiskt. WoG: besöksbart vineri, rundtur i vingårdar och vineri. Tel 2731036555. Koordinater från greeka.com.",
+  "osm": "n13807170615"
+ },
+ {
+  "namn": "Vatistas Winery",
+  "ort": "Lachi (Neapoli Voion)",
+  "region": "Laconia",
+  "land": "GR",
+  "webb": "https://vatistaswinery.com/",
+  "adress": "Κτήμα: Λάχι Νεαπόλεως, 230 53 Λακωνία",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vatistaswinery.com/",
+   "https://vatistaswinery.com/en/"
+  ],
+  "anmarkning": "Κτήματα Βατίστα. Kontor: Λεωφόρος Βάρης Κορωπίου 143, 166 72 Βάρη. Tel +30 210 895 1710. Webbshop. Ingen besöksinfo.",
+  "lat": 36.497725,
+  "lon": 23.081194,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ktima Karipidis",
+  "ort": "Vounaina",
+  "region": "Larissa (Thessaly)",
+  "land": "GR",
+  "adress": "Vounena Larisa, 430 62 Larisa",
+  "lat": 39.512606,
+  "lon": 22.249123,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/ktima-karipidis/"
+  ],
+  "anmarkning": "Guidad tur + provning (30 min) via gastronomytours; ekologiskt, 30 ha; Grekiska: Κτήμα Καριπίδη"
+ },
+ {
+  "namn": "Ktima Sakis Minas (Oinos Mina)",
+  "ort": "Milea Sarantaporou (Elassona)",
+  "region": "Larissa (Thessaly)",
+  "land": "GR",
+  "webb": "https://oinos-mina.webnode.gr",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.travel.gr/en/food-and-drink-en/wine-spirits-en/4-wineries-around-mt-olympus-mountain-of-the-gods/"
+  ],
+  "anmarkning": "Ekologisk odlare; mottagningsrum med öppen spis och utsikt mot Olympos där travel.gr provade vinerna; 700 m ö.h.",
+  "lat": 39.894628,
+  "lon": 22.188631,
+  "lage": "ort"
+ },
+ {
+  "namn": "Olenos Estate",
+  "ort": "Elassona",
+  "region": "Larissa (Thessaly)",
+  "land": "GR",
+  "webb": "https://olenosestate.gr/",
+  "adress": "2ο χλμ. Ελασσόνας – Δεσκάτης, Τ.Κ. 40200",
+  "lat": 39.889481,
+  "lon": 22.165009,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://olenosestate.gr/episkepsi/",
+   "https://gastronomytours.com/tours/olenos-estate/"
+  ],
+  "anmarkning": "Guidning + provning i källaren, helst efter kontakt; tel +30 24930 24943; Grekiska: Κτήμα Όλοινος; koordinat från gastronomytours"
+ },
+ {
+  "namn": "Poultsidis Winery",
+  "ort": "Nees Karyes",
+  "region": "Larissa (Thessaly)",
+  "land": "GR",
+  "adress": "Νέες Καρυές 415 00",
+  "lat": 39.5149761,
+  "lon": 22.4655725,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/poultsidis-winery/"
+  ],
+  "anmarkning": "Tur och provning av ekologiska viner via gastronomytours (feb-nov)"
+ },
+ {
+  "namn": "Karsanikos Winery",
+  "ort": "Karya",
+  "region": "Lefkada",
+  "land": "GR",
+  "webb": "https://karsanikos.gr/",
+  "adress": "Karya, Lefkada, Greece",
+  "lat": 38.756566875720786,
+  "lon": 20.64922017762257,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://karsanikos.gr/",
+   "https://karsanikos.gr/the-winery/visits/",
+   "https://www.greeka.com/ionian/lefkada/eat-drink/wineries/karia/karsanikos/"
+  ],
+  "anmarkning": "Tasting & tours, boka tur: +30 6944536838. Greeka: öppet året runt, besök efter förhandsbesked. Koordinater från greeka.com."
+ },
+ {
+  "namn": "Lefkas Earth Winery",
+  "ort": "Fterno (Sivota)",
+  "region": "Lefkada",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "lat": 38.647972413780636,
+  "lon": 20.67605495452881,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/ionian/lefkada/eat-drink/wineries/fterno/lefkas-earth/"
+  ],
+  "anmarkning": "Enligt greeka: öppet för besökare, gratis tur 20 min–1 h, provning och försäljning, olivoljemuseum. Tel +30 26450 39139. Egen webb ej nåbar. Koordinater från greeka.com."
+ },
+ {
+  "namn": "Chatzigeorgiou Winery (Ktima Chatzigeorgiou)",
+  "ort": "Karpasi",
+  "region": "Lemnos",
+  "land": "GR",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.discovergreece.com/experiences/tap-deep-rooted-wine-culture-lemnos"
+  ],
+  "anmarkning": "Κτήμα Χατζηγεωργίου. Discover Greece listar vineriet bland Lemnos vinerier att besöka ('many ... open to visitors all year round (some upon request)', kontakta i förväg). Egen sajt ej hittad; förväxla ej med Κτήμα Χατζηγεωργίου i Kavala.",
+  "lat": 39.939159,
+  "lon": 25.234509,
+  "lage": "namn"
+ },
+ {
+  "namn": "Garalis Winery",
+  "ort": "Agios Dimitrios",
+  "region": "Lemnos",
+  "land": "GR",
+  "webb": "https://garaliswinery.gr/",
+  "adress": "Αγ. Δημήτριος, Λήμνος",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://garaliswinery.gr/visit/",
+   "https://garaliswinery.gr/contact/"
+  ],
+  "anmarkning": "Οινοποιείο Γκαράλη. Besök efter telefonkontakt: 697 939 3271, 697 062 3344, 2254062871, 2254061884.",
+  "osm": "w1561815114"
+ },
+ {
+  "namn": "Limnos Organic Wines",
+  "ort": "Kaspakas",
+  "region": "Lemnos",
+  "land": "GR",
+  "webb": "https://www.limnosorganicwines.gr/",
+  "adress": "Κάσπακας Λήμνου, T.K. 81 400",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.limnosorganicwines.gr/el/",
+   "https://www.limnosorganicwines.gr/el/contact-en-3"
+  ],
+  "anmarkning": "Ι. Σαββόγλου - Π. Τσιβόλας. Besök dagligen 11:00-14:00, eftermiddagar och helger efter överenskommelse; guidning och provning. Tel-fax 22540 22270.",
+  "lat": 39.921904,
+  "lon": 25.071317,
+  "lage": "adress"
+ },
+ {
+  "namn": "Limnos Wines (Agricultural Cooperative of Limnos)",
+  "ort": "Myrina",
+  "region": "Lemnos",
+  "land": "GR",
+  "webb": "https://limnoswines.gr/",
+  "adress": "Λιμάνι Αγίου Νικολάου, Περιοχή Σωληνάρια, ΜΥΡΙΝΑ 81400",
+  "lat": 39.8748549,
+  "lon": 25.0572688,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://limnoswines.gr/"
+  ],
+  "anmarkning": "Αγροτικός Συνεταιρισμός Λήμνου. Sidan har 'Επισκέψεις' med bokning ('ΚΑΝΕ ΚΡΑΤΗΣΗ'). Tel 22540 22212. Koordinater från kartlänk på sajten."
+ },
+ {
+  "namn": "Methymnaeos Organic Winery",
+  "ort": "Chidira",
+  "region": "Lesvos",
+  "land": "GR",
+  "webb": "https://methymnaeos.com/",
+  "adress": "Methymnaeos Organic Winery, 811 03 Chidira-Lesvos",
+  "lat": 39.2043053,
+  "lon": 26.0279554,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://methymnaeos.com/",
+   "https://www.greeka.com/eastern-aegean/lesvos/eat-drink/wineries/chidira/methymneos-wine/"
+  ],
+  "anmarkning": "Μηθυμναίος. Winery tours 1 aug-20 sep 10:00-14:00, stängt måndagar och 15 aug; gratis. Greeka tel 0030 6972 085371. Koordinater från kartlänk på sajten."
+ },
+ {
+  "namn": "Lipsi Winery",
+  "ort": "Lipsi (town)",
+  "region": "Lipsi",
+  "land": "GR",
+  "lat": 37.29699797218557,
+  "lon": 26.774260327219963,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/dodecanese/lipsi/eat-drink/wineries/town/lipsi-winery/"
+  ],
+  "anmarkning": "Färdigställt 2013; provning under sommarmånaderna enligt Greeka. Ingen egen sajt hittad. Koordinater från Greeka."
+ },
+ {
+  "namn": "Globos Winery",
+  "ort": "Volos",
+  "region": "Magnesia (Thessaly)",
+  "land": "GR",
+  "webb": "https://globoswinery.gr/",
+  "adress": "Kountouriotou 35, Volos 383 33",
+  "lat": 39.36637207950099,
+  "lon": 22.9386011159538,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://globoswinery.gr/"
+  ],
+  "anmarkning": "Familjevingård med historisk taverna 'O Globos' (från 1939, hörnet Kountouriotou/Aristotelous) – oklart om tavernan drivs idag; tel +30 2421029639; Grekiska: Οινοποιείο Γλόμπος",
+  "osm": "n13613309251"
+ },
+ {
+  "namn": "Bosinakis Winery",
+  "ort": "Steno Mantinias (Tripoli)",
+  "region": "Mantinia",
+  "land": "GR",
+  "webb": "https://www.bosinakis.gr/",
+  "adress": "Στενό Μαντινείας 22100 Τρίπολη",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.bosinakis.gr/",
+   "https://winesofgreece.org/wineries/bosinakis-winery/"
+  ],
+  "anmarkning": "Οινοποιία Μποσινάκη. Sajten under konstruktion; WoG nämner att de delar sin historia med besökare. Tel 2710 572767.",
+  "lat": 37.510291,
+  "lon": 22.372424,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kalogris Organic Winery",
+  "ort": "Tripoli",
+  "region": "Mantinia (Arcadia)",
+  "land": "GR",
+  "lat": 37.616169,
+  "lon": 22.345037,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-kalogris-organic-winery_d6894"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Domaine Kikones",
+  "ort": "Komotini",
+  "region": "Maroneia/Ismaros (Thrace)",
+  "land": "GR",
+  "webb": "https://www.kikones.gr/",
+  "adress": "5th km. Komotini - N. Sidirochori",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.kikones.gr/index.php/epikoinoniaen"
+  ],
+  "anmarkning": "Endast efter förbokning; guidad tur 1,5 h + provning, glas vin i trädgården; försäljning från vingården; tel +30 25310 83737; följ inte Google Maps (åk via Komotini)",
+  "lat": 41.1182,
+  "lon": 25.403571,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nestor Winery",
+  "ort": "Pyrgos Messinias",
+  "region": "Messinia",
+  "land": "GR",
+  "webb": "https://nestorwines.gr/",
+  "adress": "Πύργος Μεσσηνίας, GR 24400",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nestorwines.gr/",
+   "https://nestorwines.gr/epikoinonia/"
+  ],
+  "anmarkning": "Οινοποιείο Νέστωρ (Lafazanis-gruppen). Rundtur och provning; mån–fre 09–16, efter överenskommelse (visit@nestorwines.gr). Tel 27630 41073.",
+  "osm": "w770862272"
+ },
+ {
+  "namn": "PSAROULIS WINES-ΟΙΝΟΠΟΙΙΑ ΨΑΡΟΥΛΗ",
+  "ort": "Messene",
+  "region": "Messinia",
+  "land": "GR",
+  "lat": 37.090771,
+  "lon": 21.941275,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-psaroulis-wines-oinopoiia-psaroule_d6893"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Panagiotopoulos Winery",
+  "ort": "Pyrgos Trifylias",
+  "region": "Messinia",
+  "land": "GR",
+  "webb": "https://panagiotopouloswines.com/",
+  "adress": "Πύργος Τριφυλίας Μεσσηνία 24400",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://panagiotopouloswines.com/",
+   "https://panagiotopouloswines.com/epikoinonia/"
+  ],
+  "anmarkning": "Κτήμα Παναγιωτόπουλος. Tel 2763 041190. Ingen besöksinfo hittad.",
+  "osm": "w770862839"
+ },
+ {
+  "namn": "Domaine Liakou (Meteori Gi)",
+  "ort": "Gavros (Kalambaka)",
+  "region": "Meteora (Thessaly)",
+  "land": "GR",
+  "webb": "https://liakouwinery.gr/",
+  "adress": "24th km. Kalampakas-Deskates (village Gavros), Kalampaka, County of Trikala",
+  "lat": 39.8206620995974,
+  "lon": 21.600002015693626,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://liakouwinery.gr/",
+   "https://liakouwinery.gr/visit/"
+  ],
+  "anmarkning": "Öppet för besök: kort vingårdsbesök, tur i produktion/lagring, provning i särskilt rum; bokning krävs minst en dag i förväg; tel +30 6946 908 587 (en), +30 6979 737 031 (ru)"
+ },
+ {
+  "namn": "Loudas Winery",
+  "ort": "Kalambaka",
+  "region": "Meteora (Thessaly)",
+  "land": "GR",
+  "lat": 39.69860103287932,
+  "lon": 21.580710411071777,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/thessaly/meteora/eat-drink/wineries/kalambaka/loudas-winery/"
+  ],
+  "anmarkning": "Familjevingård i utkanten av Kalambaka, 'waiting to welcome friends ... to show them around' (Greeka); tel 0030 24320 24171; loudas.gr svarade 406"
+ },
+ {
+  "namn": "Tsililis - Theopetra Estate",
+  "ort": "Rachea (Trikala)",
+  "region": "Meteora (Thessaly)",
+  "land": "GR",
+  "adress": "Raxa, 421 00 Trikala",
+  "lat": 39.6190872,
+  "lon": 21.7406304,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/tsililis/"
+  ],
+  "anmarkning": "Vingård och tsipourodestilleri; tur + vin- och spritprovning 1,5 h via gastronomytours; egen sajt tsililis.gr svarade 406"
+ },
+ {
+  "namn": "Katogi Averoff",
+  "ort": "Metsovo",
+  "region": "Metsovo (Epirus)",
+  "land": "GR",
+  "webb": "https://www.katogiaveroff.gr/",
+  "adress": "Μέτσοβο, Ιωαννίνων",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/katogi-averof/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΑΤΩΓΙ ΑΒΕΡΩΦ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού",
+  "lat": 39.759905,
+  "lon": 21.169323,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kostantakis Winery",
+  "ort": "Pollonia",
+  "region": "Milos",
+  "land": "GR",
+  "webb": "https://www.kostantakiswinery.com/",
+  "adress": "Pollonia 848 00, Milos",
+  "lat": 36.757561,
+  "lon": 24.526728,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.kostantakiswinery.com/",
+   "https://kostantakiswinery.com/visit-us/",
+   "https://www.kostantakis.gr/",
+   "https://www.greeka.com/cyclades/milos/eat-drink/wineries/pollonia/konstantakis/"
+  ],
+  "anmarkning": "Grottvineri (vulkanisk grotta). Öppet maj-okt dagligen 12:00-21:00; provning utan bokning, guidad tur kräver bokning (2 h, 8 viner + destillat, 55 EUR). Tel +30 698 2594859. Boende (suites) på gården. Koordinater från kartlänk på sajten."
+ },
+ {
+  "namn": "Monemvasia Winery Tsimbidi",
+  "ort": "Monemvasia",
+  "region": "Monemvasia (Laconia)",
+  "land": "GR",
+  "webb": "https://www.monemvasiawinery.gr/",
+  "adress": null,
+  "lat": 36.733875,
+  "lon": 22.967039,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-monemvasia-winery-tsimbidi_d6512",
+   "http://malvasiawines.gr",
+   "https://www.monemvasiawinery.gr/contact/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Redan känd; besöksinfo: Tour Tasting 15 €, Terroir 25 €, privat provning, bokning krävs. Tel +30 2732 071 705. Stängt 1–6 jan. Koordinater från kartelement på kontaktsidan."
+ },
+ {
+  "namn": "Mylopotamos (Mount Athos)",
+  "ort": "Mylopotamos, Mount Athos",
+  "region": "Mount Athos",
+  "land": "GR",
+  "webb": "http://www.mywines.gr/",
+  "adress": "Μυλοπόταμος, Άγιον Όρος",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/milopotamos-agiou-orous/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΜΥΛΟΠΟΤΑΜΟΣ ΑΓΙΟΥ ΟΡΟΥΣ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού",
+  "lat": 36.2424,
+  "lon": 22.945215,
+  "lage": "namn"
+ },
+ {
+  "namn": "Milea Winery (Milea Estate)",
+  "ort": "Argalasti",
+  "region": "Mt Pelion (Magnesia)",
+  "land": "GR",
+  "webb": "http://www.ktimamilea.gr",
+  "lat": 39.22955635409311,
+  "lon": 23.22475902736187,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/thessaly/pelion/eat-drink/wineries/argalasti/milea/"
+  ],
+  "anmarkning": "Enligt Greeka: mat- och vinprovning med sommelier på gården, besök/guidning; egen sajt ktimamilea.gr svarade inte; OSM-namn 'Οινοποιείο Καριπίδη'",
+  "osm": "w446645808"
+ },
+ {
+  "namn": "Patistis Wines",
+  "ort": "Kamara (Argalasti)",
+  "region": "Mt Pelion (Magnesia)",
+  "land": "GR",
+  "webb": "https://www.patistis-wines.gr/",
+  "adress": "Αργαλαστή Μαγνησίας 37006",
+  "lat": 39.2220999,
+  "lon": 23.2283743,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.patistis-wines.gr/",
+   "https://www.greekgastronomyguide.gr/item/oinopoieio-patistis-argalasti-pilio/"
+  ],
+  "anmarkning": "Besöksutrymme för provningar sedan 2014 (GGG); ekologiska viner, även olivolja; tel +30 6948585218, 24230 54353; Grekiska: Οινοποιείο Πατιστή"
+ },
+ {
+  "namn": "Mykonos Vioma Organic Farm & Vineyard",
+  "ort": "Ano Mera",
+  "region": "Mykonos",
+  "land": "GR",
+  "webb": "https://www.mykonosvioma.com/",
+  "adress": "Mykonos Island, Ano Mera, 84 600",
+  "lat": 37.4595003846863,
+  "lon": 25.408280342817307,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mykonosvioma.com/",
+   "https://www.mykonosvioma.com/wine-and-farm-tour.php",
+   "https://www.greeka.com/cyclades/mykonos/eat-drink/wineries/ano-mera/mykonos-vioma/"
+  ],
+  "anmarkning": "Familjen Asimomytis; vinprovning och meze, cykelturer. Sajten anger 'October - May: Temporarily closed / November - April: Closed' och 'Free Vineyard Tours Temporarily closed' - kontrollera. Tel (+30) 2289 071883. Koordinater från Greeka."
+ },
+ {
+  "namn": "Argatia Winery",
+  "ort": "Rodochori",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "https://www.argatia.gr/",
+  "adress": "Ροδοχώρι Νάουσας",
+  "lat": 40.689706,
+  "lon": 22.024187,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.argatia.gr/",
+   "https://gastronomytours.com/tours/argatia-winery/"
+  ],
+  "anmarkning": "Sajten kallar det 'επισκέψιμο οινοποιείο' (besöksvingård), äldre årgångar säljs bara där; 540 m ö.h., 12 km från Naoussa; Grekiska: Αργατία; koordinat från gastronomytours; Tur och provning via gastronomytours"
+ },
+ {
+  "namn": "Boutari Winery (Naoussa)",
+  "ort": "Stenimachos, Imathia",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "http://www.boutari.gr/",
+  "adress": "Στενήμαχος, Ημαθίας",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/boutari/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΜΠΟΥΤΑΡΗ; Besök (ENOAB): Tα οινοποιεία δεν είναι επισκέψιμα",
+  "osm": "w410242228"
+ },
+ {
+  "namn": "Chrisohoou Estate",
+  "ort": "Strantza, Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "https://www.chrisohoou.com/",
+  "adress": "Στράντζα, Νάουσα",
+  "lat": 40.6625568,
+  "lon": 22.097733,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-xrysoxoou/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/ktima-chrisohoou/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΧΡΥΣΟΧΟΟΥ; Besök (ENOAB): Υπεύθυνη/ος επισκέψιμου : ΝΑΝΑ ΧΡΥΣΟΧΟΟΥ Email : info@chrisohoou.com Ημέρες και Ωράριο λειτουργίας επισκέψιμου οινοποιείου : Δευτέρα – Παρασκευή: 09:00 – 13:00 (κατόπιν τηλεφωνικής επικοινωνίας) και Σάββατο – Κυριακή: κατόπιν τηλεφωνικής επικοινωνίας | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min, månader [1, 2, 3, 4, 5, 6, 11, 12]"
+ },
+ {
+  "namn": "Domaine Dalamara",
+  "ort": "Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "https://www.dalamara.gr/",
+  "adress": "Γρ. Κυρτσή 31 (1ο χλμ Νάουσας-Σ.Σ.) 59200 Νάουσα",
+  "lat": 40.6252572,
+  "lon": 22.078006,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.dalamara.gr/",
+   "https://www.greekgastronomyguide.gr/item/oinopoieio-dalamara-naousa/"
+  ],
+  "anmarkning": "Egen sajt (under konstruktion) anger 'Επισκέψιμο οινοποιείο / Visiting winery'; tel 23320 28321, 23320 26054; ekologiskt sedan 1996; Grekiska: Οινοποιείο Δαλαμάρα"
+ },
+ {
+  "namn": "Foundi Estate",
+  "ort": "Strantza, Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "http://www.ktimafoundi.gr/",
+  "adress": "Στράντζα, Ημαθίας",
+  "lat": 40.6522779,
+  "lon": 22.0772698,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-founti/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/foundi-estate/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΦΟΥΝΤΗ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 90 min"
+ },
+ {
+  "namn": "KAPPA WINERY",
+  "ort": "Naousa",
+  "region": "Naoussa",
+  "land": "GR",
+  "adress": "Λεωφ. Ειρήνης 23, Αγγελοχώρι 590 34, Ελλάδα",
+  "lat": 40.672516,
+  "lon": 22.205524,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-kappa-winery_d6620",
+   "https://gastronomytours.com/tours/kappa-winery/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 90 min, månader [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]"
+ },
+ {
+  "namn": "Klonas Boutique Winery",
+  "ort": "Paliokalias, Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "https://klonaswinery.gr/",
+  "adress": "Παλιοκαλιάς, Νάουσα",
+  "lat": 40.6150761,
+  "lon": 22.108895,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/klonas-boutique-winery/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/klonas-boutique-winery/"
+  ],
+  "anmarkning": "Grekiska: KLONAS BOUTIQUE WINERY; Besök (ENOAB): Δευτέρα έως Παρασκευή: 12:00 - 16:00 Σάββατο & Κυριακή: 10:00 - 16:00 | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min"
+ },
+ {
+  "namn": "Kokkinos Winery",
+  "ort": "Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "adress": "Νάουσα 59200",
+  "lat": 40.61520416167149,
+  "lon": 22.06614025355225,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/item/oinopoieio-kokkinos-naousa/"
+  ],
+  "anmarkning": "Besöksvingård (sedan 2007) med traditionell destillations- och provningssal för upp till 70 pers; tel 23320 21901; Grekiska: Οινοποιείο Κόκκινου"
+ },
+ {
+  "namn": "Ktima Diamantakou",
+  "ort": "Mantemi (Naoussa)",
+  "region": "Naoussa",
+  "land": "GR",
+  "adress": "Μαντέμι Νάουσας 59200",
+  "lat": 40.63854148846333,
+  "lon": 22.092704851635744,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/item/ktima-diamantakou-naousa/"
+  ],
+  "anmarkning": "tel 23320 28623; Grekiska: Κτήμα Διαμαντάκου"
+ },
+ {
+  "namn": "Ktima Kelesidi",
+  "ort": "Giannakochori",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "https://www.ktimakelesidi.gr/",
+  "adress": "592 00, Γιαννακοχώρι Νάουσας",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.ktimakelesidi.gr/el/index.htm"
+  ],
+  "anmarkning": "tel 2332051066, 6974293379; Grekiska: Κτήμα Κελεσίδη",
+  "osm": "n12043188441"
+ },
+ {
+  "namn": "Ktima Melitzani",
+  "ort": "Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "adress": "Λαναρά Χριστόδουλου 1, 59200 Νάουσα",
+  "lat": 40.63011053761238,
+  "lon": 22.06731506110077,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/item/ktima-melitzani-naoussa/"
+  ],
+  "anmarkning": "tel 23320 26785; Grekiska: Κτήμα Μελιτζανή"
+ },
+ {
+  "namn": "Tasionas Winery",
+  "ort": "Ramnista, Giannakochori",
+  "region": "Naoussa",
+  "land": "GR",
+  "adress": "Ράμνιστα, Νάουσα 592 00, Ελλάδα",
+  "lat": 40.666258,
+  "lon": 22.097735,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/oinopoieio-tasiona/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/tassionas-winery/"
+  ],
+  "anmarkning": "Grekiska: ΟΙΝΟΠΟΙΕΙΟ ΤΑΣΙΩΝΑ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min, månader [5, 6, 7, 8, 9]"
+ },
+ {
+  "namn": "Thymiopoulos Vineyards",
+  "ort": "Trilofos",
+  "region": "Naoussa",
+  "land": "GR",
+  "webb": "https://www.thymiopoulosvineyards.gr/",
+  "adress": "P.O Box 62 - Trilofos, 591 00 - Naoussa - Imathia",
+  "lat": 40.5741154,
+  "lon": 22.1475532,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.thymiopoulosvineyards.gr/contact"
+  ],
+  "anmarkning": "tel +30 233 109 3604, +30 693 206 4161; ingen besöksinfo på sajten"
+ },
+ {
+  "namn": "Vaeni Naoussa",
+  "ort": "Naoussa",
+  "region": "Naoussa",
+  "land": "GR",
+  "adress": "Episkopi Naoussa, Imathia, Naoussa 592 00",
+  "lat": 40.674724,
+  "lon": 22.122673,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/vaeni-naousa/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/vaeni-naoussa/"
+  ],
+  "anmarkning": "Grekiska: ΒΑΕΝΙ ΝΑΟΥΣΑ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min, månader [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]"
+ },
+ {
+  "namn": "Axios Oinos",
+  "ort": "Naxos and Lesser Cyclades",
+  "region": "Naxos",
+  "land": "GR",
+  "lat": 37.103565,
+  "lon": 25.377672,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-antonios_d7172"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Saint Anna Winery",
+  "ort": "Kato Potamia",
+  "region": "Naxos",
+  "land": "GR",
+  "webb": "https://saintannawinery.gr/",
+  "adress": "Rov. Road Naxou – Chalkiou, Kato Potamia",
+  "lat": 37.0803318,
+  "lon": 25.436155,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://saintannawinery.gr/",
+   "https://saintannawinery.gr/visit-us/",
+   "https://www.greeka.com/cyclades/naxos/eat-drink/wineries/potamia/saint-anna-winery/"
+  ],
+  "anmarkning": "Öppet mån-lör 9:00-18:00 (enligt sajtens sidfot). Tel +30 698 992 4945. Aktiviteter & vinprovning, bokning. Koordinater från kartlänk på sajten; Greeka anger 37.070248,25.431669."
+ },
+ {
+  "namn": "Terra Grazia",
+  "ort": "Naxos and Lesser Cyclades",
+  "region": "Naxos",
+  "land": "GR",
+  "lat": 37.048622,
+  "lon": 25.43025,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-terra-grazia_d6788"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Tranampelo Winery",
+  "ort": "Glinado",
+  "region": "Naxos",
+  "land": "GR",
+  "lat": 37.06871546835499,
+  "lon": 25.40384934735589,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/cyclades/naxos/eat-drink/wineries/glinado/tranampelo/"
+  ],
+  "anmarkning": "Grundare Konstantinos Makridimitris. Greeka: evenemang (livemusik, fullmånefester), mat- och vinmiddagar med rundvandring i vineriet. Egen sajt ej hittad. Koordinater från Greeka."
+ },
+ {
+  "namn": "Acra Winery",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/acra-winery/"
+  ],
+  "anmarkning": "Grekiska: Acra Winery",
+  "lat": 37.820995,
+  "lon": 22.661306,
+  "lage": "ort"
+ },
+ {
+  "namn": "Anagennisi Estate",
+  "ort": "Αρχαια Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.anagennisiwines.gr",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-anagennisi/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Αναγέννηση; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι; Besök: έπειτα από επικοινωνία",
+  "lat": 37.807441,
+  "lon": 22.705464,
+  "lage": "ort"
+ },
+ {
+  "namn": "Athanasiou Wines",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/athanasiouwines/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Αθανασίου; Besök: Δεν είναι επισκέψιμο; Källan anger att vingården INTE är öppen för besök",
+  "lat": 37.820995,
+  "lon": 22.661306,
+  "lage": "ort"
+ },
+ {
+  "namn": "Bairaktaris Estate",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://bairaktariswines.gr",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-mpairaktaris/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Μπαϊρακτάρη; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Επισκέψιμο με ραντεβού",
+  "osm": "w770854229"
+ },
+ {
+  "namn": "Barafakas Winery",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.barafakaswinery.gr",
+  "adress": "ΠΙΝΔΟΥ 8, ΝΕΜΕΑ ΚΟΡΙΝΘΙΑΣ",
+  "lat": 37.82687,
+  "lon": 22.6609,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/barafakaswinery/",
+   "https://www.winedering.com/winery-barafakas-winery_d6084"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Μπαραφάκα; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στο κελάρι, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Δευτέρα-Παρασκευή 9.00-17.00 | Winedering säljer bokningsbara provningar/upplevelser här",
+  "osm": "w770874453"
+ },
+ {
+  "namn": "Bizios Estate",
+  "ort": "Ασπροκαμπος",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.biziosestate.gr",
+  "adress": "Ασπρόκαμπος, Νεμέα, 20500",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/bizios-estate/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Μπίζιος; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Κατόπιν συνεννόησης",
+  "osm": "w770874713"
+ },
+ {
+  "namn": "Domaine Harlaftis (Achladias Nemea)",
+  "ort": "Αχλαδια Νεμεας",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.harlaftis.gr",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/domaine-harlaftis/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Χαρλαύτη; Kontorsadress i källan: Σταμάτα Αττικής"
+ },
+ {
+  "namn": "Domaine Skouras",
+  "ort": "Μαλανδρενι",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.skouras.gr",
+  "adress": "10Ο χλμ Άργους-Στέρνας, Μαλανδρένι",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/domaine-skouras/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Σκούρα; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Δευτέρα-Παρασκευή 9.00-17.00 Σάββατο 10.30-18.00 Κυριακές και αργίες κλειστά",
+  "osm": "w770855792"
+ },
+ {
+  "namn": "Domaine Spiropoulos",
+  "ort": "Αρχαια Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://ktimaspiropoulos.com",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-spiropoulos/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Σπυρόπουλου; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Επισκέψιμο - βάση προγράμματος, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Κατόπιν συννενόησης; Kontorsadress i källan: 15o χλμ Τρίπολης-Αρτεμισίου Αρκαδίας",
+  "lat": 37.807441,
+  "lon": 22.705464,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dryopi Estate (Tselepos)",
+  "ort": "Κουτσι",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.tselepos.gr",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-dryopi/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Δρυόπη; Besök: Δεν είναι επισκέψιμο; Kontorsadress i källan: Μανταμάδου 9Α, 151 26, Μαρούσι; Källan anger att vingården INTE är öppen för besök",
+  "lat": 37.851268,
+  "lon": 22.66827,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gaia Wines (Nemea)",
+  "ort": "Κουτσι",
+  "region": "Nemea",
+  "land": "GR",
+  "lat": 37.851658,
+  "lon": 22.669012,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/gaia-wines/",
+   "https://www.winedering.com/winery-gaia-wines_d5260"
+  ],
+  "anmarkning": "Grekiska: Γαία Οινοποιητική; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Επίσκεψη κατόπιν συνεννόησης. | Listad som besöksvingård på Winedering"
+ },
+ {
+  "namn": "Giannikos Winery",
+  "ort": "Κορινθος",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/giannikos-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Γιαννίκος; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Το οινοποιείο είναι επισκέψιμο για αγορές, γευστικές δοκιμές και ξεναγήσεις κατόπιν συνεννόησης.",
+  "osm": "n13184862655"
+ },
+ {
+  "namn": "Gofas Estate",
+  "ort": "Κουτσι",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.ktimagofa.gr",
+  "adress": "Κούτσι Νεμέας",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-gkofa/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Γκόφα; Tjänster (Nemea Wine Land): Επισκέψιμο - χωρίς ραντεβού, Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Τρίτη έως Κυριακή 10:00- 17:00",
+  "lat": 37.851268,
+  "lon": 22.66827,
+  "lage": "ort"
+ },
+ {
+  "namn": "Halkia Winery",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://halkia.wine",
+  "adress": "Ευσταθίου 20, Νεμέα",
+  "lat": 37.825527,
+  "lon": 22.65107,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/halkia-winery/",
+   "https://www.winedering.com/winery-halkia-winery_d6927"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Χαλκιά; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Επισκέψιμο - βάση προγράμματος, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι; Besök: Έπειτα από συνεννόηση | Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "K. N. Pyrgakis Winery",
+  "ort": "Ασπροκαμπος",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/oinopoiio-pirgaki/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Κ. Ν. Πυργάκη",
+  "lat": 37.886268,
+  "lon": 22.561439,
+  "lage": "ort"
+ },
+ {
+  "namn": "Lafazanis Winery",
+  "ort": "Αρχαιες Κλεωνες",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.lafazanis.gr",
+  "adress": "Αρχαίες Κλεωνές Νεμέας",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/lafazanis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Λαφαζάνης; Tjänster (Nemea Wine Land): Επισκέψιμο - χωρίς ραντεβού, Επισκέψιμο - με ραντεβού, Επισκέψιμο - βάση προγράμματος, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Δευτέρα έως Κυριακή: 09:00 – 17:00 Email για κρατήσεις: visit@lafazanis.gr Τηλέφωνο για κρατήσεις: 27460 31450",
+  "osm": "w770873916"
+ },
+ {
+  "namn": "Lafkiotis Winery",
+  "ort": "Αρχαιες Κλεωνες",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.lafkiotis.gr",
+  "adress": "Αρχαίες Κλεωνές",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/lafkiotis/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Λαυκιώτη; Besök: Κατόπιν συννενόησης",
+  "lat": 37.81561,
+  "lon": 22.742948,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lantides Estate",
+  "ort": "Ξεροκαμπος Νεμεας",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.lantides.gr",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-lantidi/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Λαντίδη; Tjänster (Nemea Wine Land): Επισκέψιμο - χωρίς ραντεβού, Επισκέψιμο - με ραντεβού, Επισκέψιμο - βάση προγράμματος, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Δυνατότητα διαμονής, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Δευτέρα-Παρασκευή 9.00-18.00"
+ },
+ {
+  "namn": "Liakos Winery",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/liakos-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Λιάκου; Besök: Το οινοποιείο δεν είναι επισκέψιμο; Källan anger att vingården INTE är öppen för besök",
+  "lat": 37.820995,
+  "lon": 22.661306,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mitravelas Estate",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-mitravela/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Μητραβέλα",
+  "lat": 37.820995,
+  "lon": 22.661306,
+  "lage": "ort"
+ },
+ {
+  "namn": "Moraitis Winery (Nemea)",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.moraitis-winery.gr",
+  "adress": "4ο χλμ Νεμέας Γαλατά Νεμέα, Κορινθία",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/moraitis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιία Μωραΐτη; Besök: Δευτέρα – Κυριακή: 10:00-17:00",
+  "lat": 37.122991,
+  "lon": 25.244207,
+  "lage": "namn"
+ },
+ {
+  "namn": "Nemeion Estate",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.nemeionestate.gr",
+  "adress": "Θέση Καρφοξυλιά, Νεμέα",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/nemeion-estate/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Νέμειον; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Δυνατότητα διαμονής, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Δευτέρα-Παρασκευή 8:00 – 16:00 Κυριακές και αργίες κλειστά",
+  "lat": 37.829902,
+  "lon": 22.65432,
+  "lage": "namn"
+ },
+ {
+  "namn": "Nicolas Repanis Winery",
+  "ort": "Ξεροκαμπος",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.repanis.gr",
+  "adress": "ΞΕΡΟΚΑΜΠΟΣ ΤΚ 20500 ΝΕΜΕΑ",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/nicolas-repanis/"
+  ],
+  "anmarkning": "Grekiska: Nicolas Repanis; Besök: Το οινοποιείο είναι επισκέψιμο",
+  "lat": 35.044215,
+  "lon": 26.226723,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nikolaou Estate",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.nikolaouestate.gr",
+  "adress": "Φλιούντος 68, Νεμέα",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-nikolaou/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Νικολάου; Tjänster (Nemea Wine Land): Επισκέψιμο - χωρίς ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Δευτέρα-Σάββατο 9.00-15.00",
+  "lat": 37.824231,
+  "lon": 22.660771,
+  "lage": "adress"
+ },
+ {
+  "namn": "Opsimos Winery",
+  "ort": "Γυμνο",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/opsimos-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Όψιμος; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Με ραντεβού",
+  "lat": 38.438667,
+  "lon": 23.882499,
+  "lage": "ort"
+ },
+ {
+  "namn": "Palivou Estate",
+  "ort": "Αρχαια Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.palivos.gr",
+  "adress": "Αρχαία Νεμέα, 20500",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/palivou-estate/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Παλυβού; Tjänster (Nemea Wine Land): Επισκέψιμο - χωρίς ραντεβού, Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups; Besök: Οκτώβρη με Μάρτη Δευτέρα- Κυριακή 09.00- 17.00 Απρίλη με Σεπτέμβρη Δευτέρα- Κυριακή 10.00-18.00",
+  "osm": "w491742034"
+ },
+ {
+  "namn": "Papaioannou Estate",
+  "ort": "Αρχαια Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.papaioannouwines.gr",
+  "adress": "ΑΡΧΑΙΑ ΝΕΜΕΑ ΚΟΡΙΝΘΙΑΣ",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/papaioannou-wines/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Παπαϊωάννου; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Πωλητήριο κρασιών; Besök: Έπειτα από συνεννόηση",
+  "osm": "n7195855544"
+ },
+ {
+  "namn": "Papantonis Winery",
+  "ort": "Αργος",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.papantonis.gr",
+  "adress": "Κανάρη 47, 21200, ΑΡΓΟΣ",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/papantonis-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιία Παπαντώνη; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Γευσιγνωσίες από το βαρέλι, Περιήγηση στο οινοποιείο, Περιήγηση στο κελάρι, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Το Οινοποιείο είναι επισκέψιμο καθημερινά από τις 10:00 μέχρι τις 14:00 και κατόπιν συνεννόησης τα Σαββατοκύριακα.",
+  "osm": "n7899014778"
+ },
+ {
+  "namn": "Pyrgakis Estate",
+  "ort": "Ασπροκαμπος",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/pirgakis/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Πυργάκη",
+  "lat": 37.886268,
+  "lon": 22.561439,
+  "lage": "ort"
+ },
+ {
+  "namn": "Raptis Estate",
+  "ort": "Λεοντιο",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.ktimarapti.gr",
+  "adress": "ΛΕΟΝΤΙΟ ΝΕΜΕΑ ΚΟΡΙΝΘΙΑ 20500",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-rapti/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Ράπτη; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στο κελάρι, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Κατόπιν συννενόησης",
+  "osm": "w491744581"
+ },
+ {
+  "namn": "Sellas Winery",
+  "ort": "Αρχαιες Κλεωνες",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.sellaswinery.gr",
+  "adress": "Αρχαίες Κλεωνές 205 00",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/sellas-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιία Σελλάς; Besök: Δευτέρα-Σάββατο 09.00-19.00 Κυριακές και αργίες κλειστά",
+  "lat": 37.81561,
+  "lon": 22.742948,
+  "lage": "adress"
+ },
+ {
+  "namn": "Semeli Estate (Nemea)",
+  "ort": "Κουτσι",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.semeliestate.gr",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/ktima-semeli/"
+  ],
+  "anmarkning": "Grekiska: Κτήμα Σεμέλη; Tjänster (Nemea Wine Land): Επισκέψιμο - χωρίς ραντεβού, Επισκέψιμο - με ραντεβού, Επισκέψιμο - βάση προγράμματος, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Περιήγηση στο κελάρι, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ; Besök: Δευτέρα έως Παρασκευή εκτός Τρίτης 10:00, 11:30, 13:00, 14:30 Σάββατο και Κυριακή 11:00, 13:00, 15:00",
+  "osm": "w770849231"
+ },
+ {
+  "namn": "Sofia tis Fysis",
+  "ort": "Κουτσι",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/sofia-tis-fysis/"
+  ],
+  "anmarkning": "Grekiska: Σοφία της Φύσης; Tjänster (Nemea Wine Land): Επισκέψιμο - με ραντεβού, Γευσιγνωσίες, Περιήγηση στο οινοποιείο, Περιήγηση στους αμπελώνες, Δυνατότητα γεύματος, Πωλητήριο κρασιών, Κατάλληλο για groups, Κατάλληλο για ΑΜΕΑ",
+  "lat": 37.851268,
+  "lon": 22.66827,
+  "lage": "ort"
+ },
+ {
+  "namn": "Strofilia (Nemea)",
+  "ort": "Ασπροκαμπος",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://www.strofiliawines.gr",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/strofilia/"
+  ],
+  "anmarkning": "Grekiska: Στροφιλιά; Besök: Το οινοποιείο δεν είναι επισκέψιμο; Kontorsadress i källan: Πατητήρια Αναβύσσου, TK 19013; Källan anger att vingården INTE är öppen för besök",
+  "osm": "w770860584"
+ },
+ {
+  "namn": "Zacharias Winery",
+  "ort": "Πετρι",
+  "region": "Nemea",
+  "land": "GR",
+  "webb": "https://zacharias.com.gr",
+  "adress": "2ο Χλμ. Επαρχ. Οδού Νεμέας – Πετρίου, 20500 Νεμέα Κορινθίας",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/zacharias-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Ζαχαριά",
+  "osm": "w770850457"
+ },
+ {
+  "namn": "Zafiri Winery",
+  "ort": "Νεμεα",
+  "region": "Nemea",
+  "land": "GR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://nemeawineland.com/wineries/zafiri-winery/"
+  ],
+  "anmarkning": "Grekiska: Οινοποιείο Ζαφείρη",
+  "lat": 37.820995,
+  "lon": 22.661306,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nisyros Wines",
+  "ort": "Mandraki",
+  "region": "Nisyros",
+  "land": "GR",
+  "webb": "https://nisyroswines.com/",
+  "adress": "Mandraki village, Nisyros, Dodecanese 853 03",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://nisyroswines.com/"
+  ],
+  "anmarkning": "Besök och provning efter överenskommelse (skriv i förväg); 'knock on the door' om de är där. Tel/WhatsApp +30 697 471 7053. Ekologiska vingårdar.",
+  "lat": 36.610934,
+  "lon": 27.13193,
+  "lage": "ort"
+ },
+ {
+  "namn": "Biblia Chora Estate",
+  "ort": "Kokkinochori, Kavala",
+  "region": "Pangeon (Kavala)",
+  "land": "GR",
+  "webb": "https://bibliachora.gr/",
+  "adress": "Κοκκινοχώρι, Καβάλας",
+  "lat": 40.810167,
+  "lon": 23.990428,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-biblia-chora/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/ktima-biblia-chora/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΒΙΒΛΙΑ ΧΩΡΑ; Besök (ENOAB): Το Κτήμα Βιβλία Χώρα είναι επισκέψιμο σε όλους όσοι θα ήθελαν να το γνωρίσουν από κοντά. Η επίσκεψη περιλαμβάνει περιήγηση στον εξωτερικό χώρο του Κτήματος με θέα τον ιδιόκτητο αμπελώνα , ξενάγηση στους χώρους της παραγωγής, της εμφιάλωσης, της παλαίωσης και στις υπόγειες κάβες. Η ξενάγηση ολοκληρώνεται στην αίθουσα γευστικής δοκιμής, όπου ο επισκέπτης έχει τη δυνατότητα να δοκιμάσει τα κρασιά του | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min"
+ },
+ {
+  "namn": "Argyriou Winery",
+  "ort": "Polydrosos",
+  "region": "Parnassos (Fokida)",
+  "land": "GR",
+  "webb": "https://www.argyriouwinery.gr/",
+  "adress": "Πολύδροσο Παρνασσού, 33051, Φωκίδα",
+  "lat": 38.6393934,
+  "lon": 22.5352449,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.argyriouwinery.gr/",
+   "https://gastronomytours.com/tours/argyriou-winery/"
+  ],
+  "anmarkning": "Oinogefsia (provning), gästhus (xenonas) tel +30 22340 51667; vingård tel +30 22340 29616; Grekiska: Οινοποιείο Αργυρίου"
+ },
+ {
+  "namn": "Domaine Myrsini",
+  "region": "Paros",
+  "land": "GR",
+  "webb": "https://myrsiniwinery.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.santorinisecrets.com/best-wineries-in-paros/"
+  ],
+  "anmarkning": "Nicolas Bourget & Marie Astrid, grundat 2020. Tel +30 698 2862475. Egen sajt svarade 429 (ej läst). Bokningsplattformar erbjuder vingårdsprovning (ej verifierat från egen källa)."
+ },
+ {
+  "namn": "Katikia Winery",
+  "region": "Paros",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.santorinisecrets.com/best-wineries-in-paros/"
+  ],
+  "anmarkning": "Gården hos Pantelis Zoumis; husvin, guidning; ring före besök: +30 697 4971752. Ingen webbplats (katikia.gr är tom serversida)."
+ },
+ {
+  "namn": "Ktima Roussos",
+  "ort": "Asteras, Ysterni",
+  "region": "Paros",
+  "land": "GR",
+  "webb": "https://www.ktimaroussos.gr/",
+  "adress": "Αστέρας, Υστέρνι, Πάρος",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.ktimaroussos.gr/",
+   "https://www.ktimaroussos.gr/visit-us/"
+  ],
+  "anmarkning": "Κτήμα Ρούσσος. Provning året runt; varje dag 08:00-19:00, sista inträde 17:30; stängt påskdagen och 15 aug. Provning av fem viner med lokala tilltugg. Tel (+30) 22840 51798.",
+  "osm": "n8976677136"
+ },
+ {
+  "namn": "Louridis Winery",
+  "ort": "Marpissa",
+  "region": "Paros",
+  "land": "GR",
+  "webb": "https://www.louridis.gr/",
+  "adress": "Οινοποιείο Λουρίδη, Μάρπησσα, 84401 Πάρος",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.louridis.gr/",
+   "https://www.santorinisecrets.com/best-wineries-in-paros/"
+  ],
+  "anmarkning": "Οινοποιείο Λουρίδη. Mån-sön 09:00-14:00 & 18:30-20:30; ring för bokning före besök för provning. Tel +306974947740. Familjen Sofia & Nikos Louridis sedan 2008.",
+  "lat": 37.04439,
+  "lon": 25.248472,
+  "lage": "ort"
+ },
+ {
+  "namn": "PAROS FARMING COMMUNITY",
+  "ort": "Paros",
+  "region": "Paros",
+  "land": "GR",
+  "lat": 37.095425,
+  "lon": 25.164293,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-paros-farming-community_d7143"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Pantelis Anousakis Winery & Farm",
+  "ort": "Lefkes",
+  "region": "Paros",
+  "land": "GR",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.santorinisecrets.com/best-wineries-in-paros/"
+  ],
+  "anmarkning": "Gårdsvineri med husvin, honung och pasteli. Tel +30 697 4753786. anousakis.gr gav tom sida.",
+  "lat": 37.055833,
+  "lon": 25.207778,
+  "lage": "ort"
+ },
+ {
+  "namn": "Patoinos",
+  "ort": "Vagia",
+  "region": "Patmos",
+  "land": "GR",
+  "webb": "https://www.patoinos.ch/",
+  "adress": "Vagia, 85500 Patmos",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.patoinos.ch/"
+  ],
+  "anmarkning": "Πάτοινος. Agroekologisk/biodynamisk domän; sajten nämner skolbesök och utställning av gammal vinpress (1800-tal). Tel +30 694 58 14 398.",
+  "osm": "n9108365868"
+ },
+ {
+  "namn": "Achaia Clauss",
+  "ort": "Patras",
+  "region": "Patras (Achaia)",
+  "land": "GR",
+  "webb": "https://www.achaiaclauss.gr/",
+  "adress": null,
+  "lat": 38.19691080744056,
+  "lon": 21.769676059484482,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.achaiaclauss.gr/",
+   "https://www.achaiaclauss.gr/pages/contact",
+   "https://www.greeka.com/peloponnese/patra/eat-drink/wineries/patra/achaia-clauss-winery/",
+   "https://winesofgreece.org/wineries/achaia-clauss-quality-winemaking-s-a/"
+  ],
+  "anmarkning": "Αχάια Κλάους, grundat 1861, 'Winecastle' på kullen. Greeka: Gustav Clauss räknas som vinturismens grundare i Grekland; ingen aktuell besöksinfo på egna sajten (nu 'Clauss Heritage'-webbshop). Tel (greeka) 0030 2610 527089. Koordinater från greeka.com.",
+  "osm": "n8427127298"
+ },
+ {
+  "namn": "Parparoussis Winery",
+  "ort": "Proastio (Patras)",
+  "region": "Patras (Achaia)",
+  "land": "GR",
+  "webb": "https://www.parparoussis.com/",
+  "adress": "Πάροδος Αχιλλέως, 264 42 Προάστιο, Πάτρα",
+  "lat": 38.28363,
+  "lon": 21.76841,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.parparoussis.com/",
+   "https://www.parparoussis.com/contact/"
+  ],
+  "anmarkning": "Οινοποιία Παρπαρούση. Provningar endast efter telefonbokning (2610 420334) och bekräftelse; mån–fre 10–14, ca 45 min. GPS-koordinater anges på kontaktsidan.",
+  "osm": "n7195274295"
+ },
+ {
+  "namn": "Sant'Or Winery",
+  "ort": "Santomeri (Olenia)",
+  "region": "Patras (Achaia)",
+  "land": "GR",
+  "webb": "https://www.santorwines.gr/",
+  "adress": "Σανταμέρι Δήμου Ωλενίας, Τ.Κ. 25200",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.santorwines.gr/",
+   "https://www.santorwines.gr/contact.php",
+   "https://www.santorwines.gr/peloponnisos-winery-facilities.php"
+  ],
+  "anmarkning": "Ekologiskt vineri (P. Dimitropoulos). 'Σύγχρονη επισκέψιμη μονάδα' (besöksbart). Tel +30 26130 13703, +30 697 844 6239.",
+  "lat": 38.095151,
+  "lon": 21.61905,
+  "lage": "ort"
+ },
+ {
+  "namn": "Acheon Winery (Kintonis)",
+  "ort": "Aigio",
+  "region": "Patras (Achaia) – Aigialeia",
+  "land": "GR",
+  "webb": "https://www.acheonwinery.gr/",
+  "adress": "Λεωφ. Κορίνθου 121, 25100 Αίγιο",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.acheonwinery.gr/",
+   "https://www.acheonwinery.gr/%ce%b5%cf%80%ce%b9%ce%ba%ce%bf%ce%b9%ce%bd%cf%89%ce%bd%ce%af%ce%b1/"
+  ],
+  "anmarkning": "Οινοποιείο Αχαιών / Kintonis. Beskriver sig som 'επισκέψιμο οινοποιείο' (besöksvinery). Tel +30 26910 28062. OSM har 'Kintonis Winery' på annan plats (38.2335,22.1019).",
+  "lat": 38.233272,
+  "lon": 22.100788,
+  "lage": "namn"
+ },
+ {
+  "namn": "Karanikolas Winery",
+  "ort": "Paraskevi (Aigialeia)",
+  "region": "Patras (Achaia) – Aigialeia",
+  "land": "GR",
+  "webb": "https://www.karanikolaswines.gr/",
+  "adress": "Paraskevi, Aigialia, 25100 Aigio",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.karanikolaswines.gr/",
+   "https://www.karanikolaswines.gr/en/visit"
+  ],
+  "anmarkning": "Οινοποιείο Καρανικόλας. Provningsrum och liten butik; öppet mån–fre 08–15. Tel +30 26910 26883. 15 km från Aigio.",
+  "osm": "w1378874734"
+ },
+ {
+  "namn": "Rira Vineyards",
+  "ort": "Rira (Aigialeia)",
+  "region": "Patras (Achaia) – Aigialeia",
+  "land": "GR",
+  "webb": "http://www.rira.gr/",
+  "adress": "ΡΙΡΑ Αιγιαλείας, 25100, Αίγιο",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "http://www.rira.gr/",
+   "http://www.rira.gr/Contact.aspx"
+  ],
+  "anmarkning": "Αμπελώνες Ρίρα. 'Ο αμπελώνας είναι επισκέψιμος' (vingården kan besökas). Tel 26910 20123 / 22377.",
+  "lat": 38.293759,
+  "lon": 22.008685,
+  "lage": "ort"
+ },
+ {
+  "namn": "Rouvalis Winery",
+  "ort": "Selinous (Aigio)",
+  "region": "Patras (Achaia) – Aigialeia",
+  "land": "GR",
+  "webb": "https://www.rouvaliswinery.gr/",
+  "adress": "Selinous, 25100 Aigio",
+  "lat": 38.2216203,
+  "lon": 22.09589,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.rouvaliswinery.gr/en/",
+   "https://www.rouvaliswinery.gr/en/facilities/visit/",
+   "https://www.rouvaliswinery.gr/en/contact/"
+  ],
+  "anmarkning": "Guidad tur i gravitationsvineri (6 nivåer) som avslutas med provning. Öppet vardagar 09–16, helger efter bokning. Tel +30 26910 29415. Webbshop. Koordinater från kartskript på kontaktsidan.",
+  "osm": "n7195372422"
+ },
+ {
+  "namn": "Tetramythos Winery",
+  "ort": "Ano Diakopto",
+  "region": "Patras (Achaia) – Aigialeia",
+  "land": "GR",
+  "webb": "https://www.tetramythoswines.com/",
+  "adress": null,
+  "lat": 38.1386139,
+  "lon": 22.2356302,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.tetramythoswines.com/en/",
+   "https://tetramythoswines.com/visit/"
+  ],
+  "anmarkning": "Τετράμυθος. Guidade turer, provning, vinförsäljning. Mån–fre 09–15; helger turer 10:30, 12:00, 13:30, 15:00, 16:30. Tur + provning 4 viner ca 30 min, ingen förbokning krävs; grupper >10 måste kontakta i förväg. Ingår i Kalavryta City Pass. Tel +30 26910 97500. Koordinater från Google Maps-länk på sidan.",
+  "osm": "w292772878"
+ },
+ {
+  "namn": "Ktima Mega Spileo",
+  "ort": "Pounta–Kalavryta road",
+  "region": "Patras (Achaia) – Aigialeia/Kalavryta",
+  "land": "GR",
+  "webb": "https://www.megaspileo.gr/",
+  "adress": "Επαρχιακή Οδός Πούντας – Καλαβρύτων, Καλάβρυτα 250 01",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.megaspileo.gr/",
+   "https://www.megaspileo.gr/episkepseis/"
+  ],
+  "anmarkning": "Κτήμα Μέγα Σπήλαιο (Cavino-gruppen). Öppet ons–sön 11–17, bokning rekommenderas (starttider 11, 12, 14). Provningar 14–35 €/person (Roots, Experience, Premium, Estate, Iconic). Tel +30 26910 71555, mob +30 6972 777328. Läst via WebFetch (curl nådde inte sajten)."
+ },
+ {
+  "namn": "3 Genies Winery",
+  "ort": "Piperia, Aridaia",
+  "region": "Pella",
+  "land": "GR",
+  "webb": "https://3genies.gr/el/",
+  "adress": "Πιπεριά, Αριδαία",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/3-genies/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: 3 ΓΕΝΙΕΣ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού"
+ },
+ {
+  "namn": "Zin Ideos Estate",
+  "ort": "Loutraki Almopias",
+  "region": "Pella",
+  "land": "GR",
+  "webb": "https://zinideos.gr/",
+  "adress": "Λουτράκι Αλμωπίας, Ν. Πέλλας",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-zin-ideos/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΖΗΝ ΗΔΕΩΣ; Besök (ENOAB): Δευτέρα έως Σάββατο: 10:30 – 16:30 Κυριακή: 10:00 - 15:00",
+  "lat": 40.971188,
+  "lon": 21.947298,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kourtis Winery (Ktima Kourti)",
+  "ort": "Rachi",
+  "region": "Pieria/Olympus",
+  "land": "GR",
+  "webb": "https://kourtiswinery.com/",
+  "lat": 40.24494057928435,
+  "lon": 22.35814495169107,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://kourtiswinery.com/επισκεψιμότητα/",
+   "https://kourtiswinery.com/επικοινωνία/",
+   "https://www.travel.gr/en/food-and-drink-en/wine-spirits-en/4-wineries-around-mt-olympus-mountain-of-the-gods/"
+  ],
+  "anmarkning": "Provningssal sedan 2006, provning med traditionella mezedes (egna); turer och provningar året runt efter överenskommelse; tel +30 697 4471230; ekologiskt; Grekiska: Κτήμα Κούρτη"
+ },
+ {
+  "namn": "Polychros Winery",
+  "ort": "Skotina",
+  "region": "Pieria/Olympus",
+  "land": "GR",
+  "webb": "https://polychroswinery.gr/",
+  "adress": "Θέση Παναγιά, Σκοτίνα Πιερίας Τ.Κ 60063",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://polychroswinery.gr/",
+   "https://www.travel.gr/en/food-and-drink-en/wine-spirits-en/4-wineries-around-mt-olympus-mountain-of-the-gods/"
+  ],
+  "anmarkning": "Öppet året runt för besök, främst provningar, vintertid efter bokning (travel.gr); även tsipouro; tel 6978319126",
+  "lat": 40.014718,
+  "lon": 22.551502,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dougos Winery",
+  "ort": "Itea (Rapsani area)",
+  "region": "Rapsani (Thessaly)",
+  "land": "GR",
+  "webb": "https://dougos.gr/",
+  "adress": "Itea Larissa, 400 04 Larissa",
+  "lat": 39.864915,
+  "lon": 22.531755,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/dougos-winery/",
+   "https://dougos.gr/"
+  ],
+  "anmarkning": "Tur och provning 40 min via gastronomytours; egen sajt endast flyer ('under reconstruction'); även plantskola; Grekiska: Οινοποιία Ντούγκος",
+  "osm": "n1803217447"
+ },
+ {
+  "namn": "VOÍ Wines (Jason Ligas)",
+  "ort": "Krania (Olympus)",
+  "region": "Rapsani (Thessaly)",
+  "land": "GR",
+  "webb": "https://www.voiwines.gr/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.voiwines.gr/",
+   "https://www.travel.gr/en/food-and-drink-en/wine-spirits-en/4-wineries-around-mt-olympus-mountain-of-the-gods/"
+  ],
+  "anmarkning": "Permakultur/biodynamiskt i Rapsani-zonen; vingård i gamla skolhuset (1905) i Krania; 'Book now'-bokningsformulär på sajten",
+  "lat": 39.928007,
+  "lon": 22.563258,
+  "lage": "ort"
+ },
+ {
+  "namn": "Alexandris Winery",
+  "ort": "Embonas",
+  "region": "Rhodes",
+  "land": "GR",
+  "lat": 36.22833687784746,
+  "lon": 27.85814125003472,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/dodecanese/rhodes/eat-drink/wineries/embonas/alexandris/"
+  ],
+  "anmarkning": "Familjevineri sedan 1968. Greeka: besökare kan provsmaka; tel 0030 22460 41349. Ingen egen sajt hittad. Koordinater från Greeka.",
+  "osm": "n8944805285"
+ },
+ {
+  "namn": "CAIR",
+  "ort": "Rhodes (town)",
+  "region": "Rhodes",
+  "land": "GR",
+  "webb": "https://cair.gr/",
+  "adress": "2nd km, Lindou Ave, Rhodes 851 00",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://lindos-rhodes.gr/cair-living-history-of-rhodes-winemaking/"
+  ],
+  "anmarkning": "Kooperativt grundat vineri (Compagnie Agricole Industrielle de Rhodes). Tel +30 22410 68770-73. Egen sajt cair.gr svarade inte vid läsning (timeout). Resesajter nämner provning för besökare men det är obekräftat från egen källa.",
+  "osm": "w157506603"
+ },
+ {
+  "namn": "Emery Winery",
+  "ort": "Embonas",
+  "region": "Rhodes",
+  "land": "GR",
+  "webb": "https://emery.gr/",
+  "adress": "Embonas Village, Rhodes 85100",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://emery.gr/",
+   "https://emery.gr/contact/"
+  ],
+  "anmarkning": "Tasting Room Open Daily 11AM - 5 PM (enligt kontaktsidan; sidan innehåller delvis mallplatshållartext, telefonnumret ser ut som platshållare).",
+  "lat": 36.226844,
+  "lon": 27.856185,
+  "lage": "adress"
+ },
+ {
+  "namn": "Estate Anastasia Triantafillou",
+  "ort": "Rhodes",
+  "region": "Rhodes",
+  "land": "GR",
+  "lat": 36.352146,
+  "lon": 28.04952,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-estate-anastasia-triantafillou_d5431"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här"
+ },
+ {
+  "namn": "Kounaki Wines",
+  "ort": "Embonas",
+  "region": "Rhodes",
+  "land": "GR",
+  "webb": "https://kounakiwines.gr/",
+  "adress": "Embonas Village, Rhodes, 85100",
+  "lat": 36.22833842727455,
+  "lon": 27.857182119468018,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://kounakiwines.gr/",
+   "https://kounakiwines.gr/wine-tasting-booking-rhodes/",
+   "https://www.greeka.com/dodecanese/rhodes/eat-drink/wineries/embonas/kounakis/"
+  ],
+  "anmarkning": "Sedan 1928. Bokningsbara provningar från 6 EUR (7 viner) till 20 EUR (17 viner); engelsktalande guide; webbshop. Tel +30 694 069 5865. Koordinater från Greeka.",
+  "osm": "w239889101"
+ },
+ {
+  "namn": "Kostaki Winery",
+  "ort": "Megali Lakka (Kondeika)",
+  "region": "Samos",
+  "land": "GR",
+  "webb": "https://kostakiwinery.gr/",
+  "adress": "Megali Lakka Kondeikon, 83200 Samos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://kostakiwinery.gr/",
+   "https://kostakiwinery.gr/visit/"
+  ],
+  "anmarkning": "Evmorfia Kostaki & Lorenz Immerfall, sedan 2023. Bokningsbar guidad provning 20 EUR/person, 5 viner, ca 1 h, endast vuxna; provningsrum 100 m in i vingården. Tel +306958185480.",
+  "lat": 37.75188,
+  "lon": 27.024077,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nopera Winery",
+  "ort": "Karlovasi",
+  "region": "Samos",
+  "land": "GR",
+  "lat": 37.795157673148296,
+  "lon": 26.704497411847115,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/eastern-aegean/samos/eat-drink/wineries/karlovassi/nopera/"
+  ],
+  "anmarkning": "Familjen Nopera; ekologisk/biodynamisk vingård. nopera.com är parkerad domän. Koordinater från Greeka."
+ },
+ {
+  "namn": "Samos Wine Museum / UWC Samos (EOS Samou)",
+  "ort": "Malagari (Vathy)",
+  "region": "Samos",
+  "land": "GR",
+  "webb": "https://www.samoswine.gr/",
+  "adress": "Ενιαίος Οινοποιητικός Αγροτικός Συνεταιρισμός Σάμου, Μαλαγάρι, 83100, Σάμος",
+  "lat": 37.74894290191204,
+  "lon": 26.961351111531258,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.samoswine.gr/",
+   "https://www.samoswine.gr/our-story/contact/",
+   "https://www.greeka.com/eastern-aegean/samos/eat-drink/wineries/near-town/united-winemaking-cooperative-of-samos/"
+  ],
+  "anmarkning": "Ενιαίος Οινοποιητικός Αγροτικός Συνεταιρισμός Σάμου (kooperativ). Vinmuseum: förbokning krävs för besök; tis-fre 10:00-16:30, lör-sön 10:00-17:00; öppet från 1 april 2026; entré 5 EUR. Tel +30 22730 87510 ankn. 548/538. Har även 'Κάβα Καρλοβάσου' och vinprovningsupplevelser enligt menyn. Koordinater från Greeka.",
+  "osm": "n8364178722"
+ },
+ {
+  "namn": "Vakakis Wines",
+  "ort": "Megali Laka (Karlovasi)",
+  "region": "Samos",
+  "land": "GR",
+  "webb": "https://vakakiswines.gr/",
+  "adress": "Μεγάλη Λάκα, Σάμος",
+  "lat": 37.76944,
+  "lon": 26.726861,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vakakiswines.gr/",
+   "https://vakakiswines.gr/contact/",
+   "https://vakakiswines-rm.gr/",
+   "https://www.greeka.com/eastern-aegean/samos/eat-drink/wineries/vathy/vakakis-wines/"
+  ],
+  "anmarkning": "Οινοποιείο Βακάκη. Bokningsbara provningspaket online: Basic 10 EUR/30 min, Advanced 15 EUR/40 min, Premium 20 EUR. Tel (+30) 22730 79282, (+30) 698 722 8301. E-shop. Koordinater från Greeka.",
+  "osm": "n12972926370"
+ },
+ {
+  "namn": "Anhydrous Winery",
+  "ort": "Kontochori (Fira)",
+  "region": "Santorini",
+  "land": "GR",
+  "webb": "https://www.anhydrouswinery.com/",
+  "adress": "Άνυδρους Cellar Door, Φηρά Κοντοχώρι, 84700 Σαντορίνη",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.anhydrouswinery.com/",
+   "https://www.anhydrouswinery.com/oinotourismos/"
+  ],
+  "anmarkning": "Άνυδρους. Cellar Door öppet april-slutet av oktober; guidning/provning 11:00-21:00; restaurang 13:00-22:00 (vin & mat-pairing). Tel +30 2286023140. Bokning online.",
+  "lat": 36.414923,
+  "lon": 25.432453,
+  "lage": "ort"
+ },
+ {
+  "namn": "Art Space",
+  "ort": "Exo Gonia",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/art-space/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): From 11:00 'until sunset' in season; Nov–Mar by reservation; Booking (santoriniwinetours.com, kommersiell turarrangör): Appointment only — by phone or email; no online booking; Tastings (santoriniwinetours.com, kommersiell turarrangör): ≈€10 (4 wines) / €20 (8) by recent accounts — no official list; confirm when arranging",
+  "lat": 36.385908,
+  "lon": 25.460665,
+  "lage": "namn"
+ },
+ {
+  "namn": "Artemis Karamolegos",
+  "ort": "Exo Gonia",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/artemis-karamolegos/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Year-round, ~11:00–20:00 daily; tours hourly 12:00–18:00; Booking (santoriniwinetours.com, kommersiell turarrangör): Recommended; food pairings ≥1 day ahead; drop-ins when space allows; Tastings (santoriniwinetours.com, kommersiell turarrangör): Flights ≈€8–20; food-pairing menus ≈€65–140 (confirm current rates)",
+  "lat": 36.387976,
+  "lon": 25.457867,
+  "lage": "ort"
+ },
+ {
+  "namn": "Canava Antonis Arvanitis",
+  "ort": "Megalochori",
+  "region": "Santorini",
+  "land": "GR",
+  "adress": "Megalochori 847 00",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santorinidave.com/canava-antonis-arvanitis-winery-santorini"
+  ],
+  "anmarkning": "Familjekanava sedan 1950-talet, under familjebageriet vid huvudvägen. Öppet året runt dagligen 9-15 och 18-21; turer och provning mot frivillig donation; bokning rekommenderas. Tel +30 2286082848. Ingen webbplats.",
+  "lat": 36.376394,
+  "lon": 25.43173,
+  "lage": "adress"
+ },
+ {
+  "namn": "Canava Roussos",
+  "ort": "Mesa Gonia",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/canava-roussos/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Reported Mon–Sat midday–afternoon, longer in summer — sources conflict; confirm ahead; Booking (santoriniwinetours.com, kommersiell turarrangör): Walk-ins fine up to ~5 people; larger groups by phone; no online booking; Tastings (santoriniwinetours.com, kommersiell turarrangör): From ≈€3/sample, ≈€6/glass; a ~€15 four-wine flight reported — confirm at the door",
+  "osm": "n12375958746"
+ },
+ {
+  "namn": "Domaine Sigalas",
+  "ort": "Oia (Baxedes)",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/domaine-sigalas/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Daily ~11:00–21:00 in season; tastings by reservation; reduced in winter; Booking (santoriniwinetours.com, kommersiell turarrangör): Reservation required — 1–2 weeks ahead in peak; degustations ≥48h; Tastings (santoriniwinetours.com, kommersiell turarrangör): Flights €12–30; vineyard tour €100; grand degustation €150 (confirm current menu)",
+  "lat": 36.471321,
+  "lon": 25.39431,
+  "lage": "namn"
+ },
+ {
+  "namn": "Estate Argyros",
+  "ort": "Episkopi Gonia",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/estate-argyros/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Year-round; roughly 10:00–21:00 in season (confirm current times); Booking (santoriniwinetours.com, kommersiell turarrangör): By appointment; drop-ins usually fitted in — dietary needs a day ahead; Tastings (santoriniwinetours.com, kommersiell turarrangör): €25 (4 wines) / €40 (6 wines), both with platters — official 2026 rates",
+  "lat": 36.383607,
+  "lon": 25.464733,
+  "lage": "namn"
+ },
+ {
+  "namn": "Gavalas Winery",
+  "ort": "Megalochori",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/gavalas/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Daily ~10:00–20:00, Apr–Oct; winter by arrangement; Booking (santoriniwinetours.com, kommersiell turarrangör): Walk-ins welcome; book only for larger groups; Tastings (santoriniwinetours.com, kommersiell turarrangör): ≈€10 (3 wines) / €15 (5) / €20 (7) — recent guide rates; confirm at the door",
+  "osm": "n6697459885"
+ },
+ {
+  "namn": "Hatzidakis Winery",
+  "ort": "Pyrgos Kallistis",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/hatzidakis/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Tue–Sat 9:30–15:30, year-round; Booking (santoriniwinetours.com, kommersiell turarrangör): Appointment only — no walk-ins; 12-wine tasting ≥1 day ahead; Tastings (santoriniwinetours.com, kommersiell turarrangör): €40 (4 wines) / €80 (6 + vineyard walk) / €160 (12 incl. old vintages) — official",
+  "lat": 36.371345,
+  "lon": 25.439353,
+  "lage": "namn"
+ },
+ {
+  "namn": "Koutsoyannopoulos Wine Museum (Volcan Wines)",
+  "ort": "Vothonas",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/koutsogiannopoulos-wine-museum/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Year-round: Apr–Oct Mon–Sat 9–19, Sun 10–19; winter to 17:00; Booking (santoriniwinetours.com, kommersiell turarrangör): Walk-ins generally fine; timed slots fill Jun–Sep — book ahead then; Tastings (santoriniwinetours.com, kommersiell turarrangör): From €30 (Bronze: entry + 4 tastings); Silver €55, Gold €90, premium tiers above — 2026 pricing",
+  "lat": 36.397001,
+  "lon": 25.459857,
+  "lage": "namn"
+ },
+ {
+  "namn": "Mikra Thira",
+  "ort": "Potamos, Therasia",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/mikra-thira/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Mar–Oct 9:00–18:00, closed Tuesdays; winter by arrangement; Booking (santoriniwinetours.com, kommersiell turarrangör): Required (online); refunds ≥48h only — plan the ferry first; Tastings (santoriniwinetours.com, kommersiell turarrangör): €35–50 Experience / €50–65 Volcanic / €130 Cycladic spread — official",
+  "lat": 36.433936,
+  "lon": 25.336109,
+  "lage": "ort"
+ },
+ {
+  "namn": "OENO P (Oeno Pi)",
+  "ort": "Cape Columbo (Oia)",
+  "region": "Santorini",
+  "land": "GR",
+  "webb": "https://oenop.gr/",
+  "lat": 36.47645611897822,
+  "lon": 25.408769652248523,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/cyclades/santorini/eat-drink/wineries/cape-columbo/oeno/"
+  ],
+  "anmarkning": "OENO Π, i rekonstruerad vinkällare hos familjen Sigalas (Paris Sigalas), 1,5 km från Columbo Beach. Greeka tel 0030 22860 72314. Egen sajt svarade 403. Koordinater från Greeka.",
+  "osm": "n14087652220"
+ },
+ {
+  "namn": "Santo Wines",
+  "ort": "Pyrgos",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/santo-wines/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Year-round, daily — sunset hours stretch later in summer (confirm current times when booking); Booking (santoriniwinetours.com, kommersiell turarrangör): Walk-ins fine off-peak; book for sunset tables, tours & restaurant; Tastings (santoriniwinetours.com, kommersiell turarrangör): Flights €18–55; winery tour €12 incl. 2 tastings; Restaurang på plats enligt källan",
+  "lat": 36.387567,
+  "lon": 25.436514,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vassaltis Vineyards",
+  "ort": "Vourvoulos (northeast)",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/vassaltis/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Daily Apr–Oct, ~11:00–20:00; cellar tour typically 16:00 (confirm); Booking (santoriniwinetours.com, kommersiell turarrangör): Book online; restaurant requires reservations; drop-ins if space; Tastings (santoriniwinetours.com, kommersiell turarrangör): €40 tasting (4 wines + bites); cellar tour €30; lunch €55–90 — official; Restaurang på plats enligt källan",
+  "lat": 36.435202,
+  "lon": 25.435834,
+  "lage": "ort"
+ },
+ {
+  "namn": "Venetsanos Winery",
+  "ort": "Megalochori",
+  "region": "Santorini",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://santoriniwinetours.com/wineries/venetsanos/"
+  ],
+  "anmarkning": "Hours (santoriniwinetours.com, kommersiell turarrangör): Tastings Mon–Sat ~11:00–18:00; sunset terrace daily to ~22:00 May–Sep; Booking (santoriniwinetours.com, kommersiell turarrangör): Strongly advised — online ≥48h ahead; peak sunset slots go ~a week out; Tastings (santoriniwinetours.com, kommersiell turarrangör): ≈€12–28 basic flights; ≈€50 for 6 wines, €55 with light meal (confirm current list when booking)",
+  "osm": "n6709971795"
+ },
+ {
+  "namn": "Chrysoloras Winery",
+  "ort": "Flaskos",
+  "region": "Serifos",
+  "land": "GR",
+  "webb": "https://www.chrysoloras.gr/",
+  "lat": 37.18693491240131,
+  "lon": 24.50721636414528,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/cyclades/serifos/eat-drink/wineries/flaskos/chrysoloras-winery/"
+  ],
+  "anmarkning": "Ekologisk vingård, litet modernt vineri. Greeka tel 0030 22810 51216. Egen sajt gav inget läsbart innehåll. Koordinater från Greeka."
+ },
+ {
+  "namn": "Ktima Melidou",
+  "ort": "Sidirokastro",
+  "region": "Serres",
+  "land": "GR",
+  "webb": "https://www.oinopoieio-melidou.gr/",
+  "adress": "Σιδηρόκαστρο 62300",
+  "lat": 41.24426163827429,
+  "lon": 23.3982325387085,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/item/ktima-melidou-sidirokastro-kerkini/",
+   "https://www.oinopoieio-melidou.gr/"
+  ],
+  "anmarkning": "Familjen tar emot besökare (GGG); även tsipouro; tel 23230 24574; Grekiska: Κτήμα Μελίδου"
+ },
+ {
+  "namn": "Ktima T'Apostoli",
+  "ort": "Ampeloi, Serres",
+  "region": "Serres",
+  "land": "GR",
+  "webb": "https://ktimatapostoli.gr/",
+  "adress": "Άμπελοι, Σέρρες",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-tapostoli/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ Τ’ΑΠΟΣΤΟΛΗ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού",
+  "lat": 41.007837,
+  "lon": 23.370515,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dio Fili (Domaine Dio Fili)",
+  "ort": "Siatista",
+  "region": "Siatista (Kozani)",
+  "land": "GR",
+  "webb": "https://diofili.gr/",
+  "adress": "Αγίου Νικάνορος 5, Σιάτιστα, Τ.Κ. 50300",
+  "lat": 40.2508991,
+  "lon": 21.5585498,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://diofili.gr/",
+   "https://gastronomytours.com/tours/dio-fili/"
+  ],
+  "anmarkning": "Besöksvingård inne i Siatista, medlem i Wine Roads of Northern Greece (Lakes route); tur och provning 1 h via gastronomytours (mar-dec); Grekiska: Δύο Φίλοι"
+ },
+ {
+  "namn": "Manalis Winery (Ktima Manali)",
+  "ort": "Chora (Sikinos)",
+  "region": "Sikinos",
+  "land": "GR",
+  "webb": "https://manaliswinery.gr/",
+  "adress": "2 km från Chora, Sikinos (ingen gatuadress angiven)",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://manaliswinery.gr/",
+   "https://manaliswinery.gr/epikoinonia/"
+  ],
+  "anmarkning": "Κτήμα Μάναλη / Οινοποιείο Μάναλη. Besök dagligen maj-15 okt från 18:00 till sent; provning på terrasserna, self-service bar; restaurang 'Στροφυλιά' på plats; guidning.",
+  "lat": 36.680943,
+  "lon": 25.100541,
+  "lage": "namn"
+ },
+ {
+  "namn": "Syros Winery",
+  "ort": "Talanta (Lagkada)",
+  "region": "Syros",
+  "land": "GR",
+  "lat": 37.425069,
+  "lon": 24.928719,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/cyclades/syros/eat-drink/wineries/talanta/syros-winery/"
+  ],
+  "anmarkning": "Litet vineri grundat 2011 i Lagkada/Talanta på vägen mot Galissas; två etiketter. Koordinater från Greeka."
+ },
+ {
+  "namn": "Zervas Winery",
+  "ort": "Filiates",
+  "region": "Thesprotia (Epirus)",
+  "land": "GR",
+  "adress": "Παραπόταμος 461 00, Ελλάδα",
+  "lat": 39.562298,
+  "lon": 20.328503,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.winedering.com/winery-zervas-winery_d6764",
+   "https://gastronomytours.com/tours/zervas-winery/"
+  ],
+  "anmarkning": "Winedering säljer bokningsbara provningar/upplevelser här | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min, månader [5, 6, 7, 8, 9, 10]"
+ },
+ {
+  "namn": "Arvanitidis Estate",
+  "ort": "Askos",
+  "region": "Thessaloniki",
+  "land": "GR",
+  "webb": "https://arvanitidis-estate.gr/",
+  "adress": "Arvanitidis Estate, Askos 570 16",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://arvanitidis-estate.gr/en/content/Wine-Tourism.12/",
+   "https://visitsithonia.com/lifestyle/food-drink/halkidiki-wine-guide-the-best-wineries/"
+  ],
+  "anmarkning": "Öppet för besök varje dag inkl. helger efter föregående kontakt; vingårdspromenad, tur, provning, direktförsäljning; tel +302395061626",
+  "lat": 40.751028,
+  "lon": 23.387154,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domaine Babatzimopoulos",
+  "ort": "Ossa, Thessaloniki",
+  "region": "Thessaloniki",
+  "land": "GR",
+  "webb": "http://www.babatzim.gr/",
+  "adress": "Όσσα, Θεσσαλονίκης",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-babatzimopoulou/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΜΠΑΜΠΑΤΖΙΜΟΠΟΥΛΟΥ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan",
+  "lat": 40.837333,
+  "lon": 23.204791,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domaine Florian",
+  "ort": "Trilofos, Thessaloniki",
+  "region": "Thessaloniki",
+  "land": "GR",
+  "webb": "http://www.domaineflorian.com/",
+  "adress": "Τρίλοφος, Θεσσαλονίκης",
+  "lat": 40.4828938,
+  "lon": 22.9725773,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-florian/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/domaine-florian/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΦΛΟΡΙΑΝ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν κράτησης και μόνο : 10.00-18.00 Δευτέρα-Σάββατο | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min",
+  "osm": "w876590461"
+ },
+ {
+  "namn": "Kamara Winery (Domaine Kamara Kioutsoukis)",
+  "ort": "Oreokastro",
+  "region": "Thessaloniki",
+  "land": "GR",
+  "webb": "https://kamarawinery.com/",
+  "adress": "24th Km Thessaloniki Kilkis, PO BOX 2404 / 57018 Oreokastro",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://kamarawinery.com/",
+   "https://winesofgreece.org/wineries/kamara-kioutsouki-estate/"
+  ],
+  "anmarkning": "tel 0030 23410 64980; naturviner; Grekiska: Κτήμα Καμάρα Κιουτσούκη",
+  "lat": 39.220648,
+  "lon": 23.22813,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kechris Winery",
+  "ort": "Kalochori, Thessaloniki",
+  "region": "Thessaloniki",
+  "land": "GR",
+  "webb": "https://www.kechris.gr",
+  "adress": "Ολύμπου 33 ,Καλοχώρι, Θεσσαλονίκης, 57009",
+  "lat": 40.647944,
+  "lon": 22.851562,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/oinopoieio-kehris/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/kechris-winery/"
+  ],
+  "anmarkning": "Grekiska: ΟΙΝΟΠΟΙΕΙΟ ΚΕΧΡΗΣ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min"
+ },
+ {
+  "namn": "Mesimvria Winery",
+  "ort": "Nea Mesimvria",
+  "region": "Thessaloniki",
+  "land": "GR",
+  "adress": "Νέα Μεσημβρία 570 11",
+  "lat": 40.7317074,
+  "lon": 22.7783053,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/mesimvria-winery-sa/"
+  ],
+  "anmarkning": "Grundad 1996; guidad tur och provning 1,5 h via gastronomytours"
+ },
+ {
+  "namn": "Katsaros Estate",
+  "ort": "Krania, Larissa",
+  "region": "Thessaly (Krania Olympus)",
+  "land": "GR",
+  "webb": "http://www.ktimakatsarou.gr/",
+  "adress": "Κρανιά, Λάρισας",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-katsarou/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΚΑΤΣΑΡΟΥ; Medlem i Wine Roads of Northern Greece (ENOAB); besökstider ej angivna på sidan",
+  "lat": 39.956851,
+  "lon": 21.947041,
+  "lage": "adress"
+ },
+ {
+  "namn": "T-Oinos",
+  "ort": "Falatados",
+  "region": "Tinos",
+  "land": "GR",
+  "webb": "https://www.t-oinos.gr/",
+  "lat": 37.5796006353786,
+  "lon": 25.194327905774117,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/cyclades/tinos/eat-drink/wineries/falatados/t-oinos/",
+   "https://theaficionados.com/journal/greece/tinos/tinos-wines-cyclades-greece"
+  ],
+  "anmarkning": "Greeka tel 0030 22830 41120. Egen sajt svarade 403 (ej läst). The Aficionados: boka en tur (book in for a tour). Koordinater från Greeka."
+ },
+ {
+  "namn": "Vaptistis Winery",
+  "ort": "Steni",
+  "region": "Tinos",
+  "land": "GR",
+  "webb": "https://vaptistiswinery.com/",
+  "adress": "Στενή 84 200, Τήνος",
+  "lat": 37.57661097022605,
+  "lon": 25.199926930999194,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vaptistiswinery.com/",
+   "https://www.greeka.com/cyclades/tinos/eat-drink/wineries/steni/vaptistis/"
+  ],
+  "anmarkning": "Besökstider: juni dagligen 11-19; juli-aug dagligen 11-21; sept mån-lör 11-19; okt mån-fre 11-14:30. Tel 22830 42155, mobil 6981 736564. Koordinater från Greeka.",
+  "osm": "w1488096423"
+ },
+ {
+  "namn": "Volacus Winery",
+  "ort": "Falatados",
+  "region": "Tinos",
+  "land": "GR",
+  "lat": 37.60365516198489,
+  "lon": 25.19890861083823,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greeka.com/cyclades/tinos/eat-drink/wineries/falatados/volacus/"
+  ],
+  "anmarkning": "Ägare Michalis Kontizas. Greeka: besök juli-september efter förfrågan hos ägaren; provning med lokala delikatesser. Ingen egen sajt hittad. Koordinater från Greeka."
+ },
+ {
+  "namn": "Domaine D. Migas",
+  "ort": "Tyrnavos",
+  "region": "Tyrnavos (Thessaly)",
+  "land": "GR",
+  "webb": "https://domaine-migas.gr/",
+  "adress": "3ο χλμ. Π.Ε.Ο. Τυρνάβου-Κοζάνης, Τύρναβος",
+  "lat": 39.7173382,
+  "lon": 22.2744571,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://domaine-migas.gr/",
+   "https://domaine-migas.gr/experiences/visit/"
+  ],
+  "anmarkning": "Guidning 45-60 min med vinguide, provning; mån-fre 10:00-16:00, lör 11:00-17:00, sön/helgdagar stängt; bokning i god tid; tel +30 24920 25215; Grekiska: Κτήμα Μίγα; plats 'Palaios Ampelos'"
+ },
+ {
+  "namn": "Domaine Zafeirakis",
+  "ort": "Tyrnavos",
+  "region": "Tyrnavos (Thessaly)",
+  "land": "GR",
+  "webb": "https://zafeirakis.gr/",
+  "lat": 39.7206992,
+  "lon": 22.2702714,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/domaine-zafeirakis",
+   "https://zafeirakis.gr/"
+  ],
+  "anmarkning": "Egen sajt under ombyggnad; enligt Gastronomy Tours: provningar dagligen 08-16 (helst bokning), helger efter bokning, upp till 60 pers, butik; koordinat från gastronomytours-kartan; Grekiska: Κτήμα Ζαφειράκη"
+ },
+ {
+  "namn": "Tirnavos Winery (Agricultural Winemaking Cooperative of Tyrnavos)",
+  "ort": "Tyrnavos",
+  "region": "Tyrnavos (Thessaly)",
+  "land": "GR",
+  "webb": "https://www.tirnavoswinery.gr/",
+  "adress": "1° χλμ. Τυρνάβου - Λάρισας, Τύρναβος",
+  "lat": 39.7298149,
+  "lon": 22.2980479,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.tirnavoswinery.gr/",
+   "https://www.tirnavoswinery.gr/episkepsimo-oinopoieio-2/",
+   "https://gastronomytours.com/tours/tirnavos-winery/"
+  ],
+  "anmarkning": "Officiellt besöksvingård sedan 2025, tillgängligt för rörelsehindrade; besök efter överenskommelse; tel +30 24920-24771; även tsipouro/ouzo; Grekiska: ΑΟΣ Τυρνάβου"
+ },
+ {
+  "namn": "Kamkoutis Vineyards",
+  "ort": "Kourites, Velventos",
+  "region": "Velventos",
+  "land": "GR",
+  "webb": "https://kamkoutis.gr/",
+  "adress": "Κουρίτες, Βελβεντό, Κοζάνη",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ampelonas-kamkouti/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/"
+  ],
+  "anmarkning": "Grekiska: ΑΜΠΕΛΩΝΑΣ ΚΑΜΚΟΥΤΗ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού"
+ },
+ {
+  "namn": "Ktima Voyatzi",
+  "ort": "Velventos, Kozani",
+  "region": "Velventos",
+  "land": "GR",
+  "webb": "https://www.ktimavoyatzi.gr/",
+  "adress": "Βελβεντό, Κοζάνης",
+  "lat": 40.261763,
+  "lon": 22.047546,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/ktima-voyiatzi/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/voyatzis-estate/"
+  ],
+  "anmarkning": "Grekiska: ΚΤΗΜΑ ΒΟΓΙΑΤΖΗ; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min"
+ },
+ {
+  "namn": "Ktima Zande",
+  "ort": "Velventos",
+  "region": "Velventos (Kozani)",
+  "land": "GR",
+  "webb": "https://ktimazande.gr/",
+  "adress": "Κτήμα Ζανδέ, Βελβεντό TK 504 00",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktimazande.gr/"
+  ],
+  "anmarkning": "tel +30 2464 032 238, +30 6937 302 230; ingen besöksinfo på startsidan; Grekiska: Κτήμα Ζανδέ; finns i OSM",
+  "lat": 40.26591,
+  "lon": 22.105033,
+  "lage": "ort"
+ },
+ {
+  "namn": "Agatsa Winery",
+  "ort": "Thiva",
+  "region": "Viotia",
+  "land": "GR",
+  "adress": "Θέση κοκκάλα, Θήβα 322 00",
+  "lat": 38.3411195,
+  "lon": 23.3334772,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://gastronomytours.com/tours/agatsa-winery/"
+  ],
+  "anmarkning": "Guidad vingårds-/vingårdstur och provning (50 min) via gastronomytours; ingen egen webb hittad"
+ },
+ {
+  "namn": "Armathos Winery (G. Loulis)",
+  "ort": "Arma (Tanagra)",
+  "region": "Viotia",
+  "land": "GR",
+  "webb": "https://armathos.gr/",
+  "adress": "Άρμα 322 00",
+  "lat": 38.3437627,
+  "lon": 23.500811,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://armathos.gr/visit-armathos-winery-el/",
+   "https://gastronomytours.com/tours/armathos-winery-tour-and-wine-tasting/"
+  ],
+  "anmarkning": "Provning & besök, privat vingårdstur; vinbutik; ekologiska viner; under 50 min från Aten; koordinat från gastronomytours"
+ },
+ {
+  "namn": "Muses Estate",
+  "ort": "Askri",
+  "region": "Viotia",
+  "land": "GR",
+  "webb": "https://www.musesestate.com/",
+  "adress": "Askri Viotia's, 32002",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.musesestate.com/contact"
+  ],
+  "anmarkning": "Kontaktsidan ger vägbeskrivning till vingården ('Visiting our winery is very easy'), ca 1:20 från Aten; vingård tel +30 22620 67290",
+  "lat": 38.319213,
+  "lon": 23.094668,
+  "lage": "ort"
+ },
+ {
+  "namn": "Samartzis Estate Wines",
+  "ort": "Askri",
+  "region": "Viotia",
+  "land": "GR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winesofgreece.org/wineries/samartzis-estate-wines-2/"
+  ],
+  "anmarkning": "Besök året runt; tur 45-60 min med vingårdspromenad (Nio Musornas dal) med vinmakaren Panos Samartzis och provning i vingården (Wines of Greece); mellan byarna Askri och Vagia, Helikon",
+  "lat": 38.319213,
+  "lon": 23.094668,
+  "lage": "ort"
+ },
+ {
+  "namn": "Callinico Winery & Museum",
+  "ort": "Kalipado",
+  "region": "Zakynthos",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.discovergreece.com/experiences/wine-tasting-zante-zakynthos"
+  ],
+  "anmarkning": "Listad av Discover Greece i vinprovningsrutt på Zakynthos (6,9 km från hamnen), med vinmuseum. Egen webb (callinicowinery.com) kunde inte nås.",
+  "lat": 37.800705,
+  "lon": 20.837206,
+  "lage": "ort"
+ },
+ {
+  "namn": "Goumas Estate – Art & Wine",
+  "ort": "Trilagkada (Maries)",
+  "region": "Zakynthos",
+  "land": "GR",
+  "webb": "https://ktimagouma.gr/",
+  "adress": "Maries, 29090, Zakynthos",
+  "lat": 37.8472057,
+  "lon": 20.7239107,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://ktimagouma.gr/",
+   "https://www.greeka.com/ionian/zakynthos/eat-drink/wineries/maries/art-and-wine/"
+  ],
+  "anmarkning": "Κτήμα Γκούμα (Giatras-Goumas), även ikonmåleriverkstad. 3 provningspaket (viner + ekologisk olivolja). Vineriet mån–lör 12–16 efter bokning; provningar mån–fre 12–17, lör 13–16, sön stängt. Tel +30 2695 100 431, +30 694 606 9844. Koordinater från Google Maps-platslänk på sajten (greeka: 37.84725, 20.72390)."
+ },
+ {
+  "namn": "Grampsas Estate Winery & Restaurant",
+  "ort": "Lagopodo",
+  "region": "Zakynthos",
+  "land": "GR",
+  "webb": "https://ktimagrampsa.gr/",
+  "adress": "Lagopodo, 29092",
+  "lat": 37.7544686,
+  "lon": 20.8235734,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://ktimagrampsa.gr/"
+  ],
+  "anmarkning": "Κτήμα Γράμψα. Provningspaket, 'Ultimate Experience Tasting', boka tur; egen restaurang. Vineriets öppettider 10:00–23:30. Tel +30 26950 92286. Koordinater från Google Maps-platslänk på sajten."
+ },
+ {
+  "namn": "Oenolpi Winery",
+  "ort": "Agria – Machairado",
+  "region": "Zakynthos",
+  "land": "GR",
+  "webb": "https://www.oenolpi.gr/",
+  "adress": "Αγρία - Μαχαιράδο Ζάκυνθος Τ.Κ. 29092",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.oenolpi.gr/el/",
+   "https://www.oenolpi.gr/el/winery/"
+  ],
+  "anmarkning": "Visning av vingårdar och provning i salen: provning 5 viner 15 €, tur + provning 25 € per person (10 % rabatt för grupper 6–12). Tel 26950 94030. 4 km från Zakynthos stad."
+ },
+ {
+  "namn": "Solomos Winery",
+  "ort": "Bochali (Zakynthos town)",
+  "region": "Zakynthos",
+  "land": "GR",
+  "webb": null,
+  "adress": null,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.discovergreece.com/experiences/wine-tasting-zante-zakynthos"
+  ],
+  "anmarkning": "Listad av Discover Greece i vinprovningsrutt på Zakynthos (2,3 km från hamnen); vinerierna på Zante öppna året runt enligt DG. Egen webb ej hittad.",
+  "lat": 37.790746,
+  "lon": 20.893818,
+  "lage": "ort"
+ },
+ {
+  "namn": "Glinavos Estate (Domaine Glinavos)",
+  "ort": "Zitsa",
+  "region": "Zitsa (Epirus)",
+  "land": "GR",
+  "adress": "Glinavos Estate, Monastery - Zitsa, 44003 Ioannina",
+  "lat": 39.75465338934238,
+  "lon": 20.65414924368588,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.greekgastronomyguide.gr/en/item/oinopoieio-glinavos-zitsa/"
+  ],
+  "anmarkning": "Vingården är besöksbar, källare med 400 franska fat, provningar (Greek Gastronomy Guide); tel 26580 22212; glinavos.gr har ingen sajt; Grekiska: Κτήμα Γκλίναβου; OSM finns (Κτήμα Γκλιναβος)"
+ },
+ {
+  "namn": "Zoinos Winery",
+  "ort": "Zitsa, Ioannina",
+  "region": "Zitsa (Epirus)",
+  "land": "GR",
+  "webb": "https://zoinos.gr/",
+  "adress": "Ζίτσα, Ιωαννίνων",
+  "lat": 39.754137,
+  "lon": 20.640674,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://winemakersofnorthgreece.gr/zoinos-winery/",
+   "https://winemakersofnorthgreece.gr/dromoi-tou-krasiou/episkepsima-oinopoieia/",
+   "https://gastronomytours.com/tours/zoinos-winery/"
+  ],
+  "anmarkning": "Grekiska: ZOINOS WINERY; Besök (ENOAB): Το Οινοποιείο δέχεται επισκέψεις κατόπιν ραντεβού | Finns redan i known_gr (endast besöksinfo tillagd); gastronomytours erbjuder tur/provning ca 60 min"
+ }
+]

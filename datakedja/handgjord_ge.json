@@ -1,0 +1,2894 @@
+[
+ {
+  "namn": "Andronikashvilis Marani",
+  "ort": "",
+  "region": "",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Levan Andronikashvili; bokning endast via e-post; ort och region ej angivna i källan"
+ },
+ {
+  "namn": "Adjarian Wine House",
+  "ort": "Adjaristskali",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "Khelvachauri Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), khinkali making master class, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.544033,
+  "lon": 41.7232,
+  "lage": "adress"
+ },
+ {
+  "namn": "Brothers Avaliani Wine Cellar",
+  "ort": "Dandalo",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "Keda Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, folk show",
+  "lat": 41.622772,
+  "lon": 42.09062,
+  "lage": "adress"
+ },
+ {
+  "namn": "Georgian House",
+  "ort": "Gvara",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "Tavisupleba Str. N100, Gvara, Kobuleti Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tour to the production, folk show, Ajarian khachapuri making master class, wine bottling and labeling",
+  "lat": 41.694943,
+  "lon": 44.815548,
+  "lage": "namn"
+ },
+ {
+  "namn": "Hotel Marani",
+  "ort": "Batumi",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "24 Giorgi Brtskinvale Str, Batumi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.642744,
+  "lon": 41.641221,
+  "lage": "namn"
+ },
+ {
+  "namn": "Keda Winery",
+  "ort": "Keda",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "4 Tseredeti Str, Keda",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing grapes and wine production, participation in harvest (rtveli), tour to the production, wine bottling and labeling, bread baking",
+  "lat": 41.570771,
+  "lon": 41.8598,
+  "lage": "namn"
+ },
+ {
+  "namn": "Lado Shavishvili's Cellar",
+  "ort": "Vaio",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "Keda Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), khinkali making master class, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.619057,
+  "lon": 41.980517,
+  "lage": "adress"
+ },
+ {
+  "namn": "Makho's Marani",
+  "ort": "Vaio",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "Keda Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing grapes and wine production, churchkhela making masterclass, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.619057,
+  "lon": 41.980517,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nuri Wine Yard",
+  "ort": "Keda",
+  "region": "Adjara",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing grapes and wine production, churchkhela making master class, bread baking master class, Ajarian khachapuri making master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.597934,
+  "lon": 41.939846,
+  "lage": "ort"
+ },
+ {
+  "namn": "Shervashidze Marani",
+  "ort": "Pirveli Maisi",
+  "region": "Adjara",
+  "land": "GE",
+  "adress": "Keda Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, chacha distillation, participation in harvest (rtveli), tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.586464,
+  "lon": 41.879591,
+  "lage": "adress"
+ },
+ {
+  "namn": "Menabde Winery",
+  "ort": "Ozurgeti",
+  "region": "Guria",
+  "land": "GE",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Nämns utan detaljer; utanför Ozurgeti",
+  "lat": 41.913697,
+  "lon": 42.074074,
+  "lage": "namn"
+ },
+ {
+  "namn": "Teimuraz Sharashidze Wine Cellar",
+  "ort": "Bukistsikhe",
+  "region": "Guria",
+  "land": "GE",
+  "adress": "Chokhatauri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, grape pressing and wine production, churchkhela making, bread baking, chacha distillation, qvevri opening, participation ir harvest (rtveli)",
+  "lat": 42.002291,
+  "lon": 42.291712,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zurab Topuridze Wine Cellar",
+  "ort": "Sakvavistke",
+  "region": "Guria",
+  "land": "GE",
+  "adress": "Chokhatauri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, bread baking master class",
+  "lat": 42.007826,
+  "lon": 42.261265,
+  "lage": "adress"
+ },
+ {
+  "namn": "Amiran Vephkhvadze Wine Cellar",
+  "ort": "Kldeeti",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Zestaponi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, wine bottling and labeling",
+  "lat": 42.086662,
+  "lon": 43.051499,
+  "lage": "adress"
+ },
+ {
+  "namn": "Archil Guniava's Wine Cellar",
+  "ort": "Kvaliti",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Zestaponi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/archil-guniava-wine-cellar/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Offers wine tasting and chacha",
+  "lat": 42.081907,
+  "lon": 43.001111,
+  "lage": "adress"
+ },
+ {
+  "namn": "BAIA'S WINERY",
+  "ort": "Meore Obcha",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Baghdati Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/baias-wine/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, folk show, wine bottling and labeling",
+  "lat": 42.109479,
+  "lon": 42.892939,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Chikovani",
+  "ort": "Gordi",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Khoni Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, folk show, qvevri opening, horseback riding",
+  "lat": 42.454684,
+  "lon": 42.526563,
+  "lage": "adress"
+ },
+ {
+  "namn": "Davit Nikabadze Wine Cellar",
+  "ort": "Meore Sviri",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Zestafoni Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making masterclass, folk show, wine bottling and labeling",
+  "lat": 42.099934,
+  "lon": 42.931126,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gaioz Sopromadze Wine Cellar",
+  "ort": "Baghdati",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "3 Rustaveli Str. turn 8, Baghdati",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri wine, qvevri opening, participation in harvest (rtveli), tamada, wine bottling and labeling",
+  "lat": 42.067933,
+  "lon": 42.825221,
+  "lage": "ort"
+ },
+ {
+  "namn": "Khomlis Marani",
+  "ort": "Gvishtibi",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Tskaltubo Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Wine tasting",
+  "lat": 42.311415,
+  "lon": 42.570778,
+  "lage": "adress"
+ },
+ {
+  "namn": "Maradiuli Wine Cellar",
+  "ort": "Merjevi",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Sachkhere Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tour to the production, wine bottling and labeling, organic wine",
+  "lat": 42.306304,
+  "lon": 43.434059,
+  "lage": "adress"
+ },
+ {
+  "namn": "Marani Khetsuriani",
+  "ort": "Kutaisi",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "65/14 Galaktion Tabidze Str, Kutaisi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, bread baking master class, qvevri opening, tamada, wine bottling and labeling, unique organic wine sorts",
+  "lat": 42.259679,
+  "lon": 42.663374,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nikoladze's Marani",
+  "ort": "Nakhshirghele",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Terjola Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Offers wine tasting",
+  "lat": 42.220652,
+  "lon": 42.820653,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rati's Wine Cellar",
+  "ort": "Pirveli Obcha",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Baghdati Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, wine bottling and labeling",
+  "lat": 42.101655,
+  "lon": 42.869949,
+  "lage": "adress"
+ },
+ {
+  "namn": "Simon Chkheidze Wine Cellar",
+  "ort": "Meore Obcha",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Baghdati Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 42.109479,
+  "lon": 42.892939,
+  "lage": "adress"
+ },
+ {
+  "namn": "Winery Sazano",
+  "ort": "Zeda Sazano",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Terjola Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli)",
+  "lat": 42.229155,
+  "lon": 43.069135,
+  "lage": "adress"
+ },
+ {
+  "namn": "ZURAB GHVALADZE WINERY",
+  "ort": "Meore Obcha",
+  "region": "Imereti",
+  "land": "GE",
+  "adress": "Baghdati Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, wine bottling and labeling",
+  "lat": 42.109479,
+  "lon": 42.892939,
+  "lage": "adress"
+ },
+ {
+  "namn": "Akido",
+  "ort": "Ikalto",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://www.facebook.com/akidowine",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting; Förbokning krävs; måltider (wander-lush)",
+  "lat": 41.950488,
+  "lon": 45.389,
+  "lage": "adress"
+ },
+ {
+  "namn": "Alaverdi Monastery Marani",
+  "ort": "Alaverdi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, tour to the production",
+  "lat": 42.0325,
+  "lon": 45.377268,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ancestral Wine Cellar",
+  "ort": "Kardenakhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production",
+  "lat": 41.671563,
+  "lon": 45.884883,
+  "lage": "adress"
+ },
+ {
+  "namn": "Antadze Winery",
+  "ort": "Manavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Sagarejo Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, participation in harvest (rtveli), tour to the production",
+  "lat": 41.718455,
+  "lon": 45.462656,
+  "lage": "adress"
+ },
+ {
+  "namn": "Artanuli Gvino",
+  "ort": "Artana",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, bread baking master class, tamada, folk show, tour to the production",
+  "lat": 42.072014,
+  "lon": 45.503137,
+  "lage": "adress"
+ },
+ {
+  "namn": "Avtondilis Marani & Painting",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show, wine bottling and labeling, exclusive painted bottles with reserve wine",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Babaneuris Marani",
+  "ort": "Babaneuri",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, participation in harvest (rtveli)",
+  "lat": 42.081315,
+  "lon": 45.381257,
+  "lage": "adress"
+ },
+ {
+  "namn": "Badagoni",
+  "ort": "Zemo Khodasheni",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://badagoni.com/",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, tour to the production, wine bottling and labeling; Finns i OSM som \"Badagoni\"",
+  "lat": 41.963323,
+  "lon": 45.3499,
+  "lage": "adress"
+ },
+ {
+  "namn": "Badiauri Complex",
+  "ort": "Badiauri",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Sagarejo Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), khinkali making master class, folk show, wine bottling and labeling",
+  "lat": 41.644146,
+  "lon": 45.550859,
+  "lage": "adress"
+ },
+ {
+  "namn": "Begaso Family Winery",
+  "ort": "Sabue",
+  "region": "Kakheti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/begaso-family/"
+  ],
+  "anmarkning": "Provning, lunch och övernattning enligt källan",
+  "lat": 42.022359,
+  "lon": 45.696087,
+  "lage": "ort"
+ },
+ {
+  "namn": "Beroza's Wine",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), tamada, khinkali making master class, folk show, wine bottling and labeling, tour to the production",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Brothers Khutsishvili Wine Cellar",
+  "ort": "Kisiskhevi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.897909,
+  "lon": 45.548818,
+  "lage": "adress"
+ },
+ {
+  "namn": "Buchas Marani",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "8 Gudiashvili Str, Telavi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, khinkali making master class, folk show, wine bottling and labeling, khachapuri baking master class",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Chateau Aznauri",
+  "ort": "Eniseli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, folk show, wine bottling and labeling",
+  "lat": 42.001521,
+  "lon": 45.671121,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Bruale",
+  "ort": "Tkhilistskaro",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.869948,
+  "lon": 46.020666,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Eniseli-Bagrationi",
+  "ort": "Eniseli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, tour to the production, wine bottling and labeling",
+  "lat": 42.001521,
+  "lon": 45.671121,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Mere",
+  "ort": "Vardisubani",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://chateaumere.ge/",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting; Finns i OSM som \"Château Mere\"",
+  "osm": "w195910667"
+ },
+ {
+  "namn": "Chateau Telavi",
+  "ort": "Saniore",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, tour to the production, participation in harvest (rtveli), tamada, khinkali making master class, folk show, wine bottling and labeling",
+  "lat": 42.051623,
+  "lon": 45.491464,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Zegaani",
+  "ort": "Zegaani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.797891,
+  "lon": 45.731112,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chona's Marani",
+  "ort": "",
+  "region": "Kakheti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Michael Chonishvili; ort ej angiven"
+ },
+ {
+  "namn": "Chubini Wine Cellar",
+  "ort": "Shilda",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, churchkhela making master class, bread baking master class, participation in harvest (rtveli), khinkali making master class, folk show",
+  "lat": 42.000214,
+  "lon": 45.717459,
+  "lage": "adress"
+ },
+ {
+  "namn": "Cradle of Wine Marani",
+  "ort": "Sighnaghi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "41 Baratashvili Str, Sighnaghi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, qvevri opening, wine bottling and labeling, master classes",
+  "lat": 41.618993,
+  "lon": 45.922812,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dakishvili Family Vineyards",
+  "ort": "Shalauri",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, participation in harvest (rtveli), wine bottling and labeling",
+  "lat": 41.910685,
+  "lon": 45.505596,
+  "lage": "adress"
+ },
+ {
+  "namn": "Dimitri Wine House",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "N32 Georgian University’s, Telavi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "GWS Winery",
+  "ort": "Achinebuli",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://gws.ge/",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show, wine bottling and labeling"
+ },
+ {
+  "namn": "Ghvardzelashvili's Marani",
+  "ort": "Kondoli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Förbokning krävs; Plus Code WH9G+H9C",
+  "lat": 41.921488,
+  "lon": 45.581892,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gigolas Marani",
+  "ort": "Lagodekhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Vashlovani Str 27, Lagodekhi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.824278,
+  "lon": 46.273823,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gio Injgia Wine Cellar",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, folk show, wine bottling and labeling",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Goderdzi Gonashvili Wine Cellar",
+  "ort": "Khornabuji",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Dedoplistskaro Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.467782,
+  "lon": 46.120427,
+  "lage": "adress"
+ },
+ {
+  "namn": "Goderdzishvili Wine Cellar",
+  "ort": "Bakurtsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, tour to the production, wine bottling and labeling",
+  "lat": 41.692713,
+  "lon": 45.856938,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ikalto's Marani",
+  "ort": "Ikalto",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), folk show",
+  "lat": 41.950488,
+  "lon": 45.389,
+  "lage": "adress"
+ },
+ {
+  "namn": "Jakeli Wines",
+  "ort": "Vardisubani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, qvevri opening, participation in harvest (rtveli), folk show, wine bottling and labeling",
+  "lat": 41.93057,
+  "lon": 45.447071,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kakhetian House Vakirelebi",
+  "ort": "Vakiri",
+  "region": "Kakheti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/kakhetian-house-vakirelebi/"
+  ],
+  "anmarkning": "Familjevingård; besök efter förbokning",
+  "lat": 41.640135,
+  "lon": 45.928581,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kakhetian Traditional Winemaking",
+  "ort": "Patardzeuli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Sagarejo Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, tour to the production, wine bottling and labeling",
+  "lat": 41.728937,
+  "lon": 45.241921,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kakhetian Yard",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "15 Davitashvili Str, Telavi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, tamada, khinkali making master class, tour to the production, folk show",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kakhuri",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "1 Tbilisi Highway, Telavi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, tamada, khinkali making master class, folk show, wine bottling and labeling, tour to the production",
+  "lat": 41.920664,
+  "lon": 45.501176,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kakhuri Gvinis Marani",
+  "ort": "Gurjaani",
+  "region": "Kakheti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.746382,
+  "lon": 45.794672,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kbilashvili Winery and Qvevri Workshop",
+  "ort": "Vardisubani",
+  "region": "Kakheti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/kbilashvili/"
+  ],
+  "anmarkning": "Kvevriverkstad och vingård",
+  "lat": 41.769092,
+  "lon": 46.144703,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kerovani Wine Cellar",
+  "ort": "Sighnaghi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "18 Aghmashenebeli Str, Sighnaghi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.618993,
+  "lon": 45.922812,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kindzmarauli Corporation",
+  "ort": "Kvareli",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://kindzmaraulicorporation.ge/",
+  "adress": "55 Chavchavadze Str, Kvareli",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, churchkhela making master class, bread baking master class, participation in harvest (rtveli); Butik och restaurang (wander-lush)",
+  "osm": "w562384754"
+ },
+ {
+  "namn": "Kindzmarauli Marani",
+  "ort": "Kvareli",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "http://www.kmwine.ge",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, folk show, wine bottling and labeling; Finns i OSM som \"Kindzmarauli Marani\"",
+  "lat": 41.917189,
+  "lon": 45.772286,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kortavebis Marani",
+  "ort": "Gremi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 42.013065,
+  "lon": 45.673353,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kvareli Cellar",
+  "ort": "Chikaani",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://kvarelicellar.ge/",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.878141,
+  "lon": 45.913711,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lagazi Wine Cellar",
+  "ort": "Zemo Alvani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, khinkali making master class, tour to the production",
+  "lat": 42.043738,
+  "lon": 45.301882,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lekso's Marani",
+  "ort": "Akhshani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/leksos-marani/"
+  ],
+  "anmarkning": "Besök via förbokning",
+  "lat": 41.98446,
+  "lon": 45.315162,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lomtadzeebis Marani",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, wine bottling and labeling, khachapuri baking master class",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lukhumichi Wine Cellar",
+  "ort": "Shilda",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, tour to the production",
+  "lat": 42.000214,
+  "lon": 45.717459,
+  "lage": "adress"
+ },
+ {
+  "namn": "Marani Giuaani",
+  "ort": "Manavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Sagarejo Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/giuaani-winery/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, tour to the production, folk show; Finns i OSM som \"Giuaani\"; Förbokning krävs (wander-lush)",
+  "lat": 41.718455,
+  "lon": 45.462656,
+  "lage": "adress"
+ },
+ {
+  "namn": "Marani Milorauli",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "67 Akhvlediani Str, Telavi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, participation in harvest (rtveli)",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Marani Old Vine",
+  "ort": "Kvareli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "19 Takaishvili Str, Kvareli",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.948224,
+  "lon": 45.81396,
+  "lage": "ort"
+ },
+ {
+  "namn": "Marani Papiseuli",
+  "ort": "Lagodekhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "63 Zakatala Str, Lagodekhi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, churchkhela making master class, bread baking master class, chacha distillation, pressing of grapes and wine production, participation in harvest (rtveli), tamada, khinkali making masterclass, tour to the production, folk show",
+  "lat": 41.824278,
+  "lon": 46.273823,
+  "lage": "ort"
+ },
+ {
+  "namn": "Marani Satavado",
+  "ort": "Atskuri",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, khinkali making master class, tour to the production",
+  "lat": 41.959613,
+  "lon": 45.363456,
+  "lage": "adress"
+ },
+ {
+  "namn": "Marani Veldorani",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Marani Vellino",
+  "ort": "Kakabeti",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Sagarejo Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, tour to the production, folk show, wine bottling and labeling; Finns i OSM som \"Vellino Wine Cellar\"",
+  "lat": 41.701718,
+  "lon": 45.537298,
+  "lage": "adress"
+ },
+ {
+  "namn": "Matrobela Wines",
+  "ort": "Kisiskhevi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production",
+  "lat": 41.897909,
+  "lon": 45.548818,
+  "lage": "adress"
+ },
+ {
+  "namn": "MraValjamieri Wine Cellar",
+  "ort": "Chumlaki",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, chacha distillation, participation in harvest (rtveli), wine bottling and labeling",
+  "lat": 41.764566,
+  "lon": 45.77167,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nagdi Marani",
+  "ort": "Kardenakhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, tamada, tour to the production, folk show",
+  "lat": 41.671563,
+  "lon": 45.884883,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nasrashvili Family Winery",
+  "ort": "Dedoplistskaro",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://www.facebook.com/NasrashviliWinery",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/",
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Förbokning krävs; georgia.travel kallar den Beka Nasrashvili's marani (lunch på förfrågan); Finns i OSM som \"Nasrashvili Family Winery\"",
+  "lat": 41.466837,
+  "lon": 46.105066,
+  "lage": "namn"
+ },
+ {
+  "namn": "Nekresi Estate",
+  "ort": "Shilda",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Nekresi Monastery Road, Shilda, Kvareli Municipality",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/nekresi-estate/"
+  ],
+  "anmarkning": "Hotell och restaurang med egen vinkällare",
+  "lat": 42.000214,
+  "lon": 45.717459,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nelkarisi",
+  "ort": "Shilda",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting; Även Friends' Cellar (Nelkarisi Estate); turpaket, provning, måltider; förbokning",
+  "lat": 42.000214,
+  "lon": 45.717459,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nika Winery",
+  "ort": "Kardenakhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), wine bottling and labeling",
+  "lat": 41.671563,
+  "lon": 45.884883,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nikalas Marani",
+  "ort": "Kardenakhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting; georgia.travel: Nikala's Marani (Zura Mghvdliashvili), by Kardakhi; skördeupplevelse i oktober",
+  "lat": 41.671563,
+  "lon": 45.884883,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nodari Wine Cellar",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, tamada",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Okro Wines",
+  "ort": "Sighnaghi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "7 Chavchavadze Str, Sighnaghi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/okros-wines/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, churchkhela making master class, participation in harvest (rtveli), khinkali making master class, folk show",
+  "lat": 41.618993,
+  "lon": 45.922812,
+  "lage": "ort"
+ },
+ {
+  "namn": "Papa Zurabo Wine Cellar",
+  "ort": "Kvemo Alvani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 42.053407,
+  "lon": 45.356195,
+  "lage": "adress"
+ },
+ {
+  "namn": "Petriaant Marani",
+  "ort": "Zemo Khodasheni",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Akhmeta Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.963323,
+  "lon": 45.3499,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pheasant's Tears",
+  "ort": "Sighnaghi",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://pheasantstears.com/",
+  "adress": "18 Baratashvili Str, Sighnaghi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/pheasants-tears/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, bread baking master class, folk show",
+  "lat": 41.616167,
+  "lon": 45.920294,
+  "lage": "namn"
+ },
+ {
+  "namn": "Qvevvri Amoris",
+  "ort": "Tsinandali",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing grapes and wine production, churchkhela making masterclass, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making masterclass, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.89414,
+  "lon": 45.572542,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rostomaant Marani",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "9 Rcheulishvili Str, Telavi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, tour to the production",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ruispiri Biodynamic Vineyard",
+  "ort": "Ruispiri",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/ruispiri-cellar/"
+  ],
+  "anmarkning": "Även Ruispiri Cellar; provningsrum, boende och restaurang; förbokning; finns i OSM som \"Marani Ruispiri\"",
+  "lat": 41.951476,
+  "lon": 45.41325,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sarajishvili's Marani",
+  "ort": "Bakurtsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), khinkali making masterclass, tour to the production, folk show, wine bottling and labeling",
+  "lat": 41.692713,
+  "lon": 45.856938,
+  "lage": "adress"
+ },
+ {
+  "namn": "Schuchmann Wine Chateau and Spa",
+  "ort": "Kisiskhevi",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://schuchmann-wines.com/",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, participation in harvest (rtveli)",
+  "lat": 41.897909,
+  "lon": 45.548818,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shakarashvili Wine Cellar",
+  "ort": "Kondoli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, participation in harvest (rtveli), khinkali making master class, folk show",
+  "lat": 41.921488,
+  "lon": 45.581892,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shalauri Wine Cellar",
+  "ort": "Shalauri",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://www.facebook.com/shalauriwinecellar",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, tour to the production, wine bottling and labeling; Restaurang (wander-lush)",
+  "lat": 41.910685,
+  "lon": 45.505596,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shaloshvili Wine Cellar",
+  "ort": "Shilda",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "http://www.shcellar.ge/",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), khinkali making master class, folk show; Finns i OSM som \"Shaloshvili Cellar\"",
+  "osm": "w696853759"
+ },
+ {
+  "namn": "Shalvino",
+  "ort": "Kardenakhi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production, wine bottling and labeling",
+  "lat": 41.671563,
+  "lon": 45.884883,
+  "lage": "adress"
+ },
+ {
+  "namn": "Simonai Zaoti",
+  "ort": "Chumlaki",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, qvevri opening, churchkhela making master class, bread baking master class, participation in harvest (rtveli), tamada, khinkali making master class, folk show",
+  "lat": 41.764566,
+  "lon": 45.77167,
+  "lage": "adress"
+ },
+ {
+  "namn": "Stori",
+  "ort": "Nasamkhrali",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, qvevri opening, participation in harvest (rtveli), tour to the production",
+  "lat": 41.916531,
+  "lon": 45.544058,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tamari Wine Cellar",
+  "ort": "Shashiani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, participation in harvest (rtveli), khinkali making master class, tour to the production, wine bottling and labeling",
+  "lat": 41.829417,
+  "lon": 45.677676,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tchotiashvili Family Vineyards",
+  "ort": "Saniore",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 42.051623,
+  "lon": 45.491464,
+  "lage": "adress"
+ },
+ {
+  "namn": "Telavi Wine Cellar",
+  "ort": "Kurdgelauri",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://marani.ge/",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, participation in harvest (rtveli), tour to the production",
+  "lat": 41.95207,
+  "lon": 45.516292,
+  "lage": "adress"
+ },
+ {
+  "namn": "Teleda Orgo",
+  "ort": "Kisiskhevi",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://teleda.ge/",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), folk show",
+  "lat": 41.897909,
+  "lon": 45.548818,
+  "lage": "adress"
+ },
+ {
+  "namn": "Teliani Valley",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://telianivalley.com/",
+  "adress": "3 Tbilisi - Kakheti Highway, Telavi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, tour to the production, wine bottling and labeling",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Temi Wine Cellar",
+  "ort": "Gremi",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://www.temi-community.org/",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri opening, participation in harvest (rtveli); TEMI Community Winery; förbokning",
+  "osm": "n6567856493"
+ },
+ {
+  "namn": "Tsinandali Estate",
+  "ort": "Tsinandali",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://tsinandali.com/",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Museum, enoteket, provning, hotell och restauranger; bokning ej nödvändig",
+  "lat": 41.894493,
+  "lon": 45.564533,
+  "lage": "namn"
+ },
+ {
+  "namn": "Tsinandlis Edemi",
+  "ort": "Tsinandali",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, tour to the production",
+  "lat": 41.89414,
+  "lon": 45.572542,
+  "lage": "adress"
+ },
+ {
+  "namn": "Twins Wine Cellar",
+  "ort": "Napareuli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, qvevri opening, participation in harvest (rtveli), tour to the production, folk show, wine bottling and labeling, beer; Finns i OSM som \"Twins Old Cellar\"",
+  "lat": 42.044632,
+  "lon": 45.503716,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vakho Oqruashvili Wine Cellar",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Förbokning krävs; lunch; Plus Code RP4V+GP9",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vazha Getiashvili Wine Cellar",
+  "ort": "Kachreti",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, qvevri opening, participation in harvest (rtveli), khinkali making master class, tour to the production, wine bottling and labeling",
+  "lat": 41.633048,
+  "lon": 45.682332,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vaziani Winery",
+  "ort": "Telavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "42 Mshvidoba Str, Telavi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.919722,
+  "lon": 45.470317,
+  "lage": "ort"
+ },
+ {
+  "namn": "Velistsikhe Veranda",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, folk show, wine on tap",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wine Cellar Manaveli",
+  "ort": "Manavi",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Sagarejo Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, qvevri opening, participation in harvest (rtveli), tour to the production, wine bottling and labeling",
+  "lat": 41.718455,
+  "lon": 45.462656,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wine Cellar Numisi",
+  "ort": "Velistsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.809108,
+  "lon": 45.756984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wine Cellar Our Wine",
+  "ort": "Bakurtsikhe",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, tour to the production, wine bottling and labeling",
+  "lat": 41.692713,
+  "lon": 45.856938,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wine Company Shumi",
+  "ort": "Tsinandali",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/shumi-winery/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), khinkali making masterclass, tour to the production, folk show; Finns i OSM som \"Shumi\"; Guidade turer, provningspaket, matlagningskurser (eurasia.travel)",
+  "lat": 41.89414,
+  "lon": 45.572542,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wine House Gurjaani",
+  "ort": "Gurjaani",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "28 Rustaveli Str, Gurjaani",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, tour to the production, wine bottling and labeling",
+  "lat": 41.749402,
+  "lon": 45.794555,
+  "lage": "namn"
+ },
+ {
+  "namn": "Wine Yard N1",
+  "ort": "Akhalsopeli",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://www.facebook.com/wineyard.ge",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Förbokning krävs; måltider; Plus Code WX5M+C9R",
+  "lat": 41.906453,
+  "lon": 45.978094,
+  "lage": "adress"
+ },
+ {
+  "namn": "Winery Chelti",
+  "ort": "Shilda",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), khinkali making master class, tour to the production, folk show",
+  "lat": 42.000214,
+  "lon": 45.717459,
+  "lage": "adress"
+ },
+ {
+  "namn": "Winery Graneli",
+  "ort": "Kvareli",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Meurneoba Settlement, Kvareli",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, participation in harvest (rtveli), churchkhela making master class, bread baking master class",
+  "lat": 41.948224,
+  "lon": 45.81396,
+  "lage": "ort"
+ },
+ {
+  "namn": "Winery Ibero",
+  "ort": "Vachnadziani",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://iberowinery.ge/",
+  "adress": "Gurjaani Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service; Finns i OSM som \"Ibero Winery\"",
+  "osm": "w1445002085"
+ },
+ {
+  "namn": "Winery Khareba",
+  "ort": "Kvareli",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://winery-khareba.com/",
+  "adress": "Meurneoba Settlement, Kvareli",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/khareba-winery/",
+   "https://wander-lush.org/best-wineries-in-kakheti-georgia/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, tour to the production; Finns i OSM som \"Winery Khareba\"; Kvareli vintunnel; tur med provning, bokning ej nödvändig (wander-lush)",
+  "osm": "w304980522"
+ },
+ {
+  "namn": "Winery Mosmieri",
+  "ort": "Nasamkhrali",
+  "region": "Kakheti",
+  "land": "GE",
+  "adress": "Telavi Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.916531,
+  "lon": 45.544058,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zangaura Winery",
+  "ort": "Akhalsopeli",
+  "region": "Kakheti",
+  "land": "GE",
+  "webb": "https://georgianwines.com/",
+  "adress": "Kvareli Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli); Finns i OSM som \"Zangaura Winery\"",
+  "osm": "w561849895"
+ },
+ {
+  "namn": "Aroma Wine Cellar",
+  "ort": "Mukhrovani",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Lilo. Sartichala Highway, Mukhrovani",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.689199,
+  "lon": 45.097906,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ateni Nunnery Wine Cellar",
+  "ort": "Ateni",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada",
+  "lat": 41.925618,
+  "lon": 44.108514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ateni Old Wine Cellar",
+  "ort": "Ateni",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.925618,
+  "lon": 44.108514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chateau Ateni",
+  "ort": "Ateni",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, chacha distillation, folk show, ceramic master class",
+  "lat": 41.925618,
+  "lon": 44.108514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chituashvili Family Marani",
+  "ort": "Khidistavi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, chacha distillation, qvevri opening, wine bottling and labeling",
+  "lat": 41.956367,
+  "lon": 44.13414,
+  "lage": "adress"
+ },
+ {
+  "namn": "Davitashvilebis Marani",
+  "ort": "Kaloubani",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Kaspi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), khinkali making master class, tour to the production",
+  "lat": 41.89384,
+  "lon": 44.328862,
+  "lage": "adress"
+ },
+ {
+  "namn": "Dzmebis Marani",
+  "ort": "Bolnisi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "97 Chavchavadze Str, Bolnisi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, participation in harvest (rtveli)",
+  "lat": 41.449932,
+  "lon": 44.533325,
+  "lage": "adress"
+ },
+ {
+  "namn": "Giorgi Merebashvilis Marani",
+  "ort": "Kaspi",
+  "region": "Kartli",
+  "land": "GE",
+  "webb": "https://merebashvili.com",
+  "adress": "29 Gorgasali Str, Kaspi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/merebashvilis-marani/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, participation in harvest (rtveli)",
+  "osm": "n9127047960"
+ },
+ {
+  "namn": "Gogi Dvalishvili Wine Cellar",
+  "ort": "Khidistavi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, participation in harvest (rtveli), tamada, folk show, wine bottling and labeling",
+  "lat": 41.956367,
+  "lon": 44.13414,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gotsa Wines",
+  "ort": "Kiketi",
+  "region": "Kartli",
+  "land": "GE",
+  "webb": "https://gotsawines.com/",
+  "adress": "G. Tabidze Str, Kiketi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/gotsa/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, chacha distillation, tamada, folk show",
+  "lat": 41.649638,
+  "lon": 44.637528,
+  "lage": "namn"
+ },
+ {
+  "namn": "Marani Bolnuri Wine",
+  "ort": "Bolnisi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Chavchavadze Str, Bolnisi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri opening, participation in harvest (rtveli)",
+  "lat": 41.450412,
+  "lon": 44.53747,
+  "lage": "adress"
+ },
+ {
+  "namn": "Marani Tanini",
+  "ort": "Kiketi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "19 Tsereteli Str, Kiketi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Wine bottling and labeling, tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada",
+  "lat": 41.657979,
+  "lon": 44.652129,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mitra's Wine Cellar",
+  "ort": "Ateni",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, wine bottling and labeling",
+  "lat": 41.925618,
+  "lon": 44.108514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nika Vacheishvili's Wine Cellar",
+  "ort": "Ateni",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, tour to the production, folk show, wine bottling and labeling; Gästhus (georgia.travel)",
+  "lat": 41.925618,
+  "lon": 44.108514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Saduni",
+  "ort": "Krtsanisi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gardabani Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada",
+  "lat": 41.610609,
+  "lon": 44.90465,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shalos Marani",
+  "ort": "Bolnisi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Sulkhan-Saba Orbeliani Str, Bolnisi",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, participation in harvest (rtveli)",
+  "lat": 41.448267,
+  "lon": 44.527852,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shavnabada Monastery Wine Cellar",
+  "ort": "Teleti",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gardabani Municipality",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Wine bottling and labeling",
+  "lat": 41.640409,
+  "lon": 44.821254,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shios Wine Cellar",
+  "ort": "Khidistavi",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 41.956367,
+  "lon": 44.13414,
+  "lage": "adress"
+ },
+ {
+  "namn": "Traditional Atenuri Winery",
+  "ort": "Ateni",
+  "region": "Kartli",
+  "land": "GE",
+  "adress": "Gori Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, chacha distillation, participation in harvest (rtveli), tamada, folk show, wine bottling and labeling",
+  "lat": 41.925618,
+  "lon": 44.108514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tsodoreti Marani",
+  "ort": "Tsodoreti",
+  "region": "Kartli",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making masterclass, wine bottling and labeling",
+  "lat": 41.759619,
+  "lon": 44.655182,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wine Artisans",
+  "ort": "",
+  "region": "Kartli",
+  "land": "GE",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.travel/georgia-wine-tastings"
+  ],
+  "anmarkning": "Andro Barnovi; ort ej angiven"
+ },
+ {
+  "namn": "Ulevari Valley Winery",
+  "ort": "Martkopi",
+  "region": "Kvemo Kartli",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/ulevari-valley/"
+  ],
+  "anmarkning": "Besök efter förbokning",
+  "lat": 41.786299,
+  "lon": 45.022325,
+  "lage": "ort"
+ },
+ {
+  "namn": "Aslanishvili's Winery",
+  "ort": "Chardakhi",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "Mtskheta Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/nebi-winery/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, tamada, khinkali making master class, tour to the production, folk show; Kallas även Nebi Winery / Nebi Aslanishvili Winery (eurasia.travel)",
+  "lat": 41.887764,
+  "lon": 44.651093,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chamber of Georgian Wine",
+  "ort": "Mtskheta",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "69 Aghmashenebeli Str, Mtskheta",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, churchkhela making master class, bread baking master class, khinkali making masterclass, folk show",
+  "lat": 41.845496,
+  "lon": 44.720683,
+  "lage": "namn"
+ },
+ {
+  "namn": "Chateau Mukhrani",
+  "ort": "Mukhrani",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "webb": "https://chateaumukhrani.com/",
+  "adress": "Mtskheta Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/chateau-mukhrani/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, khinkali making master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, tour to the production, folk show, horseback riding; Finns i OSM som \"Winery Old Mukhrani, მეღვინეობა ძველი მუხრანი\"",
+  "osm": "n2726646746"
+ },
+ {
+  "namn": "Giorgi Barisashvili's Wine Cellar",
+  "ort": "Mtskheta",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "40 Arsukidze Str, Mtskheta",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, qvevri opening, wine bottling and labeling",
+  "lat": 41.846295,
+  "lon": 44.719559,
+  "lage": "ort"
+ },
+ {
+  "namn": "Golden Cradle",
+  "ort": "Bazaleti",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "Dusheti Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting",
+  "lat": 42.071888,
+  "lon": 44.650979,
+  "lage": "adress"
+ },
+ {
+  "namn": "Guramishvili's Marani",
+  "ort": "Saguramo",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "Mtskheta Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, tamada, khinkali making master class, folk show",
+  "lat": 41.900719,
+  "lon": 44.76029,
+  "lage": "adress"
+ },
+ {
+  "namn": "Iago's Winery",
+  "ort": "Chardakhi",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "Mtskheta Municipality",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: ",
+  "lat": 41.887764,
+  "lon": 44.651093,
+  "lage": "adress"
+ },
+ {
+  "namn": "Riravo Distillery",
+  "ort": "Saguramo",
+  "region": "Mtskheta-Mtianeti",
+  "land": "GE",
+  "adress": "Mtskheta Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, chacha distillation, tour to the production, bottling and labeling",
+  "lat": 41.900719,
+  "lon": 44.76029,
+  "lage": "adress"
+ },
+ {
+  "namn": "Aleko Sardanashvili Wine Cellar",
+  "ort": "Khvanchkara",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada",
+  "lat": 42.559126,
+  "lon": 43.020248,
+  "lage": "adress"
+ },
+ {
+  "namn": "Aleksandreuli",
+  "ort": "Bugeuli",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, participation in harvest (rtveli), tour to the production, wine bottling and labeling",
+  "lat": 42.541585,
+  "lon": 43.062329,
+  "lage": "adress"
+ },
+ {
+  "namn": "Didgori Winemaking",
+  "ort": "Khvanchkara",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/didgori-winemaking/"
+  ],
+  "lat": 42.559126,
+  "lon": 43.020248,
+  "lage": "ort"
+ },
+ {
+  "namn": "Diomide Dvali's Wine Cellar",
+  "ort": "Dzirageuli",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, tour to the production, folk show, wine bottling and labeling",
+  "lat": 42.532417,
+  "lon": 43.135063,
+  "lage": "adress"
+ },
+ {
+  "namn": "Giorbelidzeebis Marani",
+  "ort": "Okureshi",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Tsageri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, qvevri opening, participation in harvest (rtveli), tour to the production, wine bottling and labeling",
+  "lat": 42.544065,
+  "lon": 42.682144,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gogi Margvelidze Wine Cellar",
+  "ort": "Sadmeli",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making master class, folk show, wine bottling and labeling",
+  "lat": 42.541892,
+  "lon": 43.107319,
+  "lage": "adress"
+ },
+ {
+  "namn": "Iliaseuli Family Wine Cellar",
+  "ort": "Chrebalo",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, participation in harvest (rtveli), tamada, wine bottling and labeling",
+  "lat": 42.567722,
+  "lon": 42.971743,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kabistoni",
+  "ort": "Khvanchkara",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, wine bottling and labeling",
+  "lat": 42.559126,
+  "lon": 43.020248,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kakhaberis Marani",
+  "ort": "Jvarisa",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, folk show, wine bottling and labeling",
+  "lat": 42.522982,
+  "lon": 43.064524,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kereselidze Wine Cellar",
+  "ort": "Dzirageuli",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Ambrolauri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Wine tasting",
+  "lat": 42.532417,
+  "lon": 43.135063,
+  "lage": "adress"
+ },
+ {
+  "namn": "Otar Tvaradzis Marani",
+  "ort": "Chkhuteri",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "adress": "Trageri Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, participation in harvest (rtveli), folk show, wine bottling and labeling, tour to the production"
+ },
+ {
+  "namn": "Royal Khvanchkara",
+  "ort": "Ambrolauri",
+  "region": "Racha-Lechkhumi & Kvemo Svaneti",
+  "land": "GE",
+  "webb": "https://royalkhvanchkara.ge/",
+  "adress": "17 Kostava Str, Ambrolauri",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, participation in harvest (rtveli), tamada, folk show, tour to the production; Finns i OSM som \"Royal Khvanchkara\"",
+  "lat": 42.521042,
+  "lon": 43.15107,
+  "lage": "namn"
+ },
+ {
+  "namn": "Martvili Monastery Wine Cellar",
+  "ort": "Martvili",
+  "region": "Samegrelo-Zemo Svaneti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, bread baking master class, folk show",
+  "lat": 42.414421,
+  "lon": 42.380175,
+  "lage": "ort"
+ },
+ {
+  "namn": "Obene Winery",
+  "ort": "Mukhuri",
+  "region": "Samegrelo-Zemo Svaneti",
+  "land": "GE",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/obene-winery/"
+  ],
+  "anmarkning": "Besök efter förbokning",
+  "lat": 42.209072,
+  "lon": 41.954115,
+  "lage": "ort"
+ },
+ {
+  "namn": "Oda Family Marani",
+  "ort": "Martvili",
+  "region": "Samegrelo-Zemo Svaneti",
+  "land": "GE",
+  "adress": "6 Tbilisis Str, Martvili",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/",
+   "https://eurasia.travel/georgia/wine/wineries/oda-family-marani/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Wine tasting",
+  "lat": 42.420091,
+  "lon": 42.378146,
+  "lage": "namn"
+ },
+ {
+  "namn": "Targameuli Wine Cellar",
+  "ort": "Tamakoni",
+  "region": "Samegrelo-Zemo Svaneti",
+  "land": "GE",
+  "adress": "Martvili Municipality",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing grapes and wine production, churchkhela making masterclass, chacha distillation, participation in harvest (rtveli), folk show, wine bottling and labeling",
+  "lat": 42.457443,
+  "lon": 42.302895,
+  "lage": "adress"
+ },
+ {
+  "namn": "Khachapuridzis Marani",
+  "ort": "Kvabiskhevi",
+  "region": "Samtskhe-Javakheti",
+  "land": "GE",
+  "adress": "Borjomi Municipality",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, tamada, khinkali making masterclass, tour to the production, folk show, wine bottling and labeling; Open for visit: Monday - Friday, 10:00 - 22:00; Booking in advance / Walk-in is possible",
+  "lat": 41.777179,
+  "lon": 43.245903,
+  "lage": "adress"
+ },
+ {
+  "namn": "Natenadze Wine Cellar",
+  "ort": "Akhaltsikhe",
+  "region": "Samtskhe-Javakheti",
+  "land": "GE",
+  "adress": "20 Saakadze Str, Akhaltsikhe",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, qvevri opening, wine bottling and labeling, master class of Meskhetian dishes; Open for visit: Every day; Booking in advance",
+  "lat": 41.63957,
+  "lon": 42.9859,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vartsikhe Marani",
+  "ort": "Bakuriani",
+  "region": "Samtskhe-Javakheti",
+  "land": "GE",
+  "adress": "hotel complex Mgzavrebi, block 7, Bakuriani",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, pressing of grapes and wine production, tamada, khinkali making master class; Booking in advance",
+  "lat": 41.624221,
+  "lon": 41.598307,
+  "lage": "namn"
+ },
+ {
+  "namn": "Bagrationi 1882",
+  "ort": "Tbilisi",
+  "region": "Tbilisi",
+  "land": "GE",
+  "webb": "https://www.bagrationi.ge/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://eurasia.travel/georgia/wine/wineries/bagrationi-1882/"
+  ],
+  "osm": "w1342113176"
+ },
+ {
+  "namn": "Dighomi Wine Cellar",
+  "ort": "Tbilisi",
+  "region": "Tbilisi",
+  "land": "GE",
+  "adress": "Dighomi, 5 Tamar Mephe Str, Tbilisi",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://georgia.to/georgian-wine-routes/"
+  ],
+  "anmarkning": "Tjänster enligt källan: Tasting, sommelier service, pressing of grapes and wine production, churchkhela making master class, bread baking master class, chacha distillation, qvevri opening, participation in harvest (rtveli), tamada, khinkali making masterclass, folk show, wine bottling and labeling",
+  "lat": 41.693459,
+  "lon": 44.801449,
+  "lage": "ort"
+ }
+]

@@ -1,0 +1,1024 @@
+[
+ {
+  "namn": "Caves Beissel",
+  "ort": "Bous",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "49, Route de Stadtbredimus, L-5408 Bous",
+  "lat": 49.551802,
+  "lon": 6.378953,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesbeissel-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Caves Berna",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.cavesberna.lu",
+  "adress": "7, Rue de la Résistance, L-5401 Ahn",
+  "lat": 49.627201,
+  "lon": 6.421567,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesberna-fr/",
+   "https://www.cavesberna.lu/"
+  ],
+  "anmarkning": "öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00 | webbplatsen nämner \"weinproben\" (bokning/afspraak)",
+  "osm": "n13078208704"
+ },
+ {
+  "namn": "Caves Bernard-Massard",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://www.bernard-massard.lu",
+  "adress": "22, route du Vin, L-6794 Grevenmacher",
+  "lat": 49.67639,
+  "lon": 6.44211,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesbernard-massard-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant, Visite guidée | öppettider: Mo 10:00 - 18:00; Tu 10:00 - 18:00; We 10:00 - 18:00; Th 10:00 - 18:00; Fr 10:00 - 18:00; Sa 10:00 - 19:00; Su 10:00 - 19:00 | bokning/efter överenskommelse enligt källan",
+  "osm": "w264524288"
+ },
+ {
+  "namn": "Caves Duhr-Maddalon",
+  "ort": "Niederdonven",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "9, Rue Puert, L-5433 Niederdonven",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesduhr-maddalon-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00",
+  "lat": 49.633465,
+  "lon": 6.402581,
+  "lage": "ort"
+ },
+ {
+  "namn": "Caves Gales",
+  "ort": "Ellange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.gales.lu",
+  "adress": "6, Rue de la Gare, L-5690 Ellange",
+  "lat": 49.516368,
+  "lon": 6.306222,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesgales-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation",
+  "osm": "w192419731"
+ },
+ {
+  "namn": "Caves J. Leuck-Thull",
+  "ort": "Ehnen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.caves-leuck.lu",
+  "adress": "23, Neie Wée, L-5413 Ehnen",
+  "lat": 49.602866,
+  "lon": 6.387297,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesjleuck-thull-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin"
+ },
+ {
+  "namn": "Caves J.P. Steinmetz-Duhr",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "11, Rue de la Résistance, L-5401 Ahn",
+  "lat": 49.627033,
+  "lon": 6.420901,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesjpsteinmetz-duhr-fr/"
+  ],
+  "anmarkning": "öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00",
+  "osm": "n11368835068"
+ },
+ {
+  "namn": "Caves Kox-Plyta",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.caves-kox.lu",
+  "adress": "32A, Route de Mondorf, 5552 Remich",
+  "lat": 49.544285,
+  "lon": 6.357953,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/caveskox-plyta-fr/"
+  ],
+  "anmarkning": "",
+  "osm": "n5024788769"
+ },
+ {
+  "namn": "Caves Krier Frères",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://www.krierfreres.lu",
+  "adress": "53, Route de Stadtbredimus, L-5570 Remich",
+  "lat": 49.545038,
+  "lon": 6.362419,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/caveskrierfreres-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 10:00 - 12:00 / 13:00 - 17:30; Th 10:00 - 12:00 / 13:00 - 17:30; Fr 10:00 - 12:00 / 13:00 - 17:30",
+  "osm": "n5024788758"
+ },
+ {
+  "namn": "Caves Legill Paul",
+  "ort": "Schengen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.legill.lu",
+  "adress": "27, Route du Vin, L-5445 Schengen",
+  "lat": 49.473956,
+  "lon": 6.366135,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/caveslegillpaul-fr/"
+  ],
+  "anmarkning": "öppettider: Mo 11:00 - 12:00 / 14:00 - 18:00; Tu 11:00 - 12:00 / 14:00 - 18:00; We 11:00 - 12:00 / 14:00 - 18:00; Th 11:00 - 12:00 / 14:00 - 18:00; Fr 11:00 - 12:00 / 14:00 - 18:00; Sa 11:00 - 12:00 / 14:00 - 18:00",
+  "osm": "n7638075185"
+ },
+ {
+  "namn": "Caves Lucien Gloden",
+  "ort": "Schengen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.vin-gloden.lu",
+  "adress": "29-30, Route du Vin, L-5446 Schengen",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesluciengloden-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Visite guidée",
+  "lat": 49.499238,
+  "lon": 6.333553,
+  "lage": "ort"
+ },
+ {
+  "namn": "Caves René Bentz",
+  "ort": "Wellenstein",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.cavesrenebentz.lu",
+  "adress": "1, Op Mäsgewaan, L-5471 Wellenstein",
+  "lat": 49.525647,
+  "lon": 6.347627,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesrenebentz-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Visite guidée | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00",
+  "osm": "w929799216"
+ },
+ {
+  "namn": "Caves Rhein-Glock Fernand",
+  "ort": "Erpeldange-Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "54, Scheierbierg, L-5422 Erpeldange-Remich",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesrhein-glockfernand-fr/"
+  ],
+  "anmarkning": "",
+  "lat": 49.545549,
+  "lon": 6.327393,
+  "lage": "ort"
+ },
+ {
+  "namn": "Caves Ries",
+  "ort": "Niederdonven",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.cavesries.lu",
+  "adress": "13, Rue de la Moselle, L-5434 Niederdonven",
+  "lat": 49.637474,
+  "lon": 6.40715,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesries-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Restaurant, Visite guidée"
+ },
+ {
+  "namn": "Caves St Martin",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://www.cavesstmartin.lu",
+  "adress": "53, Route de Stadtbredimus, L-5570 Remich",
+  "lat": 49.55268,
+  "lon": 6.37954,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/cavesstmartin-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00",
+  "osm": "n3731908753"
+ },
+ {
+  "namn": "Chantal Gary",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "Roudebierg, L-6711 Grevenmacher",
+  "lat": 49.67929,
+  "lon": 6.43885,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/chantalgary-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Château Pauqué",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "73, Route de Trèves, L-6793 Grevenmacher",
+  "lat": 49.682086,
+  "lon": 6.446722,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/chateaupauque-fr/"
+  ],
+  "anmarkning": "öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 10:00 - 12:00 / 13:00 - 17:30; Th 10:00 - 12:00 / 13:00 - 17:30; Fr 10:00 - 12:00 / 13:00 - 17:30"
+ },
+ {
+  "namn": "Clos Mon Vieux Moulin Duhr Frères",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.duhrfreres.lu",
+  "adress": "25, Rue de Niederdonven, L-5401 Ahn",
+  "lat": 49.627666,
+  "lon": 6.419786,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/closmonvieuxmoulinduhrfreres-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant"
+ },
+ {
+  "namn": "Clos des Jardins",
+  "ort": "Wellenstein",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "4, rue de la Chapelle, L-5470 Wellenstein",
+  "lat": 49.52444,
+  "lon": 6.33961,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/closdesjardins-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation"
+ },
+ {
+  "namn": "Domaine 64",
+  "ort": "Remerschen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://domaine64.lu/",
+  "adress": "L-5439 Remerschen",
+  "lat": 49.481396,
+  "lon": 6.352563,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaine64-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Domaine Cep D’or",
+  "ort": "Hettermillen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.cepdor.lu",
+  "adress": "15, Route du Vin, L-5429 Hettermillen",
+  "lat": 49.583235,
+  "lon": 6.377059,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainecepdor-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant | öppettider: Mo 08:00 - 12:00 / 14:00 - 17:00; Tu 08:00 - 12:00 / 14:00 - 19:00; We 08:00 - 12:00 / 14:00 - 19:00; Th 08:00 - 12:00 / 14:00 - 19:00; Fr 08:00 - 12:00 / 14:00 - 19:00; Sa 11:00 - 19:00; Su 15:00 - 19:00"
+ },
+ {
+  "namn": "Domaine Claude Bentz",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.bentz.lu",
+  "adress": "36, Route de Mondorf, L-5551 Remich",
+  "lat": 49.543458,
+  "lon": 6.355997,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineclaudebentz-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Restaurant, Visite guidée | öppettider: Mo 14:00 - 19:00; Su 14:00 - 19:00",
+  "osm": "n5024788768"
+ },
+ {
+  "namn": "Domaine Clos des Rochers",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.clos-des-rochers.com",
+  "adress": "22, Route du Vin, L-6794 Grevenmacher",
+  "lat": 49.67655,
+  "lon": 6.443133,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineclosdesrochers-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Restaurant, Visite guidée | öppettider: Mo 10:00 - 18:00; Tu 10:00 - 18:00; We 10:00 - 18:00; Th 10:00 - 18:00; Fr 10:00 - 18:00; Sa 10:00 - 18:00; Su 10:00 - 18:00"
+ },
+ {
+  "namn": "Domaine Goldbierg - Benoît & Claude",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://benoitclaude.lu",
+  "adress": "33, Um Goldbierg, L-5574 Remich",
+  "lat": 49.53471,
+  "lon": 6.34493,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainegoldbierg-benoitclaude-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant | öppettider: Fr 16:00 - 22:00; Sa 12:00 - 20:00; Su 12:00 - 20:00",
+  "osm": "n12603704982"
+ },
+ {
+  "namn": "Domaine Henri Ruppert",
+  "ort": "Schengen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.domaine-ruppert.lu",
+  "adress": "1, Um Markusbierg, L-5445 Schengen",
+  "lat": 49.47503,
+  "lon": 6.3645,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainehenriruppert-fr/",
+   "https://domaine-ruppert.lu/"
+  ],
+  "anmarkning": "tjänster: Bar à vin | öppettider: We 14:00 - 21:00; Th 14:00 - 21:00; Fr 14:00 - 21:00; Sa 11:00 - 21:00; Su 11:00 - 21:00 | webbplatsen nämner \"weinproben\"",
+  "osm": "w152176685"
+ },
+ {
+  "namn": "Domaine KEYSER-KOHLL by Kohll-Reuland",
+  "ort": "Ehnen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.kohll-reuland.lu",
+  "adress": "12, Hohlgaass, L-5418 Ehnen",
+  "lat": 49.602312,
+  "lon": 6.384643,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainekeyser-kohllbykohll-reuland-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin"
+ },
+ {
+  "namn": "Domaine L&R Kox",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://www.domainekox.lu/",
+  "adress": "6A, Rue des Prés, 5561 Remich",
+  "lat": 49.547401,
+  "lon": 6.367303,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainelrkox-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant, Visite guidée | öppettider: Mo 08:00 - 12:00 / 11:00 - 20:00 / 14:00 - 18:00; Tu 08:00 - 12:00 / 14:00 - 18:00; We 08:00 - 12:00 / 14:00 - 18:00; Th 08:00 - 12:00 / 14:00 - 18:00; Fr 08:00 - 12:00 / 14:00 - 18:00; Su 11:00 - 20:00",
+  "osm": "n5024788762"
+ },
+ {
+  "namn": "Domaine Mathes",
+  "ort": "Wormeldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.mathes.lu",
+  "adress": "Rue Principale, L-5480 Wormeldange",
+  "lat": 49.608206,
+  "lon": 6.403147,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainemathes-fr/"
+  ],
+  "anmarkning": "öppettider: Mo 10:00 - 12:00 / 14:00 - 17:00; Tu 10:00 - 12:00 / 14:00 - 17:00; We 10:00 - 12:00 / 14:00 - 17:00; Th 10:00 - 12:00 / 14:00 - 17:00; Fr 10:00 - 12:00 / 14:00 - 17:00"
+ },
+ {
+  "namn": "Domaine Mme Aly Duhr",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.alyduhr.lu",
+  "adress": "9, Rue Aly Duhr, L-5401 Ahn",
+  "lat": 49.627313,
+  "lon": 6.41843,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainemmealyduhr-fr/"
+  ],
+  "anmarkning": "tjänster: Restaurant | öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 08:00 - 12:00 / 13:00 - 17:00; Th 08:00 - 12:00 / 13:00 - 17:00; Fr 08:00 - 12:00 / 13:00 - 17:00"
+ },
+ {
+  "namn": "Domaine Schram",
+  "ort": "Bech-Kleinmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.domaineschram.lu",
+  "adress": "34, Route du Vin, L-5405 Bech-Kleinmacher",
+  "lat": 49.532967,
+  "lon": 6.354272,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineschram-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Visite guidée | öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 08:00 - 12:00 / 13:00 - 17:00; Th 08:00 - 12:00 / 13:00 - 17:00; Fr 08:00 - 12:00 / 13:00 - 17:00"
+ },
+ {
+  "namn": "Domaine Sunnen-Hoffmann",
+  "ort": "Remerschen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.caves-sunnen.lu",
+  "adress": "6, Rue des Prés, L-5441 Remerschen",
+  "lat": 49.487571,
+  "lon": 6.350786,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainesunnen-hoffmann-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 08:00 - 12:00 / 13:00 - 17:00; Th 08:00 - 12:00 / 13:00 - 17:00; Fr 08:00 - 12:00 / 13:00 - 17:00; Sa 08:00 - 12:00 / 13:00 - 17:00; Su 08:00 - 12:00 / 13:00 - 17:00"
+ },
+ {
+  "namn": "Domaine Thill Château de Schengen",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.chateau-de-schengen.com",
+  "adress": "22, Route du Vin, L-6794 Grevenmacher",
+  "lat": 49.67655,
+  "lon": 6.443133,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainethillchateaudeschengen-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Restaurant, Visite guidée | öppettider: Mo 10:00 - 18:00; Tu 10:00 - 18:00; We 10:00 - 18:00; Th 10:00 - 18:00; Fr 10:00 - 18:00; Sa 10:00 - 18:00; Su 10:00 - 18:00"
+ },
+ {
+  "namn": "Domaine VitiKohll",
+  "ort": "Wintrange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "24, Wäistrooss, L-5495 Wintrange",
+  "lat": 49.50282,
+  "lon": 6.35388,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainevitikohll-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00"
+ },
+ {
+  "namn": "Domaine Viticole Beck-Frank",
+  "ort": "Greiveldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "10, Bréil, L-5426 Greiveldange",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolebeck-frank-fr/"
+  ],
+  "anmarkning": "",
+  "lat": 49.586085,
+  "lon": 6.359578,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domaine Viticole Charles Decker",
+  "ort": "Remerschen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "7, Route de Mondorf, L-5441 Remerschen",
+  "lat": 49.487047,
+  "lon": 6.319668,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolecharlesdecker-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Domaine Viticole Fränk Kayl",
+  "ort": "Remerschen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "36, Route du Vin, L-5440 Remerschen",
+  "lat": 49.512332,
+  "lon": 6.356544,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolefrankkayl-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Domaine Viticole Häremillen",
+  "ort": "Ehnen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.haeremillen.lu",
+  "adress": "29, Am Schank, L-5419 Ehnen",
+  "lat": 49.603156,
+  "lon": 6.386552,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticoleharemillen-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00"
+ },
+ {
+  "namn": "Domaine Viticole Kohll-Leuck",
+  "ort": "Ehnen",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.kohll.lu",
+  "adress": "4, Op der Borreg, L-5419 Ehnen",
+  "lat": 49.60317,
+  "lon": 6.38674,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolekohll-leuck-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Visite guidée | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00"
+ },
+ {
+  "namn": "Domaine Viticole Krier-Bisenius",
+  "ort": "Bech-Kleinmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "91, Route du Vin, L-5405 Bech-Kleinmacher",
+  "lat": 49.529407,
+  "lon": 6.354532,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolekrier-bisenius-fr/"
+  ],
+  "anmarkning": "öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 08:00 - 12:00 / 13:00 - 17:00; Th 08:00 - 12:00 / 13:00 - 17:00; Fr 08:00 - 12:00 / 13:00 - 17:00"
+ },
+ {
+  "namn": "Domaine Viticole Krier-Welbes",
+  "ort": "Ellange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.krier-welbes.lu",
+  "adress": "3, rue de la Gare, 5690 Ellange",
+  "lat": 49.51618,
+  "lon": 6.30373,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolekrier-welbes-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant, Visite guidée | öppettider: Mo 11:00 - 19:00; Su 11:00 - 19:00"
+ },
+ {
+  "namn": "Domaine Viticole Max-Lahr & Fils",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.max-lahr.lu",
+  "adress": "6, Rue des Vignes, L-5401 Ahn",
+  "lat": 49.628182,
+  "lon": 6.423202,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolemax-lahrfils-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant, Visite guidée | öppettider: Mo 09:00 - 12:00 / 14:00 - 18:00; Tu 09:00 - 12:00 / 14:00 - 18:00; We 09:00 - 12:00 / 14:00 - 18:00; Th 09:00 - 12:00 / 14:00 - 18:00; Fr 09:00 - 12:00 / 14:00 - 18:00; Sa 15:00 - 19:00; Su 15:00 - 19:00"
+ },
+ {
+  "namn": "Domaine Viticole Schlink",
+  "ort": "Machtum",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.caves-schlink.lu",
+  "adress": "1, rue de l’Eglise, L-6841 Machtum",
+  "lat": 49.65966,
+  "lon": 6.4349,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticoleschlink-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Visite guidée | öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 08:00 - 12:00 / 13:00 - 17:00; Th 08:00 - 12:00 / 13:00 - 17:00; Fr 08:00 - 12:00 / 13:00 - 17:00"
+ },
+ {
+  "namn": "Domaine Viticole Stronck-Pinnel",
+  "ort": "Greiveldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.stronck-pinnel.lu",
+  "adress": "5, Azengen, L-5427 Greiveldange",
+  "lat": 49.585592,
+  "lon": 6.359824,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolestronck-pinnel-fr/",
+   "https://www.stronck-pinnel.lu/"
+  ],
+  "anmarkning": "öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00 | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Domaine Viticole et Caves Pundel-Hoffeld / Pundel-Err",
+  "ort": "Machtum",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.pundel-hoffeld.lu",
+  "adress": "21-25, Route du Vin, L-6841 Machtum",
+  "lat": 49.659653,
+  "lon": 6.436785,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticoleetcavespundel-hoffeldpundel-err-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Visite guidée | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00"
+ },
+ {
+  "namn": "Domaine viticole A. Golden & Fils",
+  "ort": "Wellenstein",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.gloden.net",
+  "adress": "12, Albaach, L-5471 Wellenstein",
+  "lat": 49.526515,
+  "lon": 6.347175,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticoleagoldenfils-fr/",
+   "https://www.gloden.net/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Domaine viticole Alice Hartmann",
+  "ort": "Wormeldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.alice-hartmann.lu",
+  "adress": "72-74, Rue Principale, L-5480 Wormeldange",
+  "lat": 49.608096,
+  "lon": 6.40326,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolealicehartmann-fr/"
+  ],
+  "anmarkning": "öppettider: Fr 14:00 - 18:00"
+ },
+ {
+  "namn": "Domaine viticole Le vignoble",
+  "ort": "",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.levignoble.lu",
+  "adress": "106, Route du vin",
+  "lat": 49.509144,
+  "lon": 6.356142,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolelevignoble-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Domaine viticole Mathis Bastian et fille",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.mathisbastian.lu",
+  "adress": "3, Rue des Eglantiers, L-5551 Remich",
+  "lat": 49.546498,
+  "lon": 6.354873,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticolemathisbastianetfille-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Visite guidée | öppettider: Mo 10:00 - 12:00 / 13:30 - 17:00; Tu 10:00 - 12:00 / 13:30 - 17:00; We 10:00 - 12:00 / 13:30 - 17:00; Th 10:00 - 12:00 / 13:30 - 17:00; Fr 10:00 - 12:00 / 13:30 - 17:00",
+  "osm": "w237960671"
+ },
+ {
+  "namn": "Domaine viticole Schumacher-Knepper",
+  "ort": "Wintrange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.schumacher-knepper.lu",
+  "adress": "28, Wäistrooss, L-5495 Wintrange",
+  "lat": 49.502533,
+  "lon": 6.35322,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticoleschumacher-knepper-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation, Visite guidée | öppettider: Mo 09:00 - 12:00 / 14:00 - 17:30; Tu 09:00 - 12:00 / 14:00 - 17:30; We 09:00 - 12:00 / 14:00 - 17:30; Th 09:00 - 12:00 / 14:00 - 17:30; Fr 09:00 - 12:00 / 14:00 - 17:30; Sa 09:00 - 12:30",
+  "osm": "n11652261619"
+ },
+ {
+  "namn": "Domaine viticole Schumacher-Lethal",
+  "ort": "Wormeldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.schumacher-lethal.lu",
+  "adress": "117, Route du vin, L-5481 Wormeldange",
+  "lat": 49.60091,
+  "lon": 6.386661,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domaineviticoleschumacher-lethal-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00"
+ },
+ {
+  "namn": "Domaines Vinsmoselle - Caves des Crémants Poll Fabaire Wormeldange",
+  "ort": "Wormeldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.vinsmoselle.lu",
+  "adress": "115, Route du Vin, 5481 Wormeldange",
+  "lat": 49.61471,
+  "lon": 6.41112,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/domainesvinsmoselle-cavesdescremantspollfabairewormeldange-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant, Visite guidée | öppettider: Mo 10:00 - 18:00; Tu 10:00 - 18:00; We 10:00 - 18:00; Th 10:00 - 20:00; Fr 10:00 - 20:00; Sa 10:00 - 20:00; Su 10:00 - 20:00",
+  "osm": "w551150940"
+ },
+ {
+  "namn": "Family Estate Happy Duchy",
+  "ort": "Erpeldange (Bous)",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "An der Flass, L-5421 Erpeldange (Bous)",
+  "lat": 49.54697,
+  "lon": 6.32884,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/familyestatehappyduchy-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Visite guidée"
+ },
+ {
+  "namn": "Fédération des Associations Viticoles",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "23, Route de Trèves, L-6793 Grevenmacher",
+  "lat": 49.679205,
+  "lon": 6.443677,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/federationdesassociationsviticoles-fr/"
+  ],
+  "anmarkning": "öppettider: Mo 08:00 - 12:00 / 13:00 - 17:00; Tu 08:00 - 12:00 / 13:00 - 17:00; We 08:00 - 12:00 / 13:00 - 17:00; Th 08:00 - 12:00 / 13:00 - 17:00; Fr 08:00 - 12:00 / 13:00 - 17:00"
+ },
+ {
+  "namn": "Kanecher Wéngertsbierg",
+  "ort": "",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://www.visitmoselle.lu/",
+  "adress": "",
+  "lat": 49.61646,
+  "lon": 6.327689,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/kanecherwengertsbierg-fr/",
+   "https://www.visitmoselle.lu/"
+  ],
+  "anmarkning": "webbplatsen nämner \"tastings\""
+ },
+ {
+  "namn": "Les Caves Desom",
+  "ort": "Remich",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.desom.lu",
+  "adress": "9, rue Dicks, 5521 Remich",
+  "lat": 49.54875,
+  "lon": 6.37405,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/lescavesdesom-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Restaurant | öppettider: Mo 08:00 - 12:00 / 13:30 - 17:00; Tu 08:00 - 12:00 / 13:30 - 17:00; We 08:00 - 12:00 / 13:30 - 17:00; Th 08:00 - 12:00 / 13:30 - 17:00; Fr 08:00 - 12:00 / 13:30 - 17:00",
+  "osm": "w1204183384"
+ },
+ {
+  "namn": "Maison Viticole Schmit-Fohl",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "https://www.schmit-fohl.lu",
+  "adress": "8, Rue de Niederdonven, 5401 Ahn",
+  "lat": 49.628022,
+  "lon": 6.422214,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/maisonviticoleschmit-fohl-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 12:00 - 20:00; Su 12:00 - 20:00"
+ },
+ {
+  "namn": "Maison viticole Roeder",
+  "ort": "Steinheim",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "27, rue de la Montagne, L-6586 Steinheim",
+  "lat": 49.60892,
+  "lon": 6.12812,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/maisonviticoleroeder-fr/"
+  ],
+  "anmarkning": "",
+  "osm": "n8976124215"
+ },
+ {
+  "namn": "Pauls Winery",
+  "ort": "Greiveldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "4, Ouschtergaass, L-5426 Greiveldange",
+  "lat": 49.58598,
+  "lon": 6.35907,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/paulswinery-fr/"
+  ],
+  "anmarkning": "tjänster: Dégustation | öppettider: Mo 11:00 - 20:00; Su 11:00 - 20:00"
+ },
+ {
+  "namn": "Pundel vins purs",
+  "ort": "Wormeldange",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.pundel-vinspurs.lu",
+  "adress": "50, Wengertswee, L-5485 Wormeldange",
+  "lat": 49.607336,
+  "lon": 6.399483,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/pundelvinspurs-fr/",
+   "https://pundel-vinspurs.lu/"
+  ],
+  "anmarkning": "webbplatsen nämner \"degustations\" (bokning/afspraak)",
+  "osm": "w483219569"
+ },
+ {
+  "namn": "Racines rebelles",
+  "ort": "Grevenmacher",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "L-6793 Grevenmacher",
+  "lat": 49.68079,
+  "lon": 6.44562,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/racinesrebelles-fr/"
+  ],
+  "anmarkning": ""
+ },
+ {
+  "namn": "Winery Jeff Konsbrück",
+  "ort": "Ahn",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "http://www.winery-jeffkonsbruck.lu",
+  "adress": "35, Rue de la Résistance, L-5401 Ahn",
+  "lat": 49.6269,
+  "lon": 6.41678,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/wineryjeffkonsbruck-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Visite guidée | öppettider: Mo 12:00 - 20:00; Su 12:00 - 20:00",
+  "osm": "w483224054"
+ },
+ {
+  "namn": "Wäistuff Leuck",
+  "ort": "",
+  "region": "Moselle luxembourgeoise",
+  "land": "LU",
+  "webb": "",
+  "adress": "",
+  "lat": 49.60892,
+  "lon": 6.12812,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vins-cremants.lu/fr/vigneron/waistuffleuck-fr/"
+  ],
+  "anmarkning": "tjänster: Bar à vin, Dégustation, Restaurant | öppettider: Th 18:00 -; Fr 18:00 -; Sa 18:00 -; Su 11:30 -"
+ }
+]

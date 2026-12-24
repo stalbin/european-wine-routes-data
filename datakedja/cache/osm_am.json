@@ -1,0 +1,420 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:10:02Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4382571890,
+  "lat": 40.1722593,
+  "lon": 43.8704368,
+  "tags": {
+    "craft": "winery",
+    "name": "KARAS WINERY"
+  }
+},
+{
+  "type": "node",
+  "id": 4681311808,
+  "lat": 40.2267169,
+  "lon": 44.5378021,
+  "tags": {
+    "craft": "winery",
+    "description": "CHAMPAGNE WINES FACTORY OF YEREVAN",
+    "email": "info@bestarmalco.com",
+    "name": "Shamsyan Winery",
+    "name:en": "CHAMPAGNE WINES FACTORY",
+    "name:hy": "Շամպայն գինիների գործարան",
+    "opening_hours": "Mo-Fr 8:00-16:30",
+    "phone": "+374 10 28 54 76",
+    "phone_1": "+374 10 28 66 71",
+    "website": "https://www.armchampagne.am/"
+  }
+},
+{
+  "type": "node",
+  "id": 5469793417,
+  "lat": 40.1452168,
+  "lon": 44.0419703,
+  "tags": {
+    "craft": "winery",
+    "name": "«ԵՐԵՎԱՆԻ ԿՈՆՅԱԿԻ ԳՈՐԾԱՐԱՆ», ԱՐՄԱՎԻՐԻ ՄԱՍՆԱՃՅՈՒՂ",
+    "name:en": "\"YEREVAN BRANDY COMPANY\", ARMAVIR BRANCH",
+    "name:ru": "\"ЕРЕВАНСКИЙ КОНЬЯЧНЫЙ ЗАВОД\", АРМАВИРСКИЙ ФИЛИАЛ",
+    "phone": "+374 10 28 74 52,+374 237 2 87 00,+374 10 51 01 00"
+  }
+},
+{
+  "type": "node",
+  "id": 5926559985,
+  "lat": 39.7513183,
+  "lon": 45.3214053,
+  "tags": {
+    "addr:city": "Եղեգնաձոր",
+    "addr:country": "AM",
+    "addr:housenumber": "1",
+    "addr:street": "Երևանյան փողոց",
+    "craft": "winery",
+    "email": "info@oldbridgewinery.com",
+    "name": "Հին Կամուրջ գինեգործարան և համտեսի սրահ",
+    "name:en": "Old Bridge winery and winetasting hall",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "+37493800240,+37493219756",
+    "shop": "wine",
+    "website": "https://www.oldbridgewinery.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6346968885,
+  "lat": 40.9882974,
+  "lon": 45.1607378,
+  "tags": {
+    "addr:city": "Աչաջուր",
+    "addr:housenumber": "3",
+    "addr:postcode": "4006",
+    "addr:street": "3-րդ նրբանցք",
+    "contact:email": "davtyanswine@gmail.com",
+    "contact:phone": "+374 77478780",
+    "craft": "winery",
+    "name": "Դավթյանների գինու բակ",
+    "name:en": "Davtyans' Wine Yard",
+    "name:hy": "Դավթյանների գինու բակ",
+    "name:ru": "Винный двор Давтянов",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 6835532792,
+  "lat": 39.9205764,
+  "lon": 44.5886702,
+  "tags": {
+    "craft": "winery",
+    "name": "Tushpa Wine Cellars"
+  }
+},
+{
+  "type": "node",
+  "id": 8508242802,
+  "lat": 39.7155923,
+  "lon": 45.2033475,
+  "tags": {
+    "craft": "winery",
+    "guest_house": "guest_house",
+    "name": "Anapat",
+    "phone": "+37494536329"
+  }
+},
+{
+  "type": "node",
+  "id": 9848747848,
+  "lat": 39.9546945,
+  "lon": 44.5894930,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 12119888120,
+  "lat": 40.1560300,
+  "lon": 44.3260810,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/AlluriaWines/",
+    "craft": "winery",
+    "name": "Alluria Wines",
+    "phone": "077 258742",
+    "website": "http://www.alluria.wine/"
+  }
+},
+{
+  "type": "node",
+  "id": 12722592963,
+  "lat": 40.1350285,
+  "lon": 44.2272074,
+  "tags": {
+    "addr:city": "Առատաշեն",
+    "craft": "winery",
+    "name:en": "Aratashen Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 13325044609,
+  "lat": 40.2699697,
+  "lon": 44.2936636,
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Ոսկեվազի Գինու գործարան",
+    "name:en": "Voskevaz Winery",
+    "wikidata": "Q28136242"
+  }
+},
+{
+  "type": "way",
+  "id": 115954352,
+  "center": {
+    "lat": 40.1768076,
+    "lon": 44.4959455
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 293757416,
+  "center": {
+    "lat": 40.2737225,
+    "lon": 44.3259590
+  },
+  "tags": {
+    "addr:city": "Օշական",
+    "addr:postcode": "0226",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 293759163,
+  "center": {
+    "lat": 40.2698052,
+    "lon": 44.2938879
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 468079561,
+  "center": {
+    "lat": 40.1765089,
+    "lon": 44.4964726
+  },
+  "tags": {
+    "addr:city": "Երևան",
+    "addr:country": "AM",
+    "addr:housenumber": "2",
+    "addr:postcode": "0082",
+    "addr:street": "Ադմիրալ Իսակովի պողոտա",
+    "contact:email": "info_ybc@pernod-ricard.com",
+    "contact:facebook": "AraratBrandyArmenia",
+    "contact:fax": "+374 10 587713",
+    "contact:phone": "+374 10 51 01 00",
+    "contact:website": "https://araratbrandy.com",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Երևանի Կոնյակի Գործարան",
+    "name:en": "Yerevan Brandy Company",
+    "name:fa": "شرکت برندی ایروان",
+    "name:hy": "Երևանի Կոնյակի Գործարան",
+    "name:ru": "Ереванский коньячный завод (ЕКЗ) «АрАрАт»",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "produce": "brandy",
+    "wikidata": "Q1974145"
+  }
+},
+{
+  "type": "way",
+  "id": 473015427,
+  "center": {
+    "lat": 40.1770110,
+    "lon": 44.4962407
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 473015428,
+  "center": {
+    "lat": 40.1765120,
+    "lon": 44.4958169
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 473015429,
+  "center": {
+    "lat": 40.1775815,
+    "lon": 44.4959719
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 503043626,
+  "center": {
+    "lat": 40.7483595,
+    "lon": 44.8417741
+  },
+  "tags": {
+    "addr:city": "Դիլիջան",
+    "addr:housenumber": "1/1",
+    "addr:street": "Շամախյան փողոց",
+    "building": "industrial",
+    "building:levels": "1",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 520896269,
+  "center": {
+    "lat": 40.8631834,
+    "lon": 45.1311172
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "website": "https://www.ijevangroup.am/",
+    "wikidata": "Q28136220",
+    "wikipedia": "en:Ijevan Wine-Brandy Factory"
+  }
+},
+{
+  "type": "way",
+  "id": 824848551,
+  "center": {
+    "lat": 40.9776081,
+    "lon": 45.1838381
+  },
+  "tags": {
+    "addr:city": "Աչաջուր",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Gardener's House"
+  }
+},
+{
+  "type": "way",
+  "id": 1174931806,
+  "center": {
+    "lat": 40.3113505,
+    "lon": 44.1565729
+  },
+  "tags": {
+    "craft": "winery",
+    "indoor": "room",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1453279427,
+  "center": {
+    "lat": 40.2300700,
+    "lon": 44.3411681
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Van Ardi",
+    "name:en": "Van Ardi"
+  }
+},
+{
+  "type": "way",
+  "id": 1453279429,
+  "center": {
+    "lat": 40.2302590,
+    "lon": 44.3428857
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Van Ardi",
+    "name:en": "Van Ardi",
+    "name:hy": "Վան Արդի",
+    "name:ru": "Ван Арди",
+    "website": "https://vanardi.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1541272864,
+  "center": {
+    "lat": 39.7185906,
+    "lon": 45.1627529
+  },
+  "tags": {
+    "addr:city": "Արենի",
+    "addr:housenumber": "1",
+    "addr:street": "10-րդ փողոցի 1-ին նրբ",
+    "building": "restaurant",
+    "building:levels": "1",
+    "building:start_date": "2018",
+    "contact:email": "nvermomik@gmail.com",
+    "contact:facebook": "MomikWines",
+    "contact:instagram": "momikwinecube",
+    "contact:phone": "+374 95 480450",
+    "contact:tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g2435003-d15123293-Reviews-Momik_Wines-Areni_Vayots_Dzor_Province.html",
+    "craft": "winery",
+    "name": "Momik Winery",
+    "opening_hours": "Mo-Sa 12:00-20:00",
+    "operator": "Nver Ghazaryan",
+    "shop": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 1550136297,
+  "center": {
+    "lat": 39.7357737,
+    "lon": 45.1801235
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "man_made": "works",
+    "name": "Հին Արենի",
+    "name:en": "Hin Areni",
+    "name:hy": "Հին Արենի",
+    "name:ru": "Хин Арени"
+  }
+},
+{
+  "type": "way",
+  "id": 1561055057,
+  "center": {
+    "lat": 40.7488407,
+    "lon": 44.8411226
+  },
+  "tags": {
+    "addr:city": "Դիլիջան",
+    "addr:housenumber": "1/1",
+    "addr:street": "Շամախյան փողոց",
+    "contact:email": "hndzan.info@gmail.com",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=61555937317504",
+    "contact:instagram": "winery.am",
+    "contact:phone": "+374 93646131",
+    "contact:telegram": "Acolwinery",
+    "contact:tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g1160895-d27537688-Reviews-Acol_Armenian_Ethnic_Manor-Dilijan_Tavush_Province.html",
+    "craft": "winery",
+    "name": "ACOL Armenian Ethnic Manor",
+    "start_date": "2018"
+  }
+}
+
+  ]
+}

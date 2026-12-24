@@ -1,0 +1,391 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:36:20Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3751835993,
+  "lat": 47.5372404,
+  "lon": 30.7554211,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3920649052,
+  "lat": 48.4568292,
+  "lon": 22.7011890,
+  "tags": {
+    "contact:facebook": "Keltic.Yard",
+    "contact:instagram": "keltic_yard",
+    "contact:phone": "+380 50 779 7752",
+    "contact:website": "http://keltic-yard.com",
+    "craft": "winery",
+    "name": "Кельтський Двір",
+    "name:en": "Celtic Yard",
+    "name:hu": "Kelta udvar",
+    "name:ru": "Кельтский двор",
+    "name:uk": "Кельтський Двір",
+    "opening_hours": "09:00-21:00",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 4351008489,
+  "lat": 44.6153921,
+  "lon": 33.6116381,
+  "tags": {
+    "addr:housenumber": "20",
+    "addr:postcode": "299703",
+    "addr:street": "Малиновского",
+    "craft": "winery",
+    "name": "Фирменный магазин Инкерман",
+    "name:uk": "Фірмовий магазин Інкерман",
+    "opening_hours": "Mo-Fr 08:30-13:00, 14:00-20:00; Sa-Su 10:00-19:30",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "phone": "+79780001868"
+  }
+},
+{
+  "type": "node",
+  "id": 5310364170,
+  "lat": 44.7541298,
+  "lon": 33.7657338,
+  "tags": {
+    "craft": "winery",
+    "name": "Сотера",
+    "name:uk": "Сотера"
+  }
+},
+{
+  "type": "node",
+  "id": 7790347837,
+  "lat": 49.4431178,
+  "lon": 25.9932052,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7857415627,
+  "lat": 45.3416171,
+  "lon": 28.8381422,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/vinariawinecellar/",
+    "craft": "winery",
+    "level": "-1",
+    "opening_hours": "Tu-Su 12:00-19:00",
+    "phone": "+380 73 053 7671",
+    "website": "https://vinaria-wine-cellar.business.site",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10018244785,
+  "lat": 48.5520398,
+  "lon": 22.5162239,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/Chopak.wine/",
+    "contact:instagram": "chopak.wine",
+    "craft": "winery",
+    "name": "Čopak wine",
+    "name:uk": "Чопак Вино"
+  }
+},
+{
+  "type": "node",
+  "id": 12084068484,
+  "lat": 48.6755018,
+  "lon": 26.7174334,
+  "tags": {
+    "craft": "winery",
+    "name": "Садиба сім'ї Онищуків"
+  }
+},
+{
+  "type": "node",
+  "id": 12995562301,
+  "lat": 44.8648711,
+  "lon": 33.7827765,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Заводская",
+    "craft": "winery",
+    "name": "Винодельня Бурлюк",
+    "phone": "+7 (918) 637-49-27"
+  }
+},
+{
+  "type": "node",
+  "id": 13158293651,
+  "lat": 49.4451169,
+  "lon": 32.0622401,
+  "tags": {
+    "craft": "winery",
+    "name": "Пʼяна Вишня"
+  }
+},
+{
+  "type": "node",
+  "id": 13378919538,
+  "lat": 44.5581359,
+  "lon": 33.7201043,
+  "tags": {
+    "craft": "winery",
+    "name": "Aya - Organic wine & Vineyards"
+  }
+},
+{
+  "type": "node",
+  "id": 13378926662,
+  "lat": 44.5531962,
+  "lon": 33.7307006,
+  "tags": {
+    "craft": "winery",
+    "name": "Винный дворик Тау-Сала"
+  }
+},
+{
+  "type": "node",
+  "id": 13534098292,
+  "lat": 44.5675246,
+  "lon": 33.7286110,
+  "tags": {
+    "craft": "winery",
+    "name": "Усадьба Родное гнездо"
+  }
+},
+{
+  "type": "node",
+  "id": 13739882201,
+  "lat": 48.4034606,
+  "lon": 25.3125519,
+  "tags": {
+    "craft": "winery",
+    "name": "Джурівський цегельний завод"
+  }
+},
+{
+  "type": "way",
+  "id": 108777054,
+  "center": {
+    "lat": 45.0302174,
+    "lon": 35.3717019
+  },
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:street": "улица Любы Самариной",
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 309939747,
+  "center": {
+    "lat": 48.1792671,
+    "lon": 22.7127901
+  },
+  "tags": {
+    "addr:city": "Мужієво",
+    "addr:housenumber": "274-А",
+    "addr:postcode": "90260",
+    "addr:street": "вулиця Ференца Ракоці Ⅱ",
+    "craft": "winery",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Майстерня вина №1",
+    "name:en": "degustation place Cotnar vineyards",
+    "name:uk": "Майстерня вина №1",
+    "phone": "+380 50 339 4448",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 386807725,
+  "center": {
+    "lat": 46.4625595,
+    "lon": 30.7544196
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:postcode": "65044",
+    "addr:street": "Французький бульвар",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Завод \"Французький бульвар\"",
+    "name:ru": "Завод\"Французский бульвар\" ЧАО Одесавинпром",
+    "name:uk": "Завод \"Французький бульвар\"",
+    "operator": "ПрАТ \"Одесавинпром\"",
+    "wikidata": "Q16712585",
+    "wikipedia": "uk:Французький бульвар (торгова марка)"
+  }
+},
+{
+  "type": "way",
+  "id": 532489751,
+  "center": {
+    "lat": 48.5789939,
+    "lon": 26.9995605
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Bakota Bay"
+  }
+},
+{
+  "type": "way",
+  "id": 590990514,
+  "center": {
+    "lat": 48.2260918,
+    "lon": 22.6403121
+  },
+  "tags": {
+    "addr:city": "Берегове",
+    "addr:housenumber": "1",
+    "addr:place": "урочище Чизай",
+    "addr:postcode": "90202",
+    "craft": "winery",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Шато Чизай",
+    "name:en": "Chateau Chizay",
+    "name:uk": "Шато Чизай",
+    "wikidata": "Q61791401",
+    "wikipedia": "uk:Виноробня Шато Чизай"
+  }
+},
+{
+  "type": "way",
+  "id": 668282023,
+  "center": {
+    "lat": 44.8255906,
+    "lon": 34.8222847
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 905778454,
+  "center": {
+    "lat": 45.7115148,
+    "lon": 29.0658646
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1063255566,
+  "center": {
+    "lat": 45.8195528,
+    "lon": 29.2470577
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1067290789,
+  "center": {
+    "lat": 48.5375775,
+    "lon": 22.6529879
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Винзавод «Закарпатські вина»",
+    "name:uk": "Винзавод «Закарпатські вина»",
+    "product": "wine"
+  }
+},
+{
+  "type": "way",
+  "id": 1146532403,
+  "center": {
+    "lat": 45.4709036,
+    "lon": 28.2931492
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1222447962,
+  "center": {
+    "lat": 48.5793057,
+    "lon": 27.0008916
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Виноробня Богдана Павлія",
+    "name:uk": "Виноробня Богдана Павлія"
+  }
+},
+{
+  "type": "way",
+  "id": 1427269798,
+  "center": {
+    "lat": 48.7186478,
+    "lon": 26.6748019
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Виноробня Зелениці"
+  }
+},
+{
+  "type": "way",
+  "id": 1458817628,
+  "center": {
+    "lat": 44.5581135,
+    "lon": 33.7202173
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Aya - Organic wine & Vineyards"
+  }
+},
+{
+  "type": "way",
+  "id": 1458821853,
+  "center": {
+    "lat": 44.5531676,
+    "lon": 33.7307084
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Винный дворик Тау-Сала"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:21:03Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1655727084,
+  "lat": 49.5534271,
+  "lon": 6.3801504,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:email": "info@cavesstmartin.lu",
+    "contact:phone": "+352 2361991",
+    "contact:website": "http://www.cavesstmartin.lu/",
+    "craft": "winery",
+    "cuisine": "french",
+    "name": "Pavillon Saint Martin",
+    "phone": "+352 23669102",
+    "website": "http://www.pavillonsaintmartin.lu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3731908753,
+  "lat": 49.5533885,
+  "lon": 6.3798528,
+  "tags": {
+    "alcohol": "wine",
+    "contact:phone": "+352 2361991",
+    "contact:website": "http://www.cavesstmartin.lu/",
+    "craft": "winery",
+    "name": "Caves St Martin",
+    "shop": "alcohol",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 5024788758,
+  "lat": 49.5450672,
+  "lon": 6.3624948,
+  "tags": {
+    "addr:city": "Remich",
+    "addr:country": "LU",
+    "addr:housenumber": "1",
+    "addr:postcode": "5573",
+    "addr:street": "Montée Saint-Urbain",
+    "craft": "winery",
+    "email": "caves@krierfreres.lu",
+    "name": "Caves Krier Frères",
+    "phone": "+352 23 69 601",
+    "ref:caclr": "172246",
+    "website": "https://krierfreres.lu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5024788762,
+  "lat": 49.5474343,
+  "lon": 6.3677375,
+  "tags": {
+    "addr:city": "Remich",
+    "addr:country": "LU",
+    "addr:housenumber": "6A",
+    "addr:postcode": "5561",
+    "addr:street": "Rue des Prés",
+    "craft": "winery",
+    "email": "kox@pt.lu",
+    "name": "Domaine Viticole Laurent & Rita Kox",
+    "phone": "+352 23 69 84 94",
+    "source": "http://www.domainekox.lu/",
+    "website": "http://www.domainekox.lu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5024788763,
+  "lat": 49.5440825,
+  "lon": 6.3670557,
+  "tags": {
+    "addr:city": "Remich",
+    "addr:country": "LU",
+    "addr:housenumber": "8",
+    "addr:postcode": "5560",
+    "addr:street": "Rue Neuve",
+    "craft": "winery",
+    "email": "koxb@pt.lu",
+    "name": "Caves Benoît Kox",
+    "phone": "+352 621364736"
+  }
+},
+{
+  "type": "node",
+  "id": 5024788768,
+  "lat": 49.5434440,
+  "lon": 6.3560210,
+  "tags": {
+    "addr:city": "Remich",
+    "addr:country": "LU",
+    "addr:housenumber": "36",
+    "addr:postcode": "5552",
+    "addr:street": "Route de Mondorf",
+    "craft": "winery",
+    "email": "cbentz@pt.lu",
+    "name": "Caves Claude Bentz",
+    "phone": "+352 23 69 9216",
+    "website": "https://www.bentz.lu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5024788769,
+  "lat": 49.5444579,
+  "lon": 6.3574760,
+  "tags": {
+    "addr:city": "Remich",
+    "addr:country": "LU",
+    "addr:housenumber": "32A",
+    "addr:postcode": "5552",
+    "addr:street": "Route de Mondorf",
+    "craft": "winery",
+    "email": "caveskox-plyta@pt.lu",
+    "name": "Caves Kox-Plyta Marc",
+    "phone": "+352 621384039",
+    "website": "https://www.caves-kox.lu/"
+  }
+},
+{
+  "type": "node",
+  "id": 6080205002,
+  "lat": 49.8678099,
+  "lon": 6.1600780,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Art Di Vin",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 7638075185,
+  "lat": 49.4739108,
+  "lon": 6.3659572,
+  "tags": {
+    "craft": "winery",
+    "name": "Legill",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 8959295779,
+  "lat": 49.8053892,
+  "lon": 6.5049268,
+  "tags": {
+    "addr:city": "Rosport",
+    "addr:housenumber": "11A",
+    "addr:postcode": "6581",
+    "addr:street": "Rue du Pont",
+    "craft": "winery",
+    "name": "René Krippes",
+    "operator": "René Krippes"
+  }
+},
+{
+  "type": "node",
+  "id": 8976124215,
+  "lat": 49.8198952,
+  "lon": 6.4698914,
+  "tags": {
+    "addr:city": "Steinheim",
+    "addr:housenumber": "27",
+    "addr:postcode": "6586",
+    "addr:street": "Rue de la Montagne",
+    "craft": "winery",
+    "email": "luc.roeder@biowenzer.lu",
+    "name": "Maison Viticole Roeder",
+    "operator": "Luc Roeder",
+    "phone": "+352 691628731",
+    "website": "https://biowenzer.wixsite.com/biowenzer"
+  }
+},
+{
+  "type": "node",
+  "id": 11368835068,
+  "lat": 49.6273103,
+  "lon": 6.4198391,
+  "tags": {
+    "craft": "winery",
+    "name": "Duhr Frères"
+  }
+},
+{
+  "type": "node",
+  "id": 11652261619,
+  "lat": 49.5024735,
+  "lon": 6.3533264,
+  "tags": {
+    "addr:city": "Wintrange",
+    "addr:housenumber": "28",
+    "addr:postcode": "5495",
+    "addr:street": "Wäistrooss",
+    "craft": "winery",
+    "name": "Schumacher-Knepper",
+    "phone": "+352 23 60 45",
+    "website": "https://www.schumacher-knepper.lu/index.php/de/"
+  }
+},
+{
+  "type": "node",
+  "id": 12603704982,
+  "lat": 49.5345930,
+  "lon": 6.3450112,
+  "tags": {
+    "craft": "winery",
+    "email": "contact@benoitclaude.lu",
+    "name": "Domaine Goldbierg - Benoît & Claude",
+    "phone": "+352 621 661 949",
+    "website": "https://benoitclaude.lu/"
+  }
+},
+{
+  "type": "node",
+  "id": 13078144450,
+  "lat": 49.6279183,
+  "lon": 6.4224828,
+  "tags": {
+    "craft": "winery",
+    "name": "Steinmetz"
+  }
+},
+{
+  "type": "node",
+  "id": 13078208704,
+  "lat": 49.6271339,
+  "lon": 6.4212720,
+  "tags": {
+    "craft": "winery",
+    "name": "Berna"
+  }
+},
+{
+  "type": "way",
+  "id": 152176685,
+  "center": {
+    "lat": 49.4749812,
+    "lon": 6.3646747
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine Henri Ruppert"
+  }
+},
+{
+  "type": "way",
+  "id": 192419729,
+  "center": {
+    "lat": 49.5523527,
+    "lon": 6.3788019
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 192419731,
+  "center": {
+    "lat": 49.5527766,
+    "lon": 6.3795924
+  },
+  "tags": {
+    "addr:city": "Remich",
+    "addr:country": "LU",
+    "addr:housenumber": "53",
+    "addr:postcode": "5570",
+    "addr:street": "Route de Stadtbredimus",
+    "building": "industrial",
+    "craft": "winery",
+    "email": "info@gales.lu",
+    "name": "Caves Gales",
+    "phone": "+352 23699093",
+    "ref:caclr": "172516",
+    "shop": "alcohol",
+    "website": "https://gales.lu/"
+  }
+},
+{
+  "type": "way",
+  "id": 192419732,
+  "center": {
+    "lat": 49.5520471,
+    "lon": 6.3787821
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 192419733,
+  "center": {
+    "lat": 49.5525578,
+    "lon": 6.3790563
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 192419734,
+  "center": {
+    "lat": 49.5522634,
+    "lon": 6.3793323
+  },
+  "tags": {
+    "addr:city": "Remich",
+    "addr:housenumber": "51",
+    "addr:postcode": "5570",
+    "addr:street": "Route de Stadtbredimus",
+    "building": "industrial",
+    "craft": "winery",
+    "ref:caclr": "172515"
+  }
+},
+{
+  "type": "way",
+  "id": 237960671,
+  "center": {
+    "lat": 49.5458600,
+    "lon": 6.3528985
+  },
+  "tags": {
+    "addr:city": "Remich",
+    "addr:housenumber": "3",
+    "addr:postcode": "5551",
+    "addr:street": "Rue des Églantiers",
+    "building": "yes",
+    "craft": "winery",
+    "email": "domaine.mathisbastian@pt.lu",
+    "name": "Domaine Mathis Bastian",
+    "phone": "+352 23 69 82 95",
+    "website": "https://www.mathisbastian.lu/"
+  }
+},
+{
+  "type": "way",
+  "id": 257523385,
+  "center": {
+    "lat": 49.6763124,
+    "lon": 6.4417304
+  },
+  "tags": {
+    "addr:city": "Grevenmacher",
+    "addr:country": "LU",
+    "addr:housenumber": "8",
+    "addr:postcode": "6773",
+    "addr:street": "Rue du Pont",
+    "check_date": "2025-08-13",
+    "contact:phone": "+352 75 05 45 1",
+    "contact:website": "https://www.bernard-massard.lu/",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Bernard Massard",
+    "source": "https://www.bernard-massard.lu/"
+  }
+},
+{
+  "type": "way",
+  "id": 264524288,
+  "center": {
+    "lat": 49.6763608,
+    "lon": 6.4417269
+  },
+  "tags": {
+    "addr:city": "Grevenmacher",
+    "addr:country": "LU",
+    "addr:housenumber": "22",
+    "addr:postcode": "6794",
+    "addr:street": "Route du Vin",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Bernard-Massard",
+    "website": "https://www.bernard-massard.lu"
+  }
+},
+{
+  "type": "way",
+  "id": 483219569,
+  "center": {
+    "lat": 49.6057464,
+    "lon": 6.3981038
+  },
+  "tags": {
+    "addr:city": "Wormeldange-Haut",
+    "addr:housenumber": "50",
+    "addr:postcode": "5485",
+    "addr:street": "Wéngertswee",
+    "building": "commercial",
+    "craft": "winery",
+    "name": "Pundel vins purs",
+    "operator": "Pit Pundel"
+  }
+},
+{
+  "type": "way",
+  "id": 483224054,
+  "center": {
+    "lat": 49.6267680,
+    "lon": 6.4172460
+  },
+  "tags": {
+    "addr:city": "Ahn",
+    "addr:housenumber": "35",
+    "addr:postcode": "5401",
+    "addr:street": "Rue de la Résistance",
+    "building": "retail",
+    "craft": "winery",
+    "name": "Winery Jeff Konsbrück",
+    "ref:caclr": "232553"
+  }
+},
+{
+  "type": "way",
+  "id": 551150935,
+  "center": {
+    "lat": 49.6150604,
+    "lon": 6.4114093
+  },
+  "tags": {
+    "addr:city": "Wormeldange",
+    "addr:country": "LU",
+    "addr:housenumber": "117",
+    "addr:postcode": "5481",
+    "addr:street": "Route du Vin",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Schumacher-Lethal"
+  }
+},
+{
+  "type": "way",
+  "id": 551150940,
+  "center": {
+    "lat": 49.6146128,
+    "lon": 6.4104348
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Caves Crémants Poll-Fabaire"
+  }
+},
+{
+  "type": "way",
+  "id": 654022471,
+  "center": {
+    "lat": 49.5831984,
+    "lon": 6.3770321
+  },
+  "tags": {
+    "addr:city": "Hëttermillen",
+    "addr:country": "LU",
+    "addr:housenumber": "15",
+    "addr:postcode": "5429",
+    "addr:street": "Wäistrooss",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine Viticole Cep d'Or",
+    "ref:caclr": "197016"
+  }
+},
+{
+  "type": "way",
+  "id": 916584721,
+  "center": {
+    "lat": 49.5487562,
+    "lon": 6.3740574
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 929799216,
+  "center": {
+    "lat": 49.5252718,
+    "lon": 6.3478504
+  },
+  "tags": {
+    "addr:city": "Wellenstein",
+    "addr:housenumber": "1",
+    "addr:postcode": "5471",
+    "addr:street": "Mäsgewaan",
+    "building": "cabin",
+    "craft": "winery",
+    "name": "Caves René Bentz",
+    "note:caclr": "CACLR is missing Mäsgewaan completely",
+    "opening_hours": "\"by appointment\"",
+    "ref:caclr": "missing",
+    "website": "https://cavesrenebentz.lu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1204183384,
+  "center": {
+    "lat": 49.5484833,
+    "lon": 6.3747925
+  },
+  "tags": {
+    "check_date": "2023-08-10",
+    "craft": "winery",
+    "email": "info@desom.lu",
+    "landuse": "commercial",
+    "name": "Caves Desom",
+    "phone": "+352 2360401",
+    "source": "http://www.desom.lu/",
+    "website": "http://www.desom.lu/"
+  }
+},
+{
+  "type": "way",
+  "id": 1286040848,
+  "center": {
+    "lat": 49.6131944,
+    "lon": 6.1295756
+  },
+  "tags": {
+    "check_date": "2026-12-01",
+    "craft": "winery",
+    "email": "info@baravin.lu",
+    "name": "Bar à Vin",
+    "phone": "+352 26 26 21 26",
+    "start_date": "1992",
+    "website": "https://www.baravin.lu/"
+  }
+}
+
+  ]
+}

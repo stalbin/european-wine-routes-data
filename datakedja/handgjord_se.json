@@ -1,0 +1,871 @@
+[
+ {
+  "namn": "Stora Horns Vingård",
+  "ort": "Hasslö (Karlskrona kommun)",
+  "landskap": "Blekinge",
+  "webb": "https://www.storahorn.se",
+  "adress": "Trekantsvägen 3, 373 66 Hasslö",
+  "provning": "ja",
+  "kallor": [
+   "https://www.storahorn.se/vinprovningar-36809441",
+   "https://www.visitkarlskrona.se/en/vineyard-stora-horn",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/"
+  ],
+  "lat": 56.119275,
+  "lon": 15.477838,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tjurkö Vingård",
+  "ort": "Tjurkö (Karlskrona kommun)",
+  "landskap": "Blekinge",
+  "webb": "",
+  "adress": "Finskevägen 9, 373 63 Tjurkö",
+  "provning": "ja",
+  "kallor": [
+   "https://www.visitkarlskrona.se/en/tjurko-vineyard"
+  ],
+  "lat": 56.115924,
+  "lon": 15.616954,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vingården Stora Boråkra",
+  "ort": "Karlskrona",
+  "landskap": "Blekinge",
+  "webb": "https://www.storaborakra.se",
+  "adress": "Stora Boråkra 1, 371 91 Karlskrona",
+  "provning": "ja",
+  "kallor": [
+   "https://www.storaborakra.se",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "lat": 56.215545,
+  "lon": 15.589634,
+  "lage": "adress"
+ },
+ {
+  "namn": "Luna Vingård & Restaurang",
+  "ort": "Lysekil",
+  "landskap": "Bohuslän",
+  "webb": "https://lunalysekil.se",
+  "adress": "Dalskogen 102, 453 41 Lysekil",
+  "provning": "ja",
+  "kallor": [
+   "https://www.vastsverige.com/lysekil/produkter/Luna-vingard-o-restaurang/",
+   "https://gardsforsaljningsguiden.se/besoksmal/luna-vingard/"
+  ],
+  "lat": 58.290219,
+  "lon": 11.449471,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gute Vingård",
+  "ort": "Hablingbo/Havdhem (Gotlands kommun)",
+  "landskap": "Gotland",
+  "webb": "https://www.gutevingard.se",
+  "adress": "Hablingbo Hallbjäns 861, 623 42 Havdhem",
+  "provning": "ja",
+  "kallor": [
+   "https://www.gutevingard.se/rundtur",
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "lat": 57.186524,
+  "lon": 18.248049,
+  "lage": "namn"
+ },
+ {
+  "namn": "Långmyre Vineri",
+  "ort": "Burgsvik (Gotlands kommun)",
+  "landskap": "Gotland",
+  "webb": "https://www.langmyrevineri.com",
+  "adress": "Skolvägen 10, 623 35 Burgsvik",
+  "provning": "ja",
+  "kallor": [
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://langmyrevineri.understory.io/en/experience/cccac09e8cf8a174f4a89815be7f2213"
+  ],
+  "lat": 57.030767,
+  "lon": 18.280618,
+  "lage": "adress"
+ },
+ {
+  "namn": "Annebergs Vingård",
+  "ort": "Varberg",
+  "landskap": "Halland",
+  "webb": "https://annebergsvingard.se",
+  "adress": "Annebergs Gård 5, 432 48 Varberg",
+  "provning": "ja",
+  "kallor": [
+   "https://annebergsvingard.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/annebergs-vingard/"
+  ],
+  "lat": 57.105741,
+  "lon": 12.250295,
+  "lage": "ort"
+ },
+ {
+  "namn": "Byaregårdens Vingård",
+  "ort": "Veddige (Varbergs kommun)",
+  "landskap": "Halland",
+  "webb": "https://www.byaregardensvingard.se",
+  "adress": "Syllinge 18, 432 66 Veddige",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.byaregardensvingard.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/byaregardens-vingard/"
+  ],
+  "lat": 57.24592,
+  "lon": 12.271836,
+  "lage": "adress"
+ },
+ {
+  "namn": "Stora Berg Vingård",
+  "ort": "Getinge (Halmstads kommun)",
+  "landskap": "Halland",
+  "webb": "https://hallandsbar.se",
+  "adress": "Stora Berg 110, 305 75 Getinge",
+  "provning": "troligen",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/stora-berg-vingard/"
+  ],
+  "lat": 56.824151,
+  "lon": 12.698381,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ästad Vingård",
+  "ort": "Tvååker (Varbergs kommun)",
+  "landskap": "Halland",
+  "webb": "https://astadvingard.se",
+  "adress": "Ästad 10, 432 77 Tvååker",
+  "provning": "ja",
+  "kallor": [
+   "https://astadvingard.se/vara-vingardar/vinprovning/",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/"
+  ],
+  "lat": 57.064941,
+  "lon": 12.557568,
+  "lage": "namn",
+  "osm": "n5223692851"
+ },
+ {
+  "namn": "Aftonmora Vingård",
+  "ort": "Jonstorp (Höganäs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://aftonmora.se",
+  "adress": "Gamla Södåkravägen 298, 263 92 Jonstorp",
+  "provning": "ja",
+  "kallor": [
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf",
+   "https://aftonmora.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/aftonmora-vingard/"
+  ],
+  "lat": 56.249795,
+  "lon": 12.63091,
+  "lage": "adress"
+ },
+ {
+  "namn": "Aplagården Boutique Winery",
+  "ort": "Helsingborg",
+  "landskap": "Skåne",
+  "webb": "https://www.aplagarden.com",
+  "adress": "Ekebyvägen 27, 253 74 Helsingborg",
+  "provning": "ja",
+  "kallor": [
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.00548,
+  "lon": 12.820786,
+  "lage": "adress"
+ },
+ {
+  "namn": "Arilds Vingård",
+  "ort": "Arild (Höganäs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://arildsvingard.se",
+  "adress": "Lillavägen 71, 263 73 Arild",
+  "provning": "ja",
+  "kallor": [
+   "https://arildsvingard.se/vinprovning/",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane",
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.266667,
+  "lon": 12.574814,
+  "lage": "adress",
+  "osm": "w633657416"
+ },
+ {
+  "namn": "Cehlin Vingård",
+  "ort": "Torsebro (Kristianstads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://cehlinvingard.se",
+  "adress": "Torsebro byväg 66, 291 94 Kristianstad",
+  "provning": "ja",
+  "kallor": [
+   "https://cehlinvingard.se"
+  ],
+  "lat": 56.102645,
+  "lon": 14.129132,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domän Sånana (Skillinge Vingård)",
+  "ort": "Skillinge/Borrby (Simrishamns kommun)",
+  "landskap": "Skåne",
+  "webb": "",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "lat": 55.475713,
+  "lon": 14.279919,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ekesåkra Vingård (Österlenvin)",
+  "ort": "Löderup (Ystads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://ekesakravingard.se",
+  "adress": "Hagestad Mossaväg 36, 271 77 Löderup",
+  "provning": "ja",
+  "kallor": [
+   "https://ekesakravingard.se/vinprovning/",
+   "https://gardsforsaljningsguiden.se/besoksmal/ekesakra-vingard/"
+  ],
+  "lat": 55.438801,
+  "lon": 14.113706,
+  "lage": "ort"
+ },
+ {
+  "namn": "Flyinge Vingård",
+  "ort": "Flyinge (Eslövs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.flyingevingard.com",
+  "adress": "Flyinge 802, 247 93 Flyinge",
+  "provning": "ja",
+  "kallor": [
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://gardsforsaljningsguiden.se/besoksmal/flyinge-vingard/"
+  ],
+  "lat": 55.742304,
+  "lon": 13.337596,
+  "lage": "adress"
+ },
+ {
+  "namn": "Flädie Mat & Vingård",
+  "ort": "Bjärred (Lomma kommun)",
+  "landskap": "Skåne",
+  "webb": "https://fladiematvingard.se",
+  "adress": "Flädie Mejeriväg 19, 237 91 Bjärred",
+  "provning": "ja",
+  "kallor": [
+   "https://fladiematvingard.se",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane",
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "lat": 55.724534,
+  "lon": 13.079454,
+  "lage": "adress"
+ },
+ {
+  "namn": "Fredholms Vin (Fredholms Vingård)",
+  "ort": "Tyringe (Hässleholms kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.fredholmsvin.se",
+  "adress": "Augustenborgsvägen, 282 32 Tyringe",
+  "provning": "ja",
+  "kallor": [
+   "https://www.fredholmsvin.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/fredholms-vin/"
+  ],
+  "lat": 56.160204,
+  "lon": 13.604263,
+  "lage": "ort"
+ },
+ {
+  "namn": "Fulltofta Gård & Bryggeri 1766",
+  "ort": "Fulltofta (Hörby kommun)",
+  "landskap": "Skåne",
+  "webb": "https://fulltofta.com",
+  "adress": "242 94 Hörby",
+  "provning": "troligen",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/fulltofta-gard-bryggeri-1766/"
+  ],
+  "lat": 55.912474,
+  "lon": 13.673142,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hallavång Vingård",
+  "ort": "Simrishamn",
+  "landskap": "Skåne",
+  "webb": "",
+  "adress": "Hallaholmsvägen 35, 272 94 Simrishamn",
+  "provning": "troligen",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/hallavang-vingard/"
+  ],
+  "lat": 55.569352,
+  "lon": 14.313035,
+  "lage": "adress"
+ },
+ {
+  "namn": "Halldora",
+  "ort": "Barkåkra (Ängelholms kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.halldora.se",
+  "adress": "Barkåkravägen 171, 262 91 Ängelholm",
+  "provning": "ja",
+  "kallor": [
+   "https://www.halldora.se/vineyardtoursandtastings",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane"
+  ],
+  "lat": 56.300586,
+  "lon": 12.83876,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hällåkra Vingård",
+  "ort": "Anderslöv (Trelleborgs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.hallakra.com",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://www.hallakra.com",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/"
+  ],
+  "lat": 55.464963,
+  "lon": 13.36265,
+  "lage": "namn"
+ },
+ {
+  "namn": "Ivögården Mat & Vingård",
+  "ort": "Fjälkinge (Kristianstads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.ivogarden.se",
+  "adress": "Kungagårdsvägen 19, 291 68 Fjälkinge",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "lat": 56.043385,
+  "lon": 14.275848,
+  "lage": "ort",
+  "osm": "n14165053545"
+ },
+ {
+  "namn": "J.Friberg Winery",
+  "ort": "Kivik (Simrishamns kommun)",
+  "landskap": "Skåne",
+  "webb": "https://jfribergwine.com",
+  "adress": "Mellby byväg 12, 277 35 Kivik",
+  "provning": "ja",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/j-friberg-winery/",
+   "https://jfribergwine.com"
+  ],
+  "lat": 55.66583,
+  "lon": 14.218971,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kullabergs Vingård",
+  "ort": "Nyhamnsläge (Höganäs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.kullabergs.se",
+  "adress": "Lyckerisvägen 52, 263 76 Nyhamnsläge",
+  "provning": "ja",
+  "kallor": [
+   "https://www.kullabergs.se/guided-tours-tastings",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.257149,
+  "lon": 12.542866,
+  "lage": "adress"
+ },
+ {
+  "namn": "Köpingsbergs Vingård",
+  "ort": "Köpingebro (Ystads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://kopingsberg.se",
+  "adress": "Köpingsbergsvägen 183, 271 73 Köpingebro",
+  "provning": "ja",
+  "kallor": [
+   "https://kopingsberg.se",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://gardsforsaljningsguiden.se/besoksmal/kopingsbergs-vingard/"
+  ],
+  "lat": 55.449489,
+  "lon": 13.968899,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ljungbyholms Vingård",
+  "ort": "Förslöv (Båstads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://ljungbyholmsvingard.se",
+  "adress": "Ljungbyholmsvägen 231, 269 71 Förslöv",
+  "provning": "ja",
+  "kallor": [
+   "https://ljungbyholmsvingard.se",
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.346534,
+  "lon": 12.805087,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lottenlund Estate",
+  "ort": "Allerum (Helsingborgs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.lottenlundestate.se",
+  "adress": "Lottenlundsvägen 2, 254 76 Allerum",
+  "provning": "ja",
+  "kallor": [
+   "https://www.lottenlundestate.se/vinupplevelser/",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane",
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.102918,
+  "lon": 12.701503,
+  "lage": "adress"
+ },
+ {
+  "namn": "Skepparps Vingård",
+  "ort": "Kivik (Simrishamns kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.skepparpsvingard.se",
+  "adress": "Verkaåvägen 56, 277 37 Kivik",
+  "provning": "ja",
+  "kallor": [
+   "https://www.skepparpsvingard.se/vinprovning-pa-osterlen/",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane"
+  ],
+  "lat": 55.684635,
+  "lon": 14.224773,
+  "lage": "ort"
+ },
+ {
+  "namn": "Snårestads Vingård",
+  "ort": "Snårestad (Ystads kommun)",
+  "landskap": "Skåne",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "kallor": [
+   "https://sv.wikipedia.org/wiki/Svenska_viner"
+  ],
+  "lat": 55.440369,
+  "lon": 13.674522,
+  "lage": "ort"
+ },
+ {
+  "namn": "Strandåkra Vingård",
+  "ort": "Skivarp/Abbekås (Skurups kommun)",
+  "landskap": "Skåne",
+  "webb": "https://strandakra.se/vineri/",
+  "adress": "Örmölla 258, 274 53 Skivarp",
+  "provning": "ja",
+  "kallor": [
+   "https://strandakra.se/vineri/"
+  ],
+  "lat": 55.410096,
+  "lon": 13.577984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Thora Vingård",
+  "ort": "Båstad",
+  "landskap": "Skåne",
+  "webb": "https://www.thoravingard.com",
+  "adress": "Dalen 22, 269 95 Båstad",
+  "provning": "ja",
+  "kallor": [
+   "https://www.thoravingard.com/experience",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.4502,
+  "lon": 12.677462,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vejby Vingård",
+  "ort": "Vejbystrand (Ängelholms kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.vejbyvingaard.com",
+  "adress": "Vejby Byaväg 40, 266 54 Vejbystrand",
+  "provning": "ja",
+  "kallor": [
+   "https://www.vejbyvingaard.com/visitus",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane",
+   "https://media.helsingborg.se/uploads/networks/6/sites/217/2026/03/terra-skane-broschyr-webb.pdf"
+  ],
+  "lat": 56.31398,
+  "lon": 12.78945,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vingården Flyinge 1882",
+  "ort": "Flyinge (Eslövs kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.flyinge1882.se",
+  "adress": "Flyinge 1882, 247 93 Flyinge",
+  "provning": "troligen",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/vingarden-flyinge-1882/"
+  ],
+  "lat": 55.741957,
+  "lon": 13.332541,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vingården i Klagshamn",
+  "ort": "Klagshamn (Malmö)",
+  "landskap": "Skåne",
+  "webb": "https://www.vingardeniklagshamn.se",
+  "adress": "Möllevägen 31, 218 51 Klagshamn",
+  "provning": "ja",
+  "kallor": [
+   "https://www.vingardeniklagshamn.se/provningar-p-vineriet.html",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/"
+  ],
+  "lat": 55.535526,
+  "lon": 12.930077,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vittsjö Vingård (Furuliden)",
+  "ort": "Vittsjö (Hässleholms kommun)",
+  "landskap": "Skåne",
+  "webb": null,
+  "adress": "Furuliden 1, 282 67 Vittsjö",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.vittsjovingard.se/vinprovningsbricka/",
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "anmarkning": "Webbplatsen https://www.vittsjovingard.se verkade hackad (skräptext) 2026-12-23; länkas inte förrän den är kontrollerad.",
+  "lat": 56.333935,
+  "lon": 13.668424,
+  "lage": "adress"
+ },
+ {
+  "namn": "Åhus Vingård",
+  "ort": "Åhus (Kristianstads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://ahusvingard.se",
+  "adress": "Yngsjövägen 226, 296 91 Åhus",
+  "provning": "ja",
+  "kallor": [
+   "https://ahusvingard.se/boka-rundtur/",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+   "https://www.visitskane.com/food-drinks/wine-tastings-and-winery-tours-skane"
+  ],
+  "lat": 55.90792,
+  "lon": 14.262879,
+  "lage": "adress"
+ },
+ {
+  "namn": "Österlen Vinträdgård",
+  "ort": "Löderup (Ystads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://osterlenvintradgard.se",
+  "adress": "Österlenvägen 487, 271 78 Löderup",
+  "provning": "troligen",
+  "kallor": [
+   "https://osterlenvintradgard.se"
+  ],
+  "anmarkning": "Stängd säsongen 2026, öppnar igen våren 2027.",
+  "lat": 55.429523,
+  "lon": 14.082128,
+  "lage": "adress"
+ },
+ {
+  "namn": "Österlens Vingårdspark Tygeå (Sandhammarvin)",
+  "ort": "Sandhammaren (Ystads kommun)",
+  "landskap": "Skåne",
+  "webb": "https://www.sandhammarvin.com",
+  "adress": "Sandhammarvägen 253, 271 77 Sandhammaren",
+  "provning": "ja",
+  "kallor": [
+   "https://www.sandhammarvin.com",
+   "https://gardsforsaljningsguiden.se/besoksmal/osterlens-vingardspark-tygea/"
+  ],
+  "lat": 55.392751,
+  "lon": 14.182596,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gisebo Vin",
+  "ort": "Skärstad/Huskvarna (Jönköpings kommun)",
+  "landskap": "Småland",
+  "webb": "https://gisebovin.se",
+  "adress": "Ed 20, 561 92 Huskvarna",
+  "provning": "ja",
+  "kallor": [
+   "https://gisebovin.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/gisebo-vin/"
+  ],
+  "lat": 57.888091,
+  "lon": 14.364036,
+  "lage": "ort"
+ },
+ {
+  "namn": "Rosenbergs Gård",
+  "ort": "Jönköping",
+  "landskap": "Småland",
+  "webb": "https://www.instagram.com/rosenbergs_gard/",
+  "adress": "Rosenberg 1, Östra Jära, 555 92 Jönköping",
+  "provning": "ja",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/rosenbergs-gard/"
+  ],
+  "lat": 57.782563,
+  "lon": 14.165719,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vingården Två Liljor",
+  "ort": "Gränna (Jönköpings kommun)",
+  "landskap": "Småland",
+  "webb": "https://www.tvaliljor.se",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://www.tvaliljor.se/sv-SE/dryckesprovningar-43566831"
+  ],
+  "lat": 58.025058,
+  "lon": 14.467315,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vistakulle Vingård",
+  "ort": "Huskvarna (Jönköpings kommun)",
+  "landskap": "Småland",
+  "webb": "https://vistakulle.se",
+  "adress": "",
+  "provning": "ja",
+  "kallor": [
+   "https://vistakulle.se/vingard/boka-besok/"
+  ],
+  "lat": 57.79187,
+  "lon": 14.273926,
+  "lage": "ort"
+ },
+ {
+  "namn": "Åmund Vin & Fruktgård",
+  "ort": "Ljungbyholm (Kalmar kommun)",
+  "landskap": "Småland",
+  "webb": "https://www.amund.se",
+  "adress": "Åmund 101, 388 92 Ljungbyholm",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.amund.se"
+  ],
+  "lat": 56.633975,
+  "lon": 16.168375,
+  "lage": "ort"
+ },
+ {
+  "namn": "Blacksta Vingård (tidigare stavat Blaxsta)",
+  "ort": "Flen",
+  "landskap": "Södermanland",
+  "webb": "https://blackstavingard.se",
+  "adress": "Blackstaby 1, 642 95 Flen",
+  "provning": "ja",
+  "kallor": [
+   "https://blackstavingard.se/aktiviteter-vinprovning",
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "anmarkning": "Visit Sweden listar Blaxsta och Blacksta separat; kontrollera att det är samma vingård.",
+  "lat": 58.956735,
+  "lon": 16.630739,
+  "lage": "adress"
+ },
+ {
+  "namn": "Frösta Vinträdgård",
+  "ort": "Oknön (Strängnäs kommun)",
+  "landskap": "Södermanland",
+  "webb": "https://frostavin.com",
+  "adress": "Gård Oknö, Frösta 1, 645 93 Strängnäs",
+  "provning": "troligen",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/frosta-vintradgard/",
+   "https://frostavin.com"
+  ],
+  "lat": 59.500406,
+  "lon": 17.112034,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mälarvin",
+  "ort": "Selaön/Stallarholmen (Strängnäs kommun)",
+  "landskap": "Södermanland",
+  "webb": "https://malarvin.se",
+  "adress": "Ytterselövägen 30, 645 62 Stallarholmen",
+  "provning": "ja",
+  "kallor": [
+   "https://malarvin.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/malarvin/"
+  ],
+  "lat": 59.366259,
+  "lon": 17.212025,
+  "lage": "adress"
+ },
+ {
+  "namn": "Selaöns Vingård",
+  "ort": "Stallarholmen (Strängnäs kommun)",
+  "landskap": "Södermanland",
+  "webb": "https://www.selaonsvingard.se",
+  "adress": "Nybble 6, 645 96 Stallarholmen",
+  "provning": "ja",
+  "kallor": [
+   "https://www.selaonsvingard.se/vinprovning"
+  ],
+  "lat": 59.36128,
+  "lon": 17.207143,
+  "lage": "ort"
+ },
+ {
+  "namn": "Norrtelje Urban Winery",
+  "ort": "Norrtälje",
+  "landskap": "Uppland",
+  "webb": "https://www.urbanwinery.se",
+  "adress": "Sjöfartsgatan 4a, 761 34 Norrtälje",
+  "provning": "ja",
+  "kallor": [
+   "https://www.urbanwinery.se",
+   "https://gardsforsaljningsguiden.se/besoksmal/norrtelje-urban-winery/"
+  ],
+  "lat": 59.758464,
+  "lon": 18.711422,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinberget i Velamsund (Druvkraft)",
+  "ort": "Saltsjö-Boo (Nacka kommun)",
+  "landskap": "Uppland",
+  "webb": "https://druvkraft.se",
+  "adress": "",
+  "provning": "troligen",
+  "kallor": [
+   "https://www.koket.se/svenska-vingardar-att-besoka"
+  ],
+  "lat": 59.320774,
+  "lon": 18.223923,
+  "lage": "ort"
+ },
+ {
+  "namn": "Sävenfors Lodge & Vineri (Grythyttan Vin)",
+  "ort": "Sävenfors/Grythyttan (Hällefors kommun)",
+  "landskap": "Västmanland",
+  "webb": "https://www.savenforslodge.se/vineriet",
+  "adress": "Sävenfors 11, 712 93 Hällefors",
+  "provning": "ja",
+  "kallor": [
+   "https://www.savenforslodge.se/vineriet",
+   "https://gardsforsaljningsguiden.se/besoksmal/savenfors-lodge-vineri/"
+  ],
+  "lat": 59.881127,
+  "lon": 14.535011,
+  "lage": "adress"
+ },
+ {
+  "namn": "Horns Vingård",
+  "ort": "Löttorp (Borgholms kommun)",
+  "landskap": "Öland",
+  "webb": "https://www.hornsvingard.se",
+  "adress": "Horns Kustväg 26, 380 74 Löttorp",
+  "provning": "okand",
+  "kallor": [
+   "https://www.oland.se/horns-vingard"
+  ],
+  "lat": 57.166117,
+  "lon": 16.996495,
+  "lage": "ort"
+ },
+ {
+  "namn": "Håks Gård (Under Ölands Sol)",
+  "ort": "Mörbylånga",
+  "landskap": "Öland",
+  "webb": "https://www.facebook.com/underolandssol/",
+  "adress": "Beteby 111, 380 62 Mörbylånga",
+  "provning": "troligen",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/haks-gard/"
+  ],
+  "lat": 56.50076,
+  "lon": 16.393451,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lammets Vingård",
+  "ort": "Löttorp (Borgholms kommun)",
+  "landskap": "Öland",
+  "webb": "https://lammetsvingard.nu",
+  "adress": "Hornvägen 35, 387 72 Löttorp",
+  "provning": "ja",
+  "kallor": [
+   "https://lammetsvingard.nu",
+   "https://gardsforsaljningsguiden.se/besoksmal/lammets-vingard/"
+  ],
+  "lat": 57.166117,
+  "lon": 16.996495,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wannborga Bränneri & Vingård",
+  "ort": "Köpingsvik (Borgholms kommun)",
+  "landskap": "Öland",
+  "webb": "https://wannborga.se",
+  "adress": "Övra Vannborga by 11, 387 96 Köpingsvik",
+  "provning": "ja",
+  "kallor": [
+   "https://wannborga.se",
+   "https://visitoland.com/en/?p=4695"
+  ],
+  "lat": 56.878763,
+  "lon": 16.718719,
+  "lage": "ort"
+ },
+ {
+  "namn": "Särtshöga Vingård",
+  "ort": "Väderstad (Mjölby kommun)",
+  "landskap": "Östergötland",
+  "webb": "https://www.sartshogavingard.se",
+  "adress": "Särtshöga Lillgård, 596 95 Väderstad",
+  "provning": "ja",
+  "kallor": [
+   "https://www.sartshogavingard.se/vinprovning",
+   "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/"
+  ],
+  "lat": 58.311436,
+  "lon": 14.923644,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vånga Wine",
+  "ort": "Skärblacka (Norrköpings kommun)",
+  "landskap": "Östergötland",
+  "webb": "https://vangawine.com",
+  "adress": "Vånga Backa 1, 617 90 Skärblacka",
+  "provning": "ja",
+  "kallor": [
+   "https://gardsforsaljningsguiden.se/besoksmal/vanga-wine/"
+  ],
+  "lat": 58.576409,
+  "lon": 15.922458,
+  "lage": "ort"
+ }
+]

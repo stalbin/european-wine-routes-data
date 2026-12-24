@@ -1,0 +1,677 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:12:02Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1882930336,
+  "lat": 34.8842148,
+  "lon": 32.9449296,
+  "tags": {
+    "craft": "winery",
+    "name": "Tsiakkas Winery",
+    "opening_hours": "Mo-Sa 11:00-17:00",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 3095377358,
+  "lat": 34.9141824,
+  "lon": 32.4130413,
+  "tags": {
+    "craft": "winery",
+    "name": "Vasilikon",
+    "name:en": "Vasilikon",
+    "name:ru": "Василикон",
+    "phone": "+357 26 633999",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 3174686690,
+  "lat": 34.7849863,
+  "lon": 32.7958429,
+  "tags": {
+    "addr:city": "Pachna",
+    "addr:postcode": "4700",
+    "addr:street": "Ayiasmata",
+    "brand": "Monolithos",
+    "craft": "winery",
+    "name": "Monolithos Winery",
+    "phone": "+35799557457",
+    "shop": "wine",
+    "website": "http://www.monolithos.eu/;http://monolithos.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 3778340459,
+  "lat": 34.9442346,
+  "lon": 32.9818148,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "email": "minasmin@photiadesgroup.com",
+    "fax": "+357 25813242",
+    "name": "Kyperounda Winery",
+    "phone": "+357 25532043",
+    "shop": "alcohol",
+    "website": "https://photiadesgroup.com/kyperounda/"
+  }
+},
+{
+  "type": "node",
+  "id": 4069907489,
+  "lat": 34.7767030,
+  "lon": 32.8242010,
+  "tags": {
+    "brand": "Zambartas",
+    "craft": "winery",
+    "name": "Zambartas Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 4340930989,
+  "lat": 34.8610725,
+  "lon": 32.5580711,
+  "tags": {
+    "addr:city": "Λεμώνα",
+    "addr:postcode": "8545",
+    "craft": "winery",
+    "name": "Tsangarides winery",
+    "opening_hours": "Mo-Sa 09:00-15:30",
+    "phone": "+35726722777",
+    "shop": "wine",
+    "website": "http://www.tsangarideswinery.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4370562690,
+  "lat": 34.8758049,
+  "lon": 32.8376797,
+  "tags": {
+    "craft": "winery",
+    "name": "Lambouri Winery",
+    "name:en": "Lambouri",
+    "name:tr": "Lambouri Winery",
+    "opening_hours": "Mo-Fr 09:30-15:30; Sa 09:30-13:00",
+    "phone": "+35725422525",
+    "shop": "wine",
+    "website": "http://www.lambouri.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4583543392,
+  "lat": 34.8641851,
+  "lon": 32.8022164,
+  "tags": {
+    "craft": "winery",
+    "name": "Ktima Gerolemo",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5002701624,
+  "lat": 35.0199943,
+  "lon": 33.1556104,
+  "tags": {
+    "craft": "winery",
+    "name": "Ais Ambelis",
+    "name:tr": "Ais Ambelis",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5022810522,
+  "lat": 34.8430294,
+  "lon": 33.2916301,
+  "tags": {
+    "addr:city": "Kato Drys",
+    "addr:country": "CY",
+    "addr:postcode": "7714",
+    "addr:province": "Larnaca",
+    "craft": "winery",
+    "name": "Christoudia Winery",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "phone": "+35724342142",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5039312821,
+  "lat": 34.8670629,
+  "lon": 32.8315826,
+  "tags": {
+    "craft": "winery",
+    "name": "Antoniades winery",
+    "name:en": "Antoniades winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5116091521,
+  "lat": 34.9210863,
+  "lon": 32.6258054,
+  "tags": {
+    "craft": "winery",
+    "name": "Vouni Panayia Winery",
+    "name:en": "Vouni Panayia Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 5293007130,
+  "lat": 34.8084424,
+  "lon": 32.9094491,
+  "tags": {
+    "craft": "winery",
+    "name": "Menargos",
+    "website": "https://www.commandaria.wine/"
+  }
+},
+{
+  "type": "node",
+  "id": 5651486421,
+  "lat": 34.8920456,
+  "lon": 32.6148323,
+  "tags": {
+    "craft": "winery",
+    "name": "Kolios Winery",
+    "name:en": "Kolios Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 6449004285,
+  "lat": 34.8066892,
+  "lon": 32.9148987,
+  "tags": {
+    "addr:city": "Monagri",
+    "addr:postcode": "4746",
+    "craft": "winery",
+    "email": "ekmonagrigrapefarm@gmail.com",
+    "name": "Monagri Grape Farm",
+    "name:en": "Monagri Grape Farm",
+    "phone": "25435000",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 8009222885,
+  "lat": 34.9209013,
+  "lon": 33.2961794,
+  "tags": {
+    "craft": "winery",
+    "name": "The Anama Concept",
+    "name:en": "The Anama Concept",
+    "website": "https://www.theanamaconcept.com"
+  }
+},
+{
+  "type": "node",
+  "id": 8255467600,
+  "lat": 35.3239536,
+  "lon": 33.2203861,
+  "tags": {
+    "craft": "winery",
+    "name": "Gillham"
+  }
+},
+{
+  "type": "node",
+  "id": 9041634917,
+  "lat": 34.8550159,
+  "lon": 33.3199676,
+  "tags": {
+    "craft": "winery",
+    "name": "Dafermou Winery",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 10609006396,
+  "lat": 34.8538429,
+  "lon": 32.8074393,
+  "tags": {
+    "craft": "winery",
+    "name": "Οίνου Υη",
+    "name:en": "Oenou Yi",
+    "shop": "wine",
+    "start_date": "2017"
+  }
+},
+{
+  "type": "node",
+  "id": 11112035859,
+  "lat": 34.6670780,
+  "lon": 32.7294698,
+  "tags": {
+    "craft": "winery",
+    "name": "G. Theophanois Winery",
+    "operator": "G. Theophanous"
+  }
+},
+{
+  "type": "node",
+  "id": 11209727666,
+  "lat": 34.8154073,
+  "lon": 32.9086158,
+  "tags": {
+    "craft": "winery",
+    "fixme": "position approximate"
+  }
+},
+{
+  "type": "node",
+  "id": 11265949247,
+  "lat": 34.8486893,
+  "lon": 32.8095105,
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/ktima_gerolemo/",
+    "craft": "winery",
+    "name": "Κτήμα Γερόλεμο",
+    "name:el": "Κτήμα Γερόλεμο",
+    "name:en": "Ktima Gerolemo",
+    "opening_hours": "Mo-Su 09:00-16:00",
+    "phone": "+357 99 696 025",
+    "shop": "wine",
+    "website": "https://ktimagerolemo.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12732476218,
+  "lat": 34.8564662,
+  "lon": 32.5161131,
+  "tags": {
+    "contact:facebook": "https://facebook.com/MakarounasBoutiqueWinery/",
+    "contact:instagram": "https://instagram.com/makarounasvineyards",
+    "craft": "winery",
+    "name": "Makarounas Vineyards",
+    "name:en": "Makarounas Vineyards",
+    "opening_hours": "Mo-Fr 11:00-15:00 \"shop\",Sa 11:00-17:00 \"tasting\"",
+    "product": "wine",
+    "shop": "wine",
+    "website": "https://www.makarounaswinery.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12797917305,
+  "lat": 34.8605708,
+  "lon": 32.8085905,
+  "tags": {
+    "addr:street": "E601",
+    "craft": "winery",
+    "name": "Zenon Winery",
+    "name:en": "Zenon Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 13192542592,
+  "lat": 35.0174209,
+  "lon": 33.2964825,
+  "tags": {
+    "craft": "winery",
+    "name": "Οασις"
+  }
+},
+{
+  "type": "node",
+  "id": 13789878480,
+  "lat": 34.6595980,
+  "lon": 33.0087720,
+  "tags": {
+    "craft": "winery",
+    "name": "Τμήμα Γεωργίας"
+  }
+},
+{
+  "type": "node",
+  "id": 14273478601,
+  "lat": 34.8777147,
+  "lon": 32.8385624,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14458134801,
+  "lat": 34.8852459,
+  "lon": 32.4783507,
+  "tags": {
+    "addr:housenumber": "13",
+    "addr:postcode": "8550",
+    "addr:street": "Laonas Avenue",
+    "check_date": "2026-12-05",
+    "craft": "winery",
+    "internet_access": "wlan",
+    "name": "Οινοποιείο Χατζηχαραλάμπους",
+    "name:en": "Hadjicharalambous Boutique Winery",
+    "phone": "+35797880818",
+    "website": "http://hchwinery.com"
+  }
+},
+{
+  "type": "way",
+  "id": 26596151,
+  "center": {
+    "lat": 34.9824035,
+    "lon": 32.7384026
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kykkos Winery",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 220786847,
+  "center": {
+    "lat": 34.9172865,
+    "lon": 32.4359395
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Sterna Winery",
+    "shop": "alcohol",
+    "website": "https://www.sterna-winery.com"
+  }
+},
+{
+  "type": "way",
+  "id": 298664715,
+  "center": {
+    "lat": 34.9097490,
+    "lon": 32.6147555
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 305316950,
+  "center": {
+    "lat": 34.8438079,
+    "lon": 32.8631327
+  },
+  "tags": {
+    "addr:city": "Kilani Village",
+    "building": "yes",
+    "craft": "winery",
+    "fax": "+357 25365233",
+    "name": "Ayia Mavri Winery",
+    "phone": "+357 25370777;+357 25470225",
+    "shop": "wine",
+    "website": "http://www.ayiamavri.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 305316951,
+  "center": {
+    "lat": 34.8438575,
+    "lon": 32.8632049
+  },
+  "tags": {
+    "addr:city": "Kilani Village",
+    "building": "yes",
+    "craft": "winery",
+    "fax": "+357 25365233",
+    "name": "Ayia Mavri Winery",
+    "phone": "+357 25370777;+357 25470225",
+    "shop": "wine",
+    "website": "http://www.ayiamavri.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 349835248,
+  "center": {
+    "lat": 34.8778205,
+    "lon": 32.4897902
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "SODAP - Kamanterena Winery",
+    "website": "https://kamanterena.com.cy/"
+  }
+},
+{
+  "type": "way",
+  "id": 350104491,
+  "center": {
+    "lat": 34.8098471,
+    "lon": 32.4483097
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Fikardos Winery",
+    "name:tr": "Fikardos Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 536954312,
+  "center": {
+    "lat": 35.1720744,
+    "lon": 33.3459921
+  },
+  "tags": {
+    "addr:city": "Engomi",
+    "addr:street": "Navarinou",
+    "building": "yes",
+    "craft": "winery",
+    "name": "The Wine Lodge",
+    "source": "Kaart Ground Survey 2017"
+  }
+},
+{
+  "type": "way",
+  "id": 774536671,
+  "center": {
+    "lat": 34.9197080,
+    "lon": 32.6288334
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nicodemos Vinery"
+  }
+},
+{
+  "type": "way",
+  "id": 1033187577,
+  "center": {
+    "lat": 34.8166504,
+    "lon": 32.7851288
+  },
+  "tags": {
+    "addr:city": "Mallia",
+    "addr:postcode": "4777",
+    "building": "yes",
+    "building:levels": "2",
+    "craft": "winery",
+    "height": "20",
+    "name": "Keo Mallia Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1053676922,
+  "center": {
+    "lat": 34.9148017,
+    "lon": 32.5742010
+  },
+  "tags": {
+    "addr:city": "Kannaviou",
+    "addr:postcode": "8746",
+    "building": "yes",
+    "building:levels": "2",
+    "craft": "winery",
+    "height": "6",
+    "name": "Ezousa Winrery",
+    "phone": "+357 70008844",
+    "website": "https://www.ezousa.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1093456020,
+  "center": {
+    "lat": 34.8332188,
+    "lon": 32.6885382
+  },
+  "tags": {
+    "addr:city": "Salamiou",
+    "addr:postcode": "8620",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lagria Winery",
+    "name:el": "Οινοποιείο Λακριά",
+    "phone": "+357 99764400",
+    "website": "https://www.instagram.com/lagria_winery1991"
+  }
+},
+{
+  "type": "way",
+  "id": 1100993762,
+  "center": {
+    "lat": 34.6712999,
+    "lon": 33.0413187
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1109015187,
+  "center": {
+    "lat": 34.8384009,
+    "lon": 32.8094059
+  },
+  "tags": {
+    "addr:city": "Omodos",
+    "addr:postcode": "4760",
+    "addr:street": "Leoforos Dimitri Liperty",
+    "building": "yes",
+    "check_date": "2024-06-09",
+    "craft": "winery",
+    "name": "Linos",
+    "phone": "+357 25422700",
+    "website": "https://linoswinery.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1193501828,
+  "center": {
+    "lat": 34.9967833,
+    "lon": 32.8335850
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "layer": "1",
+    "name": "Marathasa winery",
+    "website": "https://www.marathasawines.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1231403788,
+  "center": {
+    "lat": 34.7726256,
+    "lon": 32.7820619
+  },
+  "tags": {
+    "addr:city": "Pachna",
+    "addr:housenumber": "6",
+    "addr:postcode": "4700",
+    "addr:street": "Theodorou Skelea",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Yiaskouris",
+    "phone": "+357 99 633 730",
+    "website": "https://yiaskouriswines.net"
+  }
+},
+{
+  "type": "way",
+  "id": 1256187058,
+  "center": {
+    "lat": 34.8968326,
+    "lon": 33.1607058
+  },
+  "tags": {
+    "building": "construction",
+    "check_date": "2024-03",
+    "craft": "winery",
+    "name": "Symeon Winery",
+    "note": "Not finished (Mar-2024)"
+  }
+},
+{
+  "type": "way",
+  "id": 1435740378,
+  "center": {
+    "lat": 34.8414491,
+    "lon": 32.8630560
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1478738517,
+  "center": {
+    "lat": 34.8292528,
+    "lon": 32.8510005
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Vlassides Winery",
+    "name:en": "Vlassides Winery",
+    "name:ru": "винодельня Влассидес",
+    "opening_hours": "Mo-Sa 11:00-16:00",
+    "phone": "97789560",
+    "shop": "wine",
+    "website": "https://vlassideswinery.com/"
+  }
+}
+
+  ]
+}

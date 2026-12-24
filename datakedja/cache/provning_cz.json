@@ -1,0 +1,4766 @@
+{
+ "http://ratajsky.cz/": {
+  "status": "ok",
+  "ord": 111
+ },
+ "http://dluhegrefty.cz/": {
+  "status": "ok",
+  "ord": 568
+ },
+ "http://vinarstvi-lekavy.cz.s3-website.eu-west-2.amazonaws.com/": {
+  "status": "ok",
+  "ord": 657,
+  "provning": "degustace",
+  "utdrag": "vinarstvilekavy@centrum.cz aktuality, cena­k, degustace a ubytova¡na­ najdea¡ zde:"
+ },
+ "http://vinarstvinepras.cz/": {
+  "status": "ok",
+  "ord": 2436
+ },
+ "http://sektbarpavlov.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://brumovin.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://vino.j.morava.sweb.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://vinarstvibarina.cz/cs/": {
+  "status": "ok",
+  "ord": 454
+ },
+ "http://herzbergvinarstvi.cz": {
+  "status": "ok",
+  "ord": 18
+ },
+ "http://vinonespor.cz": {
+  "status": "ok",
+  "ord": 625,
+  "provning": "degustace",
+  "utdrag": "skem sale s kapacitou 50 osob. pri naslednem nakupu vina je degustace zdarma. pro termin a podrobnosti navstevy zavolejte 608 63",
+  "pris": "kol. cena ubytovani se odviji od delky pobytu, v prumeru 400 kc za osobu na noc. re"
+ },
+ "http://mhsklep.cz/": {
+  "status": "ok",
+  "ord": 378,
+  "provning": "degustace",
+  "utdrag": "utnaja­ si ma a3⁄4ete zakoupit s sebou doma . degustace degustace prova¡da­me od 6 osob, nebo dle individua¡lna­"
+ },
+ "http://na-frejde.sklepymoravy.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://vinarstvihavraniky.cz/": {
+  "status": "ok",
+  "ord": 71,
+  "provning": "degustace",
+  "utdrag": "vinarstvi havraniky zajistujeme degustace, prohlidky sklepa, firemni akce a rodinne oslavy. chc",
+  "provningssida": "http://vinarstvihavraniky.cz/degustace/",
+  "bokning": "objedn",
+  "pris": "ch chodeb a historickym kladovym lisem z roku 1897. cena 600 kc/ osoba objedn"
+ },
+ "http://vinarstvi-otrisal.sklepymoravy.cz": {
+  "status": "ok",
+  "ord": 306,
+  "provning": "ochutnavkou",
+  "utdrag": "a z typickych odrud revy vinne. ? nabizime posezeni s ochutnavkou a obcerstvenim (8-25 osob) u nas mate moznost usporadat r"
+ },
+ "http://www.Podzameckevino.cz": {
+  "status": "ok",
+  "ord": 8
+ },
+ "http://benesovsky.eu": {
+  "status": "ok",
+  "ord": 343,
+  "provning": "ochutnavky",
+  "utdrag": "nove rodinne vinarstvi se zazemim pro vyrobu, skladovani a ochutnavky vin. nase vinarstvi vyrabi vina pouze z vlastnich vinic s"
+ },
+ "http://vinobocek.cz/": {
+  "status": "ok",
+  "ord": 62
+ },
+ "http://www.7era.cz": {
+  "status": "ok",
+  "ord": 353
+ },
+ "http://vinofilip.cz": {
+  "status": "ok",
+  "ord": 1314
+ },
+ "http://vinosimaksweb.webmium.com/": {
+  "status": "ok",
+  "ord": 299,
+  "provning": "degustace",
+  "utdrag": "lovou muzikou nebo jen s harmonikou, ci lidovym vypravecem. degustace nasich vin pro vas pripravi zkuseny sklepmistr. pri sestavo"
+ },
+ "http://www.andrago.cz": {
+  "status": "ok",
+  "ord": 414
+ },
+ "http://vinarstviusvatehomartina.cz": {
+  "status": "ok",
+  "ord": 791
+ },
+ "http://www.absklipek.cz": {
+  "status": "ok",
+  "ord": 362,
+  "provning": "degustace",
+  "utdrag": "ancim. nas program se muze skladat nejen z nekolikahodinove degustace, ale i veselice az do rana. pobyty u nas jsou jiz od malych"
+ },
+ "http://vinotoman.cz/": {
+  "status": "ok",
+  "ord": 499
+ },
+ "http://vinoforetnik.cz/": {
+  "status": "ok",
+  "ord": 446
+ },
+ "http://vinarstviprudek.cz/": {
+  "status": "ok",
+  "ord": 644
+ },
+ "http://www.ampelos.cz": {
+  "status": "ok",
+  "ord": 399,
+  "provningssida": "https://ampelos.cz/ubytovani-a-degustace",
+  "provning": "degustace",
+  "utdrag": "hod hate u odbocky na vrbovec . rizene degustace vina objednavky na degustace nam zasilejte alespon 14",
+  "bokning": "objedn"
+ },
+ "http://www.albor.cz": {
+  "status": "ok",
+  "ord": 590,
+  "provning": "degustace",
+  "utdrag": "top of page home co nabizime ubytovani cenik sluzeb vinne degustace / eventy nase tipy recenze kontakt more use tab to navigate",
+  "bokning": "rezerv"
+ },
+ "http://www.agra-hornidunajovice.cz": {
+  "status": "ok",
+  "ord": 1649
+ },
+ "http://www.agrolip.cz": {
+  "status": "ok",
+  "ord": 148
+ },
+ "http://podmezu.cz": {
+  "status": "ok",
+  "ord": 321,
+  "provning": "ochutnavku",
+  "utdrag": "nase hosty, pro nahodne kolemjdouci ale i turisty nabizime ochutnavku vin z naseho sklepu „pod mezu“. nase sluzby jsme rozsirili"
+ },
+ "http://www.avs.wz.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://uvrbu.cz": {
+  "status": "ok",
+  "ord": 575,
+  "provning": "ochutnavku",
+  "utdrag": "jitel jan nebo vinohradnik richard. vzdy se muzete tesit na ochutnavku 8 vzorku vin z vlastnich vinic. nasim cilem je do vasich sk",
+  "bokning": "objedn"
+ },
+ "http://www.archivnisklepy.cz": {
+  "status": "ok",
+  "ord": 487
+ },
+ "http://www.bilysklep.cz": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://sklepmiculka.cz/": {
+  "status": "ok",
+  "ord": 546
+ },
+ "http://www.baloun.cz": {
+  "status": "ok",
+  "ord": 842,
+  "provning": "ochutnavky",
+  "utdrag": "i labyrint hustopece prohlidky a ochutnavky po predchozi domluve"
+ },
+ "http://www.belegradum.cz": {
+  "status": "ok",
+  "ord": 893
+ },
+ "http://www.apartmany-znojmo-konice.cz": {
+  "status": "ok",
+  "ord": 193,
+  "provning": "ochutnavka",
+  "utdrag": "nny sklep s viny nasi oblasti. veskera strava, obcerstveni, ochutnavka vin s nasim sommelierem, popripade gril – vse je na domluve"
+ },
+ "http://www.antonincicha.cz": {
+  "status": "ok",
+  "ord": 415,
+  "provningssida": "https://www.vinoodtoma.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace – vino od toma – vinarstvi cicha",
+  "bokning": "rezerv"
+ },
+ "http://www.artvin.cz": {
+  "status": "ok",
+  "ord": 614
+ },
+ "http://www.bartonik.cz": {
+  "status": "ok",
+  "ord": 210
+ },
+ "http://www.bohemia-privat.cz": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.bohemiasekt.cz": {
+  "status": "ok",
+  "ord": 627
+ },
+ "http://www.bmvinarstvi.cz": {
+  "status": "ok",
+  "ord": 272
+ },
+ "http://tiliavinarskydvur.cz": {
+  "status": "ok",
+  "ord": 455,
+  "provning": "ochutnavky",
+  "utdrag": "ro vyrobu prevazne bilych vin. ve sklepe provadime exkurze, ochutnavky aktualniho rocniku i archivnich vin a nasledne si u nas muz",
+  "provningssida": "https://tiliavinarskydvur.cz/degustace/",
+  "bokning": "rezerv"
+ },
+ "http://www.bunza.cz": {
+  "status": "ok",
+  "ord": 470,
+  "provning": "ochutnavku",
+  "utdrag": "sem vinarstvi chcete stravit. zavolejte a domluvte si malou ochutnavku, nebo naplanujte velkou vecerni degustaci pro minimalne 10",
+  "provningssida": "https://www.bunza.cz/degustace/",
+  "bokning": "rezerv"
+ },
+ "http://www.botanicka.cz": {
+  "status": "ok",
+  "ord": 867
+ },
+ "http://www.bonuseventus.cz/sukal.html": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.cechzmoravy.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bvvinarstvi.cz": {
+  "status": "ok",
+  "ord": 771,
+  "provningssida": "https://www.bvvinarstvi.cz/eventy-a-degustace/",
+  "provning": "degustace",
+  "utdrag": ", s ohledem na vase predstavy i konkretni potreby. od typu degustace, pres pohosteni az po doprovodny program – vse si muzete zv",
+  "bokning": "objedn"
+ },
+ "http://www.chocholaty.cz": {
+  "status": "ok",
+  "ord": 16
+ },
+ "http://www.adamkovovinarstvi.cz": {
+  "status": "ok",
+  "ord": 541,
+  "provning": "degustace",
+  "utdrag": "dstavime vam nase vinarstvi, ochutnate uplne vsechno, behem degustace vam postupne nalijeme vsechny vzorky z nasi aktualni nabidk"
+ },
+ "http://www.degustacnienoteca.cz/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.cicha.cz": {
+  "status": "ok",
+  "ord": 194,
+  "provningssida": "https://www.cicha.cz/inpage/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace"
+ },
+ "http://www.bojanovskysklep.cz": {
+  "status": "ok",
+  "ord": 435,
+  "provning": "ochutnavku",
+  "utdrag": "k vase smysly, tak vasi dusi. zastavte se na prohlidku nebo ochutnavku nabizime jak prohlidku historickeho sklepa, tak moznost pos"
+ },
+ "http://www.bukovansky-mlyn.cz": {
+  "status": "ok",
+  "ord": 659,
+  "provningssida": "https://bukovansky-mlyn.cz/degustace-vina-a-sektu",
+  "provning": "degustace",
+  "utdrag": "mavym odbornym vykladem o vine dle zajmu a slozeni skupiny. degustace probihaji na zaklade objednavky predem. pocet osob pro 1 s",
+  "bokning": "rezerv",
+  "pris": "pripadneho pozadavku hosta. cena za 1 sadu pro 1–20 osob: 3 900 kc vc. dph cena zahr"
+ },
+ "http://www.bizavino.cz": {
+  "status": "ok",
+  "ord": 210
+ },
+ "http://www.dejvi.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bilekarpatyvinarstvi.cz": {
+  "status": "ok",
+  "ord": 763,
+  "provning": "ochutnavky",
+  "utdrag": "ich i o tom, proc je tu vino takove, jake je. od kratke ochutnavky po vecer s pohostenim volne terminy a rezervace online na",
+  "provningssida": "https://bilekarpatyvinarstvi.cz/degustace-vina",
+  "bokning": "rezerv",
+  "pris": "u . 1. vyberte degustaci jen tak na poharek 300 kc / osoba, od 2 osob"
+ },
+ "http://vinarstvihanak.cz": {
+  "status": "ok",
+  "ord": 468
+ },
+ "http://www.drapalovoslamovevino.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dietrichsteinskydvur.cz": {
+  "status": "ok",
+  "ord": 147,
+  "provningssida": "http://www.dietrichsteinskydvur.cz/index.php?site=degustace",
+  "provning": "degustace",
+  "utdrag": "degustace naba­za­me a¡iroka1⁄2 degustaana­ progra"
+ },
+ "http://www.cstskanzen.cz": {
+  "status": "ok",
+  "ord": 430
+ },
+ "http://www.cvz.cz": {
+  "status": "ok",
+  "ord": 274
+ },
+ "http://www.cicinatvrdonice.cz": {
+  "status": "ok",
+  "ord": 926,
+  "provning": "ochutnavkou",
+  "utdrag": "ravujeme pokrmy ze zveriny. na svateho martina husi hody se ochutnavkou mladych a svatomartinskych vin. soucasti penzionu je i vin",
+  "provningssida": "https://www.cicinatvrdonice.cz/degustace2/"
+ },
+ "http://www.degustacni-salon.cz": {
+  "status": "ok",
+  "ord": 529,
+  "provning": "degustace",
+  "utdrag": "jicich se na upati okolnich palavskych vrchu. v ramci volne degustace ochutnate 50 spickovych vin z dane oblasti a muzete se tesi",
+  "provningssida": "https://www.degustacni-salon.cz/en/wine-tasting-salon-palava",
+  "pris": "46500 volna degustace (90 min) (priplatek +30 min) 500 kc/osoba (+100 kc)"
+ },
+ "http://www.devino.cz": {
+  "status": "ok",
+  "ord": 1156,
+  "provning": "degustace",
+  "utdrag": "ebo lze domluvit predem telefonicky. soucasti muze byt mala degustace i z archivu. vina vinarstvi devino lze zakoupit v praze,",
+  "bokning": "objedn"
+ },
+ "http://www.cshorak.cz": {
+  "status": "ok",
+  "ord": 642,
+  "provningssida": "https://www.cshorak.cz/vinarstvi-horak-cisarske-sklepy#degustace",
+  "provning": "degustace",
+  "utdrag": "vinarstvi degustace horakova farma e-shop kontakt"
+ },
+ "http://www.domainehugo.cz": {
+  "status": "ok",
+  "ord": 686,
+  "provning": "degustace",
+  "utdrag": "velka1⁄2ch va­n paeja­t na obsah menu a° naba­dka o mna degustace cena­k kontakt svat velka1⁄2ch va­n dovoz a prodej va­na s",
+  "bokning": "objedn"
+ },
+ "http://www.dworacek.cz": {
+  "status": "ok",
+  "ord": 170,
+  "provning": "ochutnavky",
+  "utdrag": "tichich . rodinne vinarstvi dworacek nabizi ochutnavky primo ve vinnem sklepe, moznost nakupu vin primo od vinare.",
+  "provningssida": "https://www.dworacek.cz/cz/degustace-vinny-sklep-valtice/#text",
+  "bokning": "objedn"
+ },
+ "http://www.edb.cz/vinarstvimikulsky": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.grmolec.cz": {
+  "status": "ok",
+  "ord": 1180,
+  "provning": "ochutnavka",
+  "utdrag": "logie vyroby a sklepniho hospodarstvi s odbornym vykladem ochutnavka mladych vin primo ve sklepe rizena degustace 10 vybranych"
+ },
+ "http://www.elwine.cz": {
+  "status": "ok",
+  "ord": 208
+ },
+ "http://www.ekovinice.com": {
+  "status": "ok",
+  "ord": 167
+ },
+ "http://www.fuzgrunty.cz": {
+  "status": "ok",
+  "ord": 284
+ },
+ "http://www.horsak.eu": {
+  "status": "ok",
+  "ord": 636,
+  "provning": "ochutnavky",
+  "utdrag": "va i lahvova. v ramci osvety realizujeme rizene degustace a ochutnavky primo s vinari. v jarnich a podzimnich mesicich poradame tr"
+ },
+ "http://www.hoteltempl.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domaineeisgrub.com": {
+  "status": "ok",
+  "ord": 369,
+  "provningssida": "https://eisgrub.cz/degustace",
+  "provning": "ochutnavky",
+  "utdrag": "kratkou degustaci nebo rozsahlejsim celovecernim programem ochutnavky vin. nabizime 4 druhy ochutnavek, pripadne je mozne si se",
+  "bokning": "rezerv",
+  "pris": "detaily akce: doba trvani: priblizne 4 hodiny cena: 890 kc za osobu cena za"
+ },
+ "http://www.hoteleliska.cz": {
+  "status": "ok",
+  "ord": 872
+ },
+ "http://www.guttafortunae.cz": {
+  "status": "ok",
+  "ord": 7085
+ },
+ "http://www.dobravinice.cz": {
+  "status": "ok",
+  "ord": 2096,
+  "provningssida": "https://www.dobravinice.cz/degustace-ve-sklepe",
+  "provning": "degustace",
+  "utdrag": "stacniho sklepa z prelomu 11. a 12. stoleti kde pokracuje degustace z lahvi a posezeni. soucasti degustace je studena kuchyne."
+ },
+ "http://www.jevinevske-vinarstvi.cz": {
+  "status": "ok",
+  "ord": 957,
+  "provning": "degustace",
+  "utdrag": "astal prijemne posezeni - po objednani pro max 30 lidi. degustace vina + studene obcerstveni. kozi chlivek so",
+  "bokning": "objedn"
+ },
+ "http://www.jirkuvsklep.cz/": {
+  "status": "ok",
+  "ord": 525,
+  "provning": "ochutnavky",
+  "utdrag": "e degustace pod vedenim znaleho enologa a sommeliera. behem ochutnavky budete zasveceni do taju vinarske vyroby. dozvite se mnoho",
+  "provningssida": "https://www.silinek.eu/vinoteka",
+  "pris": "civo, voda, olivy, skvarkovka , pastika) 2 hodiny rizena - 700kc/osobu. zorg"
+ },
+ "http://www.hotelvinohrad.cz": {
+  "status": "ok",
+  "ord": 673
+ },
+ "http://www.holanek.com": {
+  "status": "ok",
+  "ord": 1944,
+  "provning": "ochutnavky",
+  "utdrag": "zlink vlassky ze zivota vinarstvi. vinice, sklep, rozvozy i ochutnavky. sledujte, co se u nas na fare prave deje. sledovat @vinars",
+  "provningssida": "https://www.holanek.com/degustace",
+  "bokning": "rezerv"
+ },
+ "http://www.jstavek.cz/": {
+  "status": "ok",
+  "ord": 293,
+  "provning": "degustace",
+  "utdrag": "va­no j. sta¡vek titulna­ strana produkty degustace klub na¡a¡ paa­bah kontakty prodejna­ ma­sta",
+  "provningssida": "http://www.jstavek.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.emivino.cz": {
+  "status": "ok",
+  "ord": 788,
+  "provning": "ochutnavka",
+  "utdrag": "stniho sklepa koupite primo u nas nebo online po kartonech. ochutnavka vin rizena degustace s vykladem o odrudach a rocnicich. pos",
+  "provningssida": "https://emivino.cz/sluzby",
+  "bokning": "rezerv"
+ },
+ "http://www.kamennydzban.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bonitasbrod.cz": {
+  "status": "ok",
+  "ord": 224,
+  "provning": "degustace",
+  "utdrag": "m potesenim, kdyz vam zachutna! u nas najdete degustace objednejte se k nam na komentovanou degustaci zjistit v",
+  "provningssida": "http://bonitasbrod.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.josefsebesta.cz": {
+  "status": "ok",
+  "ord": 4
+ },
+ "http://www.jaroslavspringer.cz": {
+  "status": "ok",
+  "ord": 11
+ },
+ "http://www.hotelkurdejov.cz": {
+  "status": "ok",
+  "ord": 1561
+ },
+ "http://www.hrabal-vino.cz": {
+  "status": "ok",
+  "ord": 280,
+  "provningssida": "https://www.hrabal-vino.cz/rezervace-degustace-vin",
+  "provning": "degustace",
+  "utdrag": "mu sluzby degustacni programy na objednavku vsechny sluzby degustace vin 2027 degustace vin vinarstvi hrabal 2026 informace o sl",
+  "bokning": "objedn"
+ },
+ "http://www.cernysklep.cz": {
+  "status": "ok",
+  "ord": 405,
+  "provning": "ochutnavka",
+  "utdrag": "elinek google recenze \"pro partu pratel naprosto perfektni. ochutnavka vina primo ve sklipku v penzionu. pokoje prostorne a dobre",
+  "bokning": "rezerv"
+ },
+ "http://www.gurdauvinarstvi.cz": {
+  "status": "ok",
+  "ord": 381,
+  "provning": "tasting",
+  "utdrag": "g apartments gastronomy architecture events wine & vintages tasting apartments gastronomy architecture events menu",
+  "provningssida": "https://www.gurdau.com/en/degustace",
+  "bokning": "reservation"
+ },
+ "http://www.lentus.cz/winery/": {
+  "status": "ok",
+  "ord": 796,
+  "provning": "degustace",
+  "utdrag": "kladova¡na­m i se spra¡vnou konzumaca­. rezervace degustace",
+  "provningssida": "http://www.lentus.cz/winery/#service",
+  "bokning": "rezerv"
+ },
+ "http://www.hustopecskysklipek.cz": {
+  "status": "ok",
+  "ord": 921,
+  "provning": "ochutnavka",
+  "utdrag": "domu e-shop o produktu obchodni podminky kontakty ochutnavka gdpr oceneni hustopecsky sklipek a penzion pr"
+ },
+ "http://www.josefpadalik.cz": {
+  "status": "ok",
+  "ord": 357
+ },
+ "http://www.leopold.vlk.sweb.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kamilprokes.cz": {
+  "status": "ok",
+  "ord": 285,
+  "provning": "degustace",
+  "utdrag": "cept lide aktualne vinarstvi vinice vyroba vina oceneni vin degustace napsali o nas katalog vin sabrage co je to sabrage skola sa",
+  "provningssida": "https://www.kamilprokes.cz/vinarstvi/degustace",
+  "bokning": "objedn"
+ },
+ "http://www.januvdvur.cz": {
+  "status": "ok",
+  "ord": 374
+ },
+ "http://www.machalka.cz": {
+  "status": "ok",
+  "ord": 731
+ },
+ "http://www.lotrinskesklepy.cz": {
+  "status": "ok",
+  "ord": 271,
+  "provningssida": "https://www.lotrinskesklepy.cz/sluzby",
+  "provning": "degustace",
+  "utdrag": "somelier. prostory sklepa nabizime take k pronajmu , kde degustace a program je v rezii klienta. catering rozmaniteho druhu"
+ },
+ "http://www.linvin.cz": {
+  "status": "ok",
+  "ord": 249
+ },
+ "http://www.jurenikzdarsky.cz": {
+  "status": "ok",
+  "ord": 427,
+  "provning": "ochutnavky",
+  "utdrag": "sou prirozena, odrudova a od prirody dokonala. vice ochutnavky vina prijmete pozvani do naseho noveho vinarstvi v uher"
+ },
+ "http://www.krasnysklep.cz": {
+  "status": "ok",
+  "ord": 7
+ },
+ "http://www.kosikvinarstvi.cz": {
+  "status": "ok",
+  "ord": 884
+ },
+ "http://www.lahofer.cz": {
+  "status": "ok",
+  "ord": 380,
+  "provningssida": "https://www.lahofer.cz/zazitky/volne-degustace",
+  "provning": "degustace",
+  "utdrag": "volne degustace"
+ },
+ "http://www.hoteldrnholec.cz": {
+  "status": "ok",
+  "ord": 227,
+  "provningssida": "https://hoteldrnholec.cz/degustace-vina-s-noclehem-veceri-a-se-snidani/",
+  "provning": "degustace",
+  "utdrag": "i vinohrady a krasou palavy. balicek obsahuje: rizena degustace sedmi vzorku vin od moravskych vinaru ubytovani v jednolu",
+  "pris": "pokud si budete chtit pobyt prodlouzit cena noci navic je 2.450 kc"
+ },
+ "http://www.male-vinarstvi.cz": {
+  "status": "ok",
+  "ord": 825,
+  "provning": "ochutnavkach",
+  "utdrag": "in z me produkce ve vasi vinotece ci na firemnim vecirku.na ochutnavkach mne bavi kontakt s lidmi, jejich nazory na vina a jejich be"
+ },
+ "http://www.kralvin.cz/archiv-krale-vin": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.marcuswines.com": {
+  "status": "ok",
+  "ord": 685
+ },
+ "http://www.malevinarstvi.cz": {
+  "status": "ok",
+  "ord": 615,
+  "provning": "degustace",
+  "utdrag": "pavlovice misto: mistni vinne sklepy na co se muzete tesit: degustace a... otevrene sklepy 23. ledna 2020",
+  "provningssida": "https://www.vinomapa.cz/svatomartinske-otevrene-sklepy-velke-pavlovice-2020/"
+ },
+ "http://www.lobkowicz-melnik.cz": {
+  "status": "ok",
+  "ord": 550
+ },
+ "http://www.mezihorami.cz": {
+  "status": "ok",
+  "ord": 996,
+  "provningssida": "https://www.mezihorami.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "vou drahou polovickou. (ne)rizena degustace zahrnuje: ochutnavku 8 druhu lahvovych vin povidani o danych vinech - pokud bu",
+  "bokning": "objedn",
+  "pris": "- 19:00, jiny cas mozny po telefonicke domluve) cena 600 kc/osoba soucasti de"
+ },
+ "http://www.michlovsky.com": {
+  "status": "ok",
+  "ord": 381,
+  "provningssida": "https://www.michlovsky.com/nase-degustace",
+  "provning": "ochutnavky",
+  "utdrag": "ipade zajmu o degustaci u nas, nevahejte a kontaktujte nas. ochutnavky pro max. 100 zajemcu. varianty degustaci v pdf. ke stazen"
+ },
+ "http://www.mikrovinarstvi.cz": {
+  "status": "ok",
+  "ord": 1163,
+  "provning": "ochutnavku",
+  "utdrag": "ubek, posedet a uzit si chvile pohody. pripravime pro vas ochutnavku minimalne 10 vzorku vin, zejmena privlastkovych, nejcasteji",
+  "pris": "dne datum a cas kalendar cena za jednu osobu je 500 kc. ozveme se vam co n"
+ },
+ "http://www.mitoma.cz": {
+  "status": "ok",
+  "ord": 234,
+  "provningssida": "https://www.mitoma.cz/degustace-1",
+  "provning": "degustace",
+  "utdrag": "aktualni nabidky prodlouzeni zakladni doby trvani degustace v archivnim sklipku na strazi max. pocet 12 osob zakl",
+  "bokning": "objedn"
+ },
+ "http://www.michna.cz": {
+  "status": "ok",
+  "ord": 148,
+  "provningssida": "http://www.michna.cz/degustace.php",
+  "provning": "degustace",
+  "utdrag": "a kontaktujte na¡s a domluva­me se na terma­nu a podoba degustace, ktera¡ va¡m bude nejva­ce vyhovovat."
+ },
+ "http://www.lany.czu.cz": {
+  "status": "ok",
+  "ord": 614
+ },
+ "http://www.merlon.cz": {
+  "status": "ok",
+  "ord": 415
+ },
+ "http://www.modrysklep.cz": {
+  "status": "ok",
+  "ord": 15
+ },
+ "http://www.jastik.cz": {
+  "status": "ok",
+  "ord": 655
+ },
+ "http://www.moravskysklipekznovin.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.modre-sklepy.cz": {
+  "status": "ok",
+  "ord": 6449,
+  "provning": "prova",
+  "utdrag": "­ spojena­ online casino bez ovaaena­ tu beru s rezervou, provarka totoa3⁄4nosti k pravidla m pataa­. poaa­tejte s na­ o",
+  "bokning": "rezerv"
+ },
+ "http://www.moravcikovavina.cz": {
+  "status": "ok",
+  "ord": 31
+ },
+ "http://www.marcincak.cz": {
+  "status": "ok",
+  "ord": 309
+ },
+ "http://www.nadsklepy.cz/index.php?chapter=22&lang=cz": {
+  "status": "ok",
+  "ord": 27
+ },
+ "http://www.mokrusa.cz": {
+  "status": "ok",
+  "ord": 2311,
+  "provning": "ochutnavku",
+  "utdrag": "e take vas do naseho vinarstvi na rizenou degustaci, volnou ochutnavku vin nebo jen tak posede",
+  "bokning": "objedn"
+ },
+ "http://www.modrevinarstvi.cz": {
+  "status": "ok",
+  "ord": 902,
+  "provning": "degustace",
+  "utdrag": "or cizek obchod, fakturace, expedice, degustace tel. +420777187710 ubyt",
+  "provningssida": "https://www.modrevinarstvi.cz/index.php#degustace",
+  "bokning": "rezerv"
+ },
+ "http://www.modranskavinice.com": {
+  "status": "ok",
+  "ord": 206
+ },
+ "http://www.mikulenkovi.cz": {
+  "status": "ok",
+  "ord": 506,
+  "provning": "ochutnavka",
+  "utdrag": "e ubytovani vina a zazitky nase vina kost neboli ochutnavka ci degustace darkove poukazky e-shop akce konta",
+  "provningssida": "https://www.mikulenkovi.cz/kost/",
+  "bokning": "objedn"
+ },
+ "http://www.musov.cz": {
+  "status": "ok",
+  "ord": 1506,
+  "provning": "degustace",
+  "utdrag": "aervenec a srpen: cena degustace aina­ 200,- ka za osobu . pravidelna proba­haja­ pra¡",
+  "bokning": "objedn"
+ },
+ "http://www.moravskysommelier.cz": {
+  "status": "ok",
+  "ord": 210,
+  "provning": "degustace",
+  "utdrag": "e osobni zalezitosti vinoteky degustace libor nazarcuk novinky facebook vyber v",
+  "provningssida": "https://www.moravskysommelier.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.nesytlakewines.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.artevini.cz": {
+  "status": "ok",
+  "ord": 320
+ },
+ "http://www.nespor-rajsky.cz": {
+  "status": "ok",
+  "ord": 108
+ },
+ "http://www.muhlberger.eu": {
+  "status": "ok",
+  "ord": 31
+ },
+ "http://www.nestarec.cz": {
+  "status": "ok",
+  "ord": 464
+ },
+ "http://www.naturalfactors.cz": {
+  "status": "ok",
+  "ord": 1662
+ },
+ "http://www.novevinarstvi.cz": {
+  "status": "ok",
+  "ord": 330,
+  "provning": "degustace",
+  "utdrag": "o vinarstvi nase vina e-shop prodejni mista degustace zazitky partnerstvi kontakt kariera obchodni podm",
+  "provningssida": "https://www.novevinarstvi.cz/cs/degustace",
+  "bokning": "objedn"
+ },
+ "http://www.onyxlednice.cz": {
+  "status": "ok",
+  "ord": 299
+ },
+ "http://www.osicka.com": {
+  "status": "fel",
+  "fel": "HTTP 512"
+ },
+ "http://www.palava.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.otecdcera.cz": {
+  "status": "ok",
+  "ord": 320,
+  "provning": "ochutnavka",
+  "utdrag": "a nezapomenutelny zazitek pri poznavani sveta vina. ochutnavka vina prohlidka vinarstvi zaslani vina kompl"
+ },
+ "http://www.palavskagalerievin.cz/": {
+  "status": "ok",
+  "ord": 5970
+ },
+ "http://www.neoklas.cz": {
+  "status": "ok",
+  "ord": 429
+ },
+ "http://www.moravino.cz": {
+  "status": "ok",
+  "ord": 401
+ },
+ "http://www.novotnybilek.cz": {
+  "status": "ok",
+  "ord": 177,
+  "provningssida": "https://www.novotnybilek.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "cas s prateli a dobrym vinem, je vzdy spravne straveny cas. degustace o vine i. 10 vzorku vin studene obcerstveni minimalni po",
+  "bokning": "objedn"
+ },
+ "http://www.pavelmayer.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.palavin.cz": {
+  "status": "ok",
+  "ord": 279
+ },
+ "http://www.mladevinarstvi.cz": {
+  "status": "ok",
+  "ord": 1989,
+  "provning": "degustace",
+  "utdrag": "kratka rizena degustace pro 5 - 15 osob tradicni rizena degustace vedena sommeli",
+  "provningssida": "https://www.mladevinarstvi.cz/cs/rizene-degustace/",
+  "pris": "kosti naseho vinarstvi ci jine prani. tesime se na vas! 3 000,00 kc cena"
+ },
+ "http://www.pastuska.cz": {
+  "status": "ok",
+  "ord": 191
+ },
+ "http://www.pension-blanka.cz": {
+  "status": "ok",
+  "ord": 673
+ },
+ "http://www.pavlovin.cz": {
+  "status": "ok",
+  "ord": 446
+ },
+ "http://www.pensionflorian.cz": {
+  "status": "ok",
+  "ord": 1351
+ },
+ "http://www.naturvini.cz": {
+  "status": "ok",
+  "ord": 428,
+  "provning": "ochutnavky",
+  "utdrag": "tneri produkty a sluzby vina a vinne delikatesy ochutnavky ubytovani e-shop muj ucet kosik pokladna",
+  "provningssida": "https://www.naturvini.cz/produkty-a-sluzby/ochutnavky/"
+ },
+ "http://www.penzion-blatnice.cz": {
+  "status": "ok",
+  "ord": 199,
+  "provning": "tasting",
+  "utdrag": "home rooms pricelist tasting contact us book a room more menu",
+  "provningssida": "https://www.penzion-blatnice.cz/en/tasting/",
+  "pris": "d cucumbers - finger food plate - coffe, tea, water price: 950 czk per person \"wine te",
+  "bokning": "reservation"
+ },
+ "http://www.penzion-mutenice.cz": {
+  "status": "ok",
+  "ord": 675,
+  "provning": "ochutnavka",
+  "utdrag": "penziony san marco – ochutnavka vin a ubytovani v mutenicich",
+  "provningssida": "https://www.penzion-mutenice.cz/zazitky/degustace-vin/",
+  "bokning": "rezerv"
+ },
+ "http://www.palavia.cz": {
+  "status": "ok",
+  "ord": 592,
+  "provning": "ochutnavky",
+  "utdrag": "na z naseho rodinneho vinarstvi z pavlovskych vrchu, rizene ochutnavky po domluve » s ubytovanim jsme byli moc spokojeni",
+  "provningssida": "https://www.palavia.cz/vinarstvi/"
+ },
+ "http://www.penzionblatnicka.cz": {
+  "status": "ok",
+  "ord": 1097
+ },
+ "http://www.penzionpopice.cz": {
+  "status": "ok",
+  "ord": 22
+ },
+ "http://www.penzion-kurdejov.cz": {
+  "status": "ok",
+  "ord": 245
+ },
+ "http://www.penzionvenuse.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.penzion-klimes.cz": {
+  "status": "ok",
+  "ord": 814
+ },
+ "http://www.penzionsaldorf.cz": {
+  "status": "ok",
+  "ord": 493
+ },
+ "http://www.nasoutoku.cz": {
+  "status": "ok",
+  "ord": 426,
+  "provning": "ochutnavky",
+  "utdrag": "o vinarstvi vyroba vina nase vina ochutnavky a degustace aktuality vyroba vina souteze a vystavy",
+  "provningssida": "https://nasoutoku.cz/degustace-a-ochutnavky/",
+  "bokning": "objedn"
+ },
+ "http://www.palavius.cz": {
+  "status": "ok",
+  "ord": 107,
+  "provningssida": "https://palavius.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "enzion darkove sady kontakt degustace all rig"
+ },
+ "http://www.penzionsarlota.cz": {
+  "status": "ok",
+  "ord": 2584,
+  "provning": "degustace",
+  "utdrag": "rezervace o nas penzion ubytovani degustace novinky & akce kontakt +420 723 936 594",
+  "provningssida": "https://www.penzionsarlota.cz/images/penzion-sarlota/degustace.jpg",
+  "bokning": "rezerv",
+  "pris": "varianta 3 - pecena zebra + degustace - 800 kc grilovane zebra,"
+ },
+ "http://www.pergen.cz": {
+  "status": "ok",
+  "ord": 262,
+  "provning": "degustace",
+  "utdrag": "t penzion & nad sklepem ubytovani poptat ubytovani zazitky degustace & akce sklep perna 176, 691 86 +420 602 776 105 penzion@per",
+  "provningssida": "https://www.pergen.cz/degustace#degustace",
+  "bokning": "objedn"
+ },
+ "http://www.perlavin.cz": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.perna-penzion.cz": {
+  "status": "ok",
+  "ord": 414
+ },
+ "http://www.penzionzajeci.cz": {
+  "status": "ok",
+  "ord": 325
+ },
+ "http://www.oulehlavinarstvi.cz": {
+  "status": "ok",
+  "ord": 592,
+  "provningssida": "https://oulehlavinarstvi.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "e-shop degustace ochutnavka vin poznejte nase vina tam, kde vznikaji degust",
+  "bokning": "rezerv"
+ },
+ "http://www.pisaruvsklep.cz": {
+  "status": "ok",
+  "ord": 37
+ },
+ "http://www.penzion-hustopece.cz": {
+  "status": "ok",
+  "ord": 590,
+  "provning": "ochutnavku",
+  "utdrag": "lidne rekreacni zone, kde je idealni prostor pro prozitek a ochutnavku vyborneho vina z mistnich vinic, ktere se rozprostiraji v o",
+  "bokning": "objedn"
+ },
+ "http://www.pialek.cz": {
+  "status": "ok",
+  "ord": 610,
+  "provning": "degustace",
+  "utdrag": "edujte nas na socialnich sitich degustace, posezeni, sklep vinarska 47 - novy saldorf rezervace@",
+  "provningssida": "https://www.pialek.cz/degustace",
+  "pris": "charakterizujici vinarstvi, pecivo, voda, cca 1 hod cena: 250 kc / osobu",
+  "bokning": "rezerv"
+ },
+ "http://www.polivkawinery.cz": {
+  "status": "ok",
+  "ord": 302
+ },
+ "http://www.pravdavkazdelahvi.cz": {
+  "status": "ok",
+  "ord": 38
+ },
+ "http://www.poddubnanskouhorou.cz": {
+  "status": "ok",
+  "ord": 270,
+  "provning": "degustace",
+  "utdrag": "bsazenost rezervace o sklipku ubytovani degustace obcerstveni akce aktivity foto cenik kontakt obsazenost rez",
+  "provningssida": "https://www.poddubnanskouhorou.cz/degustace",
+  "pris": "chnologie zpracovani, skladovani a podavani vina) cena: 349 kc/os. deg",
+  "bokning": "objedn"
+ },
+ "http://www.parnas-valasek.cz": {
+  "status": "ok",
+  "ord": 249
+ },
+ "http://www.podkumstatem.cz": {
+  "status": "ok",
+  "ord": 2062,
+  "provningssida": "https://www.podkumstatem.cz/degustace-gurmansky-zazitek-s-vinem/",
+  "provning": "degustace",
+  "utdrag": "gurmansky zazitek, rizene degustace primo ve vinnem sklepe pod kumstatem"
+ },
+ "http://www.perk.cz": {
+  "status": "ok",
+  "ord": 1210
+ },
+ "http://www.reisten.net/": {
+  "status": "ok",
+  "ord": 286
+ },
+ "http://www.proqin.cz": {
+  "status": "ok",
+  "ord": 573
+ },
+ "http://www.psovsky.cz/": {
+  "status": "ok",
+  "ord": 663
+ },
+ "http://www.metroflora.cz": {
+  "status": "ok",
+  "ord": 967
+ },
+ "http://www.moravskaoaza.cz": {
+  "status": "ok",
+  "ord": 306
+ },
+ "http://www.ravis.cz": {
+  "status": "ok",
+  "ord": 3598
+ },
+ "http://www.revarakvice.cz": {
+  "status": "ok",
+  "ord": 309,
+  "provningssida": "https://www.revarakvice.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "ormou oblozenych mis obcerstveni formou voda, kava, caj degustace ve vinnem chrame nebo degustacnim salu cena (6 - 12",
+  "bokning": "objedn",
+  "pris": "m chrame nebo degustacnim salu cena (6 - 12 osob): 1400 kc"
+ },
+ "http://www.romanpolak.cz": {
+  "status": "ok",
+  "ord": 355
+ },
+ "http://www.roseta-pension.cz": {
+  "status": "fel",
+  "fel": "HTTP 525"
+ },
+ "http://www.rajhradskeklasterni.cz": {
+  "status": "ok",
+  "ord": 773,
+  "provning": "ochutnavku",
+  "utdrag": "realu rajhradskych klasternich sklepu. navstevnici si uzili ochutnavku vice nez 50 vzorku vin, hudebni program i prohlidky histori",
+  "provningssida": "https://www.rajhradskeklasterni.cz/degustace/a-2/"
+ },
+ "http://www.rodinakolbelova.cz": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.prath.cz": {
+  "status": "ok",
+  "ord": 474,
+  "provning": "degustace",
+  "utdrag": "terroir voc slovacko z.s. vino sortiment oceneni nasich vin degustace e-shop aktuality kontakt adresa kde najdete nase vina faceb",
+  "provningssida": "https://www.prath.cz/vino/degustace/",
+  "pris": "a polosucha. delka degustace je 1 hod. cena za osobu cini 400 kc pri minim",
+  "bokning": "rezerv"
+ },
+ "http://www.rozarin.cz": {
+  "status": "ok",
+  "ord": 475
+ },
+ "http://www.salabka.cz": {
+  "status": "ok",
+  "ord": 7
+ },
+ "http://www.popela.cz": {
+  "status": "ok",
+  "ord": 468,
+  "provningssida": "https://popela.cz/nase-vina/#degustace",
+  "provning": "degustace",
+  "utdrag": "hledat ... o nas nase vina nabidka vin degustace vinice a terroir vinice terroir vinarsky dum fotogalerie"
+ },
+ "http://www.rotunda.cz": {
+  "status": "ok",
+  "ord": 434
+ },
+ "http://www.rovenius.cz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.salonvin.cz": {
+  "status": "ok",
+  "ord": 984,
+  "provning": "ochutnavky",
+  "utdrag": "vystava vin (95) degustace a ochutnavky (378) vinarska slavnost (186",
+  "provningssida": "https://www.vinarskecentrum.cz/o-vine/skladovani-a-degustace",
+  "bokning": "objedn"
+ },
+ "http://www.sedleckavina.cz": {
+  "status": "ok",
+  "ord": 305,
+  "provning": "ochutnavky",
+  "utdrag": "ika. vice o nas ochutnavky & prohlidky prohlidka sudoveho sklepa s ochutnavkou 3 vi",
+  "provningssida": "https://www.sedleckavina.cz/degustace",
+  "pris": "i hroznu. 3 vzorky vin (pocet osob 10 - 40), cena 250 kc / osoba 8 vzorku",
+  "bokning": "objedn"
+ },
+ "http://www.selskysklipek.cz": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.rosacoeli-vino.cz": {
+  "status": "ok",
+  "ord": 675
+ },
+ "http://www.sklep-u-dvoraku.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sklepblucina.cz/": {
+  "status": "ok",
+  "ord": 372
+ },
+ "http://www.podkozimhradkem.cz": {
+  "status": "ok",
+  "ord": 789,
+  "provning": "ochutnavka",
+  "utdrag": "em. otevreno mame od sesti vecer. po veceri probehne rizena ochutnavka vin s nasim dedou. dostanete dobre vino a jeste se zasmejet",
+  "bokning": "rezerv"
+ },
+ "http://www.samsula.cz": {
+  "status": "ok",
+  "ord": 1284,
+  "provningssida": "https://www.samsula.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace - j. samsula vinarstvi"
+ },
+ "http://www.ppsvinarstvi.cz": {
+  "status": "ok",
+  "ord": 565
+ },
+ "http://www.sektjanpetrak.cz": {
+  "status": "ok",
+  "ord": 437
+ },
+ "http://www.sklepgrebovka.cz": {
+  "status": "ok",
+  "ord": 120
+ },
+ "http://www.rusnok-vino.cz": {
+  "status": "ok",
+  "ord": 531,
+  "provningssida": "https://www.rusnok-vino.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace vina velke bilovice | vinarstvi jiri rusnok kopirovat | vin",
+  "pris": "vino, pozdni sber. 1,5 hod 6 a vice osob 9 vzorku 400 kc / osoba det",
+  "bokning": "objedn"
+ },
+ "http://www.simberky.cz": {
+  "status": "ok",
+  "ord": 449,
+  "provning": "degustace",
+  "utdrag": "bila vina cervena vina ruzova vina darkove sety degustace kontakty o nas prihlaseni vice hledat",
+  "provningssida": "https://www.simberky.cz/degustace/",
+  "pris": "ecivem) a voda. odborny vyklad primo od vinare. cena: 4 500 kc pro 6 osob, 350 kc",
+  "bokning": "rezerv"
+ },
+ "http://www.sklep-bilovice.cz/": {
+  "status": "ok",
+  "ord": 135,
+  "provning": "ochutnavky",
+  "utdrag": "e bilovice vinaøstvi ochutnavky nabidka vin stellplatz fotogalerie kontakt skle",
+  "provningssida": "http://www.sklep-bilovice.cz/cz/ochutnavky/",
+  "bokning": "objedn"
+ },
+ "http://www.singwine.cz": {
+  "status": "ok",
+  "ord": 1089,
+  "provningssida": "https://www.singwine.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "vinarstvi sing wine z velkych bilovic - degustace"
+ },
+ "http://www.sklepunovaku.cz": {
+  "status": "ok",
+  "ord": 396,
+  "provningssida": "http://www.penzionsklep.cz/vinny-sklipek",
+  "provning": "degustace",
+  "utdrag": "degustace | sklep a penzion u novaku - originalni moravsky vinny skli",
+  "bokning": "rezerv"
+ },
+ "http://www.sklepnabarine.cz": {
+  "status": "ok",
+  "ord": 278,
+  "provning": "degustace",
+  "utdrag": "akce jako den otevrenych sklepu, vinne trhy, svatomartinska degustace a reprezentacni ples vinaru. obhospodarujeme priblizne 1,"
+ },
+ "http://www.rustikal.cz": {
+  "status": "ok",
+  "ord": 1213,
+  "provning": "ochutnavkou",
+  "utdrag": "vrele doporucuji byli jsme s prateli na 1 noc s ochutnavkou vina a veceri u cimbalu. perfektni cimbal... jarka"
+ },
+ "http://www.sklipekcerny.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.sklepmarysa.cz": {
+  "status": "ok",
+  "ord": 189
+ },
+ "http://www.sklepy-spera.cz": {
+  "status": "ok",
+  "ord": 2541,
+  "provning": "ochutnavky",
+  "utdrag": ".: vinne sklepy spera :. ubytovani, ochutnavky vina - vinne sklepy spera - ubytovani mutenice",
+  "provningssida": "http://www.sklepy-spera.cz/ochutnavka-vin",
+  "bokning": "objedn"
+ },
+ "http://www.sklepysvoboda.cz": {
+  "status": "ok",
+  "ord": 217,
+  "provning": "ochutnavky",
+  "utdrag": "ste radi ochutnali nase vina, nevahejte a vyuzijte moznosti ochutnavky vin, ktera si samozrejme muzete primo ve sklipku koupit – z"
+ },
+ "http://www.sklipekmutenice.wz.cz": {
+  "status": "ok",
+  "ord": 421,
+  "provning": "ochutnavkou",
+  "utdrag": "ieni scenkou zaraani hory, bohatym kulturnim programem a ochutnavkou vin a bureaku spojenou s navtivou vinnych sklepu. na akcic"
+ },
+ "http://www.sklepzahranici.cz": {
+  "status": "ok",
+  "ord": 344
+ },
+ "http://www.sklipekvaltice.cz": {
+  "status": "ok",
+  "ord": 73
+ },
+ "http://www.sklipekpasohlavky.wz.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.sklepy-podluzi.cz": {
+  "status": "ok",
+  "ord": 737
+ },
+ "http://www.sklipek-sardice.cz": {
+  "status": "ok",
+  "ord": 142,
+  "provningssida": "https://www.sklipek-sardice.cz/degustace-oslav/",
+  "provning": "degustace",
+  "utdrag": "degustace a oslavy :: sklipek sardice s",
+  "pris": "firemni zasedani. cena pronajmu sklipku pro ubytovane je 500 kc / vecer."
+ },
+ "http://www.ssvpolesovice.cz": {
+  "status": "ok",
+  "ord": 1067
+ },
+ "http://www.siduri.cz": {
+  "status": "ok",
+  "ord": 336
+ },
+ "http://www.springer.cz": {
+  "status": "ok",
+  "ord": 22
+ },
+ "http://www.skoupil.com": {
+  "status": "ok",
+  "ord": 640
+ },
+ "http://www.smrcka.wine": {
+  "status": "ok",
+  "ord": 501
+ },
+ "http://www.stastnevinarstvi.cz/": {
+  "status": "ok",
+  "ord": 14
+ },
+ "http://www.slechtitelka.cz": {
+  "status": "ok",
+  "ord": 1567,
+  "provning": "ochutnavka",
+  "utdrag": "koji se snidani lahev vina na pokoji prohlidka sklepa ochutnavka sesti vzorku vin volny budget do restaurace nebo vinoteky",
+  "provningssida": "https://www.slechtitelka.cz:443/degustace",
+  "bokning": "rezerv",
+  "pris": "ku vin volny budget do restaurace nebo vinoteky v hodnote 3.000 kc privatni wellness"
+ },
+ "http://www.soaresekt.cz": {
+  "status": "ok",
+  "ord": 3789
+ },
+ "http://www.slovackagalerievin.cz": {
+  "status": "ok",
+  "ord": 346,
+  "provningssida": "https://www.slovackagalerievin.cz/degustace-vin.html",
+  "provning": "degustace",
+  "utdrag": "a­ci naa¡a­ galerie a mala© skupiny. degustace pro skupiny degustaci va­n pro skupinu ai firmu",
+  "bokning": "objedn"
+ },
+ "http://www.sklipek-tvrdonice.cz": {
+  "status": "ok",
+  "ord": 371,
+  "provning": "ochutnavky",
+  "utdrag": "ove ubytovani v tvrdonicich za prijatelne ceny s moznosti ochutnavky vin. nas apartman vam na svych strankach doporucuje i oblib",
+  "bokning": "rezerv"
+ },
+ "http://www.stary-vrch.cz": {
+  "status": "ok",
+  "ord": 833,
+  "provning": "degustace",
+  "utdrag": "806 domu nase vina soliter alej sad remizek wine bar sluzby degustace svatby pronajmy firemni akce a oslavy firemni vina nas tym",
+  "provningssida": "https://stary-vrch.cz/sluzby/degustace",
+  "bokning": "rezerv",
+  "pris": "zaduje vubec nic, jen prijit. bez rezervace pro kolemjdouci 180 kc / osoba 5 vzorku s"
+ },
+ "http://www.stawek.cz": {
+  "status": "ok",
+  "ord": 4610,
+  "provning": "ochutnavka",
+  "utdrag": "odpovedi (14) nasi pocestni pomocnici (12) ochutnavka (10) pozvanky jinam (18) prirodni ukazy ("
+ },
+ "http://www.surmanovi.cz": {
+  "status": "ok",
+  "ord": 400,
+  "provningssida": "https://www.surmanovi.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "eshop uvod vinarstvi ubytovani degustace aktuality kontakty vino menu"
+ },
+ "http://www.svatyurban.cz": {
+  "status": "ok",
+  "ord": 72
+ },
+ "http://www.turhandl.eu": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tanzberg.cz": {
+  "status": "ok",
+  "ord": 1012
+ },
+ "http://www.templarske-sklepy.cz": {
+  "status": "ok",
+  "ord": 374
+ },
+ "http://www.tomanovsky.cz": {
+  "status": "ok",
+  "ord": 399,
+  "provning": "degustace",
+  "utdrag": "sauvignac a hibernal. prohlednout nabidku historicke sklepy degustace a posezeni v historickych vinnych sklepech petrov – plze, p",
+  "provningssida": "https://www.tomanovsky.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.svisv.cz": {
+  "status": "ok",
+  "ord": 1948,
+  "provningssida": "https://www.svisv.cz/sluzby-verejnosti/sklep-pod-starou-reditelnou/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "u\" pro skupiny min. 15 osob. vyklad je doplnen o praktickou ochutnavku 10 vzorku vin z nasi produkce. zakladni cena rizene degus",
+  "pris": "3 vzorky vina - 120 kc/osoba. rizene d",
+  "bokning": "objedn"
+ },
+ "http://www.ubytovani-sustr.kvalitne.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.turold-mikulov.cz": {
+  "status": "ok",
+  "ord": 808,
+  "provning": "ochutnavky",
+  "utdrag": "primo v objektu vinarstvi. hostum nabizi moznost nakupu a ochutnavky cele produkce vin spolu s kvalitnimi syry, kavou a drobnym",
+  "bokning": "rezerv"
+ },
+ "http://www.hotel-akademie.cz": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.uhafana.cz": {
+  "status": "ok",
+  "ord": 167
+ },
+ "http://www.trojskysklep.cz": {
+  "status": "ok",
+  "ord": 250
+ },
+ "http://www.udufku.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tradicnivina.cz": {
+  "status": "ok",
+  "ord": 570,
+  "provningssida": "https://www.tradicnivina.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace u nas - buchtovin prejit na obsah p",
+  "bokning": "objedn"
+ },
+ "http://www.ubytovaninasklipku.cz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ukonselu.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.ucapku.cz": {
+  "status": "ok",
+  "ord": 705
+ },
+ "http://www.udvoulip.cz": {
+  "status": "ok",
+  "ord": 728
+ },
+ "http://www.smerak.cz": {
+  "status": "ok",
+  "ord": 407
+ },
+ "http://www.ukonselu.cz": {
+  "status": "ok",
+  "ord": 650,
+  "provning": "ochutnavka",
+  "utdrag": "zajimavosti, ktere se jinde nedozvite. v prubehu rizena ochutnavka vin ve sklipku nebo primo v terenu na sv. kopecku! v ice",
+  "provningssida": "http://www.ukonselu.cz/vino-degustace/",
+  "bokning": "rezerv"
+ },
+ "http://www.ubytovani-strachotin-knapek.cz": {
+  "status": "ok",
+  "ord": 281,
+  "provningssida": "https://ubytovani-strachotin-knapek.cz/sklep",
+  "provning": "ochutnavky",
+  "utdrag": "nase vina kontakt vinny sklep - vinohrady nabizime moznost ochutnavky nasich vin v typickem kvelbenem sklepe. degustace pouze p"
+ },
+ "http://www.ulisu.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ujenoura.cz": {
+  "status": "ok",
+  "ord": 867,
+  "provningssida": "https://www.ujenoura.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustaci individualni degustace objednejte si individualni degustaci",
+  "bokning": "objedn",
+  "pris": "degustace pro 2 az 15 hostu 15 osob osob 5 vzorku 2 600 kc detail"
+ },
+ "http://www.ukrbu.cz": {
+  "status": "ok",
+  "ord": 185
+ },
+ "http://www.ujestera.cz": {
+  "status": "ok",
+  "ord": 405,
+  "provningssida": "https://www.chorous.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace a vecirky na klic. male pohosteni (syry, uzeniny, pecivo)"
+ },
+ "http://www.uspevaku.cz/Onas/default.html": {
+  "status": "ok",
+  "ord": 289
+ },
+ "http://www.usklepu.cz": {
+  "status": "ok",
+  "ord": 250,
+  "provning": "degustace",
+  "utdrag": "rodinne oslavy . zajstujeme predevsim kompletni programy: degustace, stravovani pro vetsi skupiny, svatby, teambuilding a dalsi"
+ },
+ "http://www.umlynku.cz": {
+  "status": "ok",
+  "ord": 515
+ },
+ "http://www.uzajicemikulov.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ukratochvilu.cz": {
+  "status": "ok",
+  "ord": 282,
+  "provning": "degustace",
+  "utdrag": "omaci speciality. muzete si vychutnat odborne vedene rizene degustace u dubovych sudu ci na nedaleke rodinne vinici. +420 774 4",
+  "provningssida": "https://www.ukratochvilu.cz/cs/degustace.html",
+  "bokning": "rezerv"
+ },
+ "http://www.tomcala.com": {
+  "status": "ok",
+  "ord": 882,
+  "provning": "degustace",
+  "utdrag": "stace rizena zazitkova degustace rizene degustace poradame pro skupinky 5 – 30 osob . na denni dobe nezalezi",
+  "provningssida": "https://tomcala.com/degustace/",
+  "bokning": "rezerv",
+  "pris": "ho sklepa s vykladem – doba trvani cca 30 – 50 minut. cena 200 kc/os ."
+ },
+ "http://www.uspillaru.cz": {
+  "status": "ok",
+  "ord": 371,
+  "provning": "degustace",
+  "utdrag": "cnich vystavach vin. soucasti programu pro navstevniky je i degustace vin ulozenych v archivu. jeji soucasti je vyklad o jednotli"
+ },
+ "http://www.valtice.com/sklep": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.ukulate.cz": {
+  "status": "ok",
+  "ord": 888
+ },
+ "http://www.stastnyjiri.cz": {
+  "status": "ok",
+  "ord": 590
+ },
+ "http://www.vajbar.cz": {
+  "status": "ok",
+  "ord": 865,
+  "provning": "degustace",
+  "utdrag": "a udrzitelne zachazeni s prirodou. petr degustace, prodej, akce porad na prijmu. kreativni,",
+  "provningssida": "https://www.vajbar.cz/degustace/",
+  "pris": "yry, voda, kava - minimalni pocet osob: 6 cena: 300 kc/osoba mam z",
+  "bokning": "objedn"
+ },
+ "http://www.valtickavina.cz": {
+  "status": "ok",
+  "ord": 590
+ },
+ "http://www.urebendu.cz": {
+  "status": "ok",
+  "ord": 322,
+  "provning": "ochutnavky",
+  "utdrag": "prijemnym posezenim u krbu a dobreho vina. nabizime moznost ochutnavky vybranych vin od mistnich vinaru. dale si po predchozi doml"
+ },
+ "http://www.vasvinar.cz": {
+  "status": "ok",
+  "ord": 275,
+  "provning": "ochutnavky",
+  "utdrag": "lity den vina v hotelu madl 15.ledna 2027 ochutnavky vin snoubenych s pokrmy a cimbalovou muzikou hotel madl ve",
+  "bokning": "objedn",
+  "pris": "va muzika vladimira benese. tesime se na vas! vstupne cini 1.990 kc na osobu. zahrnuje"
+ },
+ "http://www.kolby.cz": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.tasovickevinarstvi.cz": {
+  "status": "ok",
+  "ord": 845,
+  "provning": "ochutnavku",
+  "utdrag": "tasovicke vinarstvi nenechte si ujit ochutnavku techto vin: celkova rozloha vinic cini aktu",
+  "provningssida": "https://www.tasovickevinarstvi.cz/rizene-degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.ustastnych.cz": {
+  "status": "ok",
+  "ord": 360
+ },
+ "http://www.vinarnacejkovice.cz": {
+  "status": "ok",
+  "ord": 177,
+  "provning": "ochutnavkou",
+  "utdrag": "tanecni vecery. zajistime prohlidku templarskych sklepu (s ochutnavkou) a nedalekeho domku t. g. masaryka. © vinarna cej",
+  "bokning": "rezerv"
+ },
+ "http://www.vavricek.eu": {
+  "status": "ok",
+  "ord": 1357,
+  "provning": "degustace",
+  "utdrag": "e se na naa¡i naba­dku programova1⁄2ch bala­aka va sekci degustace . e-shop: www.vinarstvivavricek.cz uby",
+  "bokning": "rezerv"
+ },
+ "http://www.vinar-ing-krcmar.webnode.cz": {
+  "status": "ok",
+  "ord": 224
+ },
+ "http://www.vassklep.cz": {
+  "status": "ok",
+  "ord": 719
+ },
+ "http://www.vinarstvi-blaha.cz/": {
+  "status": "ok",
+  "ord": 168
+ },
+ "http://www.vinarskydvorek.cz": {
+  "status": "ok",
+  "ord": 720
+ },
+ "http://www.vinarstvi-dobrovolny.cz": {
+  "status": "ok",
+  "ord": 469
+ },
+ "http://www.vinarstvi-blatnice.cz": {
+  "status": "ok",
+  "ord": 1317,
+  "provningssida": "https://www.vinarstvi-blatnice.cz/RIZENA-DEGUSTACE-c15_0_1.htm",
+  "provning": "degustace",
+  "utdrag": "va, caj, voda cena 1.100,- / osoba. menu vinne pokuseni - degustace 9 vzorku vina dle vyberu vinare - neomezena konzumace vina",
+  "bokning": "objedn"
+ },
+ "http://www.vinamoravy.cz": {
+  "status": "ok",
+  "ord": 938,
+  "provningssida": "https://vinamoravy.cz/degustace-u-vas/",
+  "provning": "degustace",
+  "utdrag": "degustace – vinarstvi komarek"
+ },
+ "http://www.villadaniela.cz": {
+  "status": "ok",
+  "ord": 1326
+ },
+ "http://www.vilavin.cz": {
+  "status": "ok",
+  "ord": 865,
+  "provningssida": "https://www.vilavin.cz/cs/degustace-navsteva-vinarstvi",
+  "provning": "ochutnavka",
+  "utdrag": "ik a co se degustuje? degustacni vzorek je 0,05 l vina, ochutnavka nabidne vina rocniku 2023, 2024 (odrudy sauvignon blanc, tr",
+  "pris": "zakladni degustace 350 kc / osoba 6–8 degus"
+ },
+ "http://www.vinarstvi-bzenec.cz": {
+  "status": "ok",
+  "ord": 327,
+  "provning": "degustace",
+  "utdrag": "gustace nase vina kontakty uvod o nas degustace nase vina kontakty sleduj",
+  "provningssida": "https://www.vinarstvi-bzenec.cz/degustace/"
+ },
+ "http://www.vinarstvi-glosovi.cz": {
+  "status": "ok",
+  "ord": 489,
+  "provningssida": "https://www.vinarstvi-glosovi.cz/degustace",
+  "provning": "ochutnavka",
+  "utdrag": "obcerstveni formou oblozenych mis – syru, uzenin a peciva ochutnavka obsahuje degustaci 9 vzorku vin dle vyberu sklepmistra do",
+  "pris": "n dle vyberu sklepmistra doba trvani max. 4 hodiny cena 500 kc / osoba, minimalni",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvi-bravenec.cz": {
+  "status": "ok",
+  "ord": 34
+ },
+ "http://www.ulangru.cz": {
+  "status": "ok",
+  "ord": 652,
+  "provning": "ochutnavku",
+  "utdrag": "arstvi langr ladislav, kde vam po domluve pan langr zajisti ochutnavku (degustaci) jeho jakostnich i privlastkovych vin.",
+  "provningssida": "https://www.ulangru.cz/degustace-vin/",
+  "bokning": "rezerv",
+  "pris": "rku bilych, ruzovych a cervenych vin s odbornym vykladem – 500 kc na osobu degustace"
+ },
+ "http://www.vinarstvi-cervinka.cz": {
+  "status": "ok",
+  "ord": 690,
+  "provning": "degustace",
+  "utdrag": "tevrit v mapach google vinarstvi e-shop vinoteka a wine bar degustace ubytovani pro firmy kontakt gdpr eliska cervinkova, degusta",
+  "provningssida": "https://vinarstvi-cervinka.cz/degustace"
+ },
+ "http://www.vinarstvi-holakovsky.cz": {
+  "status": "ok",
+  "ord": 358,
+  "provningssida": "https://www.vinarstvi-holakovsky.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace | vinarstvi holakovsky",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvi-esterka.cz": {
+  "status": "ok",
+  "ord": 364,
+  "provningssida": "https://www.vinarstvi-esterka.cz/kopie-občerstvení",
+  "provning": "ochutnavka",
+  "utdrag": ", nebo az 16 osob k sezeni v prizemni casti. ​ cenik: ochutnavka vin 6 vzorku ..........................................",
+  "pris": "10 vzorku ............................................ 2700 kc (cena degustace j"
+ },
+ "http://www.vinarstvi-knourek.cz/": {
+  "status": "ok",
+  "ord": 757,
+  "provning": "ochutnavky",
+  "utdrag": "degustace rizene degustace a ochutnavky vin ubytovani"
+ },
+ "http://www.vinarstvi-kraus.cz": {
+  "status": "ok",
+  "ord": 527,
+  "provning": "degustace",
+  "utdrag": "+420 733 327 075 +420 734 858 642 info@vinarstvi-kraus.cz degustace: +420 734 858 642 degustace@vinarstvi-kraus vinarna kraus",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvi-kovacs.cz": {
+  "status": "ok",
+  "ord": 571,
+  "provningssida": "https://www.vinarstvi-kovacs.cz/ochutnavky-a-degustace/",
+  "provning": "ochutnavky",
+  "utdrag": "ochutnavky a degustace - vinarstvi kovacs s. r. o.",
+  "bokning": "objedn",
+  "pris": "tav degustacni programy: vip 350 kc na osobu (9 vzorku"
+ },
+ "http://www.vinarstvi-machalinek.cz": {
+  "status": "ok",
+  "ord": 358,
+  "provningssida": "https://www.vinarstvi-machalinek.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "vinarstvi machalinek | degustace top of page vinar"
+ },
+ "http://www.vinarstvi-oplustil.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvi-minarik.cz": {
+  "status": "ok",
+  "ord": 169
+ },
+ "http://www.vinarstvi-konecny.cz": {
+  "status": "ok",
+  "ord": 1067,
+  "provningssida": "https://www.vinarstvi-konecny.cz/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "et k nam do sklipku. nabizime moznost prijet k vam a udelat ochutnavku primo a jenom pro vas. prijedu na misto s prurezem naprikla",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvi-mikulasek.cz": {
+  "status": "ok",
+  "ord": 689,
+  "provning": "degustace",
+  "utdrag": "degustacni sety vino vicicky most o vinarstvi degustace akce novinky vernostni program podpora krusnohorske",
+  "provningssida": "https://www.vinarstvi-mikulasek.cz/degustace/",
+  "bokning": "rezerv"
+ },
+ "http://www.valihrach.cz": {
+  "status": "ok",
+  "ord": 1226
+ },
+ "http://www.vinarstvi-omasta.cz": {
+  "status": "ok",
+  "ord": 18
+ },
+ "http://www.vinarstvi-fucik.cz": {
+  "status": "ok",
+  "ord": 1230,
+  "provning": "degustace",
+  "utdrag": "rze – rezervovat online (otevre se v novem okne) · 18:00 degustace – rezervovat online (otevre se v novem okne) · 16:00 com",
+  "provningssida": "https://www.vinarstvi-fucik.cz/zazitky/degustace-exkurze/",
+  "bokning": "rezerv",
+  "pris": "blizkeho okoli. od 8 osob 60–90 min 450 kc za osobu"
+ },
+ "http://www.vinarstvi-fila.cz": {
+  "status": "ok",
+  "ord": 216,
+  "provning": "degustace",
+  "utdrag": "tevreno po predchozi telefonicke domluve. nase adresa pro degustace & prodej vin sklepni ulicka vymol moravska nova",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvi-podrabsky.cz": {
+  "status": "ok",
+  "ord": 304
+ },
+ "http://www.vinarstvi-stejskal.unas.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinarstvi-rusnakovi.cz": {
+  "status": "ok",
+  "ord": 36
+ },
+ "http://www.vinarstvi-sevela.cz": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.vinarstvi-jiripopp.cz": {
+  "status": "ok",
+  "ord": 466
+ },
+ "http://www.vinarstvi-dufek.cz": {
+  "status": "ok",
+  "ord": 771,
+  "provning": "degustace",
+  "utdrag": "o vinarstvi e-shop degustace pobyt ubytovani vecer ve sklipku oslavy svatby firemni akc",
+  "provningssida": "https://www.vinarstvi-dufek.cz/degustace/",
+  "pris": "a archivnich vin) 2,5 - 3 hod. 10 a vice osob 850 kc vip degustace je",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvi-zalesak.cz": {
+  "status": "ok",
+  "ord": 294
+ },
+ "http://www.vinarstvi-prygl.cz": {
+  "status": "ok",
+  "ord": 1195,
+  "provning": "ochutnavkou",
+  "utdrag": "rani moznost prohlidky vinic, na podzim i s ochutnavkou hroznu vhodna predchozi domluva",
+  "provningssida": "https://www.vinarstvi-prygl.cz/vinarstvi-prygl-stary-poddvorov#degustace"
+ },
+ "http://www.vinarstvi-turek-siska.cz": {
+  "status": "ok",
+  "ord": 255,
+  "provningssida": "http://www.vinarstvi-turek-siska.cz/tagpost/cz/o-nas#degustace-vin-s-moznosti-posezeni-ve-sklipku",
+  "provning": "degustace",
+  "utdrag": "degustace s moznosti posezeni ve sklipku minimalni pocet - 6"
+ },
+ "http://www.vinarstvi-veritas.cz/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vinarstvi-tomanovi.cz": {
+  "status": "ok",
+  "ord": 245,
+  "provning": "degustace",
+  "utdrag": "ze se vam bude u nas libit. rezervovat ubytovani → butikove degustace → aktualni nabidka vin chutna vam nase vino, ale na moravu",
+  "provningssida": "https://www.vinarstvi-tomanovi.cz/degustace",
+  "pris": "egustace vina z nasi produkce dle vyberu a male obcerstveni 690 kc za osobu male obcer",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvi.unas.cz": {
+  "status": "ok",
+  "ord": 35
+ },
+ "http://www.vinarstvi-zerotin.cz": {
+  "status": "ok",
+  "ord": 355
+ },
+ "http://www.vinarstvi.webra.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinarstviambroz.cz": {
+  "status": "ok",
+  "ord": 170
+ },
+ "http://www.vinarstvi1838.cz": {
+  "status": "ok",
+  "ord": 489,
+  "provning": "ochutnavku",
+  "utdrag": "ernimi pristupy. jsme jiri a ivona benickovi a zveme vas na ochutnavku vin, ktera maji jasny puvod a poctivy rukopis.",
+  "provningssida": "https://www.vinarstvi1838.cz/o-nas/",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvibarabas.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinarstvi-uher.cz": {
+  "status": "ok",
+  "ord": 81
+ },
+ "http://www.vinarstvibalaz.cz": {
+  "status": "ok",
+  "ord": 1483,
+  "provningssida": "https://www.vinarstvibalaz.cz/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "s viny ruznych odrud, rocniku a stylu. radi vam pripravime ochutnavku na miru, zalezi na vasich pranich, preferencich i zkusenost",
+  "pris": "kost degustace osm vzorku vin & prohlidka vyrobnich prostor 450 kc/osoba deset vzorku",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstviaurora.cz": {
+  "status": "ok",
+  "ord": 2638,
+  "provning": "degustace",
+  "utdrag": "s vinem nas bavi vinarstvi aurora posezeni ve sklipku, degustace a ubytovani pod palavou 🎄 objednavky do nedele 20. 12. od",
+  "provningssida": "https://www.vinarstviaurora.cz/virtualni-firemni-degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvi-tomase-juraka.cz": {
+  "status": "ok",
+  "ord": 30
+ },
+ "http://www.vinarstvibraunovi.cz": {
+  "status": "ok",
+  "ord": 1860,
+  "provning": "degustace",
+  "utdrag": " 3 hodiny zobrazit podrobnosti a cenu pro vata¡a­ skupiny degustace na ma­ru je va¡s va­ce? ve vinaaska© stodole ra¡di paipra"
+ },
+ "http://www.vinarstvibauman.cz": {
+  "status": "ok",
+  "ord": 377,
+  "provningssida": "https://www.vinarstvibauman.cz/degustace.html",
+  "provning": "ochutnavku",
+  "utdrag": "nabidky degustace aktualniho sortimentu vin nabidneme vam ochutnavku 10 vzorku vin z nasi aktualni nabidky. degustovat muzete kd",
+  "bokning": "objedn",
+  "pris": "by, bez predchozi objednavky. cena: 1 osoba / 10 vzorku / 250 kc posezeni s vinarem"
+ },
+ "http://www.vinarstvibroda.cz": {
+  "status": "ok",
+  "ord": 1511,
+  "provning": "ochutnavka",
+  "utdrag": "rizena ochutnavka nasich vin cena vyse popsane",
+  "provningssida": "https://www.vinarstvibroda.cz/degustace/",
+  "pris": "tvibroda.cz . nabidka degustaci celovecerni degustace 650 kc / osoba ochutnavk",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvibukovsky.cz": {
+  "status": "ok",
+  "ord": 459
+ },
+ "http://www.vinarstvicerny.cz": {
+  "status": "ok",
+  "ord": 33
+ },
+ "http://www.vinarstviburiankovi.cz": {
+  "status": "ok",
+  "ord": 410,
+  "provning": "ochutnavkou",
+  "utdrag": "u. je idealnim mistem pro proziti klidne dovolene spojene s ochutnavkou moravskych vin i pro aktivni odpocinek na kole pri toulkach",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstviantos.cz": {
+  "status": "ok",
+  "ord": 550,
+  "provning": "ochutnavka",
+  "utdrag": "degustace ve sklepe rizena ochutnavka primo u vinare, ve sklepe vyhloubenem pred tremi staletimi.",
+  "provningssida": "https://www.vinarstviantos.cz/degustace/",
+  "bokning": "rezerv",
+  "pris": "nejcasteji degustace 12 vzorku 300 kc / osoba · 1–1"
+ },
+ "http://www.vinarstvichrenka.cz": {
+  "status": "ok",
+  "ord": 741
+ },
+ "http://www.vinarstvi-spevak.cz": {
+  "status": "ok",
+  "ord": 587,
+  "provning": "ochutnavky",
+  "utdrag": "4. do stredy 29.4. budeme mit otevrene vinarstvi s moznosti ochutnavky vin v dobe od 15h cist dale.. 21. 07. 2025 za vinarem do ve",
+  "provningssida": "https://www.vinarstvi-spevak.cz/otevrene-vinarstvi-s-moznosti-ochutnavky-vin/",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstviflajsinger.cz": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.vinarstvi-valkovi.cz": {
+  "status": "ok",
+  "ord": 1902,
+  "provning": "degustace",
+  "utdrag": "– moznost objednani doplnkovych sluzeb: vino na pokoj degustace vin a prohlidka vinarstvi masaze snidanovy kos nebo pik",
+  "bokning": "rezerv",
+  "pris": "e cca 90 minut. degustace s obcerstvenim – cena od 300 do 750 kc/osoba (dle poctu os"
+ },
+ "http://www.vinarstvidrmola.cz": {
+  "status": "ok",
+  "ord": 823,
+  "provning": "ochutnavka",
+  "utdrag": "studene obcerstveni z kvalitnich surovin, uvitaci vzorek a ochutnavka deseti a vice vin. druhou variantu doplnuje tepla vecere a",
+  "provningssida": "https://www.vinarstvidrmola.cz/degustace",
+  "pris": "ta je doplnena teplou veceri a kavou. 900 kc / osoba",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvidobcakovi.cz": {
+  "status": "ok",
+  "ord": 354
+ },
+ "http://www.vinarstvigertner.cz": {
+  "status": "ok",
+  "ord": 2
+ },
+ "http://www.vinarstviesterka.cz": {
+  "status": "ok",
+  "ord": 1587
+ },
+ "http://www.vinarstvi-dvoracek.cz": {
+  "status": "ok",
+  "ord": 868,
+  "provning": "degustace",
+  "utdrag": "vina degustace vinarske centrum klub vinice kontakt e-shop muj",
+  "provningssida": "https://www.vinarstvi-dvoracek.cz/cs/degustace/",
+  "bokning": "objedn",
+  "pris": "degustacni programy jedeme kolem 350 kc / osoba vc. dph"
+ },
+ "http://www.vinarstvifoukal.cz": {
+  "status": "ok",
+  "ord": 535,
+  "provningssida": "https://www.vinarstvifoukal.cz/ochutnavka-vina",
+  "provning": "ochutnavky",
+  "utdrag": "lahev se uctuje zvlast maximalni pocet: 15 osob v cene ochutnavky je odborny vyklad, vino, obcerstveni degustace je nutne r",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvihartman.cz": {
+  "status": "ok",
+  "ord": 68,
+  "provningssida": "http://www.vinarstvihartman.cz/posezeni_degustace.php",
+  "provning": "degustace",
+  "utdrag": "na pochazeji prevazne z vlastnich vinic. druhy posezeni a degustace: jsou pro vas pripraveny ruzne varianty posezeni, ale je",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvibreclav.cz": {
+  "status": "ok",
+  "ord": 480
+ },
+ "http://www.vinarstvihnidak.czn": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstviherufek.cz": {
+  "status": "ok",
+  "ord": 401,
+  "provning": "degustace",
+  "utdrag": "jeci. ubytovani degustace vina ochutnejte nase vino formou degustac",
+  "provningssida": "https://www.vinarstviherufek.cz/degustace-a-akce/",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvihlavinka.cz": {
+  "status": "ok",
+  "ord": 115
+ },
+ "http://www.vinarstvi-veverka.cz": {
+  "status": "ok",
+  "ord": 301,
+  "provning": "ochutnavky",
+  "utdrag": "on-line objednavky. navstivit degustace ochutnavky vybranych vin vcetne obcerstveni a posezeni s moznosti ubyt",
+  "provningssida": "https://vinarstvi-veverka.cz/degustace/",
+  "bokning": "rezerv",
+  "pris": "vi, syr, uzeniny, pecivo, nealko doba: max 2 hod. cena: 550 kc / osoba minimalni p"
+ },
+ "http://www.vinarstvihaman.cz": {
+  "status": "ok",
+  "ord": 333
+ },
+ "http://www.vinarstvihempl.cz": {
+  "status": "ok",
+  "ord": 768,
+  "provning": "ochutnavky",
+  "utdrag": "vecere chcete zazit ten pravy prozitek z ochutnavky naseho vina? vinarska oblast boreti",
+  "provningssida": "https://www.vinarstvihempl.cz/degustace",
+  "pris": "degustace vin 390,- kc/osoba do 8 osob fix 3.000kc/skupina rizena deg"
+ },
+ "http://www.vinarstvihorak.cz": {
+  "status": "ok",
+  "ord": 318,
+  "provningssida": "https://www.vinarstvihorak.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace | vinarstvi horak - vrbice prejit k o"
+ },
+ "http://www.vinarstvikacetl.cz": {
+  "status": "ok",
+  "ord": 413
+ },
+ "http://www.vinarstvijambor.cz": {
+  "status": "ok",
+  "ord": 390,
+  "provning": "ochutnavku",
+  "utdrag": "eveni. vice kontakty pokud mate zajem o ubytovani nebo o ochutnavku nasich vin, ozvete se nam. vice webdesign michal skrabal",
+  "provningssida": "https://www.vinarstvijambor.cz/degustace"
+ },
+ "http://www.vinarstvihrozinek.cz": {
+  "status": "ok",
+  "ord": 679,
+  "provningssida": "https://www.vinarstvihrozinek.cz/vinarstvi-hrozinek-breclav-lednice-hlohovec#degustace-vina-vinarstvi-hrozinek",
+  "provning": "degustace",
+  "utdrag": "o nas kde ochutnat degustace e-shop prodejni mista kontakt",
+  "bokning": "rezerv",
+  "pris": "zbytek vecera minimalni pocet osob: 6 osob priplatek: + 200 kc/os teple jidlo - ri"
+ },
+ "http://www.vinarstviklobasa.cz": {
+  "status": "ok",
+  "ord": 211
+ },
+ "http://www.vinarstvikasik.cz": {
+  "status": "ok",
+  "ord": 341,
+  "provning": "ochutnavka",
+  "utdrag": "na vina rada oceneni v cesku i ze sveta degustace ochutnavka vin v nasem sklepe ubytovani 4 x 2 luzkovy pokoj s",
+  "provningssida": "https://www.vinarstvikasik.cz/degustace.htm",
+  "bokning": "objedn",
+  "pris": "b delka degustace: maximalne 3 hodiny cena degustace: 5 000 kc rezervujte si svu"
+ },
+ "http://www.vinarstvihanus.cz/": {
+  "status": "ok",
+  "ord": 675,
+  "provningssida": "https://www.vinarstvihanus.cz/posezeni-ve-sklipku",
+  "provning": "degustace",
+  "utdrag": "posezeni ve sklipku posezeni a degustace ve sklipku nechte vase starosti doma –"
+ },
+ "http://www.vinarstviknapek.cz": {
+  "status": "ok",
+  "ord": 123
+ },
+ "http://www.vinarstvikonicek.cz": {
+  "status": "ok",
+  "ord": 43
+ },
+ "http://www.vinarstvigreger.cz": {
+  "status": "ok",
+  "ord": 612,
+  "provningssida": "http://vinarstvigreger.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "anka, syry, tlacenka, domaci klobasky, sadlo, atd. doba degustace: max. 4 – 5 hodin cena 1000 kc/osoba dalsi otevren",
+  "pris": "sadlo, atd. doba degustace: max. 4 – 5 hodin cena 1000 kc/osoba dalsi ote",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvikorenek.cz": {
+  "status": "ok",
+  "ord": 701
+ },
+ "http://www.vinarstvikafunek.cz": {
+  "status": "ok",
+  "ord": 488,
+  "provningssida": "https://www.vinarstvikafunek.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "klepa. varianty degustaci degustace poradame pro 2–25 osob uvnitr a az 100 osob venku. pro skup",
+  "bokning": "rezerv",
+  "pris": "okolku. uvnitr 2–25, venku az 100 osob 8 vzorku vin 420 kc / osoba det"
+ },
+ "http://www.vinarstvikosek.cz": {
+  "status": "ok",
+  "ord": 761,
+  "provning": "degustace",
+  "utdrag": "vinokosek@email.cz rostislav kosek ml. (majitel/ obchod/ degustace/ vinice) mobil: +420 777 097 666 | email: vinokosek@email.",
+  "provningssida": "https://www.vinarstvikosek.cz/degustace",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvikrist.cz": {
+  "status": "ok",
+  "ord": 1552
+ },
+ "http://www.vinarstvidomousnice.cz": {
+  "status": "ok",
+  "ord": 8
+ },
+ "http://www.vinarstvikern.cz": {
+  "status": "ok",
+  "ord": 257
+ },
+ "http://www.vinarstvihelena.cz": {
+  "status": "ok",
+  "ord": 715
+ },
+ "http://www.vinarstvikvapil.cz": {
+  "status": "ok",
+  "ord": 302,
+  "provningssida": "https://www.vinarstvikvapil.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "bneho prostredi srdce moravy, vam nabizime nejen exkluzivni ochutnavku tech nejlepsich vin, ale take zazitek, ktery propojuje gast"
+ },
+ "http://www.vinarstvimachovec.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvimaderic.cz": {
+  "status": "ok",
+  "ord": 102
+ },
+ "http://www.vinarstvilibechov.com": {
+  "status": "ok",
+  "ord": 668
+ },
+ "http://www.vinarstvilacina.cz": {
+  "status": "ok",
+  "ord": 609,
+  "provning": "ochutnavky",
+  "utdrag": "ych jader. degustace vino primo u zdroje rizene ochutnavky s pavlem lacinou, volne degustace ve vinotece i zazitkove v",
+  "provningssida": "https://www.vinarstvilacina.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvikubik.cz/": {
+  "status": "ok",
+  "ord": 2822,
+  "provning": "ochutnavky",
+  "utdrag": "y v cele republice. pro milovniky dobreho vina organizujeme ochutnavky, exkurze do vyrobny i zazitkove pobyty. nabizime posezeni u",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvikozumplik.cz": {
+  "status": "ok",
+  "ord": 419,
+  "provningssida": "https://www.vinarstvikozumplik.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "avy. v pripade hezkeho pocasi je i velke venkovni posezeni. degustace 1 degustace 6 druhu lahvovych vin, kava, voda, slane peciv",
+  "pris": "h vin, kava, voda, slane pecivo doba trvani 3 hodiny cena 300 kc / osoba – dalsi h"
+ },
+ "http://www.vinarstvilubalovi.cz": {
+  "status": "ok",
+  "ord": 189
+ },
+ "http://www.vinarstvikvic.cz": {
+  "status": "ok",
+  "ord": 185,
+  "provning": "ochutnavky",
+  "utdrag": "uvod akce a ochutnavky katalog vin o vinarstvi fotogalerie kontakt",
+  "provningssida": "https://vinarstvikvic.cz/akce-ochutnavky-vin/",
+  "pris": "zacatek v 15.00 hod., predpokladany konec v 18.00 hod. cena 550 kc zahrnuje ochutnavku",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvimelchrt.cz": {
+  "status": "ok",
+  "ord": 317,
+  "provning": "degustace",
+  "utdrag": "uvod foto e-shop kontakt degustace oceneni vin vyroba vino vyr",
+  "provningssida": "https://www.vinarstvimelchrt.cz/nabidka?gr_sid=6f666ce74513fcaddfc38a861afff805"
+ },
+ "http://www.vinarstvimalanik.cz": {
+  "status": "ok",
+  "ord": 744,
+  "provning": "ochutnavkou",
+  "utdrag": "v nasem vinarstvi provadime rizene degustace s ochutnavkou vin a prohlidkou vinarstvi. dale poskytujeme ubytovani v na",
+  "provningssida": "https://vinarstvi-malanik-osicka.cz/degustace/"
+ },
+ "http://www.vinarstvimantis.cz": {
+  "status": "ok",
+  "ord": 179
+ },
+ "http://www.vinarstvimaixner.cz": {
+  "status": "ok",
+  "ord": 420,
+  "provningssida": "https://www.vinarstvimaixner.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "vina mala degustace objednejte si tuto degustaci s pohostenim k ubytovani neb",
+  "bokning": "objedn",
+  "pris": "2 hod od 6-ti osob - max. 40 osob osob 8 vzorku vin 400 kc / osoba det"
+ },
+ "http://www.vinarstvimichna.cz": {
+  "status": "ok",
+  "ord": 998,
+  "provning": "ochutnavka",
+  "utdrag": "ob. parkovani je mozne v blizkosti sklepa. prohlidka vinic, ochutnavka cca 15 vzorku vin s pohostenim, prohlidka sklepa, neomezeno",
+  "pris": "ka sklepa, neomezenou konzumaci sudovych i lahvovych vin - 500 kc / osoba ​ degus"
+ },
+ "http://www.vinarstvikosulic.cz": {
+  "status": "ok",
+  "ord": 290,
+  "provningssida": "https://www.vinarstvikosulic.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "k dispozici je take venkovni zastresene posezeni. cena degustace vina: 400 kc/os pohosteni: 120 – 150 kc/os mam zaje",
+  "pris": "take venkovni zastresene posezeni. cena degustace vina: 400 kc/os pohosteni: 12"
+ },
+ "http://www.vinarstvimotl.cz/": {
+  "status": "ok",
+  "ord": 417,
+  "provning": "ochutnavky",
+  "utdrag": "vinarstvi motl domu novinky o nas ochutnavky oceneni vinarstvi ubytovani kontakt e-shop",
+  "bokning": "objedn",
+  "pris": "ku vin s vykladem vinare, neutralizacnim soustem a vodou je 300 kc / osobu. doplnuji"
+ },
+ "http://www.vinarstvimrkva.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvimikulica.eu": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinarstvimraz.cz": {
+  "status": "ok",
+  "ord": 291
+ },
+ "http://www.vinarstvimm.cz": {
+  "status": "ok",
+  "ord": 320
+ },
+ "http://www.vinarstvikurka.cz": {
+  "status": "ok",
+  "ord": 180
+ },
+ "http://www.penzion-uvinare.cz": {
+  "status": "ok",
+  "ord": 209,
+  "provning": "ochutnavky",
+  "utdrag": "e pestovanim vinne revy, vyrobou vina, poradame degustace a ochutnavky, prodejem vina a v neposledni rade take ubytovanim v nasem",
+  "provningssida": "http://www.penzion-uvinare.cz/vinny-sklep",
+  "bokning": "objedn",
+  "pris": "sudoveho vina neni omezena. cena degustace cena je 350–450 kc v zavislosti na vyb"
+ },
+ "http://www.vinarstvimerinsky.cz": {
+  "status": "ok",
+  "ord": 1604,
+  "provning": "ochutnavku",
+  "utdrag": "se na cokoliv zeptat, poradit s vyberem vina nebo domluvit ochutnavku primo ve sklepe? ozvete se! vase osobni uda"
+ },
+ "http://www.vinarstvimutenice.cz": {
+  "status": "ok",
+  "ord": 190
+ },
+ "http://www.vinarstvinechory.cz": {
+  "status": "ok",
+  "ord": 679
+ },
+ "http://www.vinarstvinaspicaku.cz": {
+  "status": "ok",
+  "ord": 760,
+  "provning": "ochutnavku",
+  "utdrag": "mesi vytvari dokonalou harmonii chuti. prijdte za nami na ochutnavku degustace a posezeni srdecne vas zveme k nam do stylove ren"
+ },
+ "http://www.vinarstvimusilovi.cz/": {
+  "status": "ok",
+  "ord": 1121
+ },
+ "http://www.vinarstvinosreti.cz": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinarstviorisek.cz": {
+  "status": "ok",
+  "ord": 2728,
+  "provning": "ochutnavku",
+  "utdrag": "hve vina, mate degustaci zdarma. pokud ne, tak zaplatite za ochutnavku 300 kc na osobu. za priplatek ochutnate i palenky ci sekt.",
+  "pris": "ate degustaci zdarma. pokud ne, tak zaplatite za ochutnavku 300 kc na osobu. za pripla"
+ },
+ "http://www.vinarstviostrezi.cz": {
+  "status": "ok",
+  "ord": 224
+ },
+ "http://www.vinarstviobelisk.cz": {
+  "status": "ok",
+  "ord": 1499,
+  "provning": "wine tasting",
+  "utdrag": "wine production, wine tasting and presentation areas the owners decided to place the",
+  "provningssida": "https://www.vinarstviobelisk.cz/en/events-and-tasting"
+ },
+ "http://www.vinarstvipavelveselsky.cz": {
+  "status": "ok",
+  "ord": 1970,
+  "provning": "ochutnavku",
+  "utdrag": "e tak potesit sve blizni ci pratele a doprat jim jedinecnou ochutnavku nasich vin.",
+  "pris": "mzik na vyjimecny zazitek. cena 79 kc"
+ },
+ "http://www.vinarstvinemecek.cz": {
+  "status": "ok",
+  "ord": 152
+ },
+ "http://www.vinarstvipastorek.cz": {
+  "status": "ok",
+  "ord": 136,
+  "provningssida": "https://www.vinarstvipastorek.cz/degustace",
+  "provning": "ochutnavka",
+  "utdrag": "alerie celovecerni degustace + ochutnavka 10-ti nasich vin s vykladem + prohlidka pros",
+  "pris": "rka) + voda, pecivo + pro skupinu az 40 osob cena 1.000 czk / osoba"
+ },
+ "http://www.vinarstvipavlov.cz": {
+  "status": "ok",
+  "ord": 3
+ },
+ "http://www.vinarstvipazderka.cz": {
+  "status": "ok",
+  "ord": 462,
+  "provningssida": "https://www.vinarstvistanislav.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "domu vinarstvi ubytovani degustace aktuality kontakty menu posezeni"
+ },
+ "http://www.uhejtmanu.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.vinarstvipekarek.cz": {
+  "status": "ok",
+  "ord": 279,
+  "provningssida": "https://www.vinarstvipekarek.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "velka degustace soucasti velke degustace je ochutnavka 12 vzorku bilych, cervenych i rose vin a zajistime bohat",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvipodzamkem.cz": {
+  "status": "fel",
+  "fel": "HTTP 512"
+ },
+ "http://www.vinarstviprokop.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvipavlica.cz": {
+  "status": "ok",
+  "ord": 1109,
+  "provning": "degustace",
+  "utdrag": "apia¡te a obratem va¡m poa¡leme naba­dku. degustace paijate na¡s nava¡ta­vit paa­mo do naa¡eho sklepa v za",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstviosicka.cz": {
+  "status": "ok",
+  "ord": 243
+ },
+ "http://www.vinarstvimalek.cz": {
+  "status": "ok",
+  "ord": 975,
+  "provning": "degustace",
+  "utdrag": "vina degustace ochutnejte tam, kde vino vznika degustace delame po domluve pro skupiny i jednotlivce. zavolejte nebo",
+  "provningssida": "https://vinarstvimalek.cz/degustace/",
+  "pris": "pecivo). cca 2 hodiny · do 9 osob · obcerstveni po domluve 3 000 kc za skupinu degustac"
+ },
+ "http://www.vinarstvipoppovi.cz": {
+  "status": "ok",
+  "ord": 738
+ },
+ "http://www.vinarstviskrasek.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvimikulica.cz": {
+  "status": "ok",
+  "ord": 217,
+  "provning": "ochutnavky",
+  "utdrag": "primo u naseho vinarstvi i zaparkujete. v ochutnavky vina navstevniky naseho vinarstvi provedeme svetem naseho"
+ },
+ "http://www.vinarstvisedlak.cz": {
+  "status": "ok",
+  "ord": 129
+ },
+ "http://www.vinarstvipetratur.cz": {
+  "status": "ok",
+  "ord": 459,
+  "provning": "degustace",
+  "utdrag": "co u nas najdete? obchod s vinem ubytovani degustace co mame noveho? chardon",
+  "pris": "chardonnay 2024 cena: 180 kc"
+ },
+ "http://www.vinarstvislichta.cz": {
+  "status": "ok",
+  "ord": 257,
+  "provningssida": "https://www.vinarstvislichta.cz/vinne-sklepy.html",
+  "provning": "degustace",
+  "utdrag": "­, vinna© sklepy a stylova© ubytova¡na­ vinaastva­ degustace ubytova¡na­ pa jaovna kol kontakt e-shop ≡"
+ },
+ "http://www.vinarstvisoman.cz": {
+  "status": "ok",
+  "ord": 740,
+  "provning": "ochutnavka",
+  "utdrag": "rizena degustace pro skupiny prohlidka vinice a vyroby, ochutnavka s vykladem vinare. 2–3 hodiny + volna zabava. 850 kc / os.",
+  "provningssida": "https://www.vinarstvisoman.cz/degustace/",
+  "bokning": "rezerv",
+  "pris": "pomazanka – 300 g na osobu + pecivo. voda a kava. 850 kc / osoba pri mini"
+ },
+ "http://www.vinarstvisimenon.cz": {
+  "status": "ok",
+  "ord": 58,
+  "provningssida": "http://www.vinarstvisimenon.cz/degustace-and-ubytovani",
+  "provning": "ochutnavka",
+  "utdrag": "ubytovani v penzionu a ochutnavka vin vinarstvi simenon | vinarstvi simeno"
+ },
+ "http://www.vinarstvistrouhal.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvismudla.cz": {
+  "status": "ok",
+  "ord": 338
+ },
+ "http://www.vinarstvistraka.cz": {
+  "status": "ok",
+  "ord": 60,
+  "provningssida": "http://www.vinarstvistraka.cz/ochutnavky.html",
+  "provning": "ochutnavku",
+  "utdrag": "e. degustace provadime po pøedchozi dohodi pro 5  25 osob. ochutnavku jsme schopni realizovat dle vaich poadavku i na ruznych a"
+ },
+ "http://www.vinarstvisvoboda.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinarstvipurynky.cz": {
+  "status": "ok",
+  "ord": 266,
+  "provning": "ochutnavky",
+  "utdrag": "top of page domu o vinarstvi ochutnavky vina novinky e-shop kontakt more use tab to navigate throug",
+  "provningssida": "https://www.vinarstvipurynky.cz/akce",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvisuchyna.cz": {
+  "status": "ok",
+  "ord": 718
+ },
+ "http://www.vinarstvitesarik.com": {
+  "status": "ok",
+  "ord": 350,
+  "provning": "ochutnavka",
+  "utdrag": "zastavte pro lahev primo k nam do prusanek. 01 degustace ochutnavka s vykladem ve sklepe v nechorach nebo primo ve vinarstvi.",
+  "provningssida": "https://www.vinarstvitesarik.com/degustace.html"
+ },
+ "http://www.vinarstvipodhradem.cz": {
+  "status": "ok",
+  "ord": 722,
+  "provningssida": "https://www.vinarstvipodhradem.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "ajistuje nas sprateleny externi catering. degustace degustace trva priblizne 1-1,5 hodiny a obsahuje 7 vzorku vybranych v"
+ },
+ "http://www.vinarstvitichy.cz": {
+  "status": "ok",
+  "ord": 787
+ },
+ "http://www.vinarstviuhlik.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvithaya.cz": {
+  "status": "ok",
+  "ord": 633,
+  "provning": "degustace",
+  "utdrag": "rezervace pokoje rezervace stolu degustace obchodni podminky podminky ochrany osobnich udaju fa",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstviuharmacku.cz": {
+  "status": "ok",
+  "ord": 205,
+  "provning": "degustace",
+  "utdrag": "titulni strana nase vina cenik vin objednavka vin degustace ve vinnem sklepe o vinarstvi prodejni mista ubytovani",
+  "provningssida": "https://www.vinarstviuharmacku.cz/degustace/",
+  "bokning": "objedn",
+  "pris": "astniku: min. 2 osob delka degustace: 1 hodina cena: 200 kc za osobu 6 vz"
+ },
+ "http://www.vinarstvisabata.cz": {
+  "status": "ok",
+  "ord": 533,
+  "provningssida": "https://vinarstvisabata.cz/vino//#degustace",
+  "provning": "ochutnavku",
+  "utdrag": "kych vin od pritlucke hory nabizime tyto degustacni balicky ochutnavku vin spojenou s prohlidkou vyrobnich prostor, kde budete zas"
+ },
+ "http://www.vinarstvistepanek.cz": {
+  "status": "ok",
+  "ord": 602,
+  "provningssida": "https://www.vinarstvistepanek.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "cni balicky vyberte si program, ktery vam nejvice chutna. degustace probihaji primo v nasem vinarstvi. 2 hodiny s vin",
+  "bokning": "objedn",
+  "pris": "chleb a vyberove syry jako idealni doprovod k vinu. 600 kc / osoba"
+ },
+ "http://www.vinarstvipritluky.cz": {
+  "status": "ok",
+  "ord": 457,
+  "provning": "ochutnavky",
+  "utdrag": "o vinarstvi.“ zazitek pro vsechny vase smysly ochutnavky vin, degustacni vecery nebo vinne parovani. prijedte a zazi",
+  "provningssida": "https://www.vinarstvipritluky.cz/degustace-vin/",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvivajbar.cz": {
+  "status": "ok",
+  "ord": 222
+ },
+ "http://www.vinarstviubilku.cz": {
+  "status": "ok",
+  "ord": 304,
+  "provning": "degustace",
+  "utdrag": "a a3⁄4ova¡ va­na ba­lkovi o vinaastva­ ubytova¡na­ degustace winebistro zasta¡vka kontakty obchodna­ podma­nky o",
+  "provningssida": "https://www.vinarstvibilkovi.cz/degustace"
+ },
+ "http://www.vinarstviviktorin.cz": {
+  "status": "ok",
+  "ord": 202,
+  "provningssida": "http://www.vinarstviviktorin.cz/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "degustace u nas ve vinarstvi pripravime pro vas volnou ochutnavku ci rizenou degustaci nasich vin. de"
+ },
+ "http://www.vinarstviukrcku.cz": {
+  "status": "ok",
+  "ord": 866,
+  "provning": "ochutnavka",
+  "utdrag": "ice vyhovuje: i zaklad degustace rizena ochutnavka osmi vzorku vin. devadesat minut s vinarem. 8 vzorku vi",
+  "provningssida": "https://vinarstviukrcku.cz/pages/degustace",
+  "bokning": "rezerv",
+  "pris": "t s vinarem. 8 vzorku vin 90 minut min. 8 osob nebo 3 200 kc 400 kc"
+ },
+ "http://www.vinarstvivratil.cz": {
+  "status": "ok",
+  "ord": 8
+ },
+ "http://www.vinarstviusvkrize.cz": {
+  "status": "ok",
+  "ord": 1079,
+  "provning": "degustace",
+  "utdrag": "ova¡na­ rezervace rezervace va1⁄2roba va­na va1⁄2roba va­na degustace degustace firemna­ akce firemna­ akce tipy na va1⁄2let tipy",
+  "provningssida": "https://vinarstviusvkrize.cz/nabidky/rizena-degustace-prusanky-nechory",
+  "bokning": "rezerv"
+ },
+ "http://www.vinarstvivladimirtetur.cz": {
+  "status": "ok",
+  "ord": 432,
+  "provning": "ochutnavkova",
+  "utdrag": "ce o zpracovani osobnich udaju (gdpr) ochutnavkova vinoteka a firemni prodejna vladimir tetur",
+  "provningssida": "https://www.vinarstvivladimirtetur.cz/degustace",
+  "pris": "zena degustace a obcerstveni. cena je za celou skupinu, od 4 500 kc . vyberte variant",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstvimosi.cz/": {
+  "status": "ok",
+  "ord": 616,
+  "provningssida": "http://vinarstvimosi.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "ebook instagram degustace home degustace",
+  "pris": "rku vina z nasi produkce doba degustace : max.1,5 hod. cena 380 kc / osoba"
+ },
+ "http://www.vinarstvinesporovi.cz": {
+  "status": "ok",
+  "ord": 661,
+  "provning": "ochutnavka",
+  "utdrag": "inarske ulicky, kde se sklep nachazi. neni nic lepsiho, nez ochutnavka vynikajicich vin, ktere muzete kostovat na terase u sklep"
+ },
+ "http://www.vinarstvizpodpalavi.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vineaznojmo.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvivalka.cz": {
+  "status": "ok",
+  "ord": 896,
+  "provning": "degustace",
+  "utdrag": "t vice s vinem na dvore i ve sklepe degustace s vinarem zazijete neopakovatelnou atmosferu vinarske",
+  "provningssida": "https://vinarstvivalka.cz/zazitky/degustace/",
+  "bokning": "objedn",
+  "pris": "+ prohlidku vinarstvi cena 5 850 kc 10 osob v cene,"
+ },
+ "http://www.vinarstviusamsonu.cz": {
+  "status": "ok",
+  "ord": 2035,
+  "provningssida": "https://www.vinarstviusamsonu.cz/sluzby/rizena-degustace/",
+  "provning": "degustace",
+  "utdrag": "rizena degustace | vinarstvi samson rizena degustace – vinarstvi samso"
+ },
+ "http://www.vineco.cz": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.vinarstvivymola.cz": {
+  "status": "ok",
+  "ord": 210,
+  "provning": "ochutnavky",
+  "utdrag": "technologickou halu a dalsi kvelbeny sklep, urceny take pro ochutnavky. v roce 2017 jsme nad sklepnim hospodarstvim zridili ubytov",
+  "provningssida": "http://www.vinarstvivymola.cz/degustace/"
+ },
+ "http://www.vinarstvivrba.cz": {
+  "status": "ok",
+  "ord": 209,
+  "provningssida": "https://www.vinarstvivrba.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace | vinarstvi vrba mutenice",
+  "pris": "minimalni pocet osob: 6 cena: 400 kc/osoba mam zaj",
+  "bokning": "objedn"
+ },
+ "http://www.vinarstviziska.cz": {
+  "status": "ok",
+  "ord": 568,
+  "provningssida": "https://www.vinarstviziska.cz/degustace/",
+  "provning": "ochutnavky",
+  "utdrag": "degustace zahrnuje prohlidku sklipku, archivu vin a samotne ochutnavky, ktera je vedena sklepmistrem. v ramci degustace je pro vas",
+  "bokning": "objedn"
+ },
+ "http://www.viniblat.cz": {
+  "status": "ok",
+  "ord": 526
+ },
+ "http://www.vinarstvisovis.cz": {
+  "status": "ok",
+  "ord": 1222
+ },
+ "http://www.vinice-hnanice.cz": {
+  "status": "ok",
+  "ord": 587
+ },
+ "http://www.vinnagalerie.cz": {
+  "status": "ok",
+  "ord": 965,
+  "provningssida": "https://www.vinnagalerie.cz/degustace-vystavy",
+  "provning": "degustace",
+  "utdrag": "degustace & vystavy"
+ },
+ "http://www.vinnesklepyzapletal.cz": {
+  "status": "ok",
+  "ord": 1056,
+  "provningssida": "https://vinozapletal.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "420 606 715 417 degustace s prohlidkou naseho vinarstvi",
+  "bokning": "rezerv",
+  "pris": "prohlidka sklepa syr a pecivo 90 min od 8 osob 390 kc za osobu"
+ },
+ "http://www.vinnysklep.cz24.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstvivolarik.cz": {
+  "status": "ok",
+  "ord": 459,
+  "provning": "wine tasting",
+  "utdrag": "about winery wine tasting sales point contact e‐shop cs en czk €",
+  "provningssida": "https://www.vinarstvivolarik.cz/en/wine-tasting/"
+ },
+ "http://www.vinny-sklep.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vino-fabicovic.eu/": {
+  "status": "ok",
+  "ord": 226,
+  "provningssida": "https://www.vinarstviondras.cz/degustace-2/",
+  "provning": "degustace",
+  "utdrag": "ane vzorky nasich vin v prijemne atmosfere jizni moravy. degustace poradame kdykoliv po predchozi telefonicke domluve . reze",
+  "bokning": "rezerv",
+  "pris": "vin degustacni sousto ( pecivo, syr ) delka cca 1 hodina 400 kc / osoba velka deg"
+ },
+ "http://www.vinarstvivykoukal.cz": {
+  "status": "ok",
+  "ord": 917
+ },
+ "http://www.vino-habrina.cz": {
+  "status": "ok",
+  "ord": 48
+ },
+ "http://www.vino-herzan.cz": {
+  "status": "ok",
+  "ord": 264
+ },
+ "http://www.vinnysklep.stavbypalka.cz": {
+  "status": "ok",
+  "ord": 37
+ },
+ "http://www.vino-masarik.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vino-brazdova.cz": {
+  "status": "ok",
+  "ord": 574,
+  "provning": "ochutnavky",
+  "utdrag": "programu. degustace se porada nejmene pro 6.osob. soucasti ochutnavky je pecivo a syr na neutralizaci chuti. doba trvani cca 1 ho",
+  "provningssida": "https://www.vino-brazdova.cz:443/index.php/degustace",
+  "pris": "kazdou hodinu prodlouzeni/ neomezene degustace se pripocte 50 kc/osobu. volejte: +4",
+  "bokning": "objedn"
+ },
+ "http://www.vino-husak.cz": {
+  "status": "ok",
+  "ord": 401
+ },
+ "http://www.vinja.cz": {
+  "status": "ok",
+  "ord": 300
+ },
+ "http://www.vinium.cz": {
+  "status": "ok",
+  "ord": 1535,
+  "provning": "ochutnavkou",
+  "utdrag": "petra pospichalova „velmi prijemny vecer s ochutnavkou kvalitnich moravskych archivnich vim velice prijemna pruvod",
+  "provningssida": "https://vinium.cz/obchod/degustace/"
+ },
+ "http://www.vincoop.cz": {
+  "status": "ok",
+  "ord": 321
+ },
+ "http://www.vino-podivin.cz/": {
+  "status": "ok",
+  "ord": 119,
+  "provningssida": "http://www.vino-podivin.cz/vybaveni.htm",
+  "provning": "degustace",
+  "utdrag": ": +420 606 730 291 d egustace degustace probihaji ve vinnem sklepe v podivine v patek nebo sob",
+  "bokning": "rezerv"
+ },
+ "http://www.vino-nikolsburg.cz": {
+  "status": "ok",
+  "ord": 1390
+ },
+ "http://www.vinnydvuruvaly.cz": {
+  "status": "ok",
+  "ord": 368,
+  "provningssida": "https://www.vinnydvuruvaly.cz/degustace/",
+  "provning": "ochutnavky",
+  "utdrag": "degustace nabizime ochutnavky vin ve vinarstvi s prohlidkou provozu, rizene degustace pro",
+  "bokning": "objedn",
+  "pris": "navka predem je nutna, minimalni pocet dve osoby. 250 – 600 kc / za osobu pod"
+ },
+ "http://www.vino-palava.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vino-osicka.cz": {
+  "status": "ok",
+  "ord": 469
+ },
+ "http://www.vino-matula.cz": {
+  "status": "ok",
+  "ord": 999,
+  "provning": "degustace",
+  "utdrag": "rijte k nam. muzete „okostovat“ vina prostrednictvim rizene degustace, kterou vas provedeme osobne. kapacitne jsme schopni progra",
+  "provningssida": "https://www.vino-matula.cz/degustace/degustace-pro-8-20-osob/",
+  "pris": "pocet vzorku: 10 cena: 500 kc / osoba",
+  "bokning": "rezerv"
+ },
+ "http://www.vino-valtice-zapletal.net": {
+  "status": "ok",
+  "ord": 543,
+  "provning": "degustace",
+  "utdrag": "i zapletal roman uvod o nas degustace nase odrudy objednavka vina kontakt vice",
+  "provningssida": "https://www.vino-valtice-zapletal.net/degustace/",
+  "bokning": "rezerv",
+  "pris": "jiteli vinarstvi delka: 1 hodina cena: 1 az 6 osob 1500 kc/skupina 7 a vice os"
+ },
+ "http://www.vino-krapek.cz": {
+  "status": "ok",
+  "ord": 915
+ },
+ "http://www.vino-janas.cz": {
+  "status": "ok",
+  "ord": 2195
+ },
+ "http://www.vino-veverka.cz": {
+  "status": "ok",
+  "ord": 473
+ },
+ "http://www.vino77.cz": {
+  "status": "ok",
+  "ord": 77
+ },
+ "http://www.vino-vitis.cz": {
+  "status": "ok",
+  "ord": 197
+ },
+ "http://www.vino.nechory.cz": {
+  "status": "ok",
+  "ord": 199
+ },
+ "http://www.vinobilek.cz/": {
+  "status": "ok",
+  "ord": 187,
+  "provning": "ochutnavky",
+  "utdrag": "- rodinne moravske vinarstvi – bila a cervena vina, prodej, ochutnavky, spolecenske akce | vino bilek - rodinne moravske vinarstvi"
+ },
+ "http://www.vinoZHornacka.cz": {
+  "status": "ok",
+  "ord": 520,
+  "provningssida": "https://www.vinozhornacka.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "idkou vin, ale take nasimi vinicemi na upati bilych karpat. ochutnavku vedeme v pratelske atmosfere a podelime se o radost z vina,"
+ },
+ "http://www.vinoandrusiow.cz": {
+  "status": "ok",
+  "ord": 748,
+  "provning": "ochutnavkou",
+  "utdrag": "mpletne zajisteny servis, ktery zahrnuje prohlidku sklepa s ochutnavkou vin primo ve sklepe, rizenou degustaci pod vedenim samotneh"
+ },
+ "http://www.vinobarbora.cz": {
+  "status": "ok",
+  "ord": 352,
+  "provningssida": "https://eshop.vinobarbora.cz/sluzby/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "ratiskovice degustace u sv. barbory degustace neni jen ochutnavka. je to okamzik, kdy vino zacne vypravet. ve sklepe u",
+  "bokning": "rezerv",
+  "pris": "rozmer a podtrhuje charakter sklepa. 12 000 kc orientacni jednor"
+ },
+ "http://www.vinarstviukaplicky.cz": {
+  "status": "ok",
+  "ord": 875,
+  "provning": "degustace",
+  "utdrag": "ness kongres oslavy a svatby stellplatz rezervace ubytovani degustace retro music club masaze zazitkove koupele kola prodej vina",
+  "provningssida": "https://vinarstviukaplicky.cz/aktivity/degustace/",
+  "bokning": "rezerv",
+  "pris": "atek a sobotu. degustace vin 7+1 vzorku cena degustace: 490 kc / 1 osoba soucas"
+ },
+ "http://www.vinoblatnice.cz": {
+  "status": "ok",
+  "ord": 359,
+  "provningssida": "https://www.vinoblatnice.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "ky vina v blatnici pod svatym antoninkem. rezervace degustace vina jmeno a prijmeni e-mail",
+  "pris": "vinohradech, historii rodiny i samotne vyrobe vina. v cene 500 kc za osobu je zahrnut",
+  "bokning": "rezerv"
+ },
+ "http://www.vinoblatel.cz": {
+  "status": "ok",
+  "ord": 1057,
+  "provning": "degustace",
+  "utdrag": "ba: 10:00 - 20:00 mapa rizene degustace posezeni ve stylovem vinnem sklepe uzijte s"
+ },
+ "http://www.vinobuchtovi.cz": {
+  "status": "ok",
+  "ord": 544
+ },
+ "http://www.vinobustik.cz": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.vinobenes.cz": {
+  "status": "ok",
+  "ord": 485,
+  "provning": "ochutnavka",
+  "utdrag": "m sklepe, kde ochutnate sest vzorku vin, dle vaseho vyberu. ochutnavka je doprovazena vykladem o vzniku vinarstvi, peci o vinice,",
+  "provningssida": "https://www.vinobenes.cz/degustace/degustace-ve-vinarstvi/",
+  "bokning": "objedn"
+ },
+ "http://www.vinocejc.cz": {
+  "status": "ok",
+  "ord": 507
+ },
+ "http://www.vinoesterka.cz": {
+  "status": "ok",
+  "ord": 115
+ },
+ "http://www.vinochrastek.cz/": {
+  "status": "ok",
+  "ord": 4
+ },
+ "http://www.vino-melnik.cz": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.vinocapka.cz": {
+  "status": "ok",
+  "ord": 1020,
+  "provning": "degustace",
+  "utdrag": "storie filozofie vinice ocenana­ na¡va¡tava la terasa degustace sklep sylva¡n va­kend na podlua3⁄4a­ rok ve vinici firemn",
+  "provningssida": "https://vinocapka.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.vinocervenka.cz": {
+  "status": "ok",
+  "ord": 256,
+  "provningssida": "http://www.vinocervenka.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace | vino cervenka je vam 18 let nebo vice?",
+  "bokning": "objedn"
+ },
+ "http://www.vinohlavka.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinarstviplesingr.cz": {
+  "status": "ok",
+  "ord": 242
+ },
+ "http://www.vinohahn.cz": {
+  "status": "ok",
+  "ord": 124
+ },
+ "http://www.vinohlinecky.cz": {
+  "status": "ok",
+  "ord": 165
+ },
+ "http://www.vinohajda.webnode.cz": {
+  "status": "ok",
+  "ord": 66,
+  "provningssida": "https://vinohajda.webnode.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "ske posezeni nebo ruzne varianty degustaci - od zakladnich (ochutnavka 5 druhu vin + degustacni sousto) az po ty narocnejsi, vcet"
+ },
+ "http://www.vinofol.cz": {
+  "status": "ok",
+  "ord": 768
+ },
+ "http://www.vinohnidak.cz": {
+  "status": "ok",
+  "ord": 601,
+  "provningssida": "https://www.vinohnidak.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "skym sprezenim po vinohradech“ – radi vam zprostredkujeme ochutnavku vin s jedinecnym zazitkem spatrit vinohrady temer z konskeh"
+ },
+ "http://www.vinohradil.cz": {
+  "status": "ok",
+  "ord": 568,
+  "provningssida": "https://www.vinohradil.cz/zazitky-ve-vinarstvi/degustace.html",
+  "provning": "degustace",
+  "utdrag": "zitky akce fotogalerie kontakt e-shop f degustace ve vinarstvi ubytovani jen pro vas penzion je",
+  "bokning": "rezerv"
+ },
+ "http://www.vinofojtik.cz": {
+  "status": "ok",
+  "ord": 212,
+  "provning": "degustace",
+  "utdrag": "azi konkurovat. degustace po domluve lze objednat rizenou degustaci vin. je mozne",
+  "bokning": "objedn"
+ },
+ "http://www.vinohycl.sweb.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinohriba.cz": {
+  "status": "ok",
+  "ord": 1776,
+  "provning": "degustace",
+  "utdrag": "as otevreny dva az tri sklepy v dobe od 14:00 do 19:00 . degustace vzorku u vinare stoji jednotne 200,-kc . vina, ktera vam b",
+  "provningssida": "https://www.vinohriba.cz/ubytovani-a-degustace/",
+  "bokning": "objedn",
+  "pris": "hazi vybavena kuchynka s jidelnim stolem. cena ubytovani je 600 kc/osoba/noc."
+ },
+ "http://www.vinoflor.cz": {
+  "status": "ok",
+  "ord": 490
+ },
+ "http://www.manakovi.cz": {
+  "status": "ok",
+  "ord": 675,
+  "provningssida": "https://www.manakovi.cz/rizene-degustace",
+  "provning": "degustace",
+  "utdrag": "icky moznost objednani cimbalove muziky. rizena degustace 4 hodiny min. 10 osob degustace vina (cca 10 vzor",
+  "bokning": "objedn",
+  "pris": "ve talire kava, caj, voda konzumace rocnikovych vin 800 kc / osoba vcetne dph"
+ },
+ "http://www.vinocerny.cz": {
+  "status": "ok",
+  "ord": 566,
+  "provning": "degustace",
+  "utdrag": "n. nase vina ziskavaji pravidelna oceneni. vstupte objednat degustace poskytujeme rizenou degustaci, prohlidky vyrobnich a archiv",
+  "provningssida": "https://vinocerny.cz/degustace/",
+  "bokning": "objedn",
+  "pris": "e 4 vzorku cena na osobu 4x privlastkove vino – pozdni sber 150 kc degustace 6 vzorku"
+ },
+ "http://www.vinokadrnka.cz": {
+  "status": "ok",
+  "ord": 1840,
+  "provning": "ochutnavky",
+  "utdrag": "ete koupit nase vina. na rade z nich poradame i degustace, ochutnavky. tesime se na vas. kadrnka family"
+ },
+ "http://www.vinarstvibaraque.cz": {
+  "status": "ok",
+  "ord": 749,
+  "provningssida": "https://vinarstvibaraque.cz/nezarazene-cs/1319/",
+  "provning": "degustace",
+  "utdrag": "cerna hodinka aneb opravdu slepa degustace 24. listopadu | vinarstvi baraque"
+ },
+ "http://www.vinoklimes.cz": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.vinodrapela.cz": {
+  "status": "ok",
+  "ord": 441,
+  "provningssida": "https://vinodrapela.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace – vino drapela",
+  "pris": "ci uzene, klobasky, uzeniny, syr, chleb, voda cena za osobu 380 kc 480 kc od 600 kc"
+ },
+ "http://www.vinoilcik.cz/": {
+  "status": "ok",
+  "ord": 106,
+  "provningssida": "https://www.vinoilcik.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace"
+ },
+ "http://www.vinokolaja.cz": {
+  "status": "ok",
+  "ord": 181
+ },
+ "http://www.vinokurka.cz": {
+  "status": "ok",
+  "ord": 444
+ },
+ "http://www.vinokriz.cz": {
+  "status": "ok",
+  "ord": 161
+ },
+ "http://www.vinobotur.cz": {
+  "status": "ok",
+  "ord": 820,
+  "provning": "ochutnavka",
+  "utdrag": "sortiment vin ochutnavka",
+  "provningssida": "https://www.vinobotur.cz/degustace-vina-jizni-morava/",
+  "bokning": "objedn"
+ },
+ "http://www.vinoklima.cz": {
+  "status": "ok",
+  "ord": 464,
+  "provningssida": "https://vinoklima.cz/rizena-degustace/",
+  "provning": "degustace",
+  "utdrag": "rizena degustace - vino klima"
+ },
+ "http://www.vinojancura.cz": {
+  "status": "ok",
+  "ord": 1640,
+  "provningssida": "https://vinojancura.cz/content/29-degustace",
+  "provning": "degustace",
+  "utdrag": "nase prodejny degustace vin v kudlovicich prijedte poznat nase rodinne vinarstvi"
+ },
+ "http://www.vino-sklipek.cz": {
+  "status": "ok",
+  "ord": 621,
+  "provning": "ochutnavka",
+  "utdrag": "vrene sklepy 1. kvetna 2027 - prehlidka neoveskych vin & ochutnavka vin cabernet moravia 8. kvetna 2027 - moravska v ruzovem",
+  "provningssida": "https://vino-sklipek.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "http://www.vinojarmila.cz": {
+  "status": "ok",
+  "ord": 363,
+  "provningssida": "https://www.vinojarmila.cz/cs/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "yz vam budeme moct predstavit nase vina. proto vas zveme na ochutnavku vin do prostor nasi vinoteky v sidle naseho vinarstvi. je",
+  "bokning": "objedn"
+ },
+ "http://www.vinomarada.cz": {
+  "status": "ok",
+  "ord": 296
+ },
+ "http://www.vinokubik.cz": {
+  "status": "ok",
+  "ord": 166
+ },
+ "http://www.vinokosulic.cz": {
+  "status": "ok",
+  "ord": 1247,
+  "provning": "ochutnavku",
+  "utdrag": "chcete posedet nad sklenickou dobreho vina? zveme vas na ochutnavku fortifikovanych i klasickych vin s posezenim ve vinnem skli",
+  "pris": "ni u vina cena programu 860 kc / 1 osoba (7 hodin)"
+ },
+ "http://www.vinomartinek.cz": {
+  "status": "ok",
+  "ord": 369,
+  "provning": "degustace",
+  "utdrag": "v petrove – plzich. rezervace degustace +420 736 111 560 kontakt",
+  "provningssida": "http://www.vinomartinek.cz/cz/degustace",
+  "bokning": "rezerv"
+ },
+ "http://www.vinohrady-sadek.cz": {
+  "status": "ok",
+  "ord": 456
+ },
+ "http://www.vinohruska.cz": {
+  "status": "ok",
+  "ord": 1708,
+  "provning": "degustace",
+  "utdrag": "prodejny zdarma stejne ceny jako na e-shopu pravidelne degustace zobrazit vsechny prodejny stante se",
+  "provningssida": "https://www.vinohruska.cz/e-shop/degustace-kurzy-o-vine",
+  "bokning": "objedn"
+ },
+ "http://www.vinoperina.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinomachacek.cz": {
+  "status": "ok",
+  "ord": 138
+ },
+ "http://www.vinomezisklepy.cz": {
+  "status": "ok",
+  "ord": 534,
+  "provningssida": "https://www.mezisklepy.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace | vino mezi sklepy"
+ },
+ "http://www.vinonaprava.cz": {
+  "status": "ok",
+  "ord": 731,
+  "provningssida": "http://www.vinonaprava.cz/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "sem vinarstvi, jednotlivych vinech i miste, kde je tvorime. ochutnavku muzeme doplnit drobnym obcerstvenim a prizpusobit ji vasim",
+  "bokning": "objedn"
+ },
+ "http://www.vinorichard.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinoricica.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinorakvice.cz": {
+  "status": "ok",
+  "ord": 819
+ },
+ "http://www.vinohort.cz": {
+  "status": "ok",
+  "ord": 389,
+  "provning": "ochutnavka",
+  "utdrag": "chutname znojmo 2027 od 17 do 21 hodin pochuzkova ochutnavka vinaru voc znojmo a skvela gastronomie cti vice deg",
+  "provningssida": "https://vinohort.cz/degustace",
+  "bokning": "rezerv",
+  "pris": "ni voda, ) konzumace vin po dobu 4 hodin. 1000 kc / osoba (zaloha 200"
+ },
+ "http://www.vinoplacek.cz": {
+  "status": "ok",
+  "ord": 745,
+  "provningssida": "https://www.vinoplacek.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "alendar akci - degustaci 2024 vinarstvi jan placek 2.3. – ochutnavka vin sokolovna moravske branice 7.3. – rizena degustace ve"
+ },
+ "http://www.vinoradocha.cz": {
+  "status": "ok",
+  "ord": 343,
+  "provning": "ochutnavku",
+  "utdrag": "mo u nas ve vinarstvi? prijedte za nami a uzijte si rizenou ochutnavku vina v nasi degustacni mistnosti, ze ktere mate cejkovice j",
+  "provningssida": "https://www.vinoradocha.cz/degustace/b4",
+  "pris": "chutiny minimalni pocet osob 8 (jinak dle dohody) cena: 500 kc/osoba celovecer"
+ },
+ "http://www.vinopristal.cz": {
+  "status": "ok",
+  "ord": 567,
+  "provning": "degustace",
+  "utdrag": "vyber vina degustace - rezervace terminu zavolat do vinarstvi",
+  "provningssida": "https://www.vinopristal.cz/degustace-vina-ze-znojma",
+  "bokning": "rezerv"
+ },
+ "http://www.vinokarlik.cz": {
+  "status": "ok",
+  "ord": 638,
+  "provningssida": "https://vinokarlik.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "a celou skupinu degustace mini 1 500 kc pro celou skupinu ochutnavka 4 lahvi ruznych druhu vin voda degustace rizena profesi",
+  "pris": "eho posezeni ve sklepe cena za celou skupinu degustace mini 1 500 kc pro celou skupinu"
+ },
+ "http://www.vinosojak.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinosedlacek.cz": {
+  "status": "ok",
+  "ord": 394,
+  "provning": "ochutnavky",
+  "utdrag": "ani je 8 luzek. vase akce ve vinarstvi degustace, ochutnavky vin, oslavy, pratelska setkani. vino",
+  "provningssida": "https://www.vinosedlacek.cz/vinny-sklep",
+  "pris": "ozno zakoupit prijdte posedet cena posezeni 1500 kc /os (cena plati od"
+ },
+ "http://www.vinokutnahora.cz": {
+  "status": "ok",
+  "ord": 756,
+  "provningssida": "https://vinokutnahora.cz/degustace",
+  "provning": "ochutnavkovy",
+  "utdrag": "ce i klidne posezeni u sklenicky v historickych prostorech. ochutnavkovy stanek (vinice pod barborou) tohle je nase srdcovka. degu",
+  "bokning": "rezerv"
+ },
+ "http://www.vinostraka.cz": {
+  "status": "ok",
+  "ord": 363
+ },
+ "http://www.vinoolbramovice.cz": {
+  "status": "ok",
+  "ord": 552,
+  "provning": "ochutnavky",
+  "utdrag": "treba proto, ze krome ochutnavky vin a prijemneho posezeni seznamime hosty s provozem a s te"
+ },
+ "http://www.vinospolmutenice.cz": {
+  "status": "ok",
+  "ord": 461
+ },
+ "http://www.vinopolehna.cz": {
+  "status": "ok",
+  "ord": 363,
+  "provningssida": "https://www.vinopolehna.cz/degustace/",
+  "provning": "ochutnavky",
+  "utdrag": "sklepu do blatnice k vinarovi. cech blatnickych vinaru ochutnavky naseho vina s posezenim a obcerstvenim zajistuje moje sestr"
+ },
+ "http://www.vinostavek.cz": {
+  "status": "ok",
+  "ord": 238
+ },
+ "http://www.vinostankovi.cz": {
+  "status": "ok",
+  "ord": 52,
+  "provningssida": "https://www.vinostankovi.cz/portfolio/",
+  "provning": "ochutnavky",
+  "utdrag": "ochutnavky vin - rizene degustace nabizime posezeni v prijemne a",
+  "bokning": "objedn",
+  "pris": "n kava, caj, voda doba: max. 2 hod pocet osob: 4 - 20 cena: 250 kc / osoba"
+ },
+ "http://www.vinosvoboda.cz/": {
+  "status": "ok",
+  "ord": 311,
+  "provning": "degustace",
+  "utdrag": "sich vin i jejich zakoupeni. pravidelne zde poradame rizene degustace a poskytujeme take moznost soukromych akci a oslav. kapacit",
+  "provningssida": "https://www.vinosvoboda.cz/degustace",
+  "pris": "aci degustace pro 4 - 25 osob trvani 2 hodiny cena 450 kc /osoba v cene:",
+  "bokning": "objedn"
+ },
+ "http://www.vinosykora.cz": {
+  "status": "ok",
+  "ord": 700,
+  "provningssida": "https://www.vinosykora.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "abizi. co vas bude cekat? doprovodny vyklad od vinare ochutnavka 8 ks vybranych lahvovych vin (vina se meni dle aktualni na",
+  "bokning": "rezerv",
+  "pris": "o postu ucastniku je cena stanovena dohodou, minimalne vsak 3.000 kc."
+ },
+ "http://www.vinouricar.cz": {
+  "status": "ok",
+  "ord": 590,
+  "provningssida": "https://www.vinouricar.cz/cz/degustace",
+  "provning": "ochutnavky",
+  "utdrag": "prostory pro degustaci ochutnavky nasich vin provadime v maximalni delce 1 - 1,5hod - dle m"
+ },
+ "http://www.vinovaladia.cz": {
+  "status": "ok",
+  "ord": 333,
+  "provningssida": "https://www.vinovaladia.cz/degustace.html",
+  "provning": "degustace",
+  "utdrag": "aa­zena© degustace v perna© | va­no valadia paeja­t na obsah menu vinaastva­"
+ },
+ "http://www.vinoprokes.cz": {
+  "status": "ok",
+  "ord": 349
+ },
+ "http://www.vinotichy.cz": {
+  "status": "ok",
+  "ord": 429,
+  "provningssida": "http://www.vinotichy.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace | vino tichy"
+ },
+ "http://www.vinomikulov.cz": {
+  "status": "ok",
+  "ord": 60
+ },
+ "http://www.vinovlnka.cz": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinoveverka.cz": {
+  "status": "ok",
+  "ord": 572
+ },
+ "http://www.vinoskrasek.cz": {
+  "status": "ok",
+  "ord": 1135
+ },
+ "http://www.vinovasicek.cz": {
+  "status": "ok",
+  "ord": 317
+ },
+ "http://www.vinozborovsky.cz": {
+  "status": "ok",
+  "ord": 137
+ },
+ "http://www.vinozidek.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinozamecnik.cz": {
+  "status": "ok",
+  "ord": 1866
+ },
+ "http://www.vinozimolka.cz": {
+  "status": "ok",
+  "ord": 461,
+  "provning": "degustace",
+  "utdrag": "paeskoait na obsah avod vinaastva­ sklep a degustace ubytova¡na­ katalog va­n fotogalerie kontakt e-shop",
+  "provningssida": "https://www.vinozimolka.cz/sklep-a-degustace/",
+  "bokning": "rezerv"
+ },
+ "http://www.vinovyskocil.cz": {
+  "status": "ok",
+  "ord": 399
+ },
+ "http://www.vinozemanek.cz": {
+  "status": "ok",
+  "ord": 761,
+  "provning": "ochutnavky",
+  "utdrag": "icti vinari si vas dovoluji pozvat na dalsi rocnik nejvetsi ochutnavky vin ze sklepa do sklepa – 1. 4. vice informaci"
+ },
+ "http://www.vinoztvrdonic.cz": {
+  "status": "ok",
+  "ord": 288
+ },
+ "http://www.vinumcelebratum.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinotour.cz": {
+  "status": "ok",
+  "ord": 187
+ },
+ "http://www.vitismoravia.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinozlomekvavra.cz": {
+  "status": "ok",
+  "ord": 468,
+  "provning": "degustace",
+  "utdrag": "e nase vina objednejte si degustaci vin vsechny degustace akce ve vinarstvi udelejte si cas",
+  "provningssida": "https://www.vinozlomekvavra.cz/degustace/",
+  "pris": "vocem. max. 4 hodiny skupina do 20 osob 10 vzorku 750 kc / osoba det",
+  "bokning": "objedn"
+ },
+ "http://www.vsvpenzion.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinozurek.cz": {
+  "status": "ok",
+  "ord": 1254,
+  "provningssida": "https://www.vinozurek.cz/degustace.htm",
+  "provning": "ochutnavky",
+  "utdrag": "degustace degustace po cely rok delame ochutnavky nasich vin ve vinotekach, na firemnich a festivalovych akci"
+ },
+ "http://www.vinozhovoran.cz": {
+  "status": "ok",
+  "ord": 430
+ },
+ "http://www.vinozvelkychpavlovic.cz/vinarstvi-vlastimil-radek": {
+  "status": "ok",
+  "ord": 294,
+  "provning": "ochutnavky",
+  "utdrag": "znost posezeni - pro 50 osob nabidka rizene degustace a ochutnavky ano exkurze do vlastnich vinic ano pripojene ob"
+ },
+ "http://www.vinumbonum.cz": {
+  "status": "ok",
+  "ord": 248
+ },
+ "http://www.winery.webnode.cz": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vsmarsovice.cz": {
+  "status": "ok",
+  "ord": 316
+ },
+ "http://www.vinozkobyli.cz": {
+  "status": "ok",
+  "ord": 813
+ },
+ "http://www.waldberg.cz": {
+  "status": "ok",
+  "ord": 619
+ },
+ "http://www.winberg-mikulov.cz": {
+  "status": "ok",
+  "ord": 472,
+  "provning": "degustace",
+  "utdrag": "evrit e-shop degustace a zazitky primo v nasem arealu",
+  "provningssida": "https://www.winberg-mikulov.cz/degustace-a-zazitky",
+  "bokning": "objedn"
+ },
+ "http://www.wineherko.cz": {
+  "status": "ok",
+  "ord": 515
+ },
+ "http://www.zavalama.cz": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinummoravicum.cz": {
+  "status": "ok",
+  "ord": 624,
+  "provningssida": "https://www.vinummoravicum.cz/rizene-degustace.html",
+  "provning": "degustace",
+  "utdrag": "e-shop oceneni galerie zpravy degustace partneri ------------------- selektor vin"
+ },
+ "http://www.zemcejk.cz": {
+  "status": "ok",
+  "ord": 656,
+  "provning": "ochutnavka",
+  "utdrag": "sluzby produkty vino ovoce sluzby ochutnavka vin ubytovani ochutnejte nase sekty pro a",
+  "provningssida": "http://www.zemcejk.cz/ochutnavka-vin.html",
+  "bokning": "objedn"
+ },
+ "http://www.zivahora.cz/": {
+  "status": "ok",
+  "ord": 368
+ },
+ "http://www.zamecekmikulov.cz": {
+  "status": "ok",
+  "ord": 536
+ },
+ "https://bioboretice.cz/": {
+  "status": "ok",
+  "ord": 1479,
+  "provning": "degustace",
+  "utdrag": "ding ve vinarstvi skoleni a firemni setkani degustace a vinarske programy firemni darky a vino pro partne",
+  "provningssida": "https://www.bioboretice.cz/degustace-a-vinarske-programy",
+  "bokning": "objedn"
+ },
+ "http://www.yaxi.cz": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.zborovsky.cz": {
+  "status": "ok",
+  "ord": 558,
+  "provningssida": "https://www.zborovsky.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "aci vas provede osobne jeden z majitelu vinarstvi. rizena degustace 8 vzorku lahvovych vin. cena: 380 kc/os. minimalni celk",
+  "bokning": "objedn",
+  "pris": "narstvi. rizena degustace 8 vzorku lahvovych vin. cena: 380 kc/os. minimalni cel"
+ },
+ "http://www.vydarely-holomac.cz": {
+  "status": "ok",
+  "ord": 239,
+  "provning": "degustace",
+  "utdrag": "ve karte uvod o nas nase vina ubytovani zazitky a degustace vase akce kontakt uvod o nas nase vin",
+  "provningssida": "https://www.vydarely-holomac.cz/zazitky-a-degustace/"
+ },
+ "http://www.znovin.cz": {
+  "status": "ok",
+  "ord": 568
+ },
+ "https://cemanovi.cz/": {
+  "status": "ok",
+  "ord": 153,
+  "provningssida": "https://cemanovi.cz/degustace.html",
+  "provning": "degustace",
+  "utdrag": "toggle navigation doma naba­dka va­na degustace galerie o na¡s kontakt degustac"
+ },
+ "https://jaroslavosicka.cz/": {
+  "status": "ok",
+  "ord": 455
+ },
+ "https://johannw.com": {
+  "status": "ok",
+  "ord": 1019,
+  "provning": "degustace",
+  "utdrag": "zavreno, st – ct: 10 – 15 hodin, pa – so: 10 – 17 hodin degustace budou probihat pouze na objednavku na tel.: 733 532 096. na",
+  "bokning": "objedn"
+ },
+ "https://loigi.cz/": {
+  "status": "ok",
+  "ord": 564,
+  "provning": "ochutnavku",
+  "utdrag": "di, kdyz se k nam vydate osobne. pripravime pro vas rizenou ochutnavku anebo vyber nechame na vas. v letnich mesicich probihaji de"
+ },
+ "https://m.facebook.com/100767422026184/photos/a.100775362025390/108085281294398/?type=3&sfnsn=mo": {
+  "status": "andras"
+ },
+ "https://malyvinar.com/": {
+  "status": "ok",
+  "ord": 403
+ },
+ "https://budaukramaru.cz": {
+  "status": "ok",
+  "ord": 927,
+  "provning": "ochutnavku",
+  "utdrag": "degustace 450 kc/osoba a jedna se o ochutnavku cca 10-12 vzorku z naseho vinarstvi leden - u",
+  "provningssida": "https://budaukramaru.cz/o-nas#vinny-sklep",
+  "pris": "ve. degustace vina (10-12 vzorku) - 8 osob a vice 450 kc / osoba pokud",
+  "bokning": "objedn"
+ },
+ "https://napergole.cz/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://iwayini.cz": {
+  "status": "ok",
+  "ord": 507
+ },
+ "https://galiazdenek.cz/": {
+  "status": "ok",
+  "ord": 330,
+  "provning": "ochutnavky",
+  "utdrag": "vystav vin a ruznych soutezi. mimo vyse zminene akce porada ochutnavky vina pro firemni klientelu i pro soukrome skupiny. vi"
+ },
+ "https://jakubjambor.cz/": {
+  "status": "ok",
+  "ord": 566,
+  "provning": "degustace",
+  "utdrag": "/os. moa3⁄4nost paiobjedna¡na­ tepla©ho rautu 250,-/ os. degustace zarezervujte si 1,5 hodiny pod taktovkou vinaae ve sklep"
+ },
+ "https://mysince.cz/": {
+  "status": "ok",
+  "ord": 443
+ },
+ "http://www.zernosecke-vinarstvi.cz": {
+  "status": "ok",
+  "ord": 823,
+  "provning": "degustace",
+  "utdrag": "*** spolecenske akce galerie kontakty prodej vina degustace a exkurze ubytovani – penzion *** rezervace spo",
+  "provningssida": "https://www.zernosecke-vinarstvi.cz/degustace/",
+  "bokning": "rezerv"
+ },
+ "https://pragerovi-cz.webnode.cz/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://penziondiana.webnode.cz/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://sklipek-u-maradu-pavlov.weebly.com/": {
+  "status": "ok",
+  "ord": 48
+ },
+ "https://obchod.vinarskydumsedlec.cz/": {
+  "status": "ok",
+  "ord": 262,
+  "provning": "degustace",
+  "utdrag": "u vin primo z nasich vinic. v nasem sklepe poradame rizene degustace nebo si jen muzete prijit posedet primo do naseho degusta",
+  "provningssida": "https://obchod.vinarskydumsedlec.cz/degustacni-sklep/",
+  "bokning": "objedn"
+ },
+ "https://penzionuspacku-cz.webnode.cz/o-nas/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://odsvobodu.cz/": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://vinacz.cz/": {
+  "status": "ok",
+  "ord": 443
+ },
+ "https://vinarsky-dum-dominant.cz/": {
+  "status": "ok",
+  "ord": 234
+ },
+ "https://vinarstvi-salsa.cz": {
+  "status": "ok",
+  "ord": 935
+ },
+ "http://www.vinosusky.cz": {
+  "status": "ok",
+  "ord": 606
+ },
+ "http://www.zas-me.cz": {
+  "status": "ok",
+  "ord": 1738
+ },
+ "https://udvouzvirat.cz/": {
+  "status": "ok",
+  "ord": 51
+ },
+ "https://vinarstvi-vankovi.webnode.cz/": {
+  "status": "ok",
+  "ord": 469
+ },
+ "http://www.vinoskrobak.cz": {
+  "status": "ok",
+  "ord": 841
+ },
+ "https://vinarstviehrlich.cz/#": {
+  "status": "ok",
+  "ord": 382,
+  "provning": "ochutnavky",
+  "utdrag": "ka vina ochutnejte nase vino degustace pripravujeme komorni ochutnavky s rizenou degustaci nasich vin pro mensi skupiny. setkani p",
+  "bokning": "rezerv"
+ },
+ "https://vinarstvifridrich.cz/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://szp.mendelu.cz/o-nas/26431-cinnosti": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://vinarstvimarekkorab.cz/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://vinarstviblazek.cz": {
+  "status": "ok",
+  "ord": 140,
+  "provningssida": "https://vinarstviblazek.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "c/osoba cokoliv si vzpomenete ochutnavka vin z vlastni produkce primo ve vinnem sklepe. rodinne os",
+  "bokning": "rezerv",
+  "pris": "kontakt degustace a posezeni u vina jiz od 300 kc/osoba"
+ },
+ "https://slunnavinice.cz": {
+  "status": "ok",
+  "ord": 249
+ },
+ "https://sedlacekkurdejov.cz/": {
+  "status": "ok",
+  "ord": 184
+ },
+ "http://www.vinnysklep.penzion.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://vinarstvipres.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinarstvisebesta.cz/": {
+  "status": "ok",
+  "ord": 422,
+  "provningssida": "https://vinarstvisebesta.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "a spolecnost. rychly kost (odpoledni / zkracena degustace) idealni volba pro mensi skupiny a vyletniky, kteri se ch",
+  "pris": "minimalni pocet pro konani degustace jsou 4 osoby. cena: 350 kc / osobu vec",
+  "bokning": "objedn"
+ },
+ "https://vinny-sklipek-u-sidonie.worhot.com/": {
+  "status": "ok",
+  "ord": 1234
+ },
+ "https://vinarstvipetricek.cz/o-vinarstvi/": {
+  "status": "ok",
+  "ord": 225
+ },
+ "https://vinarstvipazderkovi.cz/": {
+  "status": "ok",
+  "ord": 1357
+ },
+ "https://vinarstvippv.cz": {
+  "status": "ok",
+  "ord": 182
+ },
+ "https://vinobarina.cz/": {
+  "status": "ok",
+  "ord": 150,
+  "provningssida": "https://vinobarina.cz/degustace",
+  "provning": "degustace",
+  "utdrag": ". na sklenicku rizena degustace doba trvani: 1 hodina bez obcerstveni pocet vzorku: 3",
+  "pris": "eni pocet vzorku: 3 - 5 minimalni pocet: osob 3 cena: 300 kc/os mam zajem"
+ },
+ "https://vinnysklepsvetlik.cz/": {
+  "status": "ok",
+  "ord": 477
+ },
+ "https://vino-dvoran.webnode.cz": {
+  "status": "ok",
+  "ord": 235
+ },
+ "https://vinolipa.cz/": {
+  "status": "ok",
+  "ord": 519,
+  "provning": "degustace",
+  "utdrag": "vzdy zazivnejsi, veselejsi, zajimavejsi.... rezervovat degustace a akce ve vinarstvi degustace a ruzne spolecenske, firemni",
+  "provningssida": "https://vinolipa.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "https://vinarstvi-stapleton.eu": {
+  "status": "ok",
+  "ord": 189,
+  "provning": "ochutnavka",
+  "utdrag": "patri k tem nejlepsim na ceske gastro scene. i diky nim je ochutnavka vina tim pravym zazitkem a potechou pro vsechny smysly. nas",
+  "provningssida": "https://vinarstvi-stapleton.eu/degustace-a-firemni-akce/",
+  "bokning": "objedn",
+  "pris": "plnene vypravenim o historii a zvlastnostech teto odrudy. 490 kc za osobu pridat"
+ },
+ "https://vinopostolka.cz/": {
+  "status": "ok",
+  "ord": 369,
+  "provning": "degustace",
+  "utdrag": "o nas nase vina degustace ubytovani kontakt facebook instag",
+  "provningssida": "https://vinopostolka.cz/vracov-degustace-vino-rodinne-vinarstvi/"
+ },
+ "https://vino-mecl.cz/": {
+  "status": "ok",
+  "ord": 792
+ },
+ "https://vinarstvidolezal.cz": {
+  "status": "ok",
+  "ord": 767,
+  "provning": "ochutnavku",
+  "utdrag": "e vsechny milovniky dobreho vina k prijemnemu posezeni a na ochutnavku vina. galerie galerie navstivte nas poptavka poptav",
+  "provningssida": "https://vinarstvidolezal.cz/poptavkovy-formular/",
+  "bokning": "rezerv"
+ },
+ "https://vinounetice.cz/": {
+  "status": "ok",
+  "ord": 52
+ },
+ "https://vinarstvimatak.cz/": {
+  "status": "ok",
+  "ord": 846
+ },
+ "https://vinarstvidofek.cz/": {
+  "status": "ok",
+  "ord": 428
+ },
+ "https://www.bidule.cz/": {
+  "status": "ok",
+  "ord": 443
+ },
+ "https://www.bilejkocour.cz/": {
+  "status": "ok",
+  "ord": 319
+ },
+ "https://www.bio-produkty.cz/index.php/cs/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bojanovskebudy.cz/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.adamevino.cz/": {
+  "status": "ok",
+  "ord": 108
+ },
+ "https://www.ceske-vinarstvi.cz/": {
+  "status": "ok",
+  "ord": 170
+ },
+ "https://www.chateaubzenec.cz/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.arcibiskupskevino.cz/": {
+  "status": "ok",
+  "ord": 1406,
+  "provningssida": "https://www.arcibiskupskevino.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "bidneme jedinecne zazemi v jednom z nasich salonku, poutave degustace i pripadny doprovodny program. sverte svou duveru do rukou",
+  "bokning": "objedn"
+ },
+ "https://www.cejkapenzion.cz/": {
+  "status": "ok",
+  "ord": 506
+ },
+ "https://vinohanus.cz": {
+  "status": "ok",
+  "ord": 1325
+ },
+ "https://www.fabig.cz/": {
+  "status": "ok",
+  "ord": 186
+ },
+ "https://www.facebook.com/SklepGrufik": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Vinný-skl%C3%ADpek-Vážany-1504409776457188/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/VinoTomasLuza.cz": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/dostalvinarstvi.cz": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/pages/category/Winery-Vineyard/Vinařstv%C3%AD-Jaroslav-Spěvák-1668179650081407/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61552393605905": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/prostesklep": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/rodinne.vinarstvi.ilcikovi/mentions?locale=cs_CZ": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/smejkalwine": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinocichra": {
+  "status": "andras"
+ },
+ "https://oliveamikulov.cz": {
+  "status": "ok",
+  "ord": 404
+ },
+ "https://www.galavinarstvi.cz/": {
+  "status": "ok",
+  "ord": 550
+ },
+ "https://www.formanvinarstvi.cz": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://www.dohnalkovo.cz/": {
+  "status": "ok",
+  "ord": 331,
+  "provningssida": "https://www.dohnalkovo.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "e a teple kuchyne s kompletni nabidkou vin. pripravime vam ochutnavku v tradicnich sklepnich prostorech u nas v podzemi. provede",
+  "pris": "nem domaci pastika prkynko se syry a uzeninami cena 850 kc/osoba (vice jak 10"
+ },
+ "https://www.gotberg.cz/": {
+  "status": "ok",
+  "ord": 1785,
+  "provning": "wine tasting",
+  "utdrag": "hours; during the main season, we are open every day. wine tasting at gotberg winery wine tasting at your own place you are",
+  "provningssida": "https://gotberg.cz/en/#s-form-degustace"
+ },
+ "https://www.habanskesklepy.cz/": {
+  "status": "ok",
+  "ord": 627,
+  "provning": "degustace",
+  "utdrag": "na sitich facebook instagram linkedin youtube degustace a prohlidky firemni akce a oslavy co se u nas deje na",
+  "provningssida": "https://www.habanskesklepy.cz/degustace-a-prohlidky/"
+ },
+ "https://www.dogindock.cz/": {
+  "status": "ok",
+  "ord": 546
+ },
+ "https://www.hradecanka.cz/": {
+  "status": "ok",
+  "ord": 827,
+  "provning": "ochutnavky",
+  "utdrag": "vyletu do krkonos pridali? pripravime vam degustacni menu, ochutnavky vin z tech nejlepsich vinic italie, francie, ceska i sloven"
+ },
+ "https://www.geltschberg.com/": {
+  "status": "ok",
+  "ord": 143,
+  "provningssida": "https://www.geltschberg.com/objednavka-degustace/",
+  "provning": "degustace",
+  "utdrag": "lefonni cislo * preferovane datum degustace * napiste nam termin ve tvaru dd. mm. rrrr, vice t",
+  "bokning": "rezerv"
+ },
+ "https://www.ilias.cz/": {
+  "status": "ok",
+  "ord": 783,
+  "provning": "degustation",
+  "utdrag": "ednat napriklad v prazskych podnicich restaurant alcron, la degustation boheme bourgeoise ci cafe imperial. star rodinn",
+  "bokning": "objedn"
+ },
+ "https://www.instagram.com/andulka_winery/": {
+  "status": "andras"
+ },
+ "https://vinarstvikana.cz/": {
+  "status": "ok",
+  "ord": 408,
+  "provning": "degustace",
+  "utdrag": "vino srdcem open menu my pribeh produktove rady degustace oblast oceneni vinarna apartmany e-shop open",
+  "provningssida": "https://vinarstvikana.cz/degustace/",
+  "pris": "octu osob, termin pote po dohode). s obcerstvenim 600 kc / osoba – ochutnavk",
+  "bokning": "objedn"
+ },
+ "https://www.herbenka.cz": {
+  "status": "ok",
+  "ord": 912
+ },
+ "https://www.gazanwinery.cz/": {
+  "status": "ok",
+  "ord": 788,
+  "provning": "ochutnavka",
+  "utdrag": "m sklepe, kde ochutnate sest vzorku vin, dle vaseho vyberu. ochutnavka je doprovazena vykladem o vzniku vinarstvi, peci o vinice,",
+  "provningssida": "https://www.gazanwinery.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "https://www.krasnahora.com/": {
+  "status": "ok",
+  "ord": 245
+ },
+ "https://www.k96winery.cz/": {
+  "status": "ok",
+  "ord": 282
+ },
+ "https://www.levindesamis.com/": {
+  "status": "ok",
+  "ord": 179,
+  "provning": "tasting",
+  "utdrag": "special. on-site tasting & cozy atmosphere relax at one of our cozy tables under gen"
+ },
+ "https://www.lobkowicz-vinarstvi.cz/": {
+  "status": "ok",
+  "ord": 1035,
+  "provning": "ochutnavky",
+  "utdrag": "si nejen vino, ale take darkove baleni. degustace ochutnavky vin, rizene degustace pro skupiny ve vinnem domecku.",
+  "provningssida": "https://www.lobkowicz-vinarstvi.cz/degustace",
+  "pris": "stace vin z rady classic delka trvani: cca 1-1,5 hod. 200 kc/osoba letni d",
+  "bokning": "objedn"
+ },
+ "https://vinosilova.cz/vinoteka-na-namesti/": {
+  "status": "ok",
+  "ord": 265
+ },
+ "https://www.bankavin.cz": {
+  "status": "ok",
+  "ord": 221,
+  "provningssida": "https://bankavin.cz/vinny-sklep/degustace-pro-klienty-ve-vinnem-sklepe/",
+  "provning": "ochutnavka",
+  "utdrag": "hlinky 106, brno turisticka ochutnavka vin cena ochutnavky: do 20 osob individualni dohoda o",
+  "bokning": "objedn"
+ },
+ "https://www.mikrosvinmikulov.cz/": {
+  "status": "ok",
+  "ord": 472,
+  "provning": "ochutnavky",
+  "utdrag": "o kopca konajici se v malebnem mestecku vrbice. degustace a ochutnavky ve vinnych sklepech, vypadajici jako... o",
+  "provningssida": "https://www.vinomapa.cz/vinarska-akce-z-kopca-do-kopca-vrbice/"
+ },
+ "https://www.mesto-kunovice.cz/slovacky%2Dsklepek/d-2502": {
+  "status": "sparrad"
+ },
+ "https://www.lobkowicz.cz/vinarstvi": {
+  "status": "ok",
+  "ord": 733,
+  "provning": "degustace",
+  "utdrag": "ocenovana vina prohlidky s degustaci prohlidky s degustaci degustace a prohlidky degustace a prohlidky historie historie program",
+  "provningssida": "https://www.lobkowicz.cz/vinarstvi#degustace-a-prohlidky"
+ },
+ "https://vinopolach.cz/": {
+  "status": "ok",
+  "ord": 912,
+  "provningssida": "https://vinopolach.cz/degustace-vin/",
+  "provning": "degustace",
+  "utdrag": "alni pocet 6 osob 1. degustacni balicek degustace vami vybranych 10 vzorku vin mensi obcerstveni (syr, chleb)",
+  "pris": "ni (syr, chleb), voda posezeni po dobu max 2 hodin * cena 300 kc/osoba"
+ },
+ "https://www.jindrovovinarstvi.cz/": {
+  "status": "ok",
+  "ord": 369,
+  "provningssida": "https://www.jindrovovinarstvi.cz/degustace",
+  "provning": "ochutnavku",
+  "utdrag": "objednejte si degustaci po dohode take radi vyrazime udelat ochutnavku za vami. romantika na vinohrade kdyz na to prijde, muzete s",
+  "bokning": "objedn"
+ },
+ "https://www.padesatosm.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dvurpodstarymahorama.cz": {
+  "status": "ok",
+  "ord": 964,
+  "provning": "ochutnavku",
+  "utdrag": "foceni – hoste byli nadseni, chvalili si vyklad i samotnou ochutnavku. 🍷✨ dekujeme celemu tymu – od kuchyne, pres servis az po o",
+  "provningssida": "https://dvurpodstarymahorama.cz/degustace/",
+  "bokning": "objedn",
+  "pris": "diny. standardni degustace 8–10 vin 500 kc na osobu ar"
+ },
+ "https://www.mkz-ltm.cz": {
+  "status": "ok",
+  "ord": 354
+ },
+ "https://www.neobycejnavina.com/": {
+  "status": "ok",
+  "ord": 263
+ },
+ "https://www.penzionubednaru.cz/": {
+  "status": "ok",
+  "ord": 706
+ },
+ "https://www.penzionavinarstvilelikovi.cz": {
+  "status": "ok",
+  "ord": 513,
+  "provning": "degustace",
+  "utdrag": "0g/osoba - syry, uzeniny + pecivo) cena: 600,- kc/osoba degustace je mozna od 10 osob. nabizime moznost degustaci ve vasich",
+  "bokning": "rezerv"
+ },
+ "https://www.pratelepavlova.cz/": {
+  "status": "ok",
+  "ord": 245,
+  "provning": "ochutnavky",
+  "utdrag": "nase vina vinarstvi ubytovani ochutnavky udalosti otviraci doba kontakt english nase vina vinarstv",
+  "provningssida": "https://www.pratelepavlova.cz/ochutnavky/",
+  "pris": "iny hostu (1 az 12 osob). cena za ochutnavku vin nepresahne 250 kc za osobu. na prani"
+ },
+ "https://www.kosut.wine/": {
+  "status": "ok",
+  "ord": 2166
+ },
+ "https://www.miqueen.cz/": {
+  "status": "ok",
+  "ord": 899,
+  "provning": "degustace",
+  "utdrag": "ka vina, kolekce miqueen mini, darkove poukazy, vouchery na degustace a unikatni program adopce vinohradu. dorucujeme po cele ces",
+  "provningssida": "https://www.miqueen.cz/degustace",
+  "pris": "udelejte vlastni vecer s prateli ci kolegy. degustace potme 790 kc za osobu nejblizsi",
+  "bokning": "rezerv"
+ },
+ "https://www.regnumvini.cz/": {
+  "status": "ok",
+  "ord": 155,
+  "provningssida": "https://www.regnumvini.cz/kurzy-a-degustace/",
+  "provning": "degustace",
+  "utdrag": "kurzy a degustace :: regnum vini"
+ },
+ "https://www.silinek.eu/": {
+  "status": "ok",
+  "ord": 692,
+  "provning": "degustace",
+  "utdrag": "724 860 176 (ubytovani penzion adam) +420 777 628 193 (degustace jirkuv sklep) silinek@silinek.eu facebook",
+  "provningssida": "https://www.silinek.eu/vinoteka",
+  "pris": "civo, voda, olivy, skvarkovka , pastika) 2 hodiny rizena - 700kc/osobu. zorg"
+ },
+ "https://www.partilia.cz/": {
+  "status": "ok",
+  "ord": 169
+ },
+ "https://www.skleepek.cz/sklipek/120-vinny-sklep-u-cermaku": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.hzvinarstvi.cz": {
+  "status": "ok",
+  "ord": 452,
+  "provningssida": "https://www.hzvinarstvi.cz/navsteva-degustace/",
+  "provning": "degustace",
+  "utdrag": "navsteva & degustace - vinarstvi hranicni zamecek"
+ },
+ "https://www.penziony.cz/brod-nad-dyji/penzion-u-hriste/": {
+  "status": "ok",
+  "ord": 544
+ },
+ "https://www.nectarlucis.cz/": {
+  "status": "ok",
+  "ord": 3340
+ },
+ "https://www.prateleubytovanivinnysklep.cz/": {
+  "status": "ok",
+  "ord": 461
+ },
+ "https://www.sklepnarozku.cz": {
+  "status": "ok",
+  "ord": 790
+ },
+ "https://www.sonberk.cz/cs/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.spalek.bio/spalek/": {
+  "status": "ok",
+  "ord": 241,
+  "provningssida": "https://www.spalek.bio/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace | vinarstvi spalek",
+  "bokning": "rezerv"
+ },
+ "https://www.spielberg.cz/": {
+  "status": "ok",
+  "ord": 497,
+  "provningssida": "https://www.spielberg.cz/degustace-a-akce/",
+  "provning": "degustace",
+  "utdrag": "degustace a akce - vinarstvi spielberg"
+ },
+ "https://www.sklepuosicku.cz/": {
+  "status": "ok",
+  "ord": 38,
+  "provningssida": "https://www.sklepuosicku.cz/obcerstveni-degustace",
+  "provning": "ochutnavka",
+  "utdrag": "rautu. vetsinou je to nejprve tepla vecere, pote nasleduje ochutnavka vin, po niz se podava studena vecere - oblozene syrovo-uzen",
+  "bokning": "objedn"
+ },
+ "https://www.tomanovsky.cz/": {
+  "status": "ok",
+  "ord": 399,
+  "provning": "degustace",
+  "utdrag": "sauvignac a hibernal. prohlednout nabidku historicke sklepy degustace a posezeni v historickych vinnych sklepech petrov – plze, p",
+  "provningssida": "https://www.tomanovsky.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "https://www.ubytovani-pod-palavou.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.podkravihorou.cz/": {
+  "status": "ok",
+  "ord": 559
+ },
+ "https://www.sklepskalak.cz/": {
+  "status": "ok",
+  "ord": 351
+ },
+ "https://www.ustarku.cz/": {
+  "status": "ok",
+  "ord": 217,
+  "provning": "ochutnavky",
+  "utdrag": "zne v utery a v patek, kdy ochutnavame vina nasich vinaru ochutnavky svatomartinskych vin mikulasska ochtnavka – humorna soute"
+ },
+ "https://www.ustipcaku.cz/": {
+  "status": "ok",
+  "ord": 524,
+  "provningssida": "https://www.ustipcaku.cz/degustace-vina-ve-sklipku-vlkos/",
+  "provning": "ochutnavka",
+  "utdrag": "inem a klasikou vyklad vinare – o vine i vyrobe ochutnavka lahvovych vin nasi produkce chleb se sadlem, syr, klo",
+  "pris": "nasi produkce chleb se sadlem, syr, klobasa 🧀🥖 400 kc / osoba · cca 1–2"
+ },
+ "https://www.repinskyvinohrad.cz": {
+  "status": "ok",
+  "ord": 703
+ },
+ "https://www.uspacira.cz/": {
+  "status": "ok",
+  "ord": 145
+ },
+ "https://www.sklepblanka.cz/cs#kontakt": {
+  "status": "ok",
+  "ord": 301,
+  "provning": "ochutnavkou",
+  "utdrag": "jste srdcem vinari? nas sklepmistr vas provede ochutnavkou nekolika vzorku jakostnich vin i pozdnich sberu a to vcetne",
+  "provningssida": "https://www.sklepblanka.cz/cs#degustace",
+  "bokning": "rezerv"
+ },
+ "https://www.sklipekuhroznu.cz": {
+  "status": "ok",
+  "ord": 186
+ },
+ "https://www.vesklepe.cz/": {
+  "status": "ok",
+  "ord": 312
+ },
+ "https://www.vican.wine/": {
+  "status": "ok",
+  "ord": 655
+ },
+ "https://www.vinaherzanovi.cz/": {
+  "status": "ok",
+  "ord": 135
+ },
+ "https://www.valtberg.cz/": {
+  "status": "ok",
+  "ord": 447
+ },
+ "https://www.varadinkovi.cz": {
+  "status": "ok",
+  "ord": 118
+ },
+ "https://www.veltlinium.cz/": {
+  "status": "ok",
+  "ord": 75
+ },
+ "https://www.velkobilovictivinari.cz/vinarstvi/seznam-clenu-a-adeptu/109-24-josef-damborsky": {
+  "status": "ok",
+  "ord": 506
+ },
+ "https://www.vinarstvi-blazek.cz/": {
+  "status": "ok",
+  "ord": 758,
+  "provning": "degustace",
+  "utdrag": "p navstivte nas vinny sklep zadruha se zajimavou historii degustace delame pro vas rizene degustace v poctu od 15 az do 40 osob",
+  "provningssida": "https://www.vinarstvi-blazek.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "https://www.valtickepodzemi.cz/#": {
+  "status": "ok",
+  "ord": 515
+ },
+ "https://www.syfany.cz": {
+  "status": "ok",
+  "ord": 209
+ },
+ "https://www.vinarstvi-leos-urbanek.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarstvi-mach.cz/": {
+  "status": "ok",
+  "ord": 791
+ },
+ "https://www.vinarstvi-manak.cz/": {
+  "status": "ok",
+  "ord": 1314,
+  "provning": "degustace",
+  "utdrag": "izenou degustaci s odbornym vykladem aa3⁄4 pro 30 osob . degustace trva kolem 3 hodin, je spojena s prohlidkou vyrobnich prost",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarstvi-skarecky.cz/": {
+  "status": "ok",
+  "ord": 1868,
+  "provning": "degustace",
+  "utdrag": "vzorka obaerstvena­ bohata¡ hostina * minima¡lna 6 osob degustace 600 ka/osoba kompletna­ cena­k degustace & hostina 1 200 k",
+  "bokning": "objedn"
+ },
+ "https://www.vinarstvi-u-nesporu.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarstvi-jestrab.cz/": {
+  "status": "ok",
+  "ord": 351,
+  "provning": "degustace",
+  "utdrag": "vice informaci o vinarstvi degustace preneseme na vas rodinnou atmosferu. vina nabiz",
+  "provningssida": "https://www.vinarstvi-jestrab.cz/degustace/",
+  "pris": "- odborny vyklad - prijemne posezeni cena: 530 kc/osoba (od 6ti osob"
+ },
+ "https://www.vinarskydvurvaltice.cz/": {
+  "status": "ok",
+  "ord": 202
+ },
+ "https://www.vinarskydum.cz/": {
+  "status": "ok",
+  "ord": 1000,
+  "provningssida": "https://www.vinarskydum.cz/degustace--sommelierstvi-a-svet-vina/",
+  "provning": "degustace",
+  "utdrag": "degustace, sommelierstvi a svet vina | vinarsky dum kopecek"
+ },
+ "https://www.vinarstvifiamoli.cz/": {
+  "status": "ok",
+  "ord": 371,
+  "provning": "degustace",
+  "utdrag": "oli vracov uvod degustace ubytovani rezervace pronajem kontakt",
+  "provningssida": "https://www.vinarstvifiamoli.cz/degustace",
+  "pris": "andle, ovoce, sladky bar. nealko, kava, caj. 1800 - 3500 kc / osoba",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarskydumznojmo.cz/": {
+  "status": "ok",
+  "ord": 1754,
+  "provning": "ochutnavka",
+  "utdrag": "az do historickeho podzemi mesta znojma. soucasti je nejen ochutnavka vin, ale take vyklad tykajici vinarskych technologii a hist",
+  "bokning": "rezerv",
+  "pris": "i je mozne absolvovat ve skupinach od 2 do 12 osob, cena je 450 kc za osobu. degustova"
+ },
+ "https://www.laurentsatov.cz": {
+  "status": "ok",
+  "ord": 632,
+  "provning": "degustace",
+  "utdrag": "lep a wellness dozvedet se vice arrow_right_alt degustace nasich vin od vinare k vam dozvedet se vice arrow_rig",
+  "provningssida": "https://www.laurentsatov.cz/degustace",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarstvihulata.cz/": {
+  "status": "ok",
+  "ord": 1075
+ },
+ "https://www.vinarstvijakubik.cz/": {
+  "status": "ok",
+  "ord": 398,
+  "provningssida": "https://www.vinarstvijakubik.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "e vino degustace degustace v nasem vinarstvi zahrnuji jak ochutnavku vin, tak odborny vyklad o vinarstvi. degustovani probiha pr",
+  "bokning": "objedn",
+  "pris": "arealu vinarstvi jakubik. doba trvani priblizne 1 hodina. 290 kc za osobu degusta"
+ },
+ "https://www.vinarstvijanca.cz/": {
+  "status": "ok",
+  "ord": 350
+ },
+ "https://www.vinarstvi-zita.cz": {
+  "status": "ok",
+  "ord": 1006,
+  "provning": "degustace",
+  "utdrag": "a moravska nova ves rezervovat domu degustace a akce akce a aktuality vina o vinarstvi kontakt",
+  "provningssida": "https://www.vinarstvi-zita.cz/degustace-a-akce.html",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarstvifabikovic.cz/": {
+  "status": "ok",
+  "ord": 234,
+  "provning": "degustace",
+  "utdrag": "uality z facebooku vinaastva­ fabikovia degustace vinaastva­ vinohrady paa­prava frankovky rosa© os"
+ },
+ "https://www.vinarstviklucov.cz": {
+  "status": "ok",
+  "ord": 1014,
+  "provning": "degustace",
+  "utdrag": "rihlasit se 🛒 rezervace degustace soukroma akce klucov vinobrani ubytovani meteo",
+  "provningssida": "https://www.vinarstviklucov.cz/udalosti-degustace/",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarstviknezihora.cz/": {
+  "status": "ok",
+  "ord": 2433,
+  "provning": "ochutnavkou",
+  "utdrag": "egustace art-n-coffee,... adventni sobota s ochutnavkou vin 🎨 umeni a 🥂 vino k sobe patri od nepameti. ve...",
+  "provningssida": "https://www.vinarstviknezihora.cz/adventni-sobota-s-ochutnavkou-vin/"
+ },
+ "https://www.vinarstvihanzel.cz": {
+  "status": "ok",
+  "ord": 604
+ },
+ "https://www.vinarstvikravihora.cz/": {
+  "status": "ok",
+  "ord": 399
+ },
+ "https://www.vinarstvikovar.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarstvikrejcirik.cz/?v=928568b84963": {
+  "status": "ok",
+  "ord": 560,
+  "provningssida": "https://www.vinarstvikrejcirik.cz/degustace-ve-sklepe/",
+  "provning": "degustace",
+  "utdrag": "a z vlastni produkce cena ubytovani degustace 459 kc /osoba prohlidka sklepnich prostor s v",
+  "pris": "produkce cena ubytovani degustace 459 kc /osoba"
+ },
+ "https://www.vinarstvimedek.cz": {
+  "status": "ok",
+  "ord": 361,
+  "provning": "ochutnavky",
+  "utdrag": "ek · 0 kc s dopravou prejit do kosiku ochutnavky z naseho sklepa do vaseho mailu co zrovna kvasi, ktera vi",
+  "provningssida": "https://www.vinarstvimedek.cz/en/wine-tastings",
+  "pris": "s jaruska's pate or a board of cold cuts and cheese 750 czk per person 2 400",
+  "bokning": "booking"
+ },
+ "https://www.vinarstvikachyna.cz/": {
+  "status": "ok",
+  "ord": 674
+ },
+ "http://www.vinarstvi-pfeffer.cz": {
+  "status": "ok",
+  "ord": 873,
+  "provning": "ochutnavkovy",
+  "utdrag": "veta moravskych vin. vyberte si, jestli chcete zazit kratky ochutnavkovy vylet nebo se vydat na poradnou cestu plnou skvelych chuti",
+  "provningssida": "https://www.vinarstvi-pfeffer.cz/degustace"
+ },
+ "https://www.vinarstvipanuzlipe.cz/": {
+  "status": "ok",
+  "ord": 797,
+  "provningssida": "https://www.vinarstvipanuzlipe.cz/blog/p-mame-novy-vinny-sklipek-vitejte",
+  "provning": "ochutnavky",
+  "utdrag": "platebni kartou. v ramci sklipku provadime take komentovane ochutnavky, a to jak pro jednotlive hosty, tak pro vetsi skupiny. rize"
+ },
+ "https://www.vinarstvipaulus.cz/": {
+  "status": "ok",
+  "ord": 850,
+  "provningssida": "https://www.vinarstvipaulus.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace vin – vinarstvi paulus | pavlov, palava | vinarstvi paulus",
+  "pris": "e pro male skupinky. 45 min 1 - 30 osob 16 vzorku 450 kc detail"
+ },
+ "http://www.vinovarmuza.cz": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinarstviplener.cz/cs/": {
+  "status": "ok",
+  "ord": 1076,
+  "provning": "degustace",
+  "utdrag": "napia¡te na¡m prosa­m e-mail a domluva­me se na terma­nu. degustace je na 90 minut, proba­ha¡ ana stoja¡kaa u tanka a suda",
+  "provningssida": "https://vinarstviplener.cz/cs/#degustace"
+ },
+ "https://www.vinarstvimelkusovi.cz/": {
+  "status": "ok",
+  "ord": 386,
+  "provning": "degustace",
+  "utdrag": "pinam. ve sklipku je moznost ubytovani, organizace rizene degustace s vykladem k jednotlivym vinum. samozrejme k dobremu vinu z"
+ },
+ "https://www.vinarstvistrapina.cz/": {
+  "status": "ok",
+  "ord": 600,
+  "provning": "degustace",
+  "utdrag": "moje objednavka dotace kontakty rizene degustace vina v pavlove rizene degustace ve vinici firem",
+  "provningssida": "https://www.vinarstvistrapina.cz/rizene-degustace-vina-v-pavlove/",
+  "bokning": "objedn",
+  "pris": "vina z radku, na ktere se prave divate. 5 nebo 8 vzorku, od 420 kc za osobu. degusta"
+ },
+ "https://www.vinarium-brno.cz": {
+  "status": "ok",
+  "ord": 659,
+  "provning": "wine tasting",
+  "utdrag": "milovnik vina je enofil, ale vinofil je takovy jako vic nas wine tasting of perk winery from miroslav foto: tomas kucera. wine tas",
+  "provningssida": "https://vinarium-brno.cz/en/wine-tasting-winery-perk/",
+  "bokning": "booking"
+ },
+ "http://www.pavelbinder.cz": {
+  "status": "ok",
+  "ord": 833,
+  "provningssida": "https://pavelbinder.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "podminky provadeni degustace zajemci o prohlidku vinarstvi spojenou s degustaci,",
+  "bokning": "objedn"
+ },
+ "https://www.vinarstvisvtomase.cz/": {
+  "status": "ok",
+  "ord": 19
+ },
+ "https://www.vinarstvilabuda.cz/": {
+  "status": "ok",
+  "ord": 322,
+  "provningssida": "https://www.vinarstvilabuda.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace - vinarstvi labuda"
+ },
+ "https://www.vinarstvihrebacka.cz": {
+  "status": "ok",
+  "ord": 513
+ },
+ "https://www.vinarstvitopolansky.cz/": {
+  "status": "ok",
+  "ord": 189,
+  "provningssida": "https://www.vinarstvitopolansky.cz/degustace/",
+  "provning": "ochutnavkou",
+  "utdrag": "cimbalovka prijemne posezeni s ochutnavkou nasich vin a poslechem cimbalove muziky. krasny stylovy mor"
+ },
+ "https://www.vinarstvizapletal.cz/": {
+  "status": "ok",
+  "ord": 1190,
+  "provning": "ochutnavka",
+  "utdrag": "ipku rizena degustace, moravska vina, ochutnavka vina, prodej vina, vino akce zveme vas na navstevu vinneh",
+  "provningssida": "https://www.vinarstvizapletal.cz/posezeni-ve-sklipku",
+  "pris": "cet 8 osob maximalni delka degustace jsou 2 hodiny cena 250 kc na osobu menu i"
+ },
+ "https://www.vinarstvizarosice.cz/": {
+  "status": "ok",
+  "ord": 188
+ },
+ "https://www.vinarstvizelivka.cz/": {
+  "status": "ok",
+  "ord": 2819,
+  "provning": "degustace",
+  "utdrag": "domluvte si neza¡vazna terma­n a program a od komorna­ degustace pro dva aa3⁄4 po firemna­ akci s vlastna­m cateringem. do",
+  "bokning": "objedn"
+ },
+ "https://www.vinaruherek.cz/": {
+  "status": "ok",
+  "ord": 649
+ },
+ "https://www.vinarstvinablatech.cz/": {
+  "status": "ok",
+  "ord": 498,
+  "provning": "ochutnavka",
+  "utdrag": "zdene musim vinarstvo velmi vychvalit! brilantne nachystana ochutnavka, velmi mily a ochotny pan vinar i pani manzelka, ktori sa n",
+  "provningssida": "https://www.vinarstvinablatech.cz/degustace/",
+  "bokning": "rezerv"
+ },
+ "https://www.sklipek-kyjov.cz/": {
+  "status": "ok",
+  "ord": 1657
+ },
+ "https://www.vinazmoravyvinazcech.cz/cs/vinari/5088507-undefined": {
+  "status": "ok",
+  "ord": 5
+ },
+ "https://vinomonarcha.cz/": {
+  "status": "ok",
+  "ord": 1469,
+  "provning": "degustace",
+  "utdrag": "nase filozofie projekt otevrena vinice prodej vin degustace historie kontakt zasady ochrany osobnich udaju za",
+  "provningssida": "https://vinomonarcha.cz/degustace/",
+  "pris": "ace vina je 120 minut cena cena za 1 osobu: 539,00 kc pro skupinu 6 osob",
+  "bokning": "rezerv"
+ },
+ "https://www.vinnesklepy.cz/": {
+  "status": "ok",
+  "ord": 131
+ },
+ "https://www.vinarstvisustovi.cz/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinarstvi-knoll.cz/sklep-pod-krizkem/": {
+  "status": "ok",
+  "ord": 380,
+  "provningssida": "https://www.vinarstvi-knoll.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "u s t a c e 490 kc/osobu ochutnavka 12 vzorku nasich vin. prurez suchymi, polosuchymi, poloslad",
+  "pris": "v a d e g u s t a c e 490 kc/osobu och"
+ },
+ "https://www.vino-hudecek.cz/": {
+  "status": "ok",
+  "ord": 354,
+  "provningssida": "https://www.vino-hudecek.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "ene a bez zbytecnych oficialit tak jak je na morave zvykem. degustace u nas neni jen o vzorcich vina, je to o setkani, pribezich",
+  "bokning": "rezerv"
+ },
+ "https://www.vino-the-ka.cz/": {
+  "status": "ok",
+  "ord": 2544,
+  "provning": "ochutnavka",
+  "utdrag": "27 28.1. cervena vina z ruznych koutu sveta (ctvrtek) - ochutnavka ruznych drsnejsich ci sametovych, barikovanych nebo ovocnyc",
+  "bokning": "rezerv",
+  "pris": "efon) a pote uhrazeni ucastnickeho poplatku. cena degustaci 580 kc. cena zahrnuj"
+ },
+ "https://www.vinarstvifabicovic.cz": {
+  "status": "ok",
+  "ord": 237,
+  "provningssida": "https://vinarstvifabicovic.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace 8 vzorkova degustace doba trvani 1-2 hod. pocet osob 6-18 pocet vzor",
+  "pris": "osob 6-18 pocet vzorku 8 k zakousnuti pecivo + syr cena 450kc/os celo"
+ },
+ "https://www.vinarstviukostela.cz": {
+  "status": "ok",
+  "ord": 803
+ },
+ "https://www.vinocibulka.cz/": {
+  "status": "ok",
+  "ord": 568,
+  "provningssida": "https://www.vinocibulka.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "a do rijna. jak poukaz objednat programy a ceny degustace vina v mikulove sklep · portz insel velka degusta",
+  "pris": "a nebo galerie, nebo soukrome na letohradku portz insel. od 395 kc za osobu. program",
+  "bokning": "objedn"
+ },
+ "https://www.vinarstvirochuz.cz/": {
+  "status": "ok",
+  "ord": 1600,
+  "provningssida": "https://www.vinarstvirochuz.cz/degustace-pro-verejnost.htm",
+  "provning": "degustace",
+  "utdrag": "degustace pro verejnost | vinarstvi rochuz"
+ },
+ "https://www.vinnahora-perna.cz": {
+  "status": "ok",
+  "ord": 1049
+ },
+ "https://www.vinofrukt.cz/": {
+  "status": "ok",
+  "ord": 168
+ },
+ "https://www.vinokomarov.cz/": {
+  "status": "ok",
+  "ord": 600,
+  "provning": "ochutnavky",
+  "utdrag": "hivni vina pouze v nasi vinarne ochutnavky vin pro jednotlivce a skupiny"
+ },
+ "https://www.vinolibal.cz/": {
+  "status": "ok",
+  "ord": 289
+ },
+ "https://www.vinolungovi.cz/": {
+  "status": "ok",
+  "ord": 100
+ },
+ "https://www.vino-ovcacik.cz/": {
+  "status": "ok",
+  "ord": 261
+ },
+ "https://www.vinomildner.cz/": {
+  "status": "ok",
+  "ord": 386
+ },
+ "http://www.vinspol.cz": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinochromecek.cz/": {
+  "status": "ok",
+  "ord": 293,
+  "provningssida": "https://www.vinochromecek.cz/-degustace-/",
+  "provning": "degustace",
+  "utdrag": "ky degustacni balik v ramci tohoto balicku probiha rizena degustace az dvanacti vzorku s vykladem vinare a naslednou neomezenou",
+  "bokning": "objedn"
+ },
+ "https://www.vinorobek.cz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinodrabek.cz": {
+  "status": "ok",
+  "ord": 550,
+  "provningssida": "https://www.vinodrabek.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "i nakupni kosik menu domu / degustace postranni panel facebook"
+ },
+ "https://www.vinosebesta.cz/": {
+  "status": "ok",
+  "ord": 940,
+  "provningssida": "https://www.vinosebesta.cz/index.php#degustace",
+  "provning": "degustace",
+  "utdrag": "vinarstvi degustace novinky ubytovani galerie e-shop kontakty",
+  "bokning": "rezerv"
+ },
+ "https://www.vinicenaskalce.cz": {
+  "status": "ok",
+  "ord": 31,
+  "provningssida": "https://www.vinicenaskalce.cz/degustace",
+  "provning": "degustace",
+  "utdrag": "domovska stranka o nas galerie degustace kontakty",
+  "bokning": "objedn"
+ },
+ "https://www.vinomerinsky.cz": {
+  "status": "ok",
+  "ord": 44
+ },
+ "https://www.vinoteka-kolin.eu/": {
+  "status": "ok",
+  "ord": 170
+ },
+ "https://www.vinotekadecin.cz": {
+  "status": "ok",
+  "ord": 182,
+  "provningssida": "https://www.vinotekadecin.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "nek: - pri zruseni 14 dni a vice pred planovanym zacatkem degustace vam bude vracena plna cena zaplacene vstupenky. - pri zruse",
+  "bokning": "rezerv"
+ },
+ "https://www.vinotekapodivin.cz/": {
+  "status": "ok",
+  "ord": 207
+ },
+ "https://www.vinoplaniny.cz/": {
+  "status": "ok",
+  "ord": 349
+ },
+ "https://www.vinnysklepuotahalu.cz/": {
+  "status": "ok",
+  "ord": 646,
+  "provning": "degustace",
+  "utdrag": "vinny sklep hustopece domu o nas degustace prehled nasich vin posezeni novinky a info ko",
+  "provningssida": "https://www.vinnysklepuotahalu.cz/degustacni-menu/",
+  "bokning": "objedn"
+ },
+ "https://www.vinum-via.cz/": {
+  "status": "ok",
+  "ord": 580,
+  "provning": "ochutnavka",
+  "utdrag": "je 80 osob. po prichodu do sklepa nasleduje vyklad vinare a ochutnavka 10 druhu vin, posezeni v cetne obcerstveni. k neomezena ko",
+  "bokning": "objedn"
+ },
+ "https://www.vslechovice.cz/": {
+  "status": "ok",
+  "ord": 278
+ },
+ "https://www.vincur.eu/": {
+  "status": "ok",
+  "ord": 173,
+  "provningssida": "https://www.vincur.eu/degustace",
+  "provning": "degustace",
+  "utdrag": "degustace search this site embedded files skip to main content skip t"
+ },
+ "https://www.vsvaltice.cz/vinne-sklepy/zamecky-sklep-a-d-1430/": {
+  "status": "ok",
+  "ord": 790,
+  "provning": "degustace",
+  "utdrag": "taci - klasik prohlidka zameckeho sklepa s vykladem degustace 5 vzorku vina (vina s privlastkem) cena programu: 290",
+  "provningssida": "https://www.vsvaltice.cz/degustace-vina/",
+  "bokning": "objedn",
+  "pris": "s vykladem 30-45 min. samostatna prohlidka bez degustace 100 kc/osoba prohlidky"
+ },
+ "https://www.vinojakolusk.cz": {
+  "status": "ok",
+  "ord": 551
+ },
+ "https://www.vinotruska.cz": {
+  "status": "ok",
+  "ord": 457,
+  "provningssida": "https://www.vinotruska.cz/cs/tastings/",
+  "provning": "degustace",
+  "utdrag": "na­. poptat tento bala­aek a terma­n a koneanou podobu degustace domlouva¡me individua¡lna online nebo telefonicky. konkra©",
+  "bokning": "rezerv"
+ },
+ "https://www.vurv.cz/index.php?p=vyzkumna_stanice_vinarska_karlstejn&site=vyzkum": {
+  "status": "fel",
+  "fel": "HTTP 455"
+ },
+ "http://www.zd-nemcicky.cz": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.zameckevinarstvi.cz/": {
+  "status": "ok",
+  "ord": 1073
+ },
+ "https://www.vinovadura.cz": {
+  "status": "ok",
+  "ord": 1127,
+  "provning": "ochutnavky",
+  "utdrag": "dky je prodej vina primo ze sklepa, dale rizene degustace a ochutnavky, prohlidky sklepu a posezeni pro skupiny do 20-ti osob vce",
+  "bokning": "objedn"
+ },
+ "https://www.vinarstvijanus.cz": {
+  "status": "ok",
+  "ord": 1331,
+  "provning": "ochutnavka",
+  "utdrag": "o sklepa degustace vina na jizni morave ochutnavka vina v historickem sklepe ochutnejte nase moravska vina t",
+  "provningssida": "https://www.vinarstvijanus.cz/degustace-vina-jizni-morava/",
+  "bokning": "rezerv",
+  "pris": "kolem 10 vin rizena ochutnavka s vinarem od 450 kc za osobu · rezervac"
+ },
+ "https://www.vinozladne.cz/": {
+  "status": "ok",
+  "ord": 368,
+  "provningssida": "https://www.vinozladne.cz/degustace/",
+  "provning": "degustace",
+  "utdrag": "degustace - vino holub ladna pr"
+ },
+ "https://www.zatloukalpavlov.cz/": {
+  "status": "ok",
+  "ord": 290
+ },
+ "https://www.vinoholec.cz/": {
+  "status": "ok",
+  "ord": 784
+ },
+ "https://www.vinarstvisvarcbilek.cz": {
+  "status": "ok",
+  "ord": 373,
+  "provningssida": "https://www.vinarstvisvarcbilek.cz/degustace/",
+  "provning": "ochutnavka",
+  "utdrag": "e z programu: nahledneme, postojime doba max. 2 hodiny. ochutnavka odrudovych vin s vykladem (8 vzorku dle vlastniho vyberu).",
+  "pris": "erstveni (pecivo, skvarkova pomazanka, syr, voda). cena 350 kc/osoba postojime,",
+  "bokning": "objedn"
+ },
+ "https://www.vinoradosti.cz": {
+  "status": "ok",
+  "ord": 265
+ },
+ "https://www.zabinec.cz": {
+  "status": "ok",
+  "ord": 231
+ },
+ "https://www.wilomenna.cz/": {
+  "status": "ok",
+  "ord": 865,
+  "provningssida": "https://www.wilomenna.cz/degustace-2/",
+  "provning": "degustace",
+  "utdrag": "m vedenim vyzkouset i vy. sabraz lze objednat jako soucast degustace i samostatnou show na vasi akci.",
+  "bokning": "objedn"
+ },
+ "https://www.zajicizezajeci.cz/": {
+  "status": "ok",
+  "ord": 783,
+  "provning": "ochutnavka",
+  "utdrag": ", vinice, technologie, dechberouci vyhled na palavu, k tomu ochutnavka 6 vin z naseho vinarstvi. vice info"
+ },
+ "https://www.zameckesklepy.cz": {
+  "status": "ok",
+  "ord": 1521,
+  "provningssida": "https://www.zameckesklepy.cz/degustace",
+  "provning": "ochutnavkou",
+  "utdrag": "narstvi • degustace archivnich vin • prohlidka sklepu s ochutnavkou vina a vykladem • svatby od obradu, pres hostinu az po sv",
+  "bokning": "objedn"
+ },
+ "http://www.vinoraus.cz": {
+  "status": "ok",
+  "ord": 309,
+  "provning": "degustace",
+  "utdrag": "degustacni programy , novinky degustace may 13, 2021 3",
+  "provningssida": "https://vinarstviraus.cz/city-wine-tasting-events/asske-sklepy-29-08-2020/",
+  "bokning": "buchen"
+ },
+ "https://www.vinarstvizacek.cz/": {
+  "status": "ok",
+  "ord": 271,
+  "provningssida": "https://www.vinarstvizacek.cz/degustace/",
+  "provning": "ochutnavku",
+  "utdrag": "lonku restaurace dacicky. degustace zahrnuji komentovanou ochutnavku vin a vyklad o historii vinarstvi. cena za degustaci se o",
+  "bokning": "objedn",
+  "pris": "degustace 4 vzorku / 10 osob 4 x vino cena: 150 kc / osoba d"
+ },
+ "https://www.vinosimak.cz": {
+  "status": "ok",
+  "ord": 1001,
+  "provning": "ochutnavka",
+  "utdrag": "ochutnejte degustace vina ochutnavka s vykladem od vinare. oslavte",
+  "provningssida": "https://vinosimak.cz/degustace/",
+  "bokning": "objedn"
+ },
+ "https://www.vinoslancar.cz/": {
+  "status": "ok",
+  "ord": 10
+ },
+ "https://www.vinarstviplchut.cz": {
+  "status": "ok",
+  "ord": 521
+ }
+}

@@ -1,0 +1,511 @@
+{
+ "http://tussenrugenrijn.nl/": {
+  "status": "ok",
+  "ord": 359,
+  "provning": "wijnproeverijen",
+  "utdrag": "ving. op verzoek organiseren we rondleidingen en wijnproeverijen. elke zaterdag tussen 10 en 12 bent u van harte welkom"
+ },
+ "http://www.denieuwefontein.nl/": {
+  "status": "ok",
+  "ord": 12
+ },
+ "http://www.halte-sg.nl": {
+  "status": "sparrad"
+ },
+ "http://www.domeinholset.nl": {
+  "status": "ok",
+  "ord": 139
+ },
+ "http://www.bnbbijdewijngaard.nl": {
+  "status": "ok",
+  "ord": 599
+ },
+ "http://www.wijndomeindeplanck.nl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.apostelhoeve.nl": {
+  "status": "ok",
+  "ord": 526,
+  "provning": "wijnproeverij",
+  "utdrag": "rd, het pershuis en de wijnkelders waarna u aansluitend een wijnproeverij, van de apostelhoeve wijnen, in een van onze gezellige proe"
+ },
+ "http://www.dewildewijngaard.nl": {
+  "status": "ok",
+  "ord": 318
+ },
+ "http://www.wijndomeinoudewaalstroom.nl/": {
+  "status": "ok",
+  "ord": 303
+ },
+ "http://www.riesenberg.nl": {
+  "status": "ok",
+  "ord": 860
+ },
+ "http://www.aldenborgh.nl": {
+  "status": "ok",
+  "ord": 413
+ },
+ "http://www.nederlandswijnbouwcentrum.nl": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.raarsaintremi.nl": {
+  "status": "ok",
+  "ord": 1131
+ },
+ "http://www.wijndomeinheerenhuys.nl": {
+  "status": "ok",
+  "ord": 329
+ },
+ "http://www.fromberg.nl": {
+  "status": "ok",
+  "ord": 103
+ },
+ "http://www.derooisewijnboer.com": {
+  "status": "ok",
+  "ord": 313
+ },
+ "http://wijngaardzeist.nl/": {
+  "status": "ok",
+  "ord": 218
+ },
+ "http://www.wijngaardhesselink.nl/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.dewijngaardsberg.nl": {
+  "status": "ok",
+  "ord": 325
+ },
+ "http://www.erve-wisselink.nl/": {
+  "status": "ok",
+  "ord": 643,
+  "provning": "wijnproeverij",
+  "utdrag": "isregels wijndomein wijngaard bbq onze wijnen wijnproeverij terras wijngaard wijnmakerij receptiewinkel vrijw",
+  "provningssida": "https://www.erve-wisselink.nl/wijnproeverij/",
+  "bokning": "reserver",
+  "pris": "de geschonken wijnen kosten voor de wijnlunch bedragen € 47,50 per persoon*. *di"
+ },
+ "http://www.wijngaardelplacer.nl": {
+  "status": "ok",
+  "ord": 608,
+  "provning": "wijnproeverijen",
+  "utdrag": "e bestrijdingsmiddelen en geen koper. el placer verzorgt wijnproeverijen en workshops wijn maken. vrijwilligers en stagiaires werken"
+ },
+ "http://www.wijngaarddedruiventuin.nl": {
+  "status": "ok",
+  "ord": 699
+ },
+ "http://www.wijngoedwahlwiller.nl": {
+  "status": "ok",
+  "ord": 496
+ },
+ "http://www.wijngoed-lenoire.nl": {
+  "status": "ok",
+  "ord": 1292
+ },
+ "http://www.ziltetrots.nl/": {
+  "status": "ok",
+  "ord": 85
+ },
+ "http://www.wijngaardmartinus.nl": {
+  "status": "ok",
+  "ord": 846
+ },
+ "http://www.wijnhoevekunneman.nl/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.keulenhof.nl": {
+  "status": "ok",
+  "ord": 1075
+ },
+ "https://cider.frl": {
+  "status": "ok",
+  "ord": 556
+ },
+ "https://aandebreedebeek.nl/": {
+  "status": "ok",
+  "ord": 488,
+  "provning": "wijnproeverij",
+  "utdrag": "e wijngaard, de wijnmakerij en dit wordt afgesloten met een wijnproeverij. u kunt met een cadeaubon reserveren of direct afre",
+  "bokning": "reserver"
+ },
+ "https://daalgaard.nl/": {
+  "status": "ok",
+  "ord": 459
+ },
+ "https://betuwswijndomein.nl/": {
+  "status": "ok",
+  "ord": 1028,
+  "provning": "wijnproeverij",
+  "utdrag": "s van druif tot wijn in de fles. sluit de middag af met een wijnproeverij en betuwse borrelplank met lekkers uit de streek aan de wat"
+ },
+ "http://www.wijngaardfortsanderbout.nl": {
+  "status": "ok",
+  "ord": 395
+ },
+ "https://deteunishof.nl/": {
+  "status": "ok",
+  "ord": 87
+ },
+ "https://amsteltuin.nl/": {
+  "status": "ok",
+  "ord": 412
+ },
+ "https://dassemus.nl/": {
+  "status": "ok",
+  "ord": 214
+ },
+ "https://duyngaardwijnen.nl/": {
+  "status": "ok",
+  "ord": 556
+ },
+ "https://hofvanbaarle.nl/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.wijnhoevedecolonjes.nl": {
+  "status": "ok",
+  "ord": 514
+ },
+ "https://reestlandhoeve.nl": {
+  "status": "ok",
+  "ord": 573,
+  "provning": "wijnproeverij",
+  "utdrag": "beleven bezoek de reestlandhoeve voor een rondleiding met wijnproeverij. of reserveer een tafel in onze wijnbarn. bezoek on",
+  "provningssida": "https://reestlandhoeve.nl/bezoek-ons/",
+  "bokning": "reserver",
+  "pris": "dities rondom de zwitserse fondue. zaterdag 19 december €35 p.p. | €50 p.p. inc"
+ },
+ "https://hethamerstuk.nl/": {
+  "status": "ok",
+  "ord": 303
+ },
+ "https://delinie.nl": {
+  "status": "ok",
+  "ord": 257
+ },
+ "https://dezeeuwseboer.nl/onze-merken/wijndomein-sabbinge/": {
+  "status": "ok",
+  "ord": 967
+ },
+ "https://twentewijn.nl": {
+  "status": "ok",
+  "ord": 829,
+  "provning": "wijnproeverij",
+  "utdrag": "rdag 7 maart organiseren we onze wekelijkse rondleiding met wijnproeverij en onze maandelijkse high wine. er zijn nog tafels beschikb"
+ },
+ "http://www.domeinbuitendijks.nl": {
+  "status": "ok",
+  "ord": 4672,
+  "provning": "wijnproeverij",
+  "utdrag": "elen we een luxe lunch of diner op locatie. ook behoort een wijnproeverij tot de mogelijkheden. binnen",
+  "pris": "potbuffet; met diverse soorten stamppot en vlees + dessert; € 27,95 p.p. luxe op loca"
+ },
+ "https://mergelsberg.nl/": {
+  "status": "ok",
+  "ord": 188
+ },
+ "http://www.wijndomeindhunes.nl": {
+  "status": "ok",
+  "ord": 1776,
+  "provning": "wijnproeverij",
+  "utdrag": "nch, een gezellige borrel op ons terras, of een uitgebreide wijnproeverij, bij ons ervaar je het beste van de limburgse levensstijl.",
+  "provningssida": "https://www.wijndomeindhunes.nl/locatie/wijnproeverij/",
+  "bokning": "reserver"
+ },
+ "http://www.wijndomeinwatersley.nl": {
+  "status": "ok",
+  "ord": 274
+ },
+ "https://wijnalbum.nl/Nederland/hofvanhogeland.htm": {
+  "status": "ok",
+  "ord": 82
+ },
+ "https://wijndomeinstokhem.nl/": {
+  "status": "ok",
+  "ord": 215
+ },
+ "https://sintcatharinadal.nl/": {
+  "status": "ok",
+  "ord": 715
+ },
+ "https://heenwerf.nl": {
+  "status": "ok",
+  "ord": 732,
+  "provning": "wijnproeverij",
+  "utdrag": "prestige cuvee pinot beleving druiven plukken in kruisland wijnproeverij snoei met ons mee in de winter wijngaard diner ontdek landg",
+  "provningssida": "https://heenwerf.nl/nl/BELEVING/WIJNPROEVERIJ/",
+  "bokning": "reserva",
+  "pris": "n is te boeken voor een all-in prijs van slechts € 35 (*) per persoon. e"
+ },
+ "https://wijndomeinguillaume.nl/": {
+  "status": "ok",
+  "ord": 433,
+  "provning": "wijnproeverij",
+  "utdrag": "wijnproeverij u bent van harte welkom, vanaf 4 personen om bij",
+  "bokning": "reserver"
+ },
+ "https://wijngaardpetrusberg.nl/": {
+  "status": "ok",
+  "ord": 919
+ },
+ "https://wijngoed-thorn.nl/": {
+  "status": "ok",
+  "ord": 557
+ },
+ "https://wijngaarddezessprong.nl/": {
+  "status": "ok",
+  "ord": 349,
+  "provning": "wijnproeverijen",
+  "utdrag": "wijngaard de zessprong joppe - wijnproeverijen en streekproducten",
+  "provningssida": "https://wijngaarddezessprong.nl/proeverijen/wijnproeverij-de-zessprong"
+ },
+ "https://wijngoedkranenburg.nl": {
+  "status": "ok",
+  "ord": 128
+ },
+ "http://www.wijngoedweerterhof.nl": {
+  "status": "ok",
+  "ord": 455
+ },
+ "https://wijngoedwolf.nl/": {
+  "status": "ok",
+  "ord": 630
+ },
+ "https://wijnhoevemiddeldorp.nl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://wijngoedmariendaal.nl/": {
+  "status": "ok",
+  "ord": 331
+ },
+ "http://www.vinteur.nl": {
+  "status": "ok",
+  "ord": 554
+ },
+ "https://wijngoedcamman.nl/": {
+  "status": "ok",
+  "ord": 589
+ },
+ "https://www.defierewijnakker.nl/": {
+  "status": "ok",
+  "ord": 786,
+  "provning": "wijnproeverij",
+  "utdrag": "deel ons op mario van der raaf 2 jaar geleden hele prettige wijnproeverij gehad met mijn vriendengroep. ik heb genoten van heerlijke"
+ },
+ "https://www.dekleineschorre.nl": {
+  "status": "ok",
+  "ord": 189
+ },
+ "http://www.wijngaarddeplack.nl": {
+  "status": "ok",
+  "ord": 848,
+  "provning": "wijnproeverijen",
+  "utdrag": "r de inhoud home historie wijnproeverijen arrangementen bed en wijn terras en lunchlokaal met w",
+  "provningssida": "https://wijngaarddeplack.nl/wijnproeverijen/",
+  "bokning": "reserver"
+ },
+ "https://www.dekreitsberg.nl/nl/": {
+  "status": "ok",
+  "ord": 447
+ },
+ "https://wijndomeinbuytenwaerde.nl/": {
+  "status": "ok",
+  "ord": 170
+ },
+ "https://heekenbroek.nl/": {
+  "status": "ok",
+  "ord": 31
+ },
+ "https://www.domeinhoftedieren.nl": {
+  "status": "ok",
+  "ord": 359,
+  "provning": "wijnproeverijen",
+  "utdrag": "activiteiten familiefeest, jubileum of bedrijfsuitje wijnproeverijen voor groepen vanaf 15 deelnemers (*) arrangementen land",
+  "provningssida": "https://domeinhoftedieren.nl/activiteiten/proeverijen/"
+ },
+ "https://sterreheim.nl/": {
+  "status": "ok",
+  "ord": 616
+ },
+ "http://www.wijngaarddedeelgaarderberg.nl": {
+  "status": "ok",
+  "ord": 410
+ },
+ "https://www.facebook.com/Wijngaard-Kunrader-Vallei-102718211561950": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/events/de-wijnmakers/open-dag-wijngaard-bij-de-regge/447615915720780/": {
+  "status": "andras"
+ },
+ "https://wijndomeindekoen.nl/": {
+  "status": "ok",
+  "ord": 735
+ },
+ "https://www.dereeborghesch.nl/": {
+  "status": "ok",
+  "ord": 343
+ },
+ "https://www.hofvanalmere.nl": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://www.domein-de-vier-ambachten.nl/": {
+  "status": "ok",
+  "ord": 97,
+  "provning": "wijnproeverijen",
+  "utdrag": "wijngaard rondleidingen en wijnproeverijen thema avonden / eten in de w",
+  "provningssida": "https://www.domein-de-vier-ambachten.nl/wijndomein-wijngaard/bezoek-de-wijngaard/rondleidingen-en-wijnproeverijen"
+ },
+ "https://www.smaakvanbilderhof.nl/": {
+  "status": "ok",
+  "ord": 325,
+  "provningssida": "https://www.smaakvanbilderhof.nl/wijnproeverij/",
+  "provning": "wijnproeverij",
+  "utdrag": "wijnproeverij - smaak van bilderhof"
+ },
+ "https://www.wijndomeindeboe.nl": {
+  "status": "ok",
+  "ord": 155
+ },
+ "https://www.desantspuy.nl/": {
+  "status": "ok",
+  "ord": 401
+ },
+ "https://wageningswijngoed.nl/": {
+  "status": "ok",
+  "ord": 674
+ },
+ "https://www.wijngaarddeheuvel.nl/": {
+  "status": "ok",
+  "ord": 158
+ },
+ "https://www.wijngoeddehennepe.nl": {
+  "status": "ok",
+  "ord": 214
+ },
+ "https://www.wijndomein-auansati.nl/": {
+  "status": "ok",
+  "ord": 378,
+  "provning": "wijnproeverij",
+  "utdrag": "lvrij) activiteiten wijnverkoop rondleiding en open wijnproeverij wijnproeverij voor groepen vergaderen bij de wijngaard",
+  "provningssida": "https://www.wijndomein-auansati.nl/activiteiten/wijnproeverij"
+ },
+ "https://www.wijngoedmontferland.nl": {
+  "status": "ok",
+  "ord": 459
+ },
+ "https://www.thaborhoeve.nl/": {
+  "status": "ok",
+  "ord": 329
+ },
+ "https://www.wijngaarddekroonvantexel.nl/nl": {
+  "status": "ok",
+  "ord": 569
+ },
+ "https://wijngaard-zonnestraal.nl/": {
+  "status": "ok",
+  "ord": 1696,
+  "provning": "wijnproeverijen",
+  "utdrag": "agenda vanaf november: winter op de wijngaard wijnproeverijen kun je nog tot en met oktober boeken. in de winter organise"
+ },
+ "http://www.wijnenzo.nl/": {
+  "status": "ok",
+  "ord": 2987,
+  "provning": "wijnproeverij",
+  "utdrag": "rkoop particulieren horeca & bedrijven wijnlokaal wijnproeverij op locatie wijn&zo partners wijngaard wij&zo ni",
+  "provningssida": "https://wijnenzo.nl/wijnproeverij-op-locatie/"
+ },
+ "https://www.wijngoedwilgenhorst.nl/": {
+  "status": "ok",
+  "ord": 373,
+  "provning": "wijnproeverijen",
+  "utdrag": ".. winter proeverijen wegens het succes van onze wekelijkse wijnproeverijen afgelopen zomer, hebben we besloten dit aankomende winter t"
+ },
+ "https://zaerumsgenieten.nl/": {
+  "status": "ok",
+  "ord": 1361,
+  "provning": "wijnproeverij",
+  "utdrag": "ding door de wijngaarden en wijnmakerij – een heerlijke wijnproeverij van 4 van onze wijnen, rechtstreeks uit het vat. een ul",
+  "bokning": "reserver"
+ },
+ "https://wijntuinronja.nl/": {
+  "status": "ok",
+  "ord": 1810,
+  "provning": "wijnproeverijen",
+  "utdrag": "s een uniek decor voor huwelijksceremonies, bedrijfsuitjes, wijnproeverijen, verjaardagen en andere feestelijke bijeenkomsten: buitenba"
+ },
+ "https://www.wijngoeddrenthe.nl": {
+  "status": "ok",
+  "ord": 446
+ },
+ "https://www.natuurlijknoorden.nl/bezoek-drenthe/streekproducten/wijn-gaard-op-tiendeveen/": {
+  "status": "ok",
+  "ord": 420,
+  "provning": "wijnproeverij",
+  "utdrag": "iding door de wijngaard rondleiding door de wijnmakerij wijnproeverij"
+ },
+ "https://www.wineryandherbs.nl/": {
+  "status": "ok",
+  "ord": 1160,
+  "provning": "wijnproeverijen",
+  "utdrag": "rterrein kun je deze plek ook beleven tijdens de workshops, wijnproeverijen, de te huren vergaderruimtes, jaarlijkse activiteiten of do"
+ },
+ "https://www.ervezonnehoeve.nl/": {
+  "status": "ok",
+  "ord": 536,
+  "provning": "wijnproeverij",
+  "utdrag": "rs op de taart, kun jij in ons proeflokaal genieten van een wijnproeverij met mooie achterhoekse wijnen gemaakt van o.a. de druiven v"
+ },
+ "https://www.wijngaardumdenoldensmid.nl/": {
+  "status": "ok",
+  "ord": 771,
+  "provning": "wijnproeverij",
+  "utdrag": "raden maken proeverij met rondleiding wijnproeverij met rondleiding workshop sieraden maken w",
+  "provningssida": "https://www.wijngaardumdenoldensmid.nl/arrangementen/proeverijen/wijnproeverij",
+  "pris": "proeverijen vanaf 15 personen € 39.50 p.p. (maximaal 40 p"
+ },
+ "http://www.domaine-salamander.nl": {
+  "status": "ok",
+  "ord": 182,
+  "provning": "wijnproeverij",
+  "utdrag": "erceel beplant met fruhburgunder en siegerrebe. wijnproeverij en/of rondleiding bij domaine salamander wilt u onze wijnen"
+ },
+ "https://www.ervezandvoort.nl/": {
+  "status": "ok",
+  "ord": 442,
+  "provning": "wijnproeverijen",
+  "utdrag": "ousiasme voor wijn samenkomen in de vorm van wijncursussen, wijnproeverijen en wijnverkoop. mede door renate werd harry ook steeds enth"
+ },
+ "https://wijnhuisbolgerijen.nl/": {
+  "status": "ok",
+  "ord": 467,
+  "provning": "wijnproeverijen",
+  "utdrag": "ofdmenu home winkel agenda & openingstijden wijnproeverijen neem contact op over ons 0",
+  "provningssida": "https://wijnhuisbolgerijen.nl/wijnproeverijen/"
+ },
+ "https://www.dewijnmakers.nl/": {
+  "status": "ok",
+  "ord": 337,
+  "provning": "wijnproeverijen",
+  "utdrag": "wijngaarden relatiegeschenken honing events wijnproeverijen wijngaard diner ode aan de lente actief in de wijngaa",
+  "provningssida": "https://www.dewijnmakers.nl/wijnproeverijen/",
+  "bokning": "reserver"
+ },
+ "https://schepershof.nl/": {
+  "status": "ok",
+  "ord": 359
+ },
+ "https://wijngaardtelgt.nl/": {
+  "status": "ok",
+  "ord": 628,
+  "provning": "wijnproeverij",
+  "utdrag": "home over ons activiteiten wijnproeverij rondleiding open dag arrangementen ons wijnasso",
+  "provningssida": "https://wijngaardtelgt.nl/wijnproeverij/",
+  "pris": "hun gevoel ook meedoen. duur: ongeveer 2,5 uur. prijs: € 14,00 per persoon vanaf 1"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "https://www.solera.ie/": {
+  "status": "ok",
+  "ord": 676
+ },
+ "https://www.thomaswalk-vineyard.com/home-english/": {
+  "status": "ok",
+  "ord": 403,
+  "provning": "wine tasting",
+  "utdrag": "imate change - a new taste sales ireland wine cellar - shop wine tasting package 6 wines gift wine box awards what others have to sa",
+  "provningssida": "https://www.thomaswalk-vineyard.com/home-english/wine-tasting-package-6-wines/"
+ },
+ "https://lusca.ie/": {
+  "status": "ok",
+  "ord": 914,
+  "provning": "wine tastings",
+  "utdrag": "itors over from blanchardstown and despite having done some wine tastings in the yarra valley earlier in the day, we decided on your"
+ },
+ "https://www.fairytrees.ie/": {
+  "status": "ok",
+  "ord": 793,
+  "provning": "tastings",
+  "utdrag": "all year round jan 07 wintertime toasty tastings thursday · 14:00 · €45 16 spaces",
+  "provningssida": "https://fairytrees.ie/wintertime-toasty-tasting/"
+ },
+ "https://www.wicklowwaywines.ie": {
+  "status": "ok",
+  "ord": 1438,
+  "provning": "winery tour",
+  "utdrag": "ure and produced in county wicklow tour & tasting winery tour & tasting experience gift ticket redemption tour & tast",
+  "provningssida": "https://wicklowwaywines.ie/tour-tasting/#booking-section",
+  "bokning": "book now"
+ }
+}

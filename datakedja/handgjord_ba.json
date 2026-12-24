@@ -1,0 +1,647 @@
+[
+ {
+  "namn": "AG Međugorje",
+  "ort": "Međugorje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.ag-travel.org",
+  "adress": "Put za Križevac bb, Međugorje",
+  "lat": 43.1805,
+  "lon": 17.663629,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/517-ag-medugorje"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Seating capacity 50 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Andrija Wine Cellars",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://podrumiandrija.com/",
+  "adress": "Paoča bb, 88260 Čitluk",
+  "lat": 43.228887,
+  "lon": 17.738365,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/andrija-wine-cellars/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/522-andrija-d-o-o"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 40 pers."
+ },
+ {
+  "namn": "Anđelić Wine Cellar",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://andjelicvinarija.com/",
+  "adress": "Gorica bb, 89101 Trebinje",
+  "lat": 42.710112,
+  "lon": 18.379214,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/andelic-wine-cellar/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/499-andelic"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); provningsrum 50 pers."
+ },
+ {
+  "namn": "Begić Wine Cellar",
+  "ort": "Ljubuški",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.podrum-begic.com/",
+  "adress": "Prolog 40, 88320 Ljubuški",
+  "lat": 43.180126,
+  "lon": 17.460265,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/begic/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/518-begic"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 30-60 pers."
+ },
+ {
+  "namn": "Berak",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Vojvode Sinđelića 55, Trebinje",
+  "lat": 42.7033,
+  "lon": 18.3593,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/519-berak"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 30 persons in wine cellar. In addition serving wine, prosciutto, olives, cheese, priganice.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Brkić",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.brkic.ba",
+  "adress": "Kralja Tvrtka 9, Čitluk",
+  "lat": 43.2272,
+  "lon": 17.6933,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/520-brkic"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacitz 30 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Buntić",
+  "ort": "Međugorje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.obzor.medjugorje.tel.net.ba",
+  "adress": "Miletina, Međugorje",
+  "lat": 43.1865,
+  "lon": 17.6595,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/493-buntic"
+  ],
+  "anmarkning": "uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Carska Vina Grgo Vasilj",
+  "ort": "Međugorje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.hotel-cesarica.com/en/",
+  "adress": "Put Križevca 1, 88266 Međugorje",
+  "lat": 43.180213,
+  "lon": 17.673793,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/carska-vina-grgo-vasilj/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 70 pers.; kopplad till Hotel Cesarica; även www.carska-vina.com"
+ },
+ {
+  "namn": "Domano Winery",
+  "ort": "Domanovići",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://domano.ba/",
+  "adress": "Domanovići bb, 88305 Domanovići",
+  "lat": 43.136351,
+  "lon": 17.785399,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/domano-winery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/521-zadro-d-o-o"
+  ],
+  "anmarkning": "provningsrum 150 pers.; tidigare Zadro d.o.o. enligt wineroute.ba (samma adress Domanovići bb)"
+ },
+ {
+  "namn": "Dračevo",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Dračevo bb, Trebinje",
+  "lat": 42.8556,
+  "lon": 18.0652,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/508-dracevo"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 30 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Erovino d.o.o. - Rotimlja",
+  "ort": "Rotimlja",
+  "region": "Hercegovina",
+  "land": "BA",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/613-erovino-d-o-o-rotimlja"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Kapacitet 15 osoba / Seating capacity 15 person; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella; restaurang Markant planerades vid vinkällaren",
+  "lat": 43.17801,
+  "lon": 17.901557,
+  "lage": "ort"
+ },
+ {
+  "namn": "Hepok Winery",
+  "ort": "Mostar",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://hepok-mostar.ba/",
+  "adress": "Bišće Polje bb, 88000 Mostar",
+  "lat": 43.30921,
+  "lon": 17.83027,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/hepok-winery/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer",
+  "osm": "w394711480"
+ },
+ {
+  "namn": "Hercegovina Produkt",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Tromeđa bb, Čitluk",
+  "lat": 43.2065,
+  "lon": 17.6542,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/494-hercegovina-produkt"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 100 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Imperial Vineyards Winery",
+  "ort": "Mostar",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.emporia.ba/",
+  "adress": "Gnojnice bb, 88000 Mostar",
+  "lat": 43.284533,
+  "lon": 17.857038,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/imperial-vineyards-winery/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 50 pers.; Emporia-anläggningen: hotell, restaurang och vinkällare"
+ },
+ {
+  "namn": "Keža Winery",
+  "ort": "Studenci",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.z-keza.com/",
+  "adress": "Studenci, 88320 Ljubuški",
+  "lat": 43.167444,
+  "lon": 17.623269,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/keza-winery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/495-keza"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse"
+ },
+ {
+  "namn": "Knebu Winery",
+  "ort": "Tomislavgrad",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.knebuwinery.com/",
+  "adress": "Ivana Mamića Ićole bb, Tomislavgrad 80240",
+  "lat": 43.718306,
+  "lon": 17.237027,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/knebu-winery/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer",
+  "osm": "n13251224901"
+ },
+ {
+  "namn": "Marijanović Family Wine Cellar",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.marijanovic.ba/",
+  "adress": "Služanj bb, 88260 Čitluk",
+  "lat": 43.219236,
+  "lon": 17.672471,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/marijanovic-family-wine-cellar/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/497-marijanovic"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 80 pers.",
+  "osm": "n11528897439"
+ },
+ {
+  "namn": "Marić",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Otok bb, Trebinje",
+  "lat": 42.6973,
+  "lon": 18.3417,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/496-maric"
+  ],
+  "anmarkning": "uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Matić Winery",
+  "ort": "Čapljina",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://vinarijamatic.com/",
+  "lat": 43.113236,
+  "lon": 17.699555,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/matic-winery/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; öppettider: enligt överenskommelse"
+ },
+ {
+  "namn": "Nuić Winery",
+  "ort": "Ljubuški",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.vinogradinuic.com/",
+  "adress": "Crnopod bb, 88320 Ljubuški",
+  "lat": 43.182418,
+  "lon": 17.614703,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/nuic-winery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/498-nuic"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 50 pers."
+ },
+ {
+  "namn": "Ostojić Winery",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.podrumostojic.ba/",
+  "adress": "Potpolje 51, 88260 Čitluk",
+  "lat": 43.223454,
+  "lon": 17.677368,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/ostojicwinery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/500-ostojic-monako-2000-d-o-o"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 100 pers.; boende på gården"
+ },
+ {
+  "namn": "Petijević",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Perovića Most bb, Trebinje",
+  "lat": 42.708,
+  "lon": 18.3947,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/501-petijevic"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 50 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella",
+  "osm": "n12119019547"
+ },
+ {
+  "namn": "Puntar Winery",
+  "ort": "Neum",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.puntarwines.com/",
+  "adress": "Neretvanska 49, Neum",
+  "lat": 42.928409,
+  "lon": 17.618705,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/puntar-winery/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer"
+ },
+ {
+  "namn": "Rebac",
+  "ort": "Čapljina",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Trebižat, Čapljina",
+  "lat": 43.1289,
+  "lon": 17.6777,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/503-rebac"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 30 - 50 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Rozić",
+  "ort": "Mostar",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Selišta bb. Kruševo, Mostar",
+  "lat": 43.2877,
+  "lon": 17.7556,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/504-rozic"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity of 20 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Rubis Winery",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.rubis.ba/",
+  "adress": "Vionica bb, 88260 Čitluk",
+  "lat": 43.226552,
+  "lon": 17.693852,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/rubis/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/611-vinarija-rubis-d-o-o"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse"
+ },
+ {
+  "namn": "Sekulović",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Lastvanski put bb, Trebinje",
+  "lat": 42.7182,
+  "lon": 18.359,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/505-sekulovic"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 50 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Sivrić",
+  "ort": "Međugorje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.sivric.net",
+  "adress": "Međugorje",
+  "lat": 43.1985,
+  "lon": 17.6724,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/506-sivric"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity 50 people. Tasting with the wine offers Livno cheese and ham, others by arrangement.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Stankela d.o.o.",
+  "ort": "Međugorje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Vasilji bb, Međugorje",
+  "lat": 43.1804,
+  "lon": 17.6742,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/509-stankela-d-o-o"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity of 50 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Stojić-Matić Žarko",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Donji Hamzići, Čerin, Čitluk",
+  "lat": 43.2797,
+  "lon": 17.6052,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/510-stojic-matic-zarko"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Capacity of 50 persons.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Stolački podrumi d.o.o.",
+  "ort": "Stolac",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Hrvatskih branitelja bb, Stolac",
+  "lat": 43.0794,
+  "lon": 17.9473,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/511-stolacki-podrumi-d-o-o"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Under construction.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Sušac Family Wine Cellar",
+  "ort": "Ljubuški",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Cerno bb, 88320 Ljubuški",
+  "lat": 43.21284,
+  "lon": 17.611708,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/susac-family-wine-cellar/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/512-susac"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 30 pers.; boende på gården"
+ },
+ {
+  "namn": "Tolj Winery",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.tolj.ba/",
+  "adress": "Blatnica bb, 88260 Čitluk",
+  "lat": 43.247281,
+  "lon": 17.682819,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/tolj-winery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/606-vinarija-tolj"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 20 pers."
+ },
+ {
+  "namn": "Tvrdoš Monastery Wine Cellar",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://tvrdos.com",
+  "adress": "Tvrdoš bb, 89101 Trebinje",
+  "lat": 42.717588,
+  "lon": 18.292773,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/tvrdos-monastery-wine-cellar/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/513-tvrdos"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); provningsrum 150 pers."
+ },
+ {
+  "namn": "Vilinka",
+  "ort": "Mostar",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "http://www.vilinka.com",
+  "adress": "Sretnice bb, Mostar",
+  "lat": 43.2779,
+  "lon": 17.739,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/514-vilinka"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: In preparation. It will have a capacity for 35 persons + possibility of up to 50 people for a different of business.; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella"
+ },
+ {
+  "namn": "Vinarija \"Podrumi Mata\"",
+  "ort": "Blatnica",
+  "region": "Hercegovina",
+  "land": "BA",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/609-vinarija-podrumi-mata"
+  ],
+  "anmarkning": "wineroute.ba: Tasting room: Kapacitet 30 osoba / Seating capacity 30 persons; uppgifter från äldre Vinska cesta Hercegovine-katalog (wineroute.ba), kan vara inaktuella",
+  "lat": 44.424956,
+  "lon": 17.827888,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vukoje Winery",
+  "ort": "Trebinje",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://podrumivukoje1982.com/",
+  "adress": "Mirna 28, 89000 Trebinje",
+  "lat": 42.715578,
+  "lon": 18.343424,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/vukoje-winery/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; provningsrum 300 pers.; bar och restaurang i vinkällarens byggnad",
+  "osm": "n1923295701"
+ },
+ {
+  "namn": "Winery Majić",
+  "ort": "Ljubuški",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.winerymajic.com/",
+  "adress": "Hrašljani 16i, 88320 Ljubuški",
+  "lat": 43.200908,
+  "lon": 17.594289,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/majic-vinarija/"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer"
+ },
+ {
+  "namn": "Čitluk Winery",
+  "ort": "Čitluk",
+  "region": "Hercegovina",
+  "land": "BA",
+  "webb": "https://www.vinarija-citluk.ba/",
+  "adress": "Kralja Tomislava 28, 88260 Čitluk",
+  "lat": 43.224287,
+  "lon": 17.693304,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/citluk-winery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/515-vinarija-citluk"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 100 pers.; restaurang/vinkällare Romanca",
+  "osm": "w427613373"
+ },
+ {
+  "namn": "Škegro Family Winery",
+  "ort": "Ljubuški",
+  "region": "Hercegovina",
+  "land": "BA",
+  "adress": "Radišići 41, 88320 Ljubuški",
+  "lat": 43.208117,
+  "lon": 17.535289,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://hwr.ba/wine-experiences/skegro-family-winery/",
+   "https://wineroute.ba/index.php/en/wine-cellars-wine-route/item/507-skegro"
+  ],
+  "anmarkning": "Bokning i förväg krävs (hwr.ba); vingårdsturer; skördeupplevelse; provningsrum 15 pers.",
+  "osm": "n7572299595"
+ }
+]

@@ -1,0 +1,117 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:10:02Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3651025567,
+  "lat": 39.9412163,
+  "lon": 46.8322462,
+  "tags": {
+    "craft": "winery",
+    "name": "Askeran Winery",
+    "name:az": "Şərab Zavodu",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 6472962854,
+  "lat": 39.9387789,
+  "lon": 46.8314467,
+  "tags": {
+    "craft": "winery",
+    "name": "Alkoqolsuz İçkilər Fabriki",
+    "name:en": "Soft Drinks Factory",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 10825868046,
+  "lat": 40.3656335,
+  "lon": 49.8349708,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/ganjasharab",
+    "contact:instagram": "https://www.instagram.com/ganjasharab/",
+    "craft": "winery",
+    "name": "Hillside",
+    "website": "https://www.ganjasharab.com"
+  }
+},
+{
+  "type": "way",
+  "id": 361039476,
+  "center": {
+    "lat": 39.6764939,
+    "lon": 46.9553621
+  },
+  "tags": {
+    "craft": "winery",
+    "industrial": "factory",
+    "landuse": "industrial",
+    "name": "Qırmızı Bazar Şərabçılıq zavodu",
+    "name:az": "Qırmızı Bazar Şərabçılıq zavodu"
+  }
+},
+{
+  "type": "way",
+  "id": 471354231,
+  "center": {
+    "lat": 39.5141148,
+    "lon": 47.0373612
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 542347801,
+  "center": {
+    "lat": 39.5883691,
+    "lon": 46.9659623
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1317421804,
+  "center": {
+    "lat": 39.8763806,
+    "lon": 46.7791380
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Qarabağ Şərabçılıq Tresti",
+    "opening_hours": "sunrise-sunset"
+  }
+},
+{
+  "type": "way",
+  "id": 1370111074,
+  "center": {
+    "lat": 40.2174271,
+    "lon": 46.8181399
+  },
+  "tags": {
+    "addr:city": "Ağdərə",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Sərinləşdirici içkilər zavodu"
+  }
+}
+
+  ]
+}

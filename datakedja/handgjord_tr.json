@@ -1,0 +1,797 @@
+[
+ {
+  "namn": "Tafalı",
+  "ort": "Kalecik",
+  "region": "Ankara",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Tar emot gäster i vingården",
+  "lat": 40.069059,
+  "lon": 33.444328,
+  "lage": "namn"
+ },
+ {
+  "namn": "Corvus",
+  "ort": "Bozcaada",
+  "region": "Bozcaada",
+  "land": "TR",
+  "webb": "http://www.corvus.com.tr",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Finns i OSM som \"Corvus Vineyards\"",
+  "osm": "n3325494573"
+ },
+ {
+  "namn": "Talay",
+  "ort": "Bozcaada",
+  "region": "Bozcaada",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "lat": 39.819488,
+  "lon": 26.01165,
+  "lage": "namn"
+ },
+ {
+  "namn": "Çamlıbağ",
+  "ort": "Bozcaada",
+  "region": "Bozcaada",
+  "land": "TR",
+  "webb": "https://camlibag.com.tr/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "lat": 39.834602,
+  "lon": 26.047653,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kavaklıdere Pendore",
+  "ort": "",
+  "region": "Ege",
+  "land": "TR",
+  "webb": "https://kavaklidere.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/"
+  ],
+  "anmarkning": "Beskrivs som besöksvänlig; finns i OSM (Kavaklıdere Şarap Fabrikası)"
+ },
+ {
+  "namn": "Madra",
+  "ort": "",
+  "region": "Ege (Balıkesir)",
+  "land": "TR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Provningsrum på plats (Madra Dağı)",
+  "lat": 39.23715,
+  "lon": 26.841463,
+  "lage": "namn"
+ },
+ {
+  "namn": "Hanchalar",
+  "ort": "Çal",
+  "region": "Ege (Denizli)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Çal Bağ Yolu; finns i OSM",
+  "osm": "n12309988701"
+ },
+ {
+  "namn": "Kuzubağ",
+  "ort": "Hançalar, Çal",
+  "region": "Ege (Denizli)",
+  "land": "TR",
+  "webb": "https://www.kuzubag.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Çal Bağ Yolu; finns i OSM",
+  "osm": "n12309913001"
+ },
+ {
+  "namn": "Küp Şarapçılık",
+  "ort": "Çal",
+  "region": "Ege (Denizli)",
+  "land": "TR",
+  "webb": "https://www.kupsarap.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537",
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/"
+  ],
+  "anmarkning": "Provningsrum och källare (haberturk); Çal Bağ Yolu; finns i OSM",
+  "osm": "w713595544"
+ },
+ {
+  "namn": "Lermonos",
+  "ort": "Çal",
+  "region": "Ege (Denizli)",
+  "land": "TR",
+  "webb": "https://lermonos.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Çal Bağ Yolu; finns i OSM",
+  "osm": "n12309971401"
+ },
+ {
+  "namn": "Pamukkale Şarapçılık",
+  "ort": "",
+  "region": "Ege (Denizli)",
+  "land": "TR",
+  "webb": "https://pamukkalewinery.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/"
+  ],
+  "anmarkning": "Finns i OSM",
+  "osm": "n14377720375"
+ },
+ {
+  "namn": "Yanık Ülke",
+  "ort": "Sandal, Kula",
+  "region": "Ege (Manisa)",
+  "land": "TR",
+  "webb": "https://yanikulke.com/",
+  "adress": "Merkez Mah. Atatürk Cad. No: 317, İzmir-Ankara Devlet Karayolu Üzeri, Sandal Beldesi Mevkii, Kula/Manisa",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://yanikulke.com/",
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/"
+  ],
+  "anmarkning": "Vin- och källarturer; restaurang Lokanta Estet; hotell Villa Estet",
+  "lat": 38.565112,
+  "lon": 28.595642,
+  "lage": "namn"
+ },
+ {
+  "namn": "Karnas Vineyards",
+  "ort": "Bodrum",
+  "region": "Ege (Muğla)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Vingårdsrestaurang",
+  "lat": 37.034399,
+  "lon": 27.430651,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mor Salkım",
+  "ort": "Bodrum",
+  "region": "Ege (Muğla)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Vingårdskaféer",
+  "lat": 41.041981,
+  "lon": 28.972131,
+  "lage": "namn"
+ },
+ {
+  "namn": "Ayda Bağları",
+  "ort": "Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-one-urla/"
+  ],
+  "anmarkning": "Inte medlem i Urla Bağ Yolu; restaurang och gästhus",
+  "lat": 38.322818,
+  "lon": 26.7673,
+  "lage": "ort"
+ },
+ {
+  "namn": "HUS Şarapçılık",
+  "ort": "Kuşçular, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "adress": "Kuşçular Mah. 8018/1 Sk. No: 39, Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://urlabagyolu.com/hus-winery/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Provning och avsmakningsmenyer; haberturk: två gästrum; finns i OSM som \"Hus Şarapçılık\"",
+  "osm": "w931541014"
+ },
+ {
+  "namn": "MMG Şarapçılık",
+  "ort": "Bademler, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://www.mmgsarapcilik.com/",
+  "adress": "No:40, Gödence Yolu Cd., Bademler Mah., 35430 Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://urlabagyolu.com/mmg-sarapcilik/",
+   "https://thequirkycork.com/turkish-wine-routes-part-one-urla/"
+  ],
+  "anmarkning": "Öppet vardagar 12:00-17:30, helg 12:00-18:00; provningssalong; restaurang ŞatoInn",
+  "lat": 38.269435,
+  "lon": 26.859372,
+  "lage": "namn"
+ },
+ {
+  "namn": "Mozaik Şarapçılık",
+  "ort": "Kuşçular, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://www.mozaiksarapcilik.com/",
+  "adress": "8015/2 Sokak No:6, Kuşçular Mah., Urla/İzmir",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://urlabagyolu.com/mozaik-sarapcilik/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html"
+  ],
+  "anmarkning": "Öppet 12-18 året runt",
+  "lat": 38.299231,
+  "lon": 26.748575,
+  "lage": "ort"
+ },
+ {
+  "namn": "Perdix Şarapçılık",
+  "ort": "Zeytinler, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://www.perdixwines.com",
+  "adress": "İzmir Çeşme Yolu No:14, Zeytinler No:23, Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://urlabagyolu.com/perdix-sarapcilik/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html"
+  ],
+  "anmarkning": "Öppet 11:30-23:00 året runt; restaurang och provning, reservation rekommenderas; finns i OSM som \"Perdix Şarapçılık\"",
+  "osm": "w910747305"
+ },
+ {
+  "namn": "Statera Şarapçılık",
+  "ort": "Özbek, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "https://staterasarapcilik.com",
+  "adress": "6115 Sokak No: 10/1, Özbek Mah., Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://urlabagyolu.com/statera-sarapcilik/"
+  ],
+  "anmarkning": "Öppet sommar 10:30-20:30, vinter 10:30-19:00; provning och visning av produktion och källare",
+  "lat": 38.33408,
+  "lon": 26.72489,
+  "lage": "namn"
+ },
+ {
+  "namn": "USCA",
+  "ort": "Kuşçular, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "https://www.usca.com.tr/",
+  "adress": "8033 Sokak No:1, Kuşçular Mah., Urla/İzmir",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://urlabagyolu.com/usca-1/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html"
+  ],
+  "anmarkning": "Öppet sommar 11-19:30, vinter 11-17:30",
+  "lat": 38.28342,
+  "lon": 26.755588,
+  "lage": "namn"
+ },
+ {
+  "namn": "Urla Şarapçılık",
+  "ort": "Kuşçular, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://www.urlasarapcilik.com.tr/",
+  "adress": "Kuşçular Mah. 8028 Sk. No:12, Ukuf Mevkii, Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://urlabagyolu.com/urla-sarapcilik/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html",
+   "https://thequirkycork.com/turkish-wine-routes-part-one-urla/"
+  ],
+  "anmarkning": "Öppet sommar 09-20, vinter 09-18; provningsrum och hotell Two Rooms (quirkycork)",
+  "lat": 38.252883,
+  "lon": 26.736545,
+  "lage": "namn"
+ },
+ {
+  "namn": "Urlice Vineyards",
+  "ort": "İçmeler, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://urlice.com/",
+  "adress": "İçmeler Mahallesi 1168 Sokak No:7, 35430 Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://urlabagyolu.com/urlice/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html"
+  ],
+  "anmarkning": "Öppet sommar 13-22, vinter 12-21 (fre-lör 22); Vineyard Cafe; betald provning kräver förbokning; finns i OSM som \"Urlice Vineyards\"",
+  "osm": "w577802794"
+ },
+ {
+  "namn": "Çakır Şarapçılık",
+  "ort": "Kuşçular, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://cakirsarapcilik.com",
+  "adress": "Kuşçular Mah. 8036 Sokak No.54, 35430 Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://urlabagyolu.com/cakir-sarapcilik/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html"
+  ],
+  "anmarkning": "Öppet sommar och vinter 10-22; provningar året runt, källartur på begäran; restaurang och rum",
+  "lat": 38.270955,
+  "lon": 26.752403,
+  "lage": "namn"
+ },
+ {
+  "namn": "İkidenizarası",
+  "ort": "Yağcılar, Urla",
+  "region": "Ege (Urla)",
+  "land": "TR",
+  "webb": "http://ikidenizarasi.com",
+  "adress": "Yağcılar Mah. 9029 Sokak N.8/8A, Urla/İzmir",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://urlabagyolu.com/ikidenizarasi/",
+   "https://urlabagyolu.com/urlabagmap/urlamap.html",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Öppet sommar 11:30-21:30, vinter 11:00-20:30; provning med reservation (haberturk)",
+  "lat": 38.260394,
+  "lon": 26.681939,
+  "lage": "namn"
+ },
+ {
+  "namn": "LA Şarapçılık (Domaine Lucien Arkas)",
+  "ort": "",
+  "region": "Ege (İzmir)",
+  "land": "TR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/",
+   "https://thequirkycork.com/turkish-wine-routes-part-three-south-izmir/"
+  ],
+  "lat": 41.03426,
+  "lon": 28.980728,
+  "lage": "namn"
+ },
+ {
+  "namn": "Nif Bağları",
+  "ort": "",
+  "region": "Ege (İzmir)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Kafé-restaurang / Gastro Wine Bar",
+  "lat": 38.432168,
+  "lon": 27.679868,
+  "lage": "namn"
+ },
+ {
+  "namn": "Sevilen İsabey Bağ Evi",
+  "ort": "",
+  "region": "Ege (İzmir)",
+  "land": "TR",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-two-inner-aegean/",
+   "https://thequirkycork.com/turkish-wine-routes-part-three-south-izmir/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Nära Izmirs flygplats; provning, kafé/restaurang, vinbutik, litet vinmuseum"
+ },
+ {
+  "namn": "Yedi Bilgeler",
+  "ort": "Selçuk",
+  "region": "Ege (İzmir)",
+  "land": "TR",
+  "webb": "https://yedibilgeler.com/",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-three-south-izmir/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Ca 7 km från Efesos; hotell och restaurang",
+  "lat": 37.875397,
+  "lon": 27.381172,
+  "lage": "namn"
+ },
+ {
+  "namn": "Gelveri",
+  "ort": "Güzelyurt",
+  "region": "Kapadokya",
+  "land": "TR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537",
+   "https://goturkiye.com/uncorking-cappadocia-a-journey-through-vineyards-and-wineries"
+  ],
+  "lat": 38.273097,
+  "lon": 34.355313,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kocabağ",
+  "ort": "",
+  "region": "Kapadokya",
+  "land": "TR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537",
+   "https://goturkiye.com/uncorking-cappadocia-a-journey-through-vineyards-and-wineries"
+  ],
+  "lat": 38.632323,
+  "lon": 34.796873,
+  "lage": "namn"
+ },
+ {
+  "namn": "Turasan",
+  "ort": "Ürgüp",
+  "region": "Kapadokya",
+  "land": "TR",
+  "webb": "https://www.turasan.com.tr/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537",
+   "https://goturkiye.com/uncorking-cappadocia-a-journey-through-vineyards-and-wineries"
+  ],
+  "anmarkning": "Finns i OSM som \"Turasan Cappadocia Wine\"",
+  "osm": "n347260626"
+ },
+ {
+  "namn": "Vinolus",
+  "ort": "",
+  "region": "Kayseri",
+  "land": "TR",
+  "webb": "https://www.vinolus.com.tr/",
+  "provning": "okand",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Sunolus Boutique Hotel på plats; finns i OSM",
+  "osm": "n11238739610"
+ },
+ {
+  "namn": "Arda",
+  "ort": "Edirne",
+  "region": "Trakya",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Restaurang på plats",
+  "lat": 41.749271,
+  "lon": 26.657234,
+  "lage": "namn"
+ },
+ {
+  "namn": "Chateau Kalpak",
+  "ort": "",
+  "region": "Trakya",
+  "land": "TR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Besök möjliga, ring i förväg; quirkycork anger Şarköy, haberturk Gelibolu",
+  "lat": 40.654565,
+  "lon": 27.054971,
+  "lage": "namn"
+ },
+ {
+  "namn": "Edrine",
+  "ort": "Edirne",
+  "region": "Trakya",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Restaurang Edrinet på plats",
+  "lat": 40.149854,
+  "lon": 26.442747,
+  "lage": "namn"
+ },
+ {
+  "namn": "Arcadia Vineyards",
+  "ort": "Lüleburgaz",
+  "region": "Trakya (Kırklareli)",
+  "land": "TR",
+  "webb": "https://arcadiavineyards.com/",
+  "adress": "Arcadia Bağları, Lüleburgaz, Kırklareli",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://arcadiavineyards.com/",
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Restaurang (en middagssittning per dag) och hotell Bakucha Vineyard",
+  "lat": 41.543838,
+  "lon": 27.30078,
+  "lage": "adress"
+ },
+ {
+  "namn": "Chamlija",
+  "ort": "",
+  "region": "Trakya (Kırklareli)",
+  "land": "TR",
+  "webb": "https://chamlija.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "lat": 41.296692,
+  "lon": 27.542113,
+  "lage": "namn"
+ },
+ {
+  "namn": "Gürbüz",
+  "ort": "",
+  "region": "Trakya (Kırklareli)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Restaurang på plats",
+  "lat": 37.637002,
+  "lon": 41.430061,
+  "lage": "namn"
+ },
+ {
+  "namn": "Saranta",
+  "ort": "",
+  "region": "Trakya (Kırklareli)",
+  "land": "TR",
+  "webb": "https://saranta.com.tr/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Hotell planerat",
+  "lat": 41.707805,
+  "lon": 27.605133,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vino Dessera",
+  "ort": "",
+  "region": "Trakya (Kırklareli)",
+  "land": "TR",
+  "webb": "https://vinodessera.com/",
+  "provning": "okand",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Gästhus"
+ },
+ {
+  "namn": "Barbare",
+  "ort": "Yazır",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "webb": "https://barbarewines.com/",
+  "adress": "Yazır Köyü, Karaağaçlık Mevkii, Tekirdağ",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://barbarewines.com/",
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Provning, restaurang och hotell (quirkycork)",
+  "lat": 40.929131,
+  "lon": 27.436811,
+  "lage": "namn"
+ },
+ {
+  "namn": "Barel",
+  "ort": "",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Restaurang (ute sommar, inne vinter); finns i OSM som \"Barel Vineyards Bağ Evi\"",
+  "lat": 41.022826,
+  "lon": 27.665629,
+  "lage": "namn"
+ },
+ {
+  "namn": "Chateau Nuzun",
+  "ort": "",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Finns i OSM som \"Chateau Nuz's\""
+ },
+ {
+  "namn": "Doluca",
+  "ort": "Mürefte",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "webb": "https://www.doluca.com/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://goturkiye.com/vineyards/thrace-vineyard-route"
+  ],
+  "anmarkning": "GoTürkiye nämner vinmuseerna Feyzi Kutman och Aker i Mürefte; finns i OSM",
+  "osm": "w996551560"
+ },
+ {
+  "namn": "Gülor",
+  "ort": "Şarköy",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "webb": "https://gulor.com.tr/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Turer svåra att boka enligt källan; finns i OSM som \"Gülor Şarapçılık\"",
+  "lat": 40.629725,
+  "lon": 27.158425,
+  "lage": "namn"
+ },
+ {
+  "namn": "Melen",
+  "ort": "Şarköy",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Turer efter reservation; butik på samma plats",
+  "lat": 40.737502,
+  "lon": 27.316325,
+  "lage": "namn"
+ },
+ {
+  "namn": "Umurbey",
+  "ort": "Tekirdağ",
+  "region": "Trakya (Tekirdağ)",
+  "land": "TR",
+  "webb": "https://umurbeyvineyards.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Vingården ej uppsatt för besök, bokning krävs; Umurbey Wine House i centrala Tekirdağ; finns i OSM",
+  "osm": "n13158045458"
+ },
+ {
+  "namn": "Gali",
+  "ort": "Gelibolu",
+  "region": "Trakya (Çanakkale)",
+  "land": "TR",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/"
+  ],
+  "anmarkning": "Ligger på militärområde; bokning i förväg",
+  "lat": 38.509566,
+  "lon": 30.714078,
+  "lage": "namn"
+ },
+ {
+  "namn": "Porta Caeli",
+  "ort": "Gelibolu",
+  "region": "Trakya (Çanakkale)",
+  "land": "TR",
+  "webb": "https://portacaeli.com.tr/",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Hotell Caeli och gourmetrestaurang",
+  "lat": 40.405406,
+  "lon": 26.672254,
+  "lage": "ort"
+ },
+ {
+  "namn": "Suvla",
+  "ort": "Eceabat",
+  "region": "Trakya (Çanakkale)",
+  "land": "TR",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://thequirkycork.com/turkish-wine-routes-part-four-thrace/",
+   "https://www.haberturk.com/htgastro/lezzetli-hatlar/bolgelere-gore-en-iyi-turk-uzum-baglari-3677537"
+  ],
+  "anmarkning": "Vinprovning (flights), restaurang och vinbutik",
+  "lat": 40.179056,
+  "lon": 26.352194,
+  "lage": "namn"
+ }
+]

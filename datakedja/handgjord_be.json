@@ -1,0 +1,2798 @@
+[
+ {
+  "namn": "Confrérie Amicale des Vignerons de l’Orne et de l’Orneau (CAVOO)",
+  "ort": "",
+  "region": "",
+  "land": "BE",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/confrerie-amicale-des-vignerons-de-lorne-et-de-lorneau-cavoo/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Haute École Provinciale de Hainaut (HEPH – Condorcet)",
+  "ort": "",
+  "region": "",
+  "land": "BE",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/haute-ecole-provinciale-de-hainaut-heph-condorcet/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "lat": 50.464408,
+  "lon": 3.951513,
+  "lage": "namn"
+ },
+ {
+  "namn": "Les Vignes de Verlaine",
+  "ort": "",
+  "region": "",
+  "land": "BE",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/les-vignes-de-verlaine/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Marc Vanel",
+  "ort": "",
+  "region": "",
+  "land": "BE",
+  "webb": "http://www.marcvanel.be",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/marc-vanel/",
+   "https://www.marcvanel.be/maison-louis-latour-une-tradition-seculaire-pour-un-bourgogne-festif/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Société Royale Horticole et Viticole de Huy asbl",
+  "ort": "",
+  "region": "",
+  "land": "BE",
+  "webb": "https://horti-viti-huy.be/",
+  "adress": "",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/societe-royale-horticole-et-viticole-de-huy-asbl/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "VINI FUSION",
+  "ort": "",
+  "region": "",
+  "land": "BE",
+  "webb": "",
+  "adress": "",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vini-fusion/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Barwal",
+  "ort": "Folx-les-Caves",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue des Cortils 2, 1350 Folx-les-Caves",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/barwal/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Champ des Vignes srl",
+  "ort": "Lasne",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "Rue du Champ des vignes, 1380 Lasne",
+  "lat": 50.690743,
+  "lon": 4.482676,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/champ-des-vignes-srl/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Château de Bousval",
+  "ort": "Bousval",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.chateaudebousval.be",
+  "adress": "rue du Château 33, 1470 Bousval",
+  "lat": 50.614944,
+  "lon": 4.505144,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/chateau-de-bousval/",
+   "https://chateaudebousval.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visites guidee\""
+ },
+ {
+  "namn": "Coeur Vigneron",
+  "ort": "Ohain",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.coeurvigneron.com",
+  "adress": "rue du Printemps 83, 1380 Ohain",
+  "lat": 50.707369,
+  "lon": 4.464629,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/coeurvigneron/",
+   "https://coeurvigneron.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"oenotourisme\""
+ },
+ {
+  "namn": "Coteaux des Avelines",
+  "ort": "Sart-Dames-Avelines",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.coteaux-des-avelines.be",
+  "adress": "rue Taille Loquet 40, 1495 Sart-Dames-Avelines",
+  "lat": 50.572803,
+  "lon": 4.488948,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/coteaux-des-avelines/",
+   "https://www.coteaux-des-avelines.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\""
+ },
+ {
+  "namn": "Domaine Beekborne",
+  "ort": "Neerheylissem",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.beekborne.be",
+  "adress": "rue Beekborne 6, 1357 Neerheylissem",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-beekborne/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine de Biamont",
+  "ort": "Incourt",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "https://www.domainedebiamont.be/",
+  "adress": "rue de Biamont 4, 1315 Incourt",
+  "lat": 50.694521,
+  "lon": 4.787179,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-biamont/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (403)"
+ },
+ {
+  "namn": "Domaine de Glabais",
+  "ort": "Glabais",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "https://www.facebook.com/domainedeglabais/",
+  "adress": "16b rue Wilquet Werner, 1473 Glabais",
+  "lat": 50.2715,
+  "lon": 1.67163,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-glabais/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine de Mellemont",
+  "ort": "Thorembais",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "https://www.domainedemellemont.be",
+  "adress": "Rue Lieutenant Bigourdan 1, 1360 Thorembais",
+  "lat": 50.644733,
+  "lon": 4.811601,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-mellemont/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine de la Bryle",
+  "ort": "Bossut-Gottechain",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de la Bryle 76, 1390 Bossut-Gottechain",
+  "lat": 50.75485,
+  "lon": 4.712663,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-la-bryle/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine des Lowas",
+  "ort": "Biez (Grez-Doiceau)",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "https://www.facebook.com/jadoulbruno/",
+  "adress": "rue de Bettinval 25, 1390 Biez (Grez-Doiceau)",
+  "lat": 50.73443,
+  "lon": 4.719282,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-des-lowas/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine viticole du Chapitre",
+  "ort": "Baulers",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.chapitre.vin/",
+  "adress": "9 rue de la Ferme du Chapitre, 1401 Baulers",
+  "lat": 50.612904,
+  "lon": 4.352354,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-viticole-du-chapitre/",
+   "https://www.chapitre.vin/en"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"tasting\""
+ },
+ {
+  "namn": "Domaine-W",
+  "ort": "Saintes",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.domaine-w.be/",
+  "adress": "chemin des Vignes 2, 1480 Saintes",
+  "lat": 50.678618,
+  "lon": 4.15613,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-w-1/",
+   "https://www.domaine-w.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Pasture Claude",
+  "ort": "Lasne",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "Chemin des Hochequeues 16, 1380 Lasne",
+  "lat": 50.678855,
+  "lon": 4.473487,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/pasture-claude/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Pierre Rion",
+  "ort": "Thorembais-les-Béguines (Perwez)",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "1360 Thorembais-les-Béguines (Perwez)",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/pierre-rion/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "lat": 50.658151,
+  "lon": 4.818681,
+  "lage": "adress"
+ },
+ {
+  "namn": "Try d’Argent",
+  "ort": "Lasne",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "https://www.closdargenteuil.be",
+  "adress": "Drève de l’Eglise de Fer 6, 1380 Lasne",
+  "lat": 50.7113,
+  "lon": 4.44367,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/try-dargent/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "Verger de la Ferme de la Dime",
+  "ort": "Jandrain",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "Rue de Genville 1, 1350 Jandrain",
+  "lat": 50.680869,
+  "lon": 4.979941,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/verger-de-la-ferme-de-la-dime/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble Marlbroug",
+  "ort": "Grand-Rosiere-Hottomont (Ramillies)",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "Rue du Chenois 23, 1367 Grand-Rosiere-Hottomont (Ramillies)",
+  "lat": 50.632766,
+  "lon": 4.859314,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-marlbroug/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble Monts-Marilles",
+  "ort": "Marilles",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue Dielhère 11, 1350 Marilles",
+  "lat": 50.702639,
+  "lon": 4.947629,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-monts-marilles/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble de « La Ferme du Petit Chaumont »",
+  "ort": "Ittre",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Fauquez 42, 1460 Ittre",
+  "lat": 50.6291,
+  "lon": 4.24394,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-de-la-ferme-du-petit-chaumont/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble des Folles Caves",
+  "ort": "Jauche",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Folx-les-Caves, 1350 Jauche",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-des-folles-caves-farm4wine/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "lat": 50.6725,
+  "lon": 4.946447,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vignoble du Bois des Dames",
+  "ort": "Genval",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.vignobleboisdesdames.be",
+  "adress": "vignoble : Rue du gros Tienne, 1330 Genval",
+  "lat": 50.721212,
+  "lon": 4.470072,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-du-bois-des-dames/",
+   "http://www.vignobleboisdesdames.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble du gris Moulin",
+  "ort": "La Hulpe",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "",
+  "adress": "Avenue du gris Moulin 32, 1310 La Hulpe",
+  "lat": 50.7305,
+  "lon": 4.47612,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-du-gris-moulin/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Villers-la-Vigne",
+  "ort": "Villers-la-Ville",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://www.villers-la-vigne.be",
+  "adress": "Rue de l’Abbaye, 51, 1495 Villers-la-Ville",
+  "lat": 50.587269,
+  "lon": 4.549106,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/villers-la-vigne/",
+   "https://www.villers-la-vigne.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visites guidee\""
+ },
+ {
+  "namn": "Vins de Genval",
+  "ort": "Genval",
+  "region": "Brabant wallon",
+  "land": "BE",
+  "webb": "http://vinsdegenval.be",
+  "adress": "avenue des Combattants 14, 1332 Genval",
+  "lat": 50.71654,
+  "lon": 4.500662,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vins-de-genval/",
+   "https://vinsdegenval.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\""
+ },
+ {
+  "namn": "CEPVDQA",
+  "ort": "Rance",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.vignes.be",
+  "adress": "rue Fréguette 1, 6470 Rance",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/cepvdqa/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "lat": 50.143011,
+  "lon": 4.273185,
+  "lage": "ort"
+ },
+ {
+  "namn": "Cepterra, Vignoble d’Herlaimont",
+  "ort": "Chapelle-lez-Herlaimont",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Piéton 173, 7160 Chapelle-lez-Herlaimont",
+  "lat": 50.448555,
+  "lon": 4.307172,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/cepterra-vignoble-dherlaimont/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos des Zouaves",
+  "ort": "Thuin",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://closdeszouaves.org",
+  "adress": "Chant des Oiseaux 21, 6530 Thuin",
+  "lat": 50.335956,
+  "lon": 4.293745,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-des-zouaves/",
+   "https://closdeszouaves.org/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos du Val d’Heure",
+  "ort": "Montigny-le-Tilleul",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue du Val d’Heure 82, 6110 Montigny-le-Tilleul",
+  "lat": 50.366051,
+  "lon": 4.388155,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-val-dheure/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos du Vignoble Saint Denis",
+  "ort": "Soignies",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://compagnonvignoblesaintdenis.wordpress.com",
+  "adress": "Siège Chemin de Nivelles 73, 7060 Soignies",
+  "lat": 50.579,
+  "lon": 4.07129,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-vignoble-saint-denis/",
+   "https://compagnonvignoblesaintdenis.wordpress.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Dit-Vin, vignoble de Saint-Martin",
+  "ort": "Merbes le Château",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.leditvin.wordpress.com",
+  "adress": "Rue de l’Hôpital 18, 6567 Merbes le Château",
+  "lat": 50.3219,
+  "lon": 4.16947,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/dit-vin-vignoble-de-saint-martin/",
+   "https://leditvin.wordpress.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Domaine Anobli",
+  "ort": "Lessines",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.anobli.be",
+  "adress": "rue Stoquoit 21, 7863 Lessines",
+  "lat": 50.762312,
+  "lon": 3.881624,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/anobli/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Bois du Prince",
+  "ort": "Marcinelle (Charleroi)",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue Claire Fontaine, 6001 Marcinelle (Charleroi)",
+  "lat": 50.361776,
+  "lon": 4.434335,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-bois-du-prince/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Degavre",
+  "ort": "Ostiches",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "https://www.facebook.com/domainedegavre/",
+  "adress": "Chemin des Prés de Pidebecq 9, 7804 Ostiches",
+  "lat": 50.675284,
+  "lon": 3.767936,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-degavre/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Marie-Astrid",
+  "ort": "Rièzes",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue Arthur Masson 81, 6464 Rièzes",
+  "lat": 49.958232,
+  "lon": 4.361093,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-marie-astrid/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Mont des Anges",
+  "ort": "Villers-Perwin",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://montdesanges.be",
+  "adress": "rue du Calvaire 14, 6210 Villers-Perwin",
+  "lat": 50.524953,
+  "lon": 4.483887,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-mont-des-anges/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Vert-Monts",
+  "ort": "Ath",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "https://www.domainevertmonts.be/",
+  "adress": "Rue Isidore Hoton 24, 7800 Ath",
+  "lat": 50.632784,
+  "lon": 3.782117,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-verts-monts/",
+   "https://www.domainevertmonts.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine de Longuesault",
+  "ort": "Ere",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.domainedelonguesault.be",
+  "adress": "10 rue de Longuesault, 7500 Ere",
+  "lat": 50.570317,
+  "lon": 3.372194,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-longuesault/",
+   "https://domainedelonguesau.wixsite.com/domainedelonguesault"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"oenotourisme\""
+ },
+ {
+  "namn": "Domaine de la Portelette",
+  "ort": "Biercée",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.domainedelaportelette.be",
+  "adress": "rue Pont de Bois 5, 6533 Biercée",
+  "lat": 50.3526,
+  "lon": 4.26716,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-la-portelette/",
+   "https://www.domainedelaportelette.be/contactus"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Domaine de l’Anglée",
+  "ort": "Hérinnes-lez-Pecq",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "https://www.domainedelanglee.be",
+  "adress": "Chemin de l’Anglée 523b, 7742 Hérinnes-lez-Pecq",
+  "lat": 50.707341,
+  "lon": 3.374329,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-langlee/",
+   "https://www.domainedelanglee.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Domaine du Blanc Caillou",
+  "ort": "Landelies",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "https://www.domainedublanccaillou.be",
+  "adress": "Rue du Blanc Caillou 1, 6111 Landelies",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-du-blanc-caillou/",
+   "https://www.domainedublanccaillou.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "osm": "w1084617467"
+ },
+ {
+  "namn": "Domaine du Chant d’Eole",
+  "ort": "Quévy le Grand",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.chantdeole.be",
+  "adress": "Grand Route 58, 7040 Quévy le Grand",
+  "lat": 50.38129,
+  "lon": 3.964686,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-du-chant-deole/",
+   "http://www.chantdeole.be/en_GB/activites-et-visites"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"tastings\"",
+  "osm": "w509177951"
+ },
+ {
+  "namn": "Le Vignoble Thudinien",
+  "ort": "Thuin",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "Chant des Oiseaux 21, 6530 Thuin",
+  "lat": 50.335956,
+  "lon": 4.293745,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/le-vignoble-thudinien/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Le Vignoble de Sirault",
+  "ort": "Sirault",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://wwwvignobledesirault.com",
+  "adress": "rue Emile Vandervelde 5C, 7332 Sirault",
+  "lat": 50.505352,
+  "lon": 3.78578,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/le-vignoble-de-sirault/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Paul-Henry Piens",
+  "ort": "Templeuve (Tournai)",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "Rue Rumez 14B, 7520 Templeuve (Tournai)",
+  "lat": 50.64824,
+  "lon": 3.316465,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/piens-paul-henry-nom-provisoire/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Pots Vin",
+  "ort": "Erbisoeul",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue d’Erbisoeul 51, 7050 Erbisoeul",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/pots-vin/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Verd’hoo",
+  "ort": "Nalinnes",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue des Sept Petites 90, 6120 Nalinnes",
+  "lat": 50.347594,
+  "lon": 4.432861,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/verdhoo/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble Le Nogal",
+  "ort": "Seloignes (Momignies)",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de la Fourchinée 30, 6596 Seloignes (Momignies)",
+  "lat": 50.008958,
+  "lon": 4.268173,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-le-nogal/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble de la Fleur de Lin",
+  "ort": "Pecq (Obigies)",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "Grand rue 184, 7443 Pecq (Obigies)",
+  "lat": 50.65285,
+  "lon": 3.362228,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-de-la-fleur-de-lin/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble de l’AM",
+  "ort": "Froidchapelle",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de la Pierraille, 6440 Froidchapelle",
+  "lat": 50.144565,
+  "lon": 4.329293,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-de-lam/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble des Agaises",
+  "ort": "Haulchin",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.ruffus.be",
+  "adress": "chemin d’Harmignies 1, 7120 Haulchin",
+  "lat": 50.381871,
+  "lon": 4.078135,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-des-agaises/",
+   "https://www.ruffus.be/visites-receptions/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visites guidee\" (bokning/afspraak)"
+ },
+ {
+  "namn": "Vignoble des Rivages",
+  "ort": "Feluy",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue du Ruisseau au Bois 9, 7181 Feluy",
+  "lat": 50.5262,
+  "lon": 4.21198,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-des-rivages/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble du Garde Loup",
+  "ort": "Sivry",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue du Gard, 6470 Sivry",
+  "lat": 50.170921,
+  "lon": 4.189807,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-du-garde-loup/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble du Martinet",
+  "ort": "Monceau-sur-Sambre",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "http://www.vignobledumartinet.be",
+  "adress": "Route de Trazegnies, 6031 Monceau-sur-Sambre",
+  "lat": 50.4233,
+  "lon": 4.3832,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-du-martinet/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (503)"
+ },
+ {
+  "namn": "Vignoble « Terre des fours à chaux »",
+  "ort": "Tournai",
+  "region": "Hainaut",
+  "land": "BE",
+  "webb": "",
+  "adress": "41, Avenue Hélène Dutrieu, 7500 Tournai",
+  "lat": 50.6049,
+  "lon": 3.42056,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-terre-des-fours-a-chaux/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos les Ramiers",
+  "ort": "Tongeren-Borgloon (Borgloon)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.closlesramiers.be",
+  "adress": "Sint Truidersteenweg 260, 3840 Tongeren-Borgloon (Borgloon)",
+  "lat": 50.805532,
+  "lon": 5.310323,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/clos-les-ramiers"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 10,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Gloire de Duras",
+  "ort": "Sint-Truiden (Duras)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.gloirededuras.be",
+  "adress": "Galgestraat 126, 3803 Sint-Truiden (Duras)",
+  "lat": 50.823316,
+  "lon": 5.142558,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/gloire-de-duras"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Onze wijnen kunnen enkel afgehaald worden na afspraak. Voor meer info kan je terecht op onze website via www.gloirededuras.be/wijnen. | richtprijs: € 10,- | op afspraak/reservatie",
+  "osm": "n9270660292"
+ },
+ {
+  "namn": "Sassenbroek – The Winegrower's Garden",
+  "ort": "Hasselt",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.wijndomeinsassenbroek.be/winegrowers-garden",
+  "adress": "Zavelvennestraat 133, 3500 Hasselt",
+  "lat": 50.968404,
+  "lon": 5.375789,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/winetasting-en-rondleiding-winegrowers-garden"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 20,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Schorpion Méthode Traditionnelle",
+  "ort": "Hasselt (Kortessem)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.schorpion.com",
+  "adress": "Kersendaelstraat 37, 3724 Hasselt (Kortessem)",
+  "lat": 50.837947,
+  "lon": 5.432891,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/schorpion-methode-traditionnelle"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Bezoek steeds mogelijk op afspraak. | richtprijs: € 7,- | op afspraak/reservatie",
+  "osm": "w344600783"
+ },
+ {
+  "namn": "Strouvenbosch Wijnbeleving",
+  "ort": "Voeren (Sint-Martens-Voeren/Fouron-Saint-Martin)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.strouvenbosch.be",
+  "adress": "Strouvenbos 1, 3790 Voeren (Sint-Martens-Voeren/Fouron-Saint-Martin)",
+  "lat": 50.723089,
+  "lon": 5.840958,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/strouvenbosch-wijnbeleving"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 35,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Vin de Goffin, wijnmakerij",
+  "ort": "Bilzen - Hoeselt",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.vindegoffin.be",
+  "adress": "Trulstraat 67, 3740 Bilzen - Hoeselt",
+  "lat": 50.830233,
+  "lon": 5.495413,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/vin-de-goffin-wijnmakerij"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Openingsuren variëren naargelang het seizoen. Raadpleeg www.vindegoffin.be voor de correcte openingsuren. | richtprijs: € 12,50 | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein 'Het Heuvelswijnhuisje'",
+  "ort": "Tongeren-Borgloon (Kerniel)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.visittongeren-borgloon.be/wat-te-doen/fruitbeleving/haspengouwse-wijndomeinen/wijndomein-het-heuvels-wijnhuisje",
+  "adress": "Heuvelstraat 23, 3840 Tongeren-Borgloon (Kerniel)",
+  "lat": 50.818475,
+  "lon": 5.366643,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-het-heuvelswijnhuisje"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Aldeneyck",
+  "ort": "Maaseik",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.wijndomein-aldeneyck.be",
+  "adress": "Hamontweg 81, 3680 Maaseik",
+  "lat": 51.103506,
+  "lon": 5.802788,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-aldeneyck"
+  ],
+  "anmarkning": "openingsuren: 01/01/2026 - 31/12/2026 | Vr-Za | 10:00-18:00 | Opmerkingen | Feestdagen gesloten. Elke vrijdag en zaterdag van 10 tot 18 u. is de wijnwinkel op het Wijndomein geopend. Ook kan je aan de hand van proe | richtprijs: € 27,50 | op afspraak/reservatie",
+  "osm": "w50646488"
+ },
+ {
+  "namn": "Wijndomein Chateau d'Hamont",
+  "ort": "Herk-De-Stad",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.chateaudhamont.be",
+  "adress": "Korpse straat 91, 3540 Herk-De-Stad",
+  "lat": 50.918246,
+  "lon": 5.13858,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-chateau-dhamont"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 0,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Crutzberg",
+  "ort": "Voeren",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.crutzberg.be/",
+  "adress": "Crutzberg 1, 3790 Voeren",
+  "lat": 50.741341,
+  "lon": 5.825987,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-crutzberg"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 11,50 | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Cuvelier",
+  "ort": "Tongeren-Borgloon (Jesseren)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.domeincuvelier.be/",
+  "adress": "Jesserenstraat 90, 3840 Tongeren-Borgloon (Jesseren)",
+  "lat": 50.80569,
+  "lon": 5.391436,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-cuvelier"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 12,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein De Caybergh",
+  "ort": "Herk-De-Stad",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.decaybergh.com",
+  "adress": "Rummenweg 52 bus 1, 3540 Herk-De-Stad",
+  "lat": 50.930254,
+  "lon": 5.161749,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-de-caybergh"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Gedurende heel het jaar op elke zaterdag geopend van 14 - 17 u! Kijk op onze facebook-pagina voor opening van ons wijnterras met mooi weer! | richtprijs: € 20,- | op afspraak/reservatie",
+  "osm": "n5656176582"
+ },
+ {
+  "namn": "Wijndomein De Groote Mot en De Clee",
+  "ort": "Tongeren-Borgloon (Kuttekoven)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.wijngildeborgloon.be",
+  "adress": "Kleestraat 20, 3840 Tongeren-Borgloon (Kuttekoven)",
+  "lat": 50.813204,
+  "lon": 5.334261,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-de-groote-mot-en-de-clee"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 10,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Kitsberg",
+  "ort": "Heers",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.kitsberg.be",
+  "adress": "Klein-Gelmenstraat 18, 3870 Heers",
+  "lat": 50.770273,
+  "lon": 5.274141,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-kitsberg"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 12,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Marsnil",
+  "ort": "Heers",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.domeinmarsnil.be/wijndomein",
+  "adress": "Batsheersstraat 35, 3870 Heers",
+  "lat": 50.740201,
+  "lon": 5.281488,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-marsnil"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Rondleidingen en degustaties zijn enkel op afspraak Check onze website voor onze overige activiteiten zoals ons wijnterras en wijngaardbelevingsarrangeme | richtprijs: € 15,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Montepertini",
+  "ort": "Bilzen-Hoeselt (Bilzen)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://montepertini.be",
+  "adress": "Notendreef 1, 3740 Bilzen-Hoeselt (Bilzen)",
+  "lat": 50.840552,
+  "lon": 5.529387,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-montepertini"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Zomerbar open vanaf 20/06/26 tem 16/08/2026 Voor exacte openingsuren volg ons op instagram. | richtprijs: € 15,- | op afspraak/reservatie | zomerbar (Bosselaar 11) enligt Visit Limburg"
+ },
+ {
+  "namn": "Wijndomein Optimbulles",
+  "ort": "Tongeren-Borgloon (Borgloon)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.optimbulles.be",
+  "adress": "Bosstraat \"Hoogveld\" 1, 3840 Tongeren-Borgloon (Borgloon)",
+  "lat": 50.802401,
+  "lon": 5.385989,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-optimbulles"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 0,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Thilesna",
+  "ort": "Dilsen-Stokkem",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.wijndomein-thilesna.be",
+  "adress": "Europalaan 157E, 3650 Dilsen-Stokkem",
+  "lat": 51.038583,
+  "lon": 5.696495,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-thilesna"
+  ],
+  "anmarkning": "openingsuren: 01/01/2026 - 31/12/2026 | Za | 12:00-16:00 | Opmerkingen | De wijnwinkel is iedere zaterdag geopend van 12u tot 16u. De overige momenten van de week zijn we steeds bereikbaar na afspraak en dit 7/7. V | richtprijs: € 20,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Villa Mosa",
+  "ort": "Maasmechelen (Vucht)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.facebook.com/profile.php?id=61589806104250&locale=nl_BE",
+  "adress": "Heirstraat 80, 3630 Maasmechelen (Vucht)",
+  "lat": 50.976072,
+  "lon": 5.709511,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-villa-mosa"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 18,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Vlijtingen",
+  "ort": "Riemst",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.wijndomein-vlijtingen.be",
+  "adress": "Deken Gelaesplein 20, 3770 Riemst",
+  "lat": 50.831356,
+  "lon": 5.592278,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-vlijtingen"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 15,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Warredal",
+  "ort": "Maaseik (Neeroeteren)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.warredal.be/faciliteiten/wijnbeleving",
+  "adress": "Ketelstraat 77, 3680 Maaseik (Neeroeteren)",
+  "lat": 51.07567,
+  "lon": 5.691884,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-warredal"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Rondleidingen en degustaties zijn enkel op afspraak. Check onze website voor onze overige activiteiten zoals ons wijnterras en wijnbelevingsmomenten. | richtprijs: € 20,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Wideux",
+  "ort": "Hasselt (Sint-Lambrechts-Herk)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.wijndomein-wideux.be",
+  "adress": "Wideuxdreef 1, 3500 Hasselt (Sint-Lambrechts-Herk)",
+  "lat": 50.910584,
+  "lon": 5.288453,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-wideux"
+  ],
+  "anmarkning": "openingsuren: 01/01/2026 - 31/12/2027 | Za | 09:00-17:00 | Opmerkingen | Andere dagen mogelijk op afspraak. | richtprijs: € 0,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijndomein Zwaeneberg",
+  "ort": "Voeren",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.zwaeneberg.com",
+  "adress": "Krommejong 4, 3792 Voeren",
+  "lat": 50.727292,
+  "lon": 5.828628,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijndomein-zwaeneberg"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 15,- | op afspraak/reservatie",
+  "osm": "w1132051635"
+ },
+ {
+  "namn": "Wijngaard Clos d'Opleeuw",
+  "ort": "Tongeren-Borgloon (Borgloon)",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.clos-d-opleeuw.be",
+  "adress": "Martinusstraat 20, 3840 Tongeren-Borgloon (Borgloon)",
+  "lat": 50.821655,
+  "lon": 5.394258,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijngaard-clos-dopleeuw"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 0,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijngaard Pietershof",
+  "ort": "Voeren",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.pietershofwijn.be",
+  "adress": "Krindaal z/n, 3790 Voeren",
+  "lat": 50.747329,
+  "lon": 5.83813,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijngaard-pietershof"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 17,50 | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijngaard Vini Peermontesi",
+  "ort": "Peer",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://vinipeermontesi.be/",
+  "adress": "Bomerstraat 22, 3990 Peer",
+  "lat": 51.130812,
+  "lon": 5.446266,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijngaard-vini-peermontesi"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | richtprijs: € 35,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijngaard den Plompaert",
+  "ort": "Diepenbeek",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "https://www.willems-david.be",
+  "adress": "Plompaertstraat 58, 3590 Diepenbeek",
+  "lat": 50.926989,
+  "lon": 5.412259,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijngaard-den-plompaert"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijnhuis Huize Timmermans",
+  "ort": "Dilsen-Stokkem",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.huizetimmermans.be",
+  "adress": "B. Henrylaan 35, 3650 Dilsen-Stokkem",
+  "lat": 51.055915,
+  "lon": 5.732779,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijnhuis-huize-timmermans"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Opmerkingen | Bezoeken dagelijks mogelijk tussen 9 en 20 u. mits afspraak vooraf. | richtprijs: € 15,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Wijnkasteel Genoels-Elderen",
+  "ort": "Riemst",
+  "region": "Limburg",
+  "land": "BE",
+  "webb": "http://www.wijnkasteel.com",
+  "adress": "Kasteelstraat 9, 3770 Riemst",
+  "lat": 50.803928,
+  "lon": 5.538414,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitlimburg.be/nl/wat-te-doen/wijnkasteel-genoels-elderen"
+  ],
+  "anmarkning": "openingsuren: Enkel op afspraak toegankelijk | Sluitingstijden | 25/12/2026-03/01/2027 | Opmerkingen | Gesloten op zon-en feestdagen van september t.e.m. april. | richtprijs: € 15,- | op afspraak/reservatie"
+ },
+ {
+  "namn": "Arkovys srl",
+  "ort": "Heron (Couthuin)",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de la Vignette 14, 4218 Heron (Couthuin)",
+  "lat": 50.524347,
+  "lon": 5.133902,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/arkovys-srl/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Bois Marie – Hautes Vignes",
+  "ort": "Huy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.boismarie.be",
+  "adress": "rue Axelhière 37, 4500 Huy",
+  "lat": 50.536,
+  "lon": 5.24591,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/bois-marie-les-hautes-vignes/",
+   "http://www.boismarie.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "CPFAR – vignoble pédagogique",
+  "ort": "Flémalle",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Avenue du Fort 56 –, 4400 Flémalle",
+  "lat": 50.604655,
+  "lon": 5.436368,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/celiandre/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Château de Berlieren",
+  "ort": "Hombourg",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://www.chateaudeberlieren.be/",
+  "adress": "Chemin de Berlieren 11, 4852 Hombourg",
+  "lat": 50.719175,
+  "lon": 5.901565,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/chateau-de-berlieren/",
+   "https://www.chateaudeberlieren.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\"",
+  "osm": "n13959848718"
+ },
+ {
+  "namn": "Château de Fumal",
+  "ort": "Braives",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.chateaudefumal.com",
+  "adress": "rue de la Vieille Cense 1, 4260 Braives",
+  "lat": 50.587436,
+  "lon": 5.18502,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/chateau-de-fumal/",
+   "https://www.chateaudefumal.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Clos Bois Marie",
+  "ort": "Huy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "chaussée de Waremme 142, 4500 Huy",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-bois-marie/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos Lognay",
+  "ort": "Bolland",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://www.facebook.com/p/Clos-Lognay-61551351004444/",
+  "adress": "Rue Lescours 40, 4653 Bolland",
+  "lat": 50.656475,
+  "lon": 5.764735,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-lognay/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos de Temme",
+  "ort": "Huy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.closdetemme.be",
+  "adress": "Chai, 4500 Huy",
+  "lat": 50.520597,
+  "lon": 5.131621,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-de-temme/",
+   "https://closdetemme.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos du Germi",
+  "ort": "Amay",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.leclosdugermi.be",
+  "adress": "rue du Cimetière, 4540 Amay",
+  "lat": 50.54124,
+  "lon": 5.281309,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-germi/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (SSLError)"
+ },
+ {
+  "namn": "Closerie des Prébendiers",
+  "ort": "Huy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Thier des Malades, 4500 Huy",
+  "lat": 50.5342,
+  "lon": 5.24457,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/closerie-des-prebendiers/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Coteaux de Lincé (société Nordivin)",
+  "ort": "Sprimont",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://coteauxdelince.be",
+  "adress": "rue Robespierre 5b, 4140 Sprimont",
+  "lat": 50.511685,
+  "lon": 5.628501,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/coteaux-de-lince-nordivin/",
+   "https://coteauxdelince.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\"",
+  "osm": "w793897031"
+ },
+ {
+  "namn": "Domaine Bellum Fagetum",
+  "ort": "Beaufays",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://domainebf.be/",
+  "adress": "Aux Grands Champs 47, 4052 Beaufays",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-bellum-fagetum/",
+   "https://www.domainebf.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Dochen",
+  "ort": "HUY",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Plaine de la Sarte 3B, 4500 HUY",
+  "lat": 50.513753,
+  "lon": 5.251554,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-dochen/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Holliguette",
+  "ort": "Charneux",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://www.holliguette.com",
+  "adress": "4654 Charneux",
+  "lat": 50.694892,
+  "lon": 5.797458,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-holliguette/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Prologue",
+  "ort": "Soheit-Tinlot",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de l’Eglise 62, 4557 Soheit-Tinlot",
+  "lat": 50.482623,
+  "lon": 5.390849,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-prologue/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Tour de Tilice",
+  "ort": "Fexhe-Slins",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.facebook.com/DomaineTourdeTilice/",
+  "adress": "rue de Tilice 101, 4458 Fexhe-Slins",
+  "lat": 50.711344,
+  "lon": 5.591734,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-tour-de-tilice/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "osm": "n10799689701"
+ },
+ {
+  "namn": "Domaine Vins des Cinq",
+  "ort": "Couthuin",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Sur les Trixhes 11, 4218 Couthuin",
+  "lat": 50.528469,
+  "lon": 5.137014,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vinomosa-sprl/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine de Quantole",
+  "ort": "Horion-Hozémont",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://domainedequantole.be/",
+  "adress": "Rue de la Barrière 30, 4460 Horion-Hozémont",
+  "lat": 50.62588,
+  "lon": 5.415589,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-quantole/",
+   "https://domainedequantole.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\""
+ },
+ {
+  "namn": "Domaine de la Bouhouille",
+  "ort": "Saint Rémy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://domainedelabouhouille.be",
+  "adress": "86 rue Bouhouille, 4672 Saint Rémy",
+  "lat": 50.688548,
+  "lon": 5.701632,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-la-bouhouille/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "Domaine de la Feuille",
+  "ort": "Dalhem",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://www.facebook.com/domainedelafeuille",
+  "adress": "La Feuille, 4608 Dalhem",
+  "lat": 50.722768,
+  "lon": 5.782228,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-la-feuille/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine des Hêtres",
+  "ort": "Berloz",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://domainedeshetres.com",
+  "adress": "Chemin des Hêtres 1, 4257 Berloz",
+  "lat": 50.709071,
+  "lon": 5.185889,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-des-hetres/",
+   "https://www.domainedeshetres.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine des Marnières",
+  "ort": "Warsage",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Privé : Chemin Bois du Roi 11, 4608 Warsage",
+  "lat": 50.736894,
+  "lon": 5.793142,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-des-marnieres/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine des Têtes de Craie",
+  "ort": "Sippenaeken (Plombières)",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de la Forge 17, 4851 Sippenaeken (Plombières)",
+  "lat": 50.750221,
+  "lon": 5.935695,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-des-tetes-de-craie/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine viticole Blanc Azur",
+  "ort": "Strée (Modave)",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue des Aubépines 6, 4577 Strée (Modave)",
+  "lat": 50.500416,
+  "lon": 5.317036,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-viticole-blanc-azur/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Le vin des Moyères",
+  "ort": "Ambresin",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue Les Moyères 25, 4219 Ambresin",
+  "lat": 50.630805,
+  "lon": 5.053082,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/le-vin-des-moyeres/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Les Coteaux de la Légia (COVAE)",
+  "ort": "Ans",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.covae.be",
+  "adress": "rue Haute 43, 4430 Ans",
+  "lat": 50.652481,
+  "lon": 5.547513,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/les-coteaux-de-la-legia-covae/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "Les Sarments",
+  "ort": "Clermont-sur-Berwinne",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://%20https://www.sarments.be/",
+  "adress": "Château de l’Aguesse, 4890 Clermont-sur-Berwinne",
+  "lat": 50.65889,
+  "lon": 5.885,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/les-sarments/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "Memovino",
+  "ort": "Verlaine",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://memovino.com",
+  "adress": "rue du Couvent 9, 4537 Verlaine",
+  "lat": 50.58097,
+  "lon": 5.30367,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/memovino/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Mes VI Terres",
+  "ort": "Héron",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://mes6terres@gmail.com",
+  "adress": "rue Bel Horizon 10, 4217 Héron",
+  "lat": 50.550835,
+  "lon": 5.099216,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/mes-vi-terres/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Miroir de Hesbaye",
+  "ort": "Faimes",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Huy 74, 4317 Faimes",
+  "lat": 50.6471,
+  "lon": 5.26804,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/miroir-de-hesbaye/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "RB oenologie",
+  "ort": "Bassenge",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue Lulay 44, 4690 Bassenge",
+  "lat": 50.749806,
+  "lon": 5.546591,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/rb-oenologie/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Septem Triones",
+  "ort": "Vaux sous Chèvremont",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://septem-triones.com",
+  "adress": "Rue des Anglais 31, 4051 Vaux sous Chèvremont",
+  "lat": 50.5828,
+  "lon": 5.6341,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/septem-triones/",
+   "https://www.septem-triones.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\""
+ },
+ {
+  "namn": "Société Fruitière Dirick-Fraikin",
+  "ort": "Huy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Rue Axhelière 37, 4500 Huy",
+  "lat": 50.5231,
+  "lon": 5.23164,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/societe-fruitiere-dirick-fraikin/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Société royale horticole et vinicole de Huy",
+  "ort": "Huy",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Les Golettes 19, 4500 Huy",
+  "lat": 50.520489,
+  "lon": 5.25631,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/leroy-bernadette/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Terres du Val",
+  "ort": "Vinalmont",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://http//:www.terresduval.be",
+  "adress": "rue de Wanzoul 68, 4520 Vinalmont",
+  "lat": 50.559394,
+  "lon": 5.197104,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/terres-du-val-chateau-val-notre-dame/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "ToPP Vigne",
+  "ort": "Ben-Ahin",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de la Fabrique 1, 4500 Ben-Ahin",
+  "lat": 50.508158,
+  "lon": 5.155436,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/topp-vigne/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble La Croix Madame",
+  "ort": "Dalhem",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "",
+  "adress": "Bout de l’Allée 5, 4608 Dalhem",
+  "lat": 50.718603,
+  "lon": 5.765484,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-la-croix-madame/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble des Templiers",
+  "ort": "Villers-le-Bouillet",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "https://www.vignobledestempliers.be/vignobledestempliers.be",
+  "adress": "Rue de la Bourlotte 2, 4530 Villers-le-Bouillet",
+  "lat": 50.6068,
+  "lon": 5.25133,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-des-templiers/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (404)"
+ },
+ {
+  "namn": "Vignoble des Trois rois",
+  "ort": "Hermée",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.vignoble3rois.be",
+  "adress": "rue Cochêne 137, 4680 Hermée",
+  "lat": 50.7367,
+  "lon": 5.69481,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-des-trois-rois/",
+   "http://www.vignoble3rois.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\"",
+  "osm": "n12161548636"
+ },
+ {
+  "namn": "Vignoble d’Occarius",
+  "ort": "Ocquier",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.levignobledoccarius.be",
+  "adress": "Vignoble Rue en Roua, 4560 Ocquier",
+  "lat": 50.39575,
+  "lon": 5.39397,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-doccarius/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vin de Liège",
+  "ort": "Heure-le-Romain",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.vindeliege.be",
+  "adress": "Rue Fragnay, 64, 4682 Heure-le-Romain",
+  "lat": 50.72794,
+  "lon": 5.625855,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vin-de-liege/",
+   "https://www.vindeliege.be/contact/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\"",
+  "osm": "n10799689700"
+ },
+ {
+  "namn": "Vin du pays de Herve",
+  "ort": "Herve",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://www.vindupaysdeherve.be",
+  "adress": "Sur le try 11, 4650 Herve",
+  "lat": 50.643156,
+  "lon": 5.799492,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vin-du-pays-de-herve/",
+   "http://www.vindupaysdeherve.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\""
+ },
+ {
+  "namn": "VitiOenoTech",
+  "ort": "Fexhe-Slins",
+  "region": "Liège",
+  "land": "BE",
+  "webb": "http://vivardent.be/vitioenotech/",
+  "adress": "rue de Tilice 101, 4458 Fexhe-Slins",
+  "lat": 50.711344,
+  "lon": 5.591734,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vitioenotech/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (404)"
+ },
+ {
+  "namn": "Au Moulin de Hamoul (LOperlé)",
+  "ort": "Rendeux",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "http://www.loperle.be",
+  "adress": "rue de Hotton 86, 6987 Rendeux",
+  "lat": 50.2422,
+  "lon": 5.4992,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/au-moulin-de-hamoul-loperle/",
+   "https://www.loperle.eu/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos de la Fouchère",
+  "ort": "Torgny",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "http://www.closdelafouchere.be",
+  "adress": "Vignoble : Croix Labor, 6767 Torgny",
+  "lat": 49.509728,
+  "lon": 5.474755,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-de-la-fouchere/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Eclipse",
+  "ort": "Torgny",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "http://www.domaine-eclipse.be",
+  "adress": "rue de l’Ermitage 10, 6767 Torgny",
+  "lat": 49.50679,
+  "lon": 5.474222,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-eclipse/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectTimeout)",
+  "osm": "n11323720205"
+ },
+ {
+  "namn": "Domaine Wéris",
+  "ort": "Wéris (Durbuy)",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "http://www.domaineweris.com",
+  "adress": "Wenin 56-58, 6940 Wéris (Durbuy)",
+  "lat": 50.316123,
+  "lon": 5.518828,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-weris/",
+   "https://domaineweris.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"tasting\""
+ },
+ {
+  "namn": "Le Poirier du Loup",
+  "ort": "Torgny",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "http://www.vignoblelepoirierduloup.be",
+  "adress": "vignoble : rue de la Montagne, 6767 Torgny",
+  "lat": 47.1865,
+  "lon": -1.68272,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/le-poirier-du-loup/",
+   "https://www.vignoblelepoirierduloup.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visite guidee\""
+ },
+ {
+  "namn": "Vignoble de Claude Legros",
+  "ort": "Virton",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "",
+  "adress": "Privé: rue du Cherbus 1, 6760 Virton",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-de-claude-legros-1/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie",
+  "lat": 49.567726,
+  "lon": 5.532956,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vignoble du Terme Chanson",
+  "ort": "Bertrix",
+  "region": "Luxembourg (BE)",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue des Ardoisières 8, 6880 Bertrix",
+  "lat": 49.845703,
+  "lon": 5.270556,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-du-terme-chanson/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Château Bon Baron",
+  "ort": "Dinant",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.chateaubonbaron.com",
+  "adress": "Vignoble Rue Père Pire, direction Houx-Yvoir, 5500 Dinant",
+  "lat": 50.2581,
+  "lon": 4.91166,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/chateau-bon-baron/",
+   "https://bonbaron.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"tasting\"",
+  "osm": "w695558423"
+ },
+ {
+  "namn": "Château de Bioul",
+  "ort": "Bioul",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.chateaudebioul.be",
+  "adress": "Place Vaxelaire 1, 5537 Bioul",
+  "lat": 50.336915,
+  "lon": 4.798424,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/chateau-de-bioul/",
+   "http://www.chateaudebioul.be/en_US"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"tasting\""
+ },
+ {
+  "namn": "Château d’Annevoie",
+  "ort": "Annevoie Rouillon",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.chateaudannevoie.be",
+  "adress": "Drève des Hayettes 1, 5537 Annevoie Rouillon",
+  "lat": 50.34426,
+  "lon": 4.832981,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/chateau-dannevoie/",
+   "https://chateaudannevoie.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos de Mostombe",
+  "ort": "Thon-Samson / Andenne",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Liège 5, 5300 Thon-Samson / Andenne",
+  "lat": 50.475403,
+  "lon": 5.012881,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-de-mostombe/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos du Chèvrefeuille",
+  "ort": "Eupen",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "Vignoble: Vossengatz, 4837 Membach, 5340 Eupen",
+  "lat": 50.629031,
+  "lon": 6.019772,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-chevrefeuille/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos du Neuf Moulin",
+  "ort": "Seilles",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "Rue du Neuf Moulin 6, 5300 Seilles",
+  "lat": 50.505013,
+  "lon": 5.088061,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-neuf-moulin/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Clos du Pontois",
+  "ort": "Ciney",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.closdupontois.be",
+  "adress": "rue du Pontois 9, 5590 Ciney",
+  "lat": 50.260381,
+  "lon": 5.125281,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/clos-du-pontois/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (403)"
+ },
+ {
+  "namn": "Coteaux des Eaux vives",
+  "ort": "Doische-Gimnée",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue du Bois des Moines 67, 5680 Doische-Gimnée",
+  "lat": 50.13167,
+  "lon": 4.711317,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/coteaux-des-eaux-vives/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Cuvée des Boscailles",
+  "ort": "Bolinne – Eghezée",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://ww.cuveedesboscailles.com",
+  "adress": "rue Joseph Bouché 51, 5310 Bolinne – Eghezée",
+  "lat": 50.5908,
+  "lon": 4.91175,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/cuvee-des-boscailles/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "Domaine Les IV Seigneurs",
+  "ort": "Flawinne",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "https://lesivseigneurs.com",
+  "adress": "Rue Château des IV Seigneurs, 5020 Flawinne",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://lesivseigneurs.com/les-primeurs/",
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-les-iv-seigneurs-1/",
+   "https://www.vigneronsdewallonie.be/vignerons/name/les-iv-seigneurs/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\"",
+  "lat": 50.457596,
+  "lon": 4.786354
+ },
+ {
+  "namn": "Domaine Metz-Hologne",
+  "ort": "Mazée (Viroinval)",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Niémont, 5670 Mazée (Viroinval)",
+  "lat": 50.106381,
+  "lon": 4.69946,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-metz-hologne/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine Rocher Bayard",
+  "ort": "Dinant",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "https://domainerocherbayard.be",
+  "adress": "rue du Pont de Pierre 71, 5500 Dinant",
+  "lat": 50.251711,
+  "lon": 4.934301,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-rocher-bayard/",
+   "https://domainerocherbayard.be/contact/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Domaine de Doriémont",
+  "ort": "Falaen",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.domainededoriemont.be/",
+  "adress": "rue de Chession 81, 5522 Falaen",
+  "lat": 50.296293,
+  "lon": 5.102273,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-doriemont/",
+   "https://www.domainededoriemont.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"oenotourisme\""
+ },
+ {
+  "namn": "Domaine de la Falize",
+  "ort": "Rhisnes",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.lafalize.com",
+  "adress": "la Falize 1, 5080 Rhisnes",
+  "lat": 50.5007,
+  "lon": 4.82837,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-la-falize/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine de la Pommeraie",
+  "ort": "Gembloux",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://lapommeraie.be",
+  "adress": "chaussée de Namur 73, 5030 Gembloux",
+  "lat": 50.556793,
+  "lon": 4.704571,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-de-la-pommeraie/",
+   "https://www.lapommeraie.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine des Arches (CAVA asbl)",
+  "ort": "Coutisse",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue aux Arches 179, 5300 Coutisse",
+  "lat": 50.476472,
+  "lon": 5.146002,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-des-arches-cava-asbl/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine du Chenoy",
+  "ort": "Emines",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.domaine-du-chenoy.com",
+  "adress": "Rue du Chenoy 1B, 5080 Emines",
+  "lat": 50.516537,
+  "lon": 4.800314,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-du-chenoy/",
+   "https://www.domaine-du-chenoy.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\"",
+  "osm": "w256209735"
+ },
+ {
+  "namn": "Domaine du Dièdre Noir",
+  "ort": "Marche-les-Dames",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "https://www.diedrenoir.be",
+  "adress": "rue des Bigarreaux 59, 5024 Marche-les-Dames",
+  "lat": 50.4986,
+  "lon": 4.97316,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-du-diedre-noir/",
+   "https://www.diedrenoir.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visites guidee\""
+ },
+ {
+  "namn": "Domaine du Ry d’Argent",
+  "ort": "Bovesse",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.domainedurydargent.com",
+  "adress": "Rue de la Distillerie 51, 5081 Bovesse",
+  "lat": 50.515532,
+  "lon": 4.784218,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-du-ry-dargent/",
+   "https://www.domainedurydargent.com/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustations\" (bokning/afspraak)",
+  "osm": "w153966572"
+ },
+ {
+  "namn": "Domaine viticole de Mehaignoul",
+  "ort": "Meux (La Bruyère)",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "https://www.mehaignoul.com/about-6",
+  "adress": "rue de Mehaignoul 6, 5081 Meux (La Bruyère)",
+  "lat": 50.551943,
+  "lon": 4.824248,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-viticole-de-mehaignoul/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine viticole d’Elvie",
+  "ort": "Branchon",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.domainedelvie.be",
+  "adress": "rue du Meunier 16b, 5310 Branchon",
+  "lat": 50.630693,
+  "lon": 4.976188,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-viticole-sainte-elvie/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen kunde inte läsas (ConnectionError)"
+ },
+ {
+  "namn": "Les Héros de la Vigne",
+  "ort": "Sombreffe",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.lesherosdelavigne.be",
+  "adress": "5140 Sombreffe",
+  "lat": 50.5286,
+  "lon": 4.60087,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/les-heros-de-la-vigne/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Les Terres de Crompechine",
+  "ort": "Marche-les-Dames",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "https://www.crompechine.be/",
+  "adress": "rue Fonds de Wartet, 5024 Marche-les-Dames",
+  "lat": 50.497355,
+  "lon": 4.981936,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/les-terres-de-crompechine/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Oze le vignoble",
+  "ort": "Floreffe",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.ozelevignoble.be",
+  "adress": "rue du Sandrau 10, 5150 Floreffe",
+  "lat": 50.411715,
+  "lon": 4.765876,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/oze-le-vignoble/",
+   "https://www.ozelevignoble.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visite du vignoble\""
+ },
+ {
+  "namn": "Pierre Guerriat",
+  "ort": "Vedrin",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue Gabrielle Chatelain 33, 5020 Vedrin",
+  "lat": 50.506125,
+  "lon": 4.865655,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/pierre-guerriat/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Tannat&co",
+  "ort": "Andenne",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue de Leuze 433 C, 5300 Andenne",
+  "lat": 50.513584,
+  "lon": 4.993704,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/tannatco/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble de Bellefontaine",
+  "ort": "Orchimont",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.vignobledebellefontaine.be",
+  "adress": "Rue du Château 82, 5550 Orchimont",
+  "lat": 50.5039,
+  "lon": 4.46994,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-de-bellefontaine/",
+   "https://www.vignobledebellefontaine.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"degustation\""
+ },
+ {
+  "namn": "Vignoble de Maredsous",
+  "ort": "Denée – Maredsous",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "",
+  "adress": "rue des Abbayes 39a, 5537 Denée – Maredsous",
+  "lat": 50.30514,
+  "lon": 4.777739,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/distillerie-de-maredsous-chateau-ferme-de-maredsous-maharenne/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Vignoble des Lacs",
+  "ort": "Castillon (Walcourt)",
+  "region": "Namur",
+  "land": "BE",
+  "webb": "http://www.vignobledeslacs.be",
+  "adress": "rue Tayart 49, 5650 Castillon (Walcourt)",
+  "lat": 50.245084,
+  "lon": 4.361706,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/vignoble-des-lacs/",
+   "https://www.vignobledeslacs.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ },
+ {
+  "namn": "Domaine du Krayenberg",
+  "ort": "Beersel",
+  "region": "Vlaams-Brabant",
+  "land": "BE",
+  "webb": "https://krayenberg.be/",
+  "adress": "Weidestraat 49, 1650 Beersel",
+  "lat": 50.7717,
+  "lon": 4.31002,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/domaine-du-krayenberg/",
+   "https://krayenberg.be/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie | webbplatsen nämner \"visite guidee\""
+ },
+ {
+  "namn": "Marquise de Moulbaix",
+  "ort": "Moulbaix",
+  "region": "West-Vlaanderen",
+  "land": "BE",
+  "webb": "",
+  "adress": "Place Henri Stourme 1, 8712 Moulbaix",
+  "lat": 50.602638,
+  "lon": 3.712305,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vigneronsdewallonie.be/vignerons/name/marquise-de-moulbaix/"
+  ],
+  "anmarkning": "medlem i Association des Vignerons de Wallonie"
+ }
+]

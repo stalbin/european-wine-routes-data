@@ -1,0 +1,77 @@
+[
+ {
+  "namn": "Hofkellerei des Fürsten von Liechtenstein (Hofkellerei Vaduz)",
+  "ort": "Vaduz",
+  "region": "Oberland",
+  "land": "LI",
+  "webb": "https://www.hofkellerei.li/",
+  "adress": "Feldstrasse 4, 9490 Vaduz",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.hofkellerei.li/",
+   "https://www.hofkellerei.li/de/besuch-vertrieb/besuch-der-weingueter.html",
+   "https://www.hofkellerei.li/de/gastronomie/restaurant-torkel.html",
+   "https://www.hofkellerei.at/xstorage/1/default_uploads/Bodensee-Journal-Hofkellerei-des-Fuersten-von-Liechtenstein-(1).pdf"
+  ],
+  "anmarkning": "Public daily tasting Mon–Sat; tasting incl. guided tour Fri 15:00 and Sat 14:00, CHF 19 p.p., meeting point Hofkellerei entrance. Shop Mon–Fri 9:00–18:00, Sat 10:00–17:00, closed on public holidays. Restaurant Torkel (vinstuga) lies in the princely Herawingert vineyard north of Vaduz.",
+  "lat": 47.145021,
+  "lon": 9.516641,
+  "lage": "adress"
+ },
+ {
+  "namn": "Harry Zech Weinbau Cantina",
+  "ort": "Schaanwald",
+  "region": "Unterland",
+  "land": "LI",
+  "webb": "https://www.hz-weinbau.li/",
+  "adress": "Vorarlbergerstrasse 5, 9486 Schaanwald",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hz-weinbau.li/",
+   "https://www.hofkellerei.at/xstorage/1/default_uploads/Bodensee-Journal-Hofkellerei-des-Fuersten-von-Liechtenstein-(1).pdf"
+  ],
+  "anmarkning": "Biodynamic (Demeter from vintage 2017 per Bodensee-Journal). Cantina can be rented for wine tastings and events (approx. 42 seated); opening hours by telephone appointment.",
+  "lat": 47.20662,
+  "lon": 9.548175,
+  "lage": "adress"
+ },
+ {
+  "namn": "Weinbau Hoop",
+  "ort": "Eschen",
+  "region": "Unterland",
+  "land": "LI",
+  "webb": "https://www.weinbau-hoop.li/",
+  "adress": "Pfrundweg 12, 9492 Eschen",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.weinbau-hoop.li/",
+   "https://www.weinbau-hoop.li/KONTAKT/",
+   "https://www.hofkellerei.at/xstorage/1/default_uploads/Bodensee-Journal-Hofkellerei-des-Fuersten-von-Liechtenstein-(1).pdf"
+  ],
+  "anmarkning": "Wine and sparkling-wine estate with cellar shop: Thu & Fri 14:00–18:00, Sat 10:00–12:00, otherwise by telephone appointment.",
+  "lat": 47.211137,
+  "lon": 9.524989,
+  "lage": "adress"
+ },
+ {
+  "namn": "Weingut Castellum",
+  "ort": "Eschen",
+  "region": "Unterland",
+  "land": "LI",
+  "webb": "https://castellum.li/",
+  "adress": "Gastelun 16, 9492 Eschen",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://castellum.li/",
+   "https://castellum.li/kontakt/",
+   "https://castellum.li/unser-angebot/",
+   "https://www.hofkellerei.at/xstorage/1/default_uploads/Bodensee-Journal-Hofkellerei-des-Fuersten-von-Liechtenstein-(1).pdf"
+  ],
+  "anmarkning": "Sales every Saturday 9:00–12:00 or by telephone appointment; Christmas break 25.12.–06.01.",
+  "osm": "w979553879"
+ }
+]

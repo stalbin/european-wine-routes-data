@@ -1,0 +1,6468 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:13:04Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 756723336,
+  "lat": 48.8118068,
+  "lon": 14.3165817,
+  "tags": {
+    "craft": "winery",
+    "name": "Klika"
+  }
+},
+{
+  "type": "node",
+  "id": 1172394325,
+  "lat": 49.7808809,
+  "lon": 14.4503536,
+  "tags": {
+    "addr:conscriptionnumber": "26",
+    "addr:country": "CZ",
+    "addr:housenumber": "26",
+    "addr:place": "Jablonná",
+    "addr:postcode": "25744",
+    "check_date": "2024-01-25",
+    "contact:email": "david@andrago.cz",
+    "contact:phone": "+420 317 711 933",
+    "craft": "winery",
+    "currency:XBT": "yes",
+    "name": "Andrago Winery",
+    "ref:ruian:addr": "14334178",
+    "website": "http://www.andrago.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 1192913681,
+  "lat": 48.8975388,
+  "lon": 16.8206713,
+  "tags": {
+    "addr:conscriptionnumber": "666",
+    "addr:country": "CZ",
+    "addr:housenumber": "666/2",
+    "addr:place": "Velké Pavlovice",
+    "addr:postcode": "69106",
+    "addr:street": "Hlavní",
+    "addr:streetnumber": "2",
+    "craft": "winery",
+    "description": "The history of large-scale wine production in Velké Pavlovice and the current technologies will make you visit the Vinium joint-stock company, a tourist destination along the Moravian Wine Route. During the tour you will learn everything about the product",
+    "name": "Vinium a.s. - výroba vína",
+    "ref:ruian:addr": "10169041"
+  }
+},
+{
+  "type": "node",
+  "id": 1192913692,
+  "lat": 48.9029901,
+  "lon": 16.8179350,
+  "tags": {
+    "addr:conscriptionnumber": "36",
+    "addr:country": "CZ",
+    "addr:housenumber": "36/67",
+    "addr:place": "Velké Pavlovice",
+    "addr:postcode": "69106",
+    "addr:street": "Hlavní",
+    "addr:streetnumber": "67",
+    "craft": "winery",
+    "name": "Rodinné vinařství Krejčiřík",
+    "ref:ruian:addr": "10163085",
+    "website": "https://www.vinarstvikrejcirik.cz/?v=928568b84963"
+  }
+},
+{
+  "type": "node",
+  "id": 1216266552,
+  "lat": 48.8016500,
+  "lon": 16.7888113,
+  "tags": {
+    "addr:conscriptionnumber": "714",
+    "addr:country": "CZ",
+    "addr:housenumber": "714",
+    "addr:place": "Lednice",
+    "addr:postcode": "69144",
+    "addr:street": "Nejdecká",
+    "craft": "winery",
+    "name": "Annovino Vinařství Lednice",
+    "ref:ruian:addr": "27771563"
+  }
+},
+{
+  "type": "node",
+  "id": 1219767746,
+  "lat": 49.2108174,
+  "lon": 16.6189745,
+  "tags": {
+    "addr:city": "Brno",
+    "addr:housenumber": "5",
+    "addr:postcode": "61300",
+    "addr:street": "Zemědělská",
+    "amenity": "pub",
+    "craft": "winery",
+    "name": "Dodna",
+    "opening_hours": "Mo 11:00-19:00; Tu-Th 11:00-18:00; Fr 11:00-17:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1359816919,
+  "lat": 50.3432159,
+  "lon": 14.3362451,
+  "tags": {
+    "addr:city": "Jeviněves",
+    "addr:conscriptionnumber": "37",
+    "addr:country": "CZ",
+    "addr:housenumber": "37",
+    "addr:place": "Jeviněves",
+    "addr:postcode": "27705",
+    "craft": "winery",
+    "name": "Jeviněvské vinařství",
+    "opening_hours": "Mo-Su 17:00-18:00",
+    "operator": "Štěpán Sedlák",
+    "ref:ruian:addr": "2059649",
+    "website": "http://www.jevinevske-vinarstvi.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 2360567089,
+  "lat": 48.9563538,
+  "lon": 17.1395663,
+  "tags": {
+    "addr:conscriptionnumber": "123",
+    "addr:country": "CZ",
+    "addr:housenumber": "123",
+    "addr:place": "Milotice",
+    "addr:postcode": "69605",
+    "addr:street": "Zámecká",
+    "craft": "winery",
+    "name": "Vinařství Krist",
+    "ref:ruian:addr": "13468359"
+  }
+},
+{
+  "type": "node",
+  "id": 2363230000,
+  "lat": 49.0366240,
+  "lon": 17.2055952,
+  "tags": {
+    "craft": "winery",
+    "description": "Areál sklepů drobných vinařů, zvaný Drahy, s kamennými průčelími ze 30. let minulého století zdobí severní konec vesnice. Ladný areál převážně přízemních lisoven s kamenným průčelím tvoří náves, kterou oživují a v letních vedrech příjemně stíní břízy a je",
+    "name": "Sklepní ulička Drahy",
+    "source": "https://www.stezky.cz/Moravske-vinarske-stezky/Jadrna-vina-Podchribi/?lat=48.9759086&lon=17.2632536&z=16"
+  }
+},
+{
+  "type": "node",
+  "id": 2379491247,
+  "lat": 50.5391196,
+  "lon": 14.0650806,
+  "tags": {
+    "craft": "winery",
+    "name": "Žernosecké vinařství s.r.o.",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 2785072391,
+  "lat": 48.9871393,
+  "lon": 17.1002199,
+  "tags": {
+    "addr:conscriptionnumber": "1275",
+    "addr:housenumber": "1275/19",
+    "addr:place": "Svatobořice",
+    "addr:postcode": "69604",
+    "addr:street": "Pod Sokolovnou",
+    "addr:streetnumber": "19",
+    "craft": "winery",
+    "description": "Obec se pyšní i excelentními vinaři a lahodné víno vám k ochutnání nabídnou v několika vinných sklepích. Naštívit můžete např. historický archivní vinný sklep z roku 1540 (patří Vinařství Dufek), který měří 35 m a na něj navazují chodby v délce asi 600 m.",
+    "name": "Vinařství Dufek",
+    "ref:ruian:addr": "41310896"
+  }
+},
+{
+  "type": "node",
+  "id": 2785086582,
+  "lat": 49.0351049,
+  "lon": 17.1528580,
+  "tags": {
+    "addr:conscriptionnumber": "343",
+    "addr:housenumber": "343",
+    "addr:place": "Kostelec",
+    "addr:postcode": "69651",
+    "craft": "winery",
+    "internet_access": "wlan",
+    "name": "Vinný sklep Krýsa",
+    "operator": "PARO Trade s. r. o.",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "731 178 483",
+    "ref:ruian:addr": "28214064",
+    "website": "https://www.vesklepe.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 2822509898,
+  "lat": 50.0723973,
+  "lon": 14.4386039,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 2996895811,
+  "lat": 48.8575984,
+  "lon": 16.8996343,
+  "tags": {
+    "addr:city": "Velké Bílovice",
+    "addr:housenumber": "ev.602",
+    "addr:place": "Velké Bílovice",
+    "addr:postcode": "69102",
+    "addr:provisionalnumber": "602",
+    "addr:street": "Vinařská",
+    "check_date": "2025-11-05",
+    "craft": "winery",
+    "email": "vinarstvizapletal@email.cz",
+    "name": "Vinarstvi Zapletal",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "operator": "Lenka Vítkovičová",
+    "phone": "+420 721 426 143",
+    "ref:ruian:addr": "31321992",
+    "website": "https://www.vinarstvizapletal.cz/",
+    "website:shop": "https://eshop.vinarstvizapletal.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3156109229,
+  "lat": 49.2036300,
+  "lon": 16.6058256,
+  "tags": {
+    "addr:city": "Brno",
+    "addr:housenumber": "51",
+    "addr:postcode": "60200",
+    "addr:street": "Smetanova",
+    "craft": "winery",
+    "level": "-1",
+    "name": "U Špuntu"
+  }
+},
+{
+  "type": "node",
+  "id": 3231023147,
+  "lat": 50.0732906,
+  "lon": 14.4906862,
+  "tags": {
+    "craft": "winery",
+    "indoor_seating": "yes",
+    "name": "Výčep Jihomoravských Vín",
+    "opening_hours": "Mo-Fr 12:00-20:00; Sa,Su 15:00-20:00",
+    "outdoor_seating": "no",
+    "smoking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3237771810,
+  "lat": 49.0035382,
+  "lon": 17.1626079,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 3592293077,
+  "lat": 48.8755976,
+  "lon": 16.6688563,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "252",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "name": "Venuše - Pálavská Galerie Vín",
+    "operator": "Proqin Pavlov s.r.o.",
+    "phone": "+420 602 160 996",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "http://www.palavskagalerievin.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3592293079,
+  "lat": 48.8729787,
+  "lon": 16.6677378,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "79",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "email": "topolanskyvilda@tiscali.cz",
+    "name": "Vinařství Topolanský",
+    "phone": "+420 724 263 561",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.vinarstvitopolansky.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3763561969,
+  "lat": 48.9751780,
+  "lon": 17.2627722,
+  "tags": {
+    "craft": "winery",
+    "name": "Zámecké vinařství Bzenec",
+    "opening_hours": "Mo-Fr 15:00-21:30; Sa,Su 11:00-21:30",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.zameckevinarstvi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3861082693,
+  "lat": 49.1958635,
+  "lon": 16.6117412,
+  "tags": {
+    "addr:city": "Brno",
+    "addr:housenumber": "8",
+    "addr:postcode": "60200",
+    "addr:street": "Vachova",
+    "craft": "winery",
+    "name": "Terapie"
+  }
+},
+{
+  "type": "node",
+  "id": 3902881361,
+  "lat": 49.8353757,
+  "lon": 13.9029831,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinné sklepy Lechovice",
+    "website": "https://www.vslechovice.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3908840799,
+  "lat": 49.8343450,
+  "lon": 13.9022702,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinotéka Petra Chvátalová"
+  }
+},
+{
+  "type": "node",
+  "id": 3979653270,
+  "lat": 48.9882863,
+  "lon": 16.6784775,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinice Hustopeče"
+  }
+},
+{
+  "type": "node",
+  "id": 3979705440,
+  "lat": 49.0142273,
+  "lon": 16.6526275,
+  "tags": {
+    "check_date": "2026-02-08",
+    "craft": "winery",
+    "name": "Vinařství Karel Válka"
+  }
+},
+{
+  "type": "node",
+  "id": 3979858067,
+  "lat": 48.8273153,
+  "lon": 16.8457681,
+  "tags": {
+    "check_date": "2025-10-24",
+    "craft": "winery",
+    "name": "Víno Podivín a.s.",
+    "opening_hours": "Mo-Fr 08:00-12:00",
+    "website": "http://www.vino-podivin.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3979858068,
+  "lat": 48.8274580,
+  "lon": 16.8466690,
+  "tags": {
+    "check_date": "2025-10-13",
+    "craft": "winery",
+    "name": "Vinařství Radim Mildner",
+    "website": "https://www.vinomildner.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 3983773219,
+  "lat": 48.9462866,
+  "lon": 17.4675205,
+  "tags": {
+    "addr:city": "Blatnice pod Svatým Antonínkem",
+    "addr:housenumber": "138",
+    "addr:postcode": "69671",
+    "craft": "winery",
+    "name": "Bílé Karpaty vinařství",
+    "operator": "Bílé Karpaty vinařství s.r.o."
+  }
+},
+{
+  "type": "node",
+  "id": 4000847938,
+  "lat": 48.8641953,
+  "lon": 16.9112516,
+  "tags": {
+    "addr:housenumber": "1324",
+    "addr:street": "Čejkovská",
+    "craft": "winery",
+    "name": "Habánské sklepy",
+    "operator": "Habánské sklepy s.r.o.",
+    "website": "https://www.habanskesklepy.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4163036857,
+  "lat": 50.0221826,
+  "lon": 14.4877687,
+  "tags": {
+    "amenity": "bar",
+    "craft": "winery",
+    "layer": "-1",
+    "name": "U dvou přátel",
+    "source": "local knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 4168070873,
+  "lat": 49.8047380,
+  "lon": 16.1155505,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4202085587,
+  "lat": 50.0671723,
+  "lon": 14.3987647,
+  "tags": {
+    "addr:city": "Praha 5",
+    "addr:housenumber": "12",
+    "addr:postcode": "15000",
+    "addr:street": "U Nikolajky",
+    "drink:wine": "yes",
+    "email": "vinny.sklep@ustarku.cz",
+    "level": "-1",
+    "name": "Vinný sklep U Stárků",
+    "opening_hours": "Tu-Th 14:00-21:30; Fr 13:30-19:00",
+    "phone": "+420 251 565 174",
+    "shop": "alcohol",
+    "tourism": "wine_cellar",
+    "website": "https://www.ustarku.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4240252948,
+  "lat": 48.8747533,
+  "lon": 16.6753229,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "92",
+    "addr:postcode": "69201",
+    "addr:street": "Přehradní",
+    "craft": "winery",
+    "email": "g.ilias@ilias.cz",
+    "name": "Vinařství Ilias",
+    "operator": "Georgios Ilias",
+    "phone": "+420 602 510 952",
+    "website": "https://www.ilias.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4278549107,
+  "lat": 50.0910825,
+  "lon": 14.4303072,
+  "tags": {
+    "addr:city": "Praha 1",
+    "addr:housenumber": "26",
+    "addr:postcode": "11000",
+    "addr:street": "Soukenická",
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4384347277,
+  "lat": 48.9094336,
+  "lon": 16.6366621,
+  "tags": {
+    "addr:city": "Strachotín",
+    "addr:housenumber": "ev.52",
+    "addr:postcode": "69301",
+    "addr:street": "Sklepní",
+    "craft": "winery",
+    "level": "0",
+    "name": "sKřivánek",
+    "opening_hours": "\"by appointment\"",
+    "website": "https://www.ubytovani-pod-palavou.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4426722198,
+  "lat": 48.8540836,
+  "lon": 16.0469024,
+  "tags": {
+    "amenity": "bar",
+    "craft": "winery",
+    "name": "U Kaplana",
+    "phone": "+420 721853348"
+  }
+},
+{
+  "type": "node",
+  "id": 4460577191,
+  "lat": 48.8728486,
+  "lon": 16.6670330,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "237",
+    "addr:postcode": "69201",
+    "addr:street": "Vinařská",
+    "email": "info@garcicovi.cz",
+    "name": "Vinařství Garčic",
+    "name:cs": "Vinařství Garčic",
+    "name:en": "Vinery Garcic",
+    "name:sk": "Vinárstvo Garčic",
+    "phone": "+420 728 746 500",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 4813353257,
+  "lat": 50.1012593,
+  "lon": 14.4224161,
+  "tags": {
+    "addr:city": "Praha 7",
+    "addr:housenumber": "16",
+    "addr:postcode": "17000",
+    "addr:street": "Šmeralova",
+    "craft": "winery",
+    "name": "U vzducholodě"
+  }
+},
+{
+  "type": "node",
+  "id": 4818652033,
+  "lat": 48.8292937,
+  "lon": 16.8458963,
+  "tags": {
+    "check_date": "2025-10-24",
+    "craft": "winery",
+    "name": "Vinotéka U Soudku",
+    "website": "https://www.vinotekapodivin.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4999295856,
+  "lat": 50.0944363,
+  "lon": 14.4525364,
+  "tags": {
+    "check_date": "2024-10-16",
+    "craft": "winery",
+    "name": "správná adresa",
+    "opening_hours": "Mo-Fr 11:00-23:00; Sa 16:00-22:00; Su Off"
+  }
+},
+{
+  "type": "node",
+  "id": 5099034766,
+  "lat": 48.8307610,
+  "lon": 16.7510209,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinarsky dvur Fuzgrunty"
+  }
+},
+{
+  "type": "node",
+  "id": 5105844877,
+  "lat": 49.4737868,
+  "lon": 17.1275458,
+  "tags": {
+    "craft": "winery",
+    "name": "Víno & destiláty"
+  }
+},
+{
+  "type": "node",
+  "id": 5224482146,
+  "lat": 48.8564240,
+  "lon": 17.0222524,
+  "tags": {
+    "addr:city": "Dolní Bojanovice",
+    "addr:housenumber": "311",
+    "addr:postcode": "69617",
+    "addr:street": "Úvoz",
+    "craft": "winery",
+    "email": "uherek@sklepuherek.cz",
+    "name": "Bojanovský sklep Uherek",
+    "operator": "Ing. Jiří Uherek",
+    "phone": "+420 736 514 206",
+    "website": "https://www.vinaruherek.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 5224489707,
+  "lat": 48.8534910,
+  "lon": 17.0290091,
+  "tags": {
+    "craft": "winery",
+    "description": "Degustace a prodej vína, poradenství při výběru vín a investic do vína, vzdělávání a školení pro veřejnost.",
+    "email": "sklensky@regnumvini.cz",
+    "name": "Regnum Vini",
+    "operator": "Zdeněk Sklenský",
+    "phone": "+420 777 569 621",
+    "website": "https://www.regnumvini.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 5308595221,
+  "lat": 49.0676081,
+  "lon": 17.4558362,
+  "tags": {
+    "check_date": "2025-10-21",
+    "craft": "winery",
+    "name": "Vinotéka Vaďura"
+  }
+},
+{
+  "type": "node",
+  "id": 5313520050,
+  "lat": 49.0698196,
+  "lon": 17.4590368,
+  "tags": {
+    "craft": "winery",
+    "name": "Slovácká vinotéka"
+  }
+},
+{
+  "type": "node",
+  "id": 5503392323,
+  "lat": 48.8778997,
+  "lon": 17.2717980,
+  "tags": {
+    "craft": "winery",
+    "name": "11 - Vinařství Tomanovský",
+    "operator": "Vinařství Tomanovský",
+    "shop": "wine",
+    "website": "https://www.tomanovsky.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 5756830224,
+  "lat": 49.5941516,
+  "lon": 17.2527854,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "Dolni namesti",
+    "craft": "winery",
+    "name": "Na brehu Rhony"
+  }
+},
+{
+  "type": "node",
+  "id": 5776691193,
+  "lat": 48.8623232,
+  "lon": 17.0211376,
+  "tags": {
+    "craft": "winery",
+    "email": "vinacz@vinacz.cz",
+    "fax": "+420 518 373 005",
+    "name": "Vinacz",
+    "phone": "+420 518 372 467",
+    "website": "https://vinacz.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 5981194392,
+  "lat": 49.2018851,
+  "lon": 16.6023823,
+  "tags": {
+    "check_date": "2026-11-21",
+    "craft": "winery",
+    "email": "rezervace@vindom.cz",
+    "name": "Vindom Degustační Enoteca",
+    "opening_hours": "Tu-Sa 16:00-22:00",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "payment:visa_electron": "yes",
+    "shop": "wine",
+    "website": "http://www.degustacnienoteca.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6053068658,
+  "lat": 48.9206236,
+  "lon": 16.8485505,
+  "tags": {
+    "craft": "winery",
+    "description": "Sklep č. 56 a 58",
+    "name": "AB vinný sklípek"
+  }
+},
+{
+  "type": "node",
+  "id": 6197767616,
+  "lat": 48.9174850,
+  "lon": 16.8991325,
+  "tags": {
+    "craft": "winery",
+    "description": "Nejznámější lokalitou jsou vinné sklepy Stráž vykopané ve slepencové skále v sedmi patrech nad sebou.",
+    "name": "Areál vinných sklepů"
+  }
+},
+{
+  "type": "node",
+  "id": 6197809813,
+  "lat": 48.9345335,
+  "lon": 16.8896311,
+  "tags": {
+    "craft": "winery",
+    "description": "Nejvíce vinných sklepů nalezneme v lokalitě zvané Suchořádská zmola. Neodmyslitelnou součástí této lokality jsou \"kobylské klevetivé tetičky\", které připravují pokrmy dle tradičních receptur na nejedné místní akcí. Ochutnejte jejich výbornou škvarkovou po",
+    "name": "Kobylská sklepní ulička"
+  }
+},
+{
+  "type": "node",
+  "id": 6198782386,
+  "lat": 48.8408253,
+  "lon": 17.0763720,
+  "tags": {
+    "craft": "winery",
+    "description": "Historické sklepy, z nichž nejstarší má asi 150 let, se nacházejí v ulici U Vrchnice.",
+    "name": "Vinné sklepy"
+  }
+},
+{
+  "type": "node",
+  "id": 6198782387,
+  "lat": 48.7999909,
+  "lon": 17.0185437,
+  "tags": {
+    "craft": "winery",
+    "description": "Jedinečnou podívanou a zážitky nabídne historická sklepní ulička U Trati, z níž se myší dírou dostanete do vyhlášených uliček Výmol a Zátiší.",
+    "name": "Sklepní uličky U trati, Výmol a Zátiší"
+  }
+},
+{
+  "type": "node",
+  "id": 6198782389,
+  "lat": 48.7994943,
+  "lon": 17.0274445,
+  "tags": {
+    "craft": "winery",
+    "description": "Okolím obce místní vyznačili Neoveskou vinařskou stezku",
+    "name": "Neoveská vinařská stezka"
+  }
+},
+{
+  "type": "node",
+  "id": 6200460588,
+  "lat": 49.0234651,
+  "lon": 17.1887367,
+  "tags": {
+    "craft": "winery",
+    "description": "Menší vinařskou kolonii tvoří dnes asi 30 sklepů v jednostranné uliččce. Poloha staveb na návrší nad vinohrady a přízemní lisovny navozují příjemnou atmosféru. Škoda jen, že jsou lisovny z větší části poznamenány necitlivou přestavbou v 70. a 80. letech m",
+    "name": "Sklepní kolonie Pod hýselskú horú",
+    "source": "https://www.stezky.cz/Moravske-vinarske-stezky/Jadrna-vina-Podchribi/?lat=48.9759086&lon=17.2632536&z=16"
+  }
+},
+{
+  "type": "node",
+  "id": 6200517202,
+  "lat": 49.0349968,
+  "lon": 17.3411292,
+  "tags": {
+    "craft": "winery",
+    "description": "Centrem polešovického vinařství je areál U Sklepů v blízkosti kostela. Zemní sklepy mají převážně průčelí z červených cihel, občas porostlé psím vínem. Zdobným prvkem několika průčelí je mozaikovitá kombinace bílých a červených cihel vytvářející letopočet",
+    "name": "areál U Sklepů"
+  }
+},
+{
+  "type": "node",
+  "id": 6200658675,
+  "lat": 48.8639099,
+  "lon": 17.2583257,
+  "tags": {
+    "craft": "winery",
+    "description": "Sklepní ulička ve Starém potoku byla postavena až v osmdesátých letech dvacátého století v původním vyschlém korytu Sudoměřického potoka. Stavby, napodobující zdejší typické tzv. podunajské domy, jsou vesměs štítově orientované a patrové s bílou ličkou a",
+    "name": "Sklepni ulička Starý potok"
+  }
+},
+{
+  "type": "node",
+  "id": 6414389157,
+  "lat": 48.9457183,
+  "lon": 17.1738120,
+  "tags": {
+    "name": "Habánský sklep",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 6467517596,
+  "lat": 48.9542509,
+  "lon": 17.1567482,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Krist"
+  }
+},
+{
+  "type": "node",
+  "id": 6470526286,
+  "lat": 50.1008702,
+  "lon": 14.4457591,
+  "tags": {
+    "check_date": "2025-07-01",
+    "craft": "winery",
+    "name": "Vinotéka"
+  }
+},
+{
+  "type": "node",
+  "id": 6544957767,
+  "lat": 50.2108977,
+  "lon": 15.9041749,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6726096441,
+  "lat": 48.8621156,
+  "lon": 17.0205095,
+  "tags": {
+    "addr:city": "Dolní Bojanovice",
+    "addr:housenumber": "995",
+    "addr:postcode": "69617",
+    "addr:street": "Vinařská",
+    "craft": "winery",
+    "email": "info@bojanovskebudy.cz",
+    "name": "Bojanovské búdy, s.r.o.",
+    "operator": "Bojanovské búdy, s.r.o.",
+    "phone": "+420 721 662 976",
+    "website": "https://www.bojanovskebudy.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6726096443,
+  "lat": 48.8616966,
+  "lon": 17.0192051,
+  "tags": {
+    "craft": "winery",
+    "email": "vinarstvi.blazek@seznam.cz",
+    "name": "Vinařství Blažek",
+    "operator": "Antonín Blažek",
+    "phone": "+420 775 955 255",
+    "website": "https://www.vinarstvi-blazek.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6726096444,
+  "lat": 48.8619687,
+  "lon": 17.0204164,
+  "tags": {
+    "craft": "winery",
+    "email": "eliskasebestova@seznam.cz",
+    "name": "Vinařství Šebesta",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Pavel Šebesta",
+    "phone": "+420 733 566 867",
+    "website": "https://www.vinosebesta.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6726143753,
+  "lat": 48.8611345,
+  "lon": 17.0182567,
+  "tags": {
+    "craft": "winery",
+    "email": "martin@bojanovskysklep.cz",
+    "name": "Bojanovský sklep U Kaňů",
+    "operator": "Martin Kaňa",
+    "phone": "+420 777 654 001"
+  }
+},
+{
+  "type": "node",
+  "id": 6726143754,
+  "lat": 48.8621296,
+  "lon": 17.0201277,
+  "tags": {
+    "craft": "winery",
+    "email": "sklep.cerny@seznam.cz",
+    "name": "Vinný sklep Černý",
+    "phone": "+420 723 023 353"
+  }
+},
+{
+  "type": "node",
+  "id": 6834749624,
+  "lat": 48.8737118,
+  "lon": 16.6753166,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "218",
+    "addr:postcode": "69201",
+    "addr:street": "Družstevní",
+    "amenity": "restaurant",
+    "cuisine": "regional;wine",
+    "drink:wine": "yes",
+    "name": "Vinárna U Bednářů",
+    "opening_hours": "Jul,Aug: Mo-Sa 17:00-23:00; Apr-Jun,Sep-Nov: We-Sa 17:00-22:00; Feb,Mar: Sa,Su 17:00-22:00",
+    "outdoor_seating": "no",
+    "phone": "+420519515110",
+    "reservation": "yes",
+    "tourism": "wine_cellar",
+    "website": "https://www.penzionubednaru.cz/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 6901065830,
+  "lat": 50.3545912,
+  "lon": 14.4681340,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Bettina Lobkowicz Vinařství",
+    "operator": "Bettina Lobkowicz s.r.o",
+    "phone": "+420 315 622 108",
+    "website": "https://www.lobkowicz-vinarstvi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6929445730,
+  "lat": 48.7397733,
+  "lon": 16.7569682,
+  "tags": {
+    "addr:city": "Valtice",
+    "addr:housenumber": "1",
+    "addr:postcode": "69142",
+    "addr:street": "Zámek",
+    "email": "sekretariat@vsvaltice.cz",
+    "name": "Zámecký sklep A.D. 1430",
+    "opening_hours": "May-Jun,Sep: Sa-Su 10:00-18:00; Jul-Aug: 10:00-18:00; Oct: Sa-Su \"call us\"",
+    "operator": "CHÂTEAU VALTICE - Vinné sklepy Valtice, a. s.",
+    "phone": "+420 606 309 959",
+    "reservation": "recommended",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.vsvaltice.cz/vinne-sklepy/zamecky-sklep-a-d-1430/"
+  }
+},
+{
+  "type": "node",
+  "id": 6964537332,
+  "lat": 48.8596992,
+  "lon": 16.8979580,
+  "tags": {
+    "name": "Vinotéka u staré hrušky",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 6966391171,
+  "lat": 48.8380778,
+  "lon": 16.6252019,
+  "tags": {
+    "addr:city": "Bavory",
+    "addr:housenumber": "172",
+    "addr:postcode": "69201",
+    "addr:street": "Bavory",
+    "contact:facebook": "https://www.facebook.com/galavinarstvi/",
+    "contact:instagram": "https://www.instagram.com/gala_vinarstvi/",
+    "craft": "winery",
+    "email": "info@galavinarstvi.cz",
+    "name": "Gala Vinařství",
+    "phone": "+420 603 570 013",
+    "shop": "wine",
+    "website": "https://www.galavinarstvi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6966452462,
+  "lat": 48.8757528,
+  "lon": 16.6765900,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "94",
+    "addr:postcode": "69201",
+    "addr:street": "23. dubna",
+    "contact:facebook": "https://www.facebook.com/vinarstviplener/",
+    "contact:instagram": "https://www.instagram.com/vinarstviplener/",
+    "craft": "winery",
+    "email": "dominika@vinarstviplener.cz",
+    "name": "Vinařství Plenér",
+    "phone": "+420 774 109 486",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.vinarstviplener.cz/cs/"
+  }
+},
+{
+  "type": "node",
+  "id": 6966801805,
+  "lat": 48.9274430,
+  "lon": 16.6933769,
+  "tags": {
+    "addr:city": "Popice",
+    "addr:housenumber": "393",
+    "addr:postcode": "69127",
+    "addr:street": "Sonberk",
+    "check_date": "2024-05-11",
+    "contact:facebook": "https://www.facebook.com/sonberk/",
+    "contact:instagram": "https://www.instagram.com/winerysonberk/",
+    "contact:twitter": "https://twitter.com/winerysonberk",
+    "craft": "winery",
+    "currency:XBT": "yes",
+    "email": "sonberk@sonberk.cz",
+    "name": "Vinařství Sonberk",
+    "opening_hours": "Mar-Nov Su-Th 10:00-18:00; Mar-Nov Fr,Sa 10:00-20:00",
+    "operator": "Sonberk a.s.",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "phone": "+420 777 630 434",
+    "website": "https://www.sonberk.cz/cs/"
+  }
+},
+{
+  "type": "node",
+  "id": 6967027711,
+  "lat": 48.8569189,
+  "lon": 16.9085740,
+  "tags": {
+    "addr:city": "Velké Bílovice",
+    "addr:housenumber": "1465",
+    "addr:postcode": "69102",
+    "addr:street": "Sadová",
+    "contact:facebook": "https://www.facebook.com/malyvinar/",
+    "contact:instagram": "https://www.instagram.com/malyvinar/",
+    "craft": "winery",
+    "email": "malyvinar@slunce.cz",
+    "name": "Malý vinař",
+    "opening_hours": "Mo-Fr 07:00-15:30",
+    "operator": "Hana Mádlová",
+    "phone": "+420 774 243 457",
+    "shop": "wine",
+    "stroller": "yes",
+    "website": "https://malyvinar.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6968568698,
+  "lat": 48.8755000,
+  "lon": 16.6682473,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "58",
+    "addr:postcode": "69201",
+    "addr:street": "Na Cimbuří",
+    "contact:facebook": "https://www.facebook.com/padesatosm/",
+    "contact:instagram": "https://www.instagram.com/sklep_padesatosm/",
+    "craft": "winery",
+    "email": "info@padesatosm.cz",
+    "name": "Sklep Padesatosm",
+    "phone": "+420 739 634 311",
+    "website": "https://www.padesatosm.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6968568699,
+  "lat": 48.8754171,
+  "lon": 16.6676161,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "53",
+    "addr:postcode": "69201",
+    "addr:street": "Na Cimbuří",
+    "craft": "winery",
+    "email": "valentin.vajay@centrum.cz",
+    "name": "Vinařství Vajay",
+    "phone": "+420 777 817 618"
+  }
+},
+{
+  "type": "node",
+  "id": 6968568700,
+  "lat": 48.8754270,
+  "lon": 16.6672158,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "159",
+    "addr:postcode": "69201",
+    "addr:street": "Na Cimbuří",
+    "contact:facebook": "https://www.facebook.com/VINARSTVIPAULUS/",
+    "contact:instagram": "https://www.instagram.com/vinarstvipaulus/",
+    "craft": "winery",
+    "email": "obchod@vinarstvipaulus.cz",
+    "name": "Vinařství Paulus",
+    "operator": "Vinařství Paulus s.r.o.",
+    "phone": "+420775262008",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.vinarstvipaulus.cz/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6968916338,
+  "lat": 48.8715431,
+  "lon": 16.6664941,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "191",
+    "addr:postcode": "69201",
+    "addr:street": "Rudolfa Gajdoše",
+    "check_date": "2023-07-15",
+    "craft": "winery",
+    "email": "josef.abrle@bio-produkty.cz",
+    "name": "Abrle Biovíno",
+    "phone": "+420 604 579 736",
+    "website": "https://www.bio-produkty.cz/index.php/cs/"
+  }
+},
+{
+  "type": "node",
+  "id": 6968916339,
+  "lat": 48.8713840,
+  "lon": 16.6663647,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "192",
+    "addr:postcode": "69201",
+    "addr:street": "Rudolfa Gajdoše",
+    "check_date": "2023-07-15",
+    "craft": "winery",
+    "email": "silinek@silinek.eu",
+    "name": "Vinařství Jiří Šilinek",
+    "phone": "+420 519 515 395",
+    "website": "https://www.silinek.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 6968916340,
+  "lat": 48.8748723,
+  "lon": 16.6691907,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "210",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "contact:facebook": "https://www.facebook.com/padesatosm/",
+    "contact:instagram": "https://www.instagram.com/sklep_padesatosm/",
+    "email": "lenkasilinkova@seznam.cz",
+    "name": "Jirkův sklep",
+    "opening_hours": "Jul,Aug: Mo-Su 17:00-22:00",
+    "phone": "+420 606 700 786",
+    "shop": "wine",
+    "stroller": "yes",
+    "tourism": "wine_cellar",
+    "website": "http://www.jirkuvsklep.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6969091437,
+  "lat": 48.8744701,
+  "lon": 16.6708086,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "49",
+    "addr:postcode": "69201",
+    "addr:street": "Na Návsi",
+    "contact:facebook": "https://www.facebook.com/PratelePavlova/",
+    "craft": "winery",
+    "email": "pavel@pritelpavlova.cz",
+    "name": "Vinařství Přátelé Pavlova",
+    "operator": "Přátelé Pavlova, s.r.o.",
+    "phone": "+420 602 500 266",
+    "shop": "wine",
+    "website": "https://www.pratelepavlova.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6969091438,
+  "lat": 48.8733772,
+  "lon": 16.6673719,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "37",
+    "addr:postcode": "69201",
+    "addr:street": "Vinařská",
+    "contact:facebook": "https://www.facebook.com/PratelePavlova/",
+    "craft": "winery",
+    "email": "pavel@pritelpavlova.cz",
+    "name": "Přátelé Pavlova - vinný sklep",
+    "operator": "Přátelé Pavlova, s.r.o.",
+    "phone": "+420 602 500 266",
+    "tourism": "wine_cellar",
+    "website": "https://www.pratelepavlova.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6970828623,
+  "lat": 48.8743478,
+  "lon": 16.6688864,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "187",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "contact:facebook": "https://www.facebook.com/VinarstviNeprasCo/",
+    "contact:instagram": "https://www.instagram.com/vinarstvinepras/",
+    "craft": "winery",
+    "email": "info@vinarstvinepras.cz",
+    "name": "Vinařství Nepraš & Co.",
+    "phone": "+420 775 605 783",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "http://vinarstvinepras.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6971011045,
+  "lat": 48.9331463,
+  "lon": 16.8821539,
+  "tags": {
+    "addr:city": "Kobylí",
+    "addr:housenumber": "562",
+    "addr:postcode": "69110",
+    "addr:street": "Kobylí",
+    "contact:facebook": "https://www.facebook.com/V%C3%ADna-Herz%C3%A1novi-179858755390510/",
+    "craft": "winery",
+    "email": "obchod@vinarstviherzanovi.eu",
+    "name": "Vína Herzánovi",
+    "phone": "+420 728 089 396",
+    "shop": "wine",
+    "website": "https://www.vinaherzanovi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6971061377,
+  "lat": 48.8261277,
+  "lon": 16.0558346,
+  "tags": {
+    "addr:city": "Nový Šaldorf-Sedlešovice",
+    "addr:housenumber": "104",
+    "addr:postcode": "67181",
+    "addr:street": "Nový Šaldorf-Sedlešovice",
+    "contact:facebook": "https://www.facebook.com/VinarstviSpalek/",
+    "contact:instagram": "https://www.instagram.com/spalek.vinarstvi/",
+    "craft": "winery",
+    "email": "vino@spalek.bio",
+    "name": "Vinařství Špalek",
+    "opening_hours": "Mo-Fr 08:00-14:00",
+    "phone": "+420 515 243 802",
+    "website": "https://www.spalek.bio/spalek/"
+  }
+},
+{
+  "type": "node",
+  "id": 6971095375,
+  "lat": 48.9337251,
+  "lon": 16.7255327,
+  "tags": {
+    "addr:city": "Hustopeče",
+    "addr:housenumber": "1411/37c",
+    "addr:postcode": "69301",
+    "addr:street": "Nádražní",
+    "contact:facebook": "https://www.facebook.com/vinarstvifabig/",
+    "contact:instagram": "https://www.instagram.com/romanfabig/",
+    "craft": "winery",
+    "email": "info@fabig.cz",
+    "name": "Vinařství Fabig",
+    "operator": "FABIG s.r.o.",
+    "phone": "+420 608 522 480",
+    "shop": "wine",
+    "website": "https://www.fabig.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6971189805,
+  "lat": 48.9350157,
+  "lon": 16.8209104,
+  "tags": {
+    "addr:city": "Němčičky",
+    "addr:housenumber": "176",
+    "addr:postcode": "69107",
+    "addr:street": "Němčičky",
+    "contact:facebook": "https://www.facebook.com/jstavek/",
+    "contact:instagram": "https://www.instagram.com/jstavek/",
+    "craft": "winery",
+    "email": "alena@jstavek.cz",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "min_age": "0",
+    "name": "Víno J. Stávek",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "operator": "Ing. Jan Stávek, Ph.D.",
+    "outdoor_seating": "yes",
+    "payment:american_express": "yes",
+    "payment:cash": "yes",
+    "payment:maestro": "yes",
+    "payment:visa": "yes",
+    "phone": "+420 777 906 991",
+    "shop": "wine",
+    "stroller": "yes",
+    "tourism": "wine_cellar",
+    "website": "http://www.jstavek.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6971727741,
+  "lat": 48.8754065,
+  "lon": 16.6690248,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "252",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/SektbarPavlov/",
+    "contact:instagram": "https://www.instagram.com/sektbarpavlov/",
+    "cuisine": "coffee_shop;tapas;cake;sandwich;wine",
+    "email": "info@sektbarpavlov.cz",
+    "name": "Sekt bar",
+    "opening_hours": "Th 16:00-22:00; Fr 16:00-23:00; Sa 15:00-23:00; Su 15:00-22:00",
+    "operator": "Pálavská sektárna Pavlov,s.r.o.",
+    "outdoor_seating": "yes",
+    "phone": "+420 604 406 552",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "http://sektbarpavlov.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6972711460,
+  "lat": 48.8718214,
+  "lon": 16.6660870,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "20",
+    "addr:postcode": "69201",
+    "addr:street": "Vinařská",
+    "craft": "winery",
+    "email": "jaja.pragerova@seznam.cz",
+    "name": "Vinařství Prágerovi",
+    "phone": "+420 602 775 504",
+    "tourism": "wine_cellar",
+    "website": "https://pragerovi-cz.webnode.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6973287368,
+  "lat": 48.8721389,
+  "lon": 16.6705532,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "211",
+    "addr:postcode": "69201",
+    "addr:street": "Klentnická",
+    "craft": "winery",
+    "email": "vino@zatloukalpavlov.cz",
+    "name": "Vinařství Zatloukal",
+    "phone": "+420 603 483 614",
+    "shop": "wine",
+    "website": "https://www.zatloukalpavlov.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6973287369,
+  "lat": 48.8737231,
+  "lon": 16.6682507,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "112",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "craft": "winery",
+    "email": "vino@zatloukalpavlov.cz",
+    "name": "Vinařství Zatloukal - vinný sklep",
+    "phone": "+420 603 483 614",
+    "tourism": "wine_cellar",
+    "website": "https://www.zatloukalpavlov.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6973287370,
+  "lat": 48.8688321,
+  "lon": 16.6670798,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "288",
+    "addr:postcode": "69201",
+    "addr:street": "Zahradní",
+    "check_date": "2026-05-01",
+    "contact:facebook": "https://www.facebook.com/REISTEN/",
+    "contact:instagram": "https://www.instagram.com/reisten_vinarstvi/",
+    "craft": "winery",
+    "email": "venclova@reisten.cz",
+    "name": "Vinařství Reisten",
+    "opening_hours": "Mo-Fr 07:00-15:30; PH off",
+    "phone": "+420 727 963 406",
+    "website": "http://www.reisten.net/"
+  }
+},
+{
+  "type": "node",
+  "id": 6977001069,
+  "lat": 49.6784865,
+  "lon": 15.2012145,
+  "tags": {
+    "addr:city": "Hněvkovice",
+    "addr:place": "Klepanda",
+    "addr:postcode": "58294",
+    "craft": "winery",
+    "email": "info@vinarstvizelivka.cz",
+    "name": "Vinařství Želivka",
+    "phone": "+420 222 075 101",
+    "website": "https://www.vinarstvizelivka.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 6990093321,
+  "lat": 48.8755823,
+  "lon": 16.6762132,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "99",
+    "addr:postcode": "69201",
+    "addr:street": "23. dubna",
+    "email": "sklipek@vinum-via.cz",
+    "name": "Vinum Via - vinotéka a kavárna",
+    "opening_hours": "Jun-Oct: Mo-Su 14:00-22:00",
+    "outdoor_seating": "yes",
+    "phone": "+420 603 501 907",
+    "shop": "wine",
+    "stroller": "limited",
+    "tourism": "wine_cellar",
+    "website": "https://www.vinum-via.cz/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7004098146,
+  "lat": 48.8312758,
+  "lon": 16.7495520,
+  "tags": {
+    "addr:city": "Bulhary",
+    "addr:housenumber": "90",
+    "addr:postcode": "69189",
+    "addr:street": "Bulhary",
+    "contact:facebook": "https://www.facebook.com/nadsklepy/",
+    "email": "info@nadsklepy.cz",
+    "name": "Nad Sklepy - vinotéka a sklep",
+    "opening_hours": "Mo-Sa 10:00-21:30; Su 09:30-14:00",
+    "outdoor_seating": "yes",
+    "phone": "+420 777 172 298",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "http://www.nadsklepy.cz/index.php?chapter=22&lang=cz"
+  }
+},
+{
+  "type": "node",
+  "id": 7075234928,
+  "lat": 48.8744430,
+  "lon": 16.9900200,
+  "tags": {
+    "addr:city": "Starý Poddvorov",
+    "addr:housenumber": "360",
+    "addr:postcode": "69616",
+    "addr:street": "Starý Poddvorov",
+    "contact:facebook": "https://www.facebook.com/krasnahorawinery/",
+    "contact:instagram": "https://www.instagram.com/krasnahorawinery/",
+    "craft": "winery",
+    "email": "vinarstvi@krasnahora.com",
+    "name": "Krásná hora",
+    "phone": "+420 721 270 342",
+    "shop": "wine",
+    "website": "https://www.krasnahora.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7075234933,
+  "lat": 48.9143582,
+  "lon": 17.0300315,
+  "tags": {
+    "addr:city": "Mutěnice",
+    "addr:postcode": "69611",
+    "addr:street": "Uzavřená",
+    "contact:facebook": "https://www.facebook.com/dluhegrefty",
+    "contact:instagram": "https://www.instagram.com/dluhegrefty/",
+    "craft": "winery",
+    "email": "info@dluhegrefty.cz",
+    "name": "Dlúhé Grefty",
+    "operator": "Jaroslav Tesařík",
+    "phone": "+420 773 527 687",
+    "website": "http://dluhegrefty.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7075264945,
+  "lat": 48.8559988,
+  "lon": 16.0469707,
+  "tags": {
+    "addr:city": "Znojmo",
+    "addr:housenumber": "13/4",
+    "addr:postcode": "66902",
+    "addr:street": "Václavské náměstí",
+    "contact:facebook": "https://www.facebook.com/vinoloigi/",
+    "email": "loigi@email.cz",
+    "name": "Vino Loigi",
+    "operator": "Vladimír Lojda",
+    "phone": "+420 602 82 64 12",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://loigi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7075358024,
+  "lat": 48.8609643,
+  "lon": 16.8965994,
+  "tags": {
+    "contact:facebook": "vinarstvijaroslavosicka/",
+    "contact:instagram": "jaroslavosicka/",
+    "email": "info@jaroslavosicka.cz",
+    "name": "Vinařství Jaroslav Osička",
+    "operator": "Jaroslav Osička",
+    "phone": "+420 608 747 452",
+    "tourism": "wine_cellar",
+    "website": "https://jaroslavosicka.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7075711713,
+  "lat": 50.7455726,
+  "lon": 15.8214253,
+  "tags": {
+    "addr:city": "Malá Úpa",
+    "addr:housenumber": "41",
+    "addr:postcode": "54227",
+    "addr:street": "Horní Malá Úpa",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/hradecanka/",
+    "contact:instagram": "https://www.instagram.com/chata_hradecanka_1931/",
+    "cuisine": "italian;pizza;coffee;wine",
+    "email": "info@hradecanka.cz",
+    "name": "Chata Hradečanka",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+420 737 282 668",
+    "tourism": "wine_cellar",
+    "website": "https://www.hradecanka.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7108799182,
+  "lat": 48.9464252,
+  "lon": 17.1722044,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7108799773,
+  "lat": 48.9464205,
+  "lon": 17.1714264,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7108799774,
+  "lat": 48.9463981,
+  "lon": 17.1715077,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7108799775,
+  "lat": 48.9463498,
+  "lon": 17.1715821,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7108799776,
+  "lat": 48.9463422,
+  "lon": 17.1717334,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7131113272,
+  "lat": 48.8478980,
+  "lon": 16.5802283,
+  "tags": {
+    "addr:city": "Dolní Dunajovice",
+    "addr:housenumber": "657",
+    "addr:postcode": "69185",
+    "addr:street": "Sklepní",
+    "contact:facebook": "https://www.facebook.com/MikrosvinMikulov/",
+    "contact:instagram": "https://www.instagram.com/mikrosvinmikulov/",
+    "craft": "winery",
+    "email": "info@mikrosvin.cz",
+    "name": "Mikrosvín Mikulov",
+    "operator": "Vinařství Mikrosvín Mikulov a.s.",
+    "phone": "+420 720 069 824",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://www.mikrosvinmikulov.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7177226010,
+  "lat": 48.7989984,
+  "lon": 16.6853103,
+  "tags": {
+    "addr:city": "Mikulov",
+    "addr:housenumber": "30",
+    "addr:postcode": "69201",
+    "addr:street": "Mušlov",
+    "contact:facebook": "https://www.facebook.com/vinarstviVICAN/",
+    "craft": "winery",
+    "email": "lenka@vican.wine",
+    "name": "Vican rodinné vinařství",
+    "opening_hours": "Tu-Su 09:00-16:00",
+    "phone": "+420 724 306 029",
+    "shop": "wine",
+    "website": "https://www.vican.wine/"
+  }
+},
+{
+  "type": "node",
+  "id": 7273706670,
+  "lat": 48.8546282,
+  "lon": 17.0270411,
+  "tags": {
+    "addr:city": "Dolní Bojanovice",
+    "addr:housenumber": "936",
+    "addr:postcode": "69617",
+    "addr:street": "Žabácká",
+    "craft": "winery",
+    "email": "vinarstvilekavy@centrum.cz",
+    "name": "Vinařství Lekavý",
+    "phone": "+420 774 670 607",
+    "website": "http://vinarstvi-lekavy.cz.s3-website.eu-west-2.amazonaws.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7273715521,
+  "lat": 48.8146688,
+  "lon": 16.6513001,
+  "tags": {
+    "addr:city": "Mikulov",
+    "addr:housenumber": "27",
+    "addr:postcode": "69201",
+    "addr:street": "Žižkova",
+    "contact:facebook": "https://www.facebook.com/vinoLipaMikulov/",
+    "craft": "winery",
+    "email": "info@vinolipa.cz",
+    "name": "Víno Lípa Mikulov",
+    "operator": "Víno Lípa Mikulov s.r.o.",
+    "phone": "+420 608 830 355",
+    "website": "https://vinolipa.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7290871535,
+  "lat": 48.8737644,
+  "lon": 16.6685714,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "152",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "contact:facebook": "https://www.facebook.com/vinarstvistrapina/",
+    "contact:instagram": "https://www.instagram.com/vinarstvistrapina/",
+    "craft": "winery",
+    "email": "info@vinarstvistrapina.cz",
+    "name": "Vinařství Strapina",
+    "phone": "+420 736 669 287",
+    "tourism": "wine_cellar",
+    "website": "https://www.vinarstvistrapina.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 7572170001,
+  "lat": 48.8753843,
+  "lon": 16.6759122,
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:housenumber": "96",
+    "addr:postcode": "69201",
+    "addr:street": "Přehradní",
+    "email": "marada9@seznam.cz ",
+    "name": "Vinný sklípek u Maradů",
+    "outdoor_seating": "yes",
+    "phone": "+420 721 050 495",
+    "shop": "wine",
+    "tourism": "wine_cellar",
+    "website": "https://sklipek-u-maradu-pavlov.weebly.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7738976612,
+  "lat": 50.1025878,
+  "lon": 14.4193904,
+  "tags": {
+    "addr:housenumber": "167/36",
+    "addr:street": "Jana Zajíce",
+    "craft": "winery",
+    "name": "Stoc.to"
+  }
+},
+{
+  "type": "node",
+  "id": 7794978324,
+  "lat": 48.8268204,
+  "lon": 16.0551705,
+  "tags": {
+    "craft": "winery",
+    "name": "Piálek & Jäger"
+  }
+},
+{
+  "type": "node",
+  "id": 7836420572,
+  "lat": 48.7934856,
+  "lon": 16.0135908,
+  "tags": {
+    "craft": "winery",
+    "name": "Moravský sklípek"
+  }
+},
+{
+  "type": "node",
+  "id": 7836420576,
+  "lat": 48.7932713,
+  "lon": 16.0136051,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařská stodola"
+  }
+},
+{
+  "type": "node",
+  "id": 7837902239,
+  "lat": 50.0628888,
+  "lon": 14.3853736,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinný sklípek U Madony",
+    "opening_hours": "Mo-Sa 14:00-22:30;Su 14:00-20:00",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 7845323643,
+  "lat": 50.7796395,
+  "lon": 14.2130758,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinoteka Decin",
+    "website": "https://www.vinotekadecin.cz",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8262271228,
+  "lat": 49.0349191,
+  "lon": 17.3406543,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství U Kostela"
+  }
+},
+{
+  "type": "node",
+  "id": 8450360858,
+  "lat": 49.0417771,
+  "lon": 16.9727176,
+  "tags": {
+    "craft": "winery",
+    "email": "vinarstvizarosice@seznam.cz",
+    "name": "Vinařství Žarošice",
+    "phone": "+420 724 241 981",
+    "shop": "wine",
+    "website": "https://www.vinarstvizarosice.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 9028207850,
+  "lat": 48.9179941,
+  "lon": 16.8995825,
+  "tags": {
+    "craft": "winery",
+    "name": "Lovecek’s Winery",
+    "website": "http://www.lentus.cz/winery/"
+  }
+},
+{
+  "type": "node",
+  "id": 9082869750,
+  "lat": 50.2132004,
+  "lon": 14.0650387,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství a vinohradnictví Kvíc"
+  }
+},
+{
+  "type": "node",
+  "id": 9119943133,
+  "lat": 48.7834816,
+  "lon": 16.6683441,
+  "tags": {
+    "addr:city": "Mikulov",
+    "addr:housenumber": "1199/1",
+    "addr:postcode": "69201",
+    "addr:street": "U mlýna",
+    "contact:facebook": "https://www.facebook.com/vinocibulka/",
+    "contact:instagram": "https://www.instagram.com/vinocibulka/",
+    "craft": "winery",
+    "email": "info@vinocibulka.cz",
+    "name": "Víno Cibulka",
+    "phone": "+420 602 255 925",
+    "website": "https://www.vinocibulka.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 9143304417,
+  "lat": 49.0516756,
+  "lon": 17.4823052,
+  "tags": {
+    "addr:city": "Uherské Hradiště",
+    "addr:housenumber": "68",
+    "addr:postcode": "68601",
+    "addr:street": "Na Kopci",
+    "craft": "winery",
+    "email": "jaromir@vinarstvimedek.cz",
+    "name": "Vinařství Medek",
+    "name:en": "Medek Winery",
+    "opening_hours": "Th-Su 17:00-20:00",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+420 608 667 701",
+    "website": "https://www.vinarstvimedek.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 9425095346,
+  "lat": 49.0674196,
+  "lon": 17.4786124,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/vinocajka/",
+    "craft": "winery",
+    "email": "cajka.vinarstvi@gmail.com",
+    "name": "Vinařství Čajka",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+420 776 296 710"
+  }
+},
+{
+  "type": "node",
+  "id": 9571979160,
+  "lat": 49.7588678,
+  "lon": 18.0178782,
+  "tags": {
+    "craft": "winery",
+    "name": "Víno & destiláty",
+    "opening_hours": "Mo-Fr 08:00-12:00, 13:00-17:00; Sa 08:00-11:30; Su closed",
+    "operator": "Lukáš Bartusek",
+    "phone": "+420 605 869 316"
+  }
+},
+{
+  "type": "node",
+  "id": 9642987134,
+  "lat": 50.7309065,
+  "lon": 15.2557733,
+  "tags": {
+    "check_date": "2025-04-29",
+    "craft": "winery",
+    "name": "Vinotéka",
+    "opening_hours": "Mo-Th,Su 10:00-19:00; Fr-Sa 10:00-21:00",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11262161559,
+  "lat": 48.9186073,
+  "lon": 16.8459054,
+  "tags": {
+    "addr:city": "Bořetice",
+    "addr:housenumber": "600",
+    "addr:postcode": "69108",
+    "craft": "winery",
+    "name": "Rodinné vinařství Kraví Hora",
+    "website": "https://www.vinarstvikravihora.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11262161586,
+  "lat": 48.9193238,
+  "lon": 16.8454581,
+  "tags": {
+    "craft": "winery",
+    "email": "vinoboretice@vinoboretice.cz",
+    "name": "Rodinné vinařství Jedlička",
+    "phone": "+420 724 286 276",
+    "website": "https://bioboretice.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11262161600,
+  "lat": 48.9193463,
+  "lon": 16.8446664,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Ludwig",
+    "website": "https://www.vinnesklepy.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 11499458480,
+  "lat": 50.5237737,
+  "lon": 14.0861528,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství pod Radobýlem"
+  }
+},
+{
+  "type": "node",
+  "id": 11917524419,
+  "lat": 48.9033011,
+  "lon": 16.9452962,
+  "tags": {
+    "craft": "winery",
+    "email": "vinarstvipodvichu@seznam.cz",
+    "mobile": "+420 607 153 760",
+    "name": "Vinařství Pod Víchů",
+    "phone": "+420 723 182 925",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12089399799,
+  "lat": 50.0393262,
+  "lon": 15.7796133,
+  "tags": {
+    "addr:city": "Pardubice",
+    "addr:housenumber": "41",
+    "addr:postcode": "53002",
+    "addr:street": "Pernštýnská",
+    "contact:facebook": "https://www.facebook.com/vinotheka.cz",
+    "craft": "winery",
+    "description": "vinný a čajový bar vína malých vinařů",
+    "email": "info@vino-the-ka.cz",
+    "name": "Vino-thé-ka",
+    "opening_hours": "Mo-Th 16:00-22:00; Fr 15:00-22:00; Sa 14:00-22:00; Su off; Nov 27-Dec 24 Su 14:00-22:00 \"adventní neděle\"; Aug 01-Nov 26 Su 14:00-22:00 \"v burčákové sezoně\"",
+    "operator": "SEV Amos, z.ú.",
+    "operator:ref:ico": "28762878",
+    "outdoor_seating": "yes",
+    "phone": "+420 603 724 899",
+    "website": "https://www.vino-the-ka.cz/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12108406129,
+  "lat": 50.0477685,
+  "lon": 15.7595261,
+  "tags": {
+    "addr:city": "Pardubice",
+    "addr:housenumber": "479",
+    "addr:postcode": "53009",
+    "addr:street": "Bělehradská",
+    "contact:facebook": "https://www.facebook.com/p/Na-Pergole-100063721621859/",
+    "contact:instagram": "https://www.instagram.com/napergole/",
+    "craft": "winery",
+    "description": "Vinotéka, internetová kavárna, e-cigarety, oblečení....",
+    "email": "napergole@email.cz",
+    "name": "Na pergole",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "operator": "Na pergole s.r.o.",
+    "operator:ref:ico": "03465641",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+420777913300",
+    "website": "https://napergole.cz/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12146639270,
+  "lat": 50.0500115,
+  "lon": 15.7578159,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinotéka Ševčík",
+    "opening_hours": "Su-Th 09:00-21:00; Fr,Sa 08:00-21:00",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "wine",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12182577390,
+  "lat": 50.0380988,
+  "lon": 15.7784255,
+  "tags": {
+    "addr:housenumber": "70",
+    "addr:postcode": "530 02",
+    "addr:street": "Zelenobranská",
+    "craft": "winery",
+    "name": "BÍLEJ KOCOUŘ",
+    "opening_hours": "Su-Th 16:00-00:00; Fr 16:00-02:00; Sa 16:00-01:00",
+    "phone": "+420 722 618 418",
+    "website": "https://www.bilejkocour.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12401080275,
+  "lat": 49.0535363,
+  "lon": 16.6481750,
+  "tags": {
+    "craft": "winery",
+    "name": "Sklep Blučina",
+    "website": "http://www.sklepblucina.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12437507440,
+  "lat": 49.0042905,
+  "lon": 17.1633982,
+  "tags": {
+    "addr:city": "Vlkoš",
+    "addr:place": "Vlkošské Búdy",
+    "craft": "winery",
+    "name": "Vinařství U Štipčáků",
+    "operator": "Josef Štipčák",
+    "website": "https://www.ustipcaku.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12438963762,
+  "lat": 49.0060594,
+  "lon": 17.1640623,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství U Sidonie"
+  }
+},
+{
+  "type": "node",
+  "id": 12439530077,
+  "lat": 48.9802839,
+  "lon": 17.2225769,
+  "tags": {
+    "addr:city": "Vracovcov",
+    "addr:country": "CZ",
+    "addr:housenumber": "18",
+    "addr:postcode": "696 42",
+    "addr:street": "Baráky",
+    "craft": "winery",
+    "email": "vinarstvipres@gmail.com",
+    "mobile": "+420 725 488 399",
+    "name:cs": "Vinařství Pres",
+    "operator": "Pres",
+    "website": "https://vinarstvipres.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12439530078,
+  "lat": 48.9802638,
+  "lon": 17.2225586,
+  "tags": {
+    "addr:city": "Vracovcov",
+    "addr:housenumber": "18",
+    "addr:street": "Baráky",
+    "craft": "winery",
+    "email": "vinarstvi@filipsebesta.cz",
+    "mobile": "+420 608 000 826",
+    "name:cs": "Vinařství Šebesta",
+    "operator": "Filip Šebesta",
+    "website": "https://vinarstvisebesta.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12441137098,
+  "lat": 48.9805731,
+  "lon": 17.2223069,
+  "tags": {
+    "addr:city": "Vracov",
+    "addr:country": "CZ",
+    "addr:housenumber": "15",
+    "addr:postcode": "69642",
+    "addr:street": "Baráky",
+    "craft": "winery",
+    "name:cs": "parlament"
+  }
+},
+{
+  "type": "node",
+  "id": 12484533695,
+  "lat": 48.9325463,
+  "lon": 16.8925443,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Ondřej Mikulica"
+  }
+},
+{
+  "type": "node",
+  "id": 12493382079,
+  "lat": 48.9798953,
+  "lon": 17.2106567,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/vinarstviskarecky/?locale=cs_CZ",
+    "craft": "winery",
+    "mobile": "+420 725 456 727",
+    "name": "Vinařství Škarecký",
+    "operator": "Stanislav Škarecký",
+    "website": "https://www.vinarstvi-skarecky.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12513910863,
+  "lat": 50.4676401,
+  "lon": 13.7726019,
+  "tags": {
+    "addr:city": "Chrámce",
+    "addr:housenumber": "32",
+    "addr:postcode": "43401",
+    "addr:street": "Chrámce",
+    "craft": "winery",
+    "name": "Vinařství Chrámce",
+    "operator": "České vinařství Chrámce s.r.o.",
+    "website": "https://www.ceske-vinarstvi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12638658547,
+  "lat": 48.8263453,
+  "lon": 16.0577668,
+  "tags": {
+    "craft": "winery",
+    "name": "Modrý sklep"
+  }
+},
+{
+  "type": "node",
+  "id": 12731502280,
+  "lat": 49.1324022,
+  "lon": 16.6010445,
+  "tags": {
+    "addr:housenumber": "1203",
+    "addr:place": "Modřice",
+    "addr:postcode": "66442",
+    "addr:street": "Luční",
+    "contact:phone": "+420 725 308 920",
+    "contact:website": "https://www.bidule.cz/",
+    "craft": "winery",
+    "name": "bidule"
+  }
+},
+{
+  "type": "node",
+  "id": 12768362453,
+  "lat": 48.9809779,
+  "lon": 17.1546082,
+  "tags": {
+    "craft": "winery",
+    "description": "Výroba a prodej kvalitních odrůdových vín",
+    "email": "ales.rajsigl@seznam.cz",
+    "name": "Vinařství Aleše Rajsigla",
+    "operator": "Aleš Rajsigl",
+    "phone": "+420 605 206 541"
+  }
+},
+{
+  "type": "node",
+  "id": 12769023004,
+  "lat": 48.9732007,
+  "lon": 17.2030838,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/people/V%C3%ADno-Lungovi/100063707910403/#",
+    "craft": "winery",
+    "description": "tradiční výroba vína přírodní cestou",
+    "email": "info@vinolungovi.cz",
+    "name": "Víno Lungovi",
+    "operator": "Jan Lunga",
+    "phone": "+420 737 866 005",
+    "website": "https://www.vinolungovi.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12770835342,
+  "lat": 48.9017163,
+  "lon": 16.9507655,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Šamšula"
+  }
+},
+{
+  "type": "node",
+  "id": 12842663719,
+  "lat": 48.9709010,
+  "lon": 17.2643119,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Kněží hora",
+    "shop": "wine",
+    "website": "https://www.vinarstviknezihora.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 12842849910,
+  "lat": 50.0265851,
+  "lon": 15.2007383,
+  "tags": {
+    "addr:conscriptionnumber": "113",
+    "addr:housenumber": "113",
+    "addr:street": "Legerova",
+    "craft": "winery",
+    "name": "Vinotéka Aztéka",
+    "opening_hours": "Mo-Fr 13:00-17:00; Sa 09:00-11:30; Su off",
+    "operator": "Monika Lapčíková",
+    "operator:ref:ico": "87474697"
+  }
+},
+{
+  "type": "node",
+  "id": 12842849955,
+  "lat": 50.0269829,
+  "lon": 15.2024620,
+  "tags": {
+    "addr:conscriptionnumber": "38",
+    "addr:housenumber": "38",
+    "addr:street": "Parléřova",
+    "check_date:opening_hours": "2025-05-11",
+    "craft": "winery",
+    "name": "Šenk u sv. Víta",
+    "opening_hours": "Mo-Th 10:00-20:00+; Fr 10:00-18:00+; Sa-Su off"
+  }
+},
+{
+  "type": "node",
+  "id": 12842849975,
+  "lat": 50.0261459,
+  "lon": 15.1999715,
+  "tags": {
+    "addr:conscriptionnumber": "427",
+    "addr:housenumber": "427",
+    "addr:street": "Politických vězňů",
+    "check_date:opening_hours": "2025-05-11",
+    "craft": "winery",
+    "email": "aureg@email.cz",
+    "name": "Vinotéka Na Vinařáku",
+    "opening_hours": "Mo-Fr 09:00-11:30,12:30-15:30",
+    "operator": "AUREG Kolín s.r.o.",
+    "operator:ref:ico": "03557731"
+  }
+},
+{
+  "type": "node",
+  "id": 12847551204,
+  "lat": 50.0279690,
+  "lon": 15.1991108,
+  "tags": {
+    "capacity": "30",
+    "craft": "winery",
+    "email": "info@vinarstviklucov.cz",
+    "name": "Enotéka",
+    "opening_hours": "Mo-Th 16:00-21:00; Fr-Sa 16:00-22:00; Su 16:00-20:00",
+    "operator": "Vinařství Klučov",
+    "operator:ref:ico": "72373580",
+    "phone": "+420608870927",
+    "website": "https://www.vinarstviklucov.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 12861343742,
+  "lat": 50.0232319,
+  "lon": 15.2040182,
+  "tags": {
+    "addr:city": "Kolín",
+    "addr:conscriptionnumber": "427",
+    "addr:housenumber": "143",
+    "addr:postcode": "28002",
+    "addr:street": "Husovo náměstí",
+    "check_date:opening_hours": "2025-05-11",
+    "craft": "winery",
+    "email": "aureg@email.cz",
+    "name": "Vinotéka Na Vinařáku",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "AUREG Kolín s.r.o.",
+    "operator:ref:ico": "03557731",
+    "phone": "+420 731 150 192",
+    "website": "https://www.vinoteka-kolin.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 12861343807,
+  "lat": 50.0240909,
+  "lon": 15.2091532,
+  "tags": {
+    "addr:city": "Kolín IV",
+    "addr:housenumber": "90",
+    "addr:postcode": "280 02",
+    "addr:street": "U Křižovatky",
+    "craft": "winery",
+    "name": "U Tomšů",
+    "opening_hours": "\"by appointment\"; We-Fr 16:00-19:00",
+    "operator": "Yvona Tomšů",
+    "operator:ref:ico": "04583744",
+    "phone": "+420737951281"
+  }
+},
+{
+  "type": "node",
+  "id": 12980886935,
+  "lat": 50.0406792,
+  "lon": 15.7807526,
+  "tags": {
+    "addr:city": "Pardubice",
+    "addr:conscriptionnumber": "9",
+    "addr:housenumber": "9",
+    "addr:postcode": "53002",
+    "addr:street": "Bělobranské náměstí",
+    "contact:facebook": "https://www.facebook.com/Vinnybar.Pardubice/",
+    "contact:instagram": "https://www.instagram.com/explore/locations/105158857593315/vinnybar_pardubice/",
+    "craft": "winery",
+    "email": "vinnybar@seznam.cz",
+    "opening_hours": "Su-Tu off; We-Th 16:00-22:00; Fr-Sa 16:00-24:00",
+    "operator": "Václav Palička",
+    "operator:ref:ico": "11053771",
+    "phone": "+420 774 386 956;+420 739 037 573"
+  }
+},
+{
+  "type": "node",
+  "id": 13108779829,
+  "lat": 49.5954156,
+  "lon": 17.2553444,
+  "tags": {
+    "craft": "winery",
+    "name": "U Zlatého Beránka"
+  }
+},
+{
+  "type": "node",
+  "id": 13125132001,
+  "lat": 48.7984789,
+  "lon": 15.9818514,
+  "tags": {
+    "addr:street": "Sklepní",
+    "contact:facebook": "uhafana",
+    "craft": "winery",
+    "email": "uhafana@seznam.cz",
+    "name": "Vinný sklep U Hafana",
+    "phone": "+420 739 039 021",
+    "website": "http://www.uhafana.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 13146526971,
+  "lat": 48.7988777,
+  "lon": 17.0286454,
+  "tags": {
+    "craft": "winery",
+    "email": "miloslav.lano@lanovin.cz",
+    "name": "Ing. Miloslav Lano"
+  }
+},
+{
+  "type": "node",
+  "id": 13149263359,
+  "lat": 50.7800986,
+  "lon": 14.2131930,
+  "tags": {
+    "craft": "winery",
+    "name": "Deci wine shop"
+  }
+},
+{
+  "type": "node",
+  "id": 13180437391,
+  "lat": 50.5333934,
+  "lon": 14.0496078,
+  "tags": {
+    "addr:city": "Malé Žernoseky",
+    "addr:postcode": "41002",
+    "addr:street": "Nová",
+    "craft": "winery",
+    "name": "Vinařství sv. Tomáše",
+    "operator": "Zdeněk Vybíral",
+    "phone": "+420 605 256 507",
+    "website": "https://www.vinarstvisvtomase.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 13188760948,
+  "lat": 50.0757000,
+  "lon": 14.4042375,
+  "tags": {
+    "craft": "winery",
+    "name": "Vína Srdcem"
+  }
+},
+{
+  "type": "node",
+  "id": 13376584173,
+  "lat": 49.1021503,
+  "lon": 16.3775538,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Roman Komarov",
+    "website": "https://www.vinokomarov.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 13394802634,
+  "lat": 49.2773686,
+  "lon": 16.9996210,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Maršálek",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-17:00; Sa 09:00-11:00; PH closed",
+    "phone": "+420777005565",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 13473758397,
+  "lat": 48.8556507,
+  "lon": 16.9091630,
+  "tags": {
+    "contact:facebook": "VinarstviPetrSkoupil",
+    "contact:instagram": "rodinnevinarstviskoupil",
+    "craft": "winery",
+    "email": "objednavky@skoupil.com",
+    "opening_hours": "Mo-Fr 07:00-16:00",
+    "phone": "+420 739 036 754"
+  }
+},
+{
+  "type": "node",
+  "id": 13634257973,
+  "lat": 49.2257899,
+  "lon": 16.5305134,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství HRANIČNÍ ZÁMEČEK"
+  }
+},
+{
+  "type": "node",
+  "id": 13725941321,
+  "lat": 50.5616686,
+  "lon": 15.9150451,
+  "tags": {
+    "craft": "winery",
+    "name": "CenFis wines",
+    "opening_hours": "Mo-Su 10:00-12:00, 12:30-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13838223796,
+  "lat": 50.0767254,
+  "lon": 14.4056483,
+  "tags": {
+    "addr:housenumber": "742/12",
+    "addr:street": "Arbesovo náměstí",
+    "check_date": "2026-05-17",
+    "craft": "winery",
+    "name": "Le Vin des Amis",
+    "opening_hours": "Mo-Sa 16:00-21:00; Su off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "website": "https://www.levindesamis.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13889432804,
+  "lat": 48.7938461,
+  "lon": 16.9632759,
+  "tags": {
+    "addr:housenumber": "251",
+    "addr:street": "U hřiště",
+    "craft": "winery",
+    "description": "Rodinné vinařství\n a ubytování U Nešporů",
+    "name": "Vinařství Nešpor",
+    "phone": "+420 608 6360",
+    "website": "http://vinonespor.cz"
+  }
+},
+{
+  "type": "node",
+  "id": 13953944489,
+  "lat": 48.8773722,
+  "lon": 17.2720631,
+  "tags": {
+    "craft": "winery",
+    "email": "info@vinarstvijanca.cz",
+    "name": "Janča",
+    "outdoor_seating": "yes",
+    "phone": "+420 720 261 055",
+    "website": "https://www.vinarstvijanca.cz/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13954006826,
+  "lat": 48.8773343,
+  "lon": 17.2711482,
+  "tags": {
+    "craft": "winery",
+    "name": "Aleš Ratajský",
+    "outdoor_seating": "yes",
+    "phone": "+420 602 562 437;+420 605 533 107",
+    "website": "http://ratajsky.cz/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13954168513,
+  "lat": 48.8767987,
+  "lon": 17.2729114,
+  "tags": {
+    "craft": "winery",
+    "email": "info@vino-hudecek.cz",
+    "name": "Hudeček",
+    "phone": "+420 732 170 484;+420 732 920 518",
+    "website": "https://www.vino-hudecek.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 14024866382,
+  "lat": 49.0440265,
+  "lon": 16.9987266,
+  "tags": {
+    "addr:city": "Archlebov",
+    "addr:housenumber": "406",
+    "addr:postcode": "69633",
+    "craft": "winery",
+    "name": "Vinařství Spielberg",
+    "phone": "+420 518 633 214",
+    "website": "https://www.spielberg.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 14172649601,
+  "lat": 48.9329107,
+  "lon": 16.6710206,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Gotberg",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "website": "https://www.gotberg.cz/"
+  }
+},
+{
+  "type": "node",
+  "id": 14172974901,
+  "lat": 48.8744661,
+  "lon": 16.6225692,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinařství Červinka"
+  }
+},
+{
+  "type": "node",
+  "id": 14177276601,
+  "lat": 48.8782088,
+  "lon": 16.6320844,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinný sklep U Matoušků"
+  }
+},
+{
+  "type": "node",
+  "id": 14292957364,
+  "lat": 48.8654179,
+  "lon": 16.8154428,
+  "tags": {
+    "check_date": "2026-10-15",
+    "craft": "winery",
+    "name": "Dominant",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "tourism": "wine_cellar",
+    "website": "https://vinarsky-dum-dominant.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 66729243,
+  "center": {
+    "lat": 48.8756800,
+    "lon": 16.6763343
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "noname": "yes",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 66729517,
+  "center": {
+    "lat": 48.8756450,
+    "lon": 16.6762648
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "noname": "yes",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 66729566,
+  "center": {
+    "lat": 48.8757480,
+    "lon": 16.6764920
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 66729811,
+  "center": {
+    "lat": 48.8757160,
+    "lon": 16.6764085
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 72804868,
+  "center": {
+    "lat": 48.9138964,
+    "lon": 17.0267979
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "Šmíd",
+    "ref:ruian:building": "43560661",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 82126501,
+  "center": {
+    "lat": 48.9131247,
+    "lon": 17.0263910
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "3",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "Búda u Kramářů, Penzión Robin",
+    "ref:ruian:building": "107316404",
+    "source": "cuzk:ruian",
+    "start_date": "2022-02-05"
+  }
+},
+{
+  "type": "way",
+  "id": 89959784,
+  "center": {
+    "lat": 48.9502832,
+    "lon": 16.1644663
+  },
+  "tags": {
+    "addr:conscriptionnumber": "85",
+    "addr:housenumber": "85",
+    "addr:place": "Horní Dunajovice",
+    "addr:postcode": "67134",
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "email": "info@vinolibal.cz",
+    "mobile": "+420 736 225 204",
+    "name": "Líbal",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-18:00; Sa 09:00-12:00",
+    "ref:ruian:building": "48439339",
+    "shop": "wine",
+    "source": "cuzk:ruian",
+    "website": "https://www.vinolibal.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 98743377,
+  "center": {
+    "lat": 48.9799701,
+    "lon": 17.2295497
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549529",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98743663,
+  "center": {
+    "lat": 48.9800325,
+    "lon": 17.2301125
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 98743685,
+  "center": {
+    "lat": 48.9802590,
+    "lon": 17.2314521
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147616",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98743709,
+  "center": {
+    "lat": 48.9800776,
+    "lon": 17.2304507
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549570",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98743715,
+  "center": {
+    "lat": 48.9818028,
+    "lon": 17.2271795
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "26101904",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "start_date": "2006-08-01"
+  }
+},
+{
+  "type": "way",
+  "id": 98743768,
+  "center": {
+    "lat": 48.9819799,
+    "lon": 17.2274270
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147667",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98743805,
+  "center": {
+    "lat": 48.9819287,
+    "lon": 17.2276950
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147691",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98743862,
+  "center": {
+    "lat": 48.9721995,
+    "lon": 17.2093111
+  },
+  "tags": {
+    "building": "house",
+    "building:flats": "1",
+    "building:levels": "3",
+    "building:ruian:type": "7",
+    "craft": "winery",
+    "name": "Vinařství pánů z Lipé",
+    "operator": "Mgr. Lukáš Lukáš",
+    "ref:ruian:building": "26070651",
+    "source": "cuzk:ruian",
+    "start_date": "2006-06-01",
+    "website": "https://www.vinarstvipanuzlipe.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 98743934,
+  "center": {
+    "lat": 48.9801470,
+    "lon": 17.2309589
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549618",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744038,
+  "center": {
+    "lat": 48.9818804,
+    "lon": 17.2279297
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147721",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744140,
+  "center": {
+    "lat": 48.9815937,
+    "lon": 17.2279621
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147781",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744173,
+  "center": {
+    "lat": 48.9800612,
+    "lon": 17.2303048
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549561",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744264,
+  "center": {
+    "lat": 48.9799951,
+    "lon": 17.2293857
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549511",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744346,
+  "center": {
+    "lat": 48.9817063,
+    "lon": 17.2281559
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "2",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "mobile": "+420 777 778 062",
+    "name": "Vinařství Mach",
+    "ref:ruian:building": "34147756",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "start_date": "2023-06-15",
+    "website": "https://www.vinarstvi-mach.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 98744484,
+  "center": {
+    "lat": 48.9806432,
+    "lon": 17.2230193
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549464",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744540,
+  "center": {
+    "lat": 48.9819622,
+    "lon": 17.2275104
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147675",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744796,
+  "center": {
+    "lat": 48.9819126,
+    "lon": 17.2277736
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147705",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98744957,
+  "center": {
+    "lat": 48.9814726,
+    "lon": 17.2277946
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48568830",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745023,
+  "center": {
+    "lat": 48.9805478,
+    "lon": 17.2219498
+  },
+  "tags": {
+    "building": "house",
+    "building:flats": "1",
+    "building:levels": "2",
+    "building:ruian:type": "7",
+    "craft": "winery",
+    "ref:ruian:building": "13535633",
+    "roof:shape": "half-hipped",
+    "source": "cuzk:ruian",
+    "start_date": "2000-12-31"
+  }
+},
+{
+  "type": "way",
+  "id": 98745298,
+  "center": {
+    "lat": 48.9816321,
+    "lon": 17.2280212
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "mobile": "+420 602 684 473",
+    "name": "Vinařství Pánů z Lipé",
+    "ref:ruian:building": "34147772",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "website": "https://www.vinarstvipanuzlipe.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 98745311,
+  "center": {
+    "lat": 48.9806718,
+    "lon": 17.2213431
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549332",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745471,
+  "center": {
+    "lat": 48.9818645,
+    "lon": 17.2280087
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "115129057",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "start_date": "2022-06-29"
+  }
+},
+{
+  "type": "way",
+  "id": 98745578,
+  "center": {
+    "lat": 48.9806738,
+    "lon": 17.2231140
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44606494",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745629,
+  "center": {
+    "lat": 48.9799372,
+    "lon": 17.2292036
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549502",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745654,
+  "center": {
+    "lat": 48.9806399,
+    "lon": 17.2214313
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549341",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745776,
+  "center": {
+    "lat": 48.9806835,
+    "lon": 17.2210606
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44578067",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745779,
+  "center": {
+    "lat": 48.9800932,
+    "lon": 17.2305777
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549588",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98745841,
+  "center": {
+    "lat": 48.9799879,
+    "lon": 17.2297920
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549537",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98746031,
+  "center": {
+    "lat": 48.9818965,
+    "lon": 17.2278519
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147713",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98746119,
+  "center": {
+    "lat": 48.9815557,
+    "lon": 17.2279026
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147799",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "start_date": "2015-06-18"
+  }
+},
+{
+  "type": "way",
+  "id": 98746161,
+  "center": {
+    "lat": 48.9805075,
+    "lon": 17.2221362
+  },
+  "tags": {
+    "building": "house",
+    "building:flats": "1",
+    "building:levels": "1",
+    "building:ruian:type": "7",
+    "craft": "winery",
+    "ref:ruian:building": "13535641",
+    "roof:shape": "hipped",
+    "source": "cuzk:ruian",
+    "start_date": "1945-12-31"
+  }
+},
+{
+  "type": "way",
+  "id": 98746177,
+  "center": {
+    "lat": 48.9806478,
+    "lon": 17.2232079
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549481",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98746186,
+  "center": {
+    "lat": 48.9818482,
+    "lon": 17.2281033
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147748",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98746245,
+  "center": {
+    "lat": 48.9800152,
+    "lon": 17.2298933
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549545",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98746263,
+  "center": {
+    "lat": 48.9816702,
+    "lon": 17.2280794
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147764",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 98746342,
+  "center": {
+    "lat": 48.9801868,
+    "lon": 17.2311970
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "V KLUB 39",
+    "ref:ruian:building": "13549634",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 99009150,
+  "center": {
+    "lat": 48.9841715,
+    "lon": 17.3005672
+  },
+  "tags": {
+    "building": "barn",
+    "building:levels": "1",
+    "building:ruian:type": "13",
+    "craft": "winery",
+    "name": "Chateau Bzenec",
+    "ref:ruian:building": "13573110",
+    "shop": "wine",
+    "source": "cuzk:ruian",
+    "tourism": "wine_cellar",
+    "website": "https://www.chateaubzenec.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 130291871,
+  "center": {
+    "lat": 49.0428337,
+    "lon": 17.4659777
+  },
+  "tags": {
+    "alt_name": "Slovácký sklípek",
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "email": "mic@mesto-kunovice.cz",
+    "historic": "building",
+    "name": "Slovácký sklep",
+    "phone": "+420 572 549 999",
+    "ref:ruian:building": "27573451",
+    "source": "cuzk:ruian",
+    "start_date": "2010-04-26",
+    "tourism": "wine_cellar",
+    "website": "https://www.mesto-kunovice.cz/slovacky%2Dsklepek/d-2502"
+  }
+},
+{
+  "type": "way",
+  "id": 138625812,
+  "center": {
+    "lat": 48.8330000,
+    "lon": 16.4978297
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "Vinařství Novosedly Vinofol",
+    "ref:ruian:building": "41566645",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 170394986,
+  "center": {
+    "lat": 49.0137593,
+    "lon": 17.1924567
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "building:ruian:type": "12",
+    "check_date": "2026-03-06",
+    "craft": "winery",
+    "name": "Vinařství Štěpán Maňák",
+    "opening_hours": "Mo, Tu 09:00-17:00; We-Sa 09:00-18:00; Su 09:00-16:00",
+    "ref:ruian:building": "41314221",
+    "shop": "wine",
+    "source": "cuzk:ruian",
+    "start_date": "2021-12-20",
+    "website": "https://www.vinarstvi-manak.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 190766030,
+  "center": {
+    "lat": 49.0470467,
+    "lon": 17.1539584
+  },
+  "tags": {
+    "building": "barn",
+    "building:ruian:type": "13",
+    "craft": "winery",
+    "name": "Vinařství Šalša",
+    "operator": "Václav Šalša",
+    "phone": "+420 724 131 018",
+    "ref:ruian:building": "38709091",
+    "source": "cuzk:ruian",
+    "website": "https://vinarstvi-salsa.cz"
+  }
+},
+{
+  "type": "way",
+  "id": 216629609,
+  "center": {
+    "lat": 48.9684372,
+    "lon": 16.8183905
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629614,
+  "center": {
+    "lat": 48.9682015,
+    "lon": 16.8183550
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629616,
+  "center": {
+    "lat": 48.9685652,
+    "lon": 16.8181060
+  },
+  "tags": {
+    "addr:city": "Boleradice",
+    "addr:postcode": "69112",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/KOR%C3%81B-%C5%BEiv%C3%A1-hora-458658497807285/",
+    "craft": "winery",
+    "email": "petr@zivahora.cz",
+    "name": "Koráb - živá hora",
+    "operator": "Petr Koráb",
+    "phone": "+420 739 089 104",
+    "shop": "wine",
+    "source": "cuzk:km",
+    "website": "http://www.zivahora.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 216629651,
+  "center": {
+    "lat": 48.9686135,
+    "lon": 16.8179897
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629694,
+  "center": {
+    "lat": 48.9685125,
+    "lon": 16.8182185
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629697,
+  "center": {
+    "lat": 48.9684087,
+    "lon": 16.8184385
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629721,
+  "center": {
+    "lat": 48.9682503,
+    "lon": 16.8183893
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629749,
+  "center": {
+    "lat": 48.9682957,
+    "lon": 16.8184215
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinařství Marek Koráb",
+    "source": "cuzk:km",
+    "website": "https://vinarstvimarekkorab.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 216629785,
+  "center": {
+    "lat": 48.9683340,
+    "lon": 16.8184488
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629835,
+  "center": {
+    "lat": 48.9685880,
+    "lon": 16.8180445
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629847,
+  "center": {
+    "lat": 48.9685413,
+    "lon": 16.8181645
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629849,
+  "center": {
+    "lat": 48.9684722,
+    "lon": 16.8183445
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 216629943,
+  "center": {
+    "lat": 48.9684943,
+    "lon": 16.8182895
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 217913114,
+  "center": {
+    "lat": 48.9804732,
+    "lon": 17.2228954
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549456",
+    "roof:levels": "0",
+    "roof:shape": "flat",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 217913116,
+  "center": {
+    "lat": 48.9802714,
+    "lon": 17.2226722
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549430",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 217913118,
+  "center": {
+    "lat": 48.9806558,
+    "lon": 17.2212300
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549324",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 217913123,
+  "center": {
+    "lat": 48.9805625,
+    "lon": 17.2223035
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 217913127,
+  "center": {
+    "lat": 48.9805085,
+    "lon": 17.2223808
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 217913129,
+  "center": {
+    "lat": 48.9805772,
+    "lon": 17.2217675
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549367",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 217913135,
+  "center": {
+    "lat": 48.9803054,
+    "lon": 17.2225919
+  },
+  "tags": {
+    "addr:housenumber": "ev.18",
+    "addr:place": "Vracov",
+    "addr:postcode": "69642",
+    "addr:provisionalnumber": "18",
+    "addr:street": "Baráky",
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:addr": "13639269",
+    "ref:ruian:building": "13549421",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 217913138,
+  "center": {
+    "lat": 48.9805445,
+    "lon": 17.2222435
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "cuzk:km"
+  }
+},
+{
+  "type": "way",
+  "id": 217913140,
+  "center": {
+    "lat": 48.9803194,
+    "lon": 17.2225172
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549413",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 217913145,
+  "center": {
+    "lat": 48.9806176,
+    "lon": 17.2216558
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549359",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 265832694,
+  "center": {
+    "lat": 48.9467737,
+    "lon": 17.1189552
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "email": "martin@vinarstviehrlich.cz",
+    "name": "vinařství Ehrlich",
+    "operator": "Martin Ehrlich",
+    "phone": "+420 737 079 994",
+    "ref:ruian:building": "41773608",
+    "source": "cuzk:ruian",
+    "tourism": "hotel",
+    "website": "https://vinarstviehrlich.cz/#"
+  }
+},
+{
+  "type": "way",
+  "id": 314025948,
+  "center": {
+    "lat": 48.9338603,
+    "lon": 16.8210129
+  },
+  "tags": {
+    "building": "residential",
+    "building:flats": "1",
+    "building:levels": "1",
+    "building:ruian:type": "3",
+    "craft": "winery",
+    "name": "Vinařství Hulata",
+    "ref:ruian:building": "9972404",
+    "roof:levels": "0",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "website": "https://www.vinarstvihulata.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 317503031,
+  "center": {
+    "lat": 49.0027136,
+    "lon": 17.1616327
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "42689384",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503033,
+  "center": {
+    "lat": 49.0019355,
+    "lon": 17.1607872
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49214179",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503035,
+  "center": {
+    "lat": 49.0034663,
+    "lon": 17.1619865
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48867357",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503036,
+  "center": {
+    "lat": 49.0024625,
+    "lon": 17.1606515
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48148199",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503037,
+  "center": {
+    "lat": 49.0020541,
+    "lon": 17.1609082
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600185",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503038,
+  "center": {
+    "lat": 49.0036631,
+    "lon": 17.1626795
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49369300",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503039,
+  "center": {
+    "lat": 49.0066207,
+    "lon": 17.1648368
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601815",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503040,
+  "center": {
+    "lat": 49.0036623,
+    "lon": 17.1620074
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "42604338",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503041,
+  "center": {
+    "lat": 49.0054506,
+    "lon": 17.1638933
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601891",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503042,
+  "center": {
+    "lat": 49.0020316,
+    "lon": 17.1606361
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48148229",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503043,
+  "center": {
+    "lat": 49.0063679,
+    "lon": 17.1642102
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "43479421",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503044,
+  "center": {
+    "lat": 49.0030407,
+    "lon": 17.1620152
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600096",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503045,
+  "center": {
+    "lat": 49.0061058,
+    "lon": 17.1637530
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130729",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503046,
+  "center": {
+    "lat": 49.0037694,
+    "lon": 17.1628260
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130842",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503047,
+  "center": {
+    "lat": 49.0066781,
+    "lon": 17.1642903
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601858",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503048,
+  "center": {
+    "lat": 49.0031327,
+    "lon": 17.1621163
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49204475",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503049,
+  "center": {
+    "lat": 49.0025628,
+    "lon": 17.1615227
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146722",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503055,
+  "center": {
+    "lat": 49.0023957,
+    "lon": 17.1613336
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600142",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503059,
+  "center": {
+    "lat": 49.0021326,
+    "lon": 17.1610830
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49750101",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503060,
+  "center": {
+    "lat": 49.0063819,
+    "lon": 17.1668527
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48327263",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503062,
+  "center": {
+    "lat": 49.0036305,
+    "lon": 17.1623666
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601998",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503064,
+  "center": {
+    "lat": 49.0060926,
+    "lon": 17.1639852
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "U Sidonie",
+    "ref:ruian:building": "48130729",
+    "source": "cuzk:ruian",
+    "tourism": "apartment",
+    "website": "https://vinny-sklipek-u-sidonie.worhot.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 317503066,
+  "center": {
+    "lat": 49.0064837,
+    "lon": 17.1663252
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "3",
+    "building:ruian:type": "11",
+    "craft": "winery",
+    "ref:ruian:building": "48129411",
+    "source": "cuzk:ruian",
+    "start_date": "2026-01-15"
+  }
+},
+{
+  "type": "way",
+  "id": 317503067,
+  "center": {
+    "lat": 49.0035945,
+    "lon": 17.1626411
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601980",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503068,
+  "center": {
+    "lat": 49.0059083,
+    "lon": 17.1639311
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130745",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503072,
+  "center": {
+    "lat": 49.0042249,
+    "lon": 17.1633485
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41937821",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503073,
+  "center": {
+    "lat": 49.0052602,
+    "lon": 17.1638575
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44654669",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503074,
+  "center": {
+    "lat": 49.0045300,
+    "lon": 17.1635863
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601939",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503078,
+  "center": {
+    "lat": 49.0046951,
+    "lon": 17.1637057
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130800",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503080,
+  "center": {
+    "lat": 49.0037516,
+    "lon": 17.1627173
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601971",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503081,
+  "center": {
+    "lat": 49.0062081,
+    "lon": 17.1669939
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130699",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503083,
+  "center": {
+    "lat": 49.0024449,
+    "lon": 17.1610273
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146757",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503084,
+  "center": {
+    "lat": 49.0047625,
+    "lon": 17.1636801
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49265407",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503085,
+  "center": {
+    "lat": 49.0038620,
+    "lon": 17.1629812
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130851",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503086,
+  "center": {
+    "lat": 49.0068028,
+    "lon": 17.1643494
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "39982416",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503087,
+  "center": {
+    "lat": 49.0023454,
+    "lon": 17.1612783
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146731",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503088,
+  "center": {
+    "lat": 49.0042788,
+    "lon": 17.1634173
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41769589",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503091,
+  "center": {
+    "lat": 49.0024506,
+    "lon": 17.1592081
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "45408548",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503092,
+  "center": {
+    "lat": 49.0063971,
+    "lon": 17.1665760
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41647955",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503094,
+  "center": {
+    "lat": 49.0018831,
+    "lon": 17.1600320
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "8",
+    "craft": "winery",
+    "ref:ruian:building": "48148261",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503095,
+  "center": {
+    "lat": 49.0039898,
+    "lon": 17.1630932
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130834",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503096,
+  "center": {
+    "lat": 49.0065281,
+    "lon": 17.1661053
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "42052017",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503099,
+  "center": {
+    "lat": 49.0043523,
+    "lon": 17.1635061
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48944220",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503101,
+  "center": {
+    "lat": 49.0045989,
+    "lon": 17.1636587
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601921",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503103,
+  "center": {
+    "lat": 49.0016253,
+    "lon": 17.1605658
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48764647",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503104,
+  "center": {
+    "lat": 49.0019837,
+    "lon": 17.1599176
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49505394",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503105,
+  "center": {
+    "lat": 49.0022776,
+    "lon": 17.1607240
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41602013",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503108,
+  "center": {
+    "lat": 49.0022877,
+    "lon": 17.1612243
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "43231179",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503110,
+  "center": {
+    "lat": 49.0047979,
+    "lon": 17.1637088
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601912",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503111,
+  "center": {
+    "lat": 49.0028336,
+    "lon": 17.1614867
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146714",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503112,
+  "center": {
+    "lat": 49.0027890,
+    "lon": 17.1610118
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48373541",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503113,
+  "center": {
+    "lat": 49.0026116,
+    "lon": 17.1613574
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48540307",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503114,
+  "center": {
+    "lat": 49.0018938,
+    "lon": 17.1608518
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600207",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503116,
+  "center": {
+    "lat": 49.0018180,
+    "lon": 17.1601059
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41949439",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503117,
+  "center": {
+    "lat": 49.0019542,
+    "lon": 17.1609310
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48148202",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503120,
+  "center": {
+    "lat": 49.0019301,
+    "lon": 17.1599655
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600223",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503121,
+  "center": {
+    "lat": 49.0029907,
+    "lon": 17.1619398
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146676",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503124,
+  "center": {
+    "lat": 49.0019242,
+    "lon": 17.1606278
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600193",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503125,
+  "center": {
+    "lat": 49.0031115,
+    "lon": 17.1616894
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600088",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503126,
+  "center": {
+    "lat": 49.0026484,
+    "lon": 17.1615946
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600118",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503127,
+  "center": {
+    "lat": 49.0030520,
+    "lon": 17.1614619
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146692",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503129,
+  "center": {
+    "lat": 49.0024573,
+    "lon": 17.1613729
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130893",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503132,
+  "center": {
+    "lat": 49.0020911,
+    "lon": 17.1610147
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600177",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503133,
+  "center": {
+    "lat": 49.0018181,
+    "lon": 17.1607608
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600215",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503134,
+  "center": {
+    "lat": 49.0036611,
+    "lon": 17.1621279
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "43219560",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503135,
+  "center": {
+    "lat": 49.0040717,
+    "lon": 17.1631453
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130826",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503136,
+  "center": {
+    "lat": 49.0057374,
+    "lon": 17.1639586
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130753",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503138,
+  "center": {
+    "lat": 49.0060445,
+    "lon": 17.1636762
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601882",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503139,
+  "center": {
+    "lat": 49.0023018,
+    "lon": 17.1605837
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48148211",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503140,
+  "center": {
+    "lat": 49.0035666,
+    "lon": 17.1625338
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130869",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503141,
+  "center": {
+    "lat": 49.0058531,
+    "lon": 17.1638805
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130737",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503143,
+  "center": {
+    "lat": 49.0033087,
+    "lon": 17.1623359
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "2",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130885",
+    "source": "cuzk:ruian",
+    "start_date": "2024-03-05"
+  }
+},
+{
+  "type": "way",
+  "id": 317503144,
+  "center": {
+    "lat": 49.0061356,
+    "lon": 17.1640665
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130729",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503145,
+  "center": {
+    "lat": 49.0029206,
+    "lon": 17.1618615
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "42725569",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503146,
+  "center": {
+    "lat": 49.0027951,
+    "lon": 17.1614115
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48146706",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503147,
+  "center": {
+    "lat": 49.0051848,
+    "lon": 17.1638088
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601904",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503151,
+  "center": {
+    "lat": 49.0051254,
+    "lon": 17.1637666
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130770",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503152,
+  "center": {
+    "lat": 49.0040964,
+    "lon": 17.1631936
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "3",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48787337",
+    "source": "cuzk:ruian",
+    "start_date": "2020-10-06"
+  }
+},
+{
+  "type": "way",
+  "id": 317503153,
+  "center": {
+    "lat": 49.0041915,
+    "lon": 17.1632725
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130818",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503154,
+  "center": {
+    "lat": 49.0024198,
+    "lon": 17.1609392
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600151",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503156,
+  "center": {
+    "lat": 49.0028305,
+    "lon": 17.1617190
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41600100",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503157,
+  "center": {
+    "lat": 49.0034899,
+    "lon": 17.1624159
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130877",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503158,
+  "center": {
+    "lat": 49.0055166,
+    "lon": 17.1638347
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48130761",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 317503159,
+  "center": {
+    "lat": 49.0017474,
+    "lon": 17.1605786
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48148253",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 362978328,
+  "center": {
+    "lat": 48.8329244,
+    "lon": 16.5035356
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "Vinařství Marcinčák",
+    "ref:ruian:building": "47090081",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 403683531,
+  "center": {
+    "lat": 48.9455941,
+    "lon": 17.1685667
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "13",
+    "craft": "winery",
+    "name": "Vinařství Petr Broda",
+    "ref:ruian:building": "42294169",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 403815860,
+  "center": {
+    "lat": 48.9799451,
+    "lon": 17.2306218
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147811",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 403815861,
+  "center": {
+    "lat": 48.9799361,
+    "lon": 17.2305422
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147829",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 403815863,
+  "center": {
+    "lat": 48.9801091,
+    "lon": 17.2307008
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549596",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 403815883,
+  "center": {
+    "lat": 48.9801559,
+    "lon": 17.2310699
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "contact:mobile": "+420 606 368 302",
+    "craft": "winery",
+    "description": "prodej vína, degustace",
+    "name": "Víno Poštolka",
+    "ref:ruian:building": "44578113",
+    "source": "cuzk:ruian",
+    "website": "https://vinopostolka.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 405340693,
+  "center": {
+    "lat": 48.9853816,
+    "lon": 17.1449576
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "43146252",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340695,
+  "center": {
+    "lat": 48.9846042,
+    "lon": 17.1446895
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44600119",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340696,
+  "center": {
+    "lat": 48.9856664,
+    "lon": 17.1453595
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "38745143",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340698,
+  "center": {
+    "lat": 48.9834412,
+    "lon": 17.1440350
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "43449735",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340704,
+  "center": {
+    "lat": 48.9863387,
+    "lon": 17.1442693
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "38723158",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340706,
+  "center": {
+    "lat": 48.9861688,
+    "lon": 17.1461693
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "42233054",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340710,
+  "center": {
+    "lat": 48.9861163,
+    "lon": 17.1459667
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48065056",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340711,
+  "center": {
+    "lat": 48.9862155,
+    "lon": 17.1439059
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "50041746",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340712,
+  "center": {
+    "lat": 48.9862849,
+    "lon": 17.1463211
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "3",
+    "craft": "winery",
+    "ref:ruian:building": "44584113",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340714,
+  "center": {
+    "lat": 48.9859685,
+    "lon": 17.1457371
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44598572",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340715,
+  "center": {
+    "lat": 48.9858677,
+    "lon": 17.1443838
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "50148362",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340716,
+  "center": {
+    "lat": 48.9833203,
+    "lon": 17.1437883
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48407551",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340719,
+  "center": {
+    "lat": 48.9858658,
+    "lon": 17.1455869
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44564074",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340720,
+  "center": {
+    "lat": 48.9857364,
+    "lon": 17.1445345
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "3",
+    "craft": "winery",
+    "ref:ruian:building": "38745208",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340725,
+  "center": {
+    "lat": 48.9856968,
+    "lon": 17.1445897
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44564066",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340727,
+  "center": {
+    "lat": 48.9854555,
+    "lon": 17.1449158
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41016921",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340731,
+  "center": {
+    "lat": 48.9856316,
+    "lon": 17.1452703
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41411706",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340734,
+  "center": {
+    "lat": 48.9863325,
+    "lon": 17.1438130
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "48165549",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340737,
+  "center": {
+    "lat": 48.9850912,
+    "lon": 17.1449641
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "38745151",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340738,
+  "center": {
+    "lat": 48.9836696,
+    "lon": 17.1441961
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44598548",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340740,
+  "center": {
+    "lat": 48.9851361,
+    "lon": 17.1449564
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44600143",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340744,
+  "center": {
+    "lat": 48.9857250,
+    "lon": 17.1454532
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "47325755",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340747,
+  "center": {
+    "lat": 48.9862488,
+    "lon": 17.1462443
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49134612",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340753,
+  "center": {
+    "lat": 48.9847903,
+    "lon": 17.1448003
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "44563019",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 405340759,
+  "center": {
+    "lat": 48.9834917,
+    "lon": 17.1441015
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41861957",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 482502097,
+  "center": {
+    "lat": 49.0702825,
+    "lon": 17.3927813
+  },
+  "tags": {
+    "building": "warehouse",
+    "building:levels": "1",
+    "building:ruian:type": "12",
+    "craft": "winery",
+    "name": "Vinařství Jakubík",
+    "ref:ruian:building": "81545771",
+    "source": "cuzk:ruian",
+    "start_date": "2016-02-25",
+    "website": "https://www.vinarstvijakubik.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 530504234,
+  "center": {
+    "lat": 49.8918295,
+    "lon": 13.7825855
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 572857442,
+  "center": {
+    "lat": 48.8777415,
+    "lon": 17.2721637
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "Martinek",
+    "ref:ruian:building": "44815620",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 590813444,
+  "center": {
+    "lat": 48.8739649,
+    "lon": 16.7659990
+  },
+  "tags": {
+    "building": "farm_auxiliary",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "43057837",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 629932508,
+  "center": {
+    "lat": 48.8752688,
+    "lon": 16.6688958
+  },
+  "tags": {
+    "addr:city": "Pavlov",
+    "addr:postcode": "69201",
+    "addr:street": "Česká",
+    "building": "yes",
+    "building:ruian:type": "19",
+    "ref:ruian:building": "49978152",
+    "source": "cuzk:ruian",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 677585880,
+  "center": {
+    "lat": 48.9320572,
+    "lon": 16.8182999
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "49137191",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 727260171,
+  "center": {
+    "lat": 49.0376155,
+    "lon": 17.3446253
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Vinařství Vaďura"
+  }
+},
+{
+  "type": "way",
+  "id": 760905546,
+  "center": {
+    "lat": 48.9467315,
+    "lon": 17.1683786
+  },
+  "tags": {
+    "building": "warehouse",
+    "building:levels": "1",
+    "building:ruian:type": "12",
+    "craft": "winery",
+    "ref:ruian:building": "102484741",
+    "source": "cuzk:ruian",
+    "start_date": "2020-07-20"
+  }
+},
+{
+  "type": "way",
+  "id": 760905547,
+  "center": {
+    "lat": 48.9466142,
+    "lon": 17.1683817
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 833803492,
+  "center": {
+    "lat": 48.8239337,
+    "lon": 16.5376949
+  },
+  "tags": {
+    "building": "warehouse",
+    "building:levels": "3",
+    "building:ruian:type": "12",
+    "craft": "winery",
+    "name": "Gravitační vinařství Vilavín",
+    "ref:ruian:building": "98228765",
+    "source": "cuzk:ruian",
+    "start_date": "2019-07-09"
+  }
+},
+{
+  "type": "way",
+  "id": 836386649,
+  "center": {
+    "lat": 48.9859664,
+    "lon": 17.1442927
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "2",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "96811781",
+    "source": "cuzk:ruian",
+    "start_date": "2016-11-14"
+  }
+},
+{
+  "type": "way",
+  "id": 836386650,
+  "center": {
+    "lat": 48.9856579,
+    "lon": 17.1446312
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "88436420",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 836386651,
+  "center": {
+    "lat": 48.9862725,
+    "lon": 17.1438776
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "95662421",
+    "source": "cuzk:ruian",
+    "start_date": "2018-08-15"
+  }
+},
+{
+  "type": "way",
+  "id": 836386653,
+  "center": {
+    "lat": 49.0023325,
+    "lon": 17.1594284
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "95567712",
+    "source": "cuzk:ruian",
+    "start_date": "2005-12-15"
+  }
+},
+{
+  "type": "way",
+  "id": 836386655,
+  "center": {
+    "lat": 49.0050268,
+    "lon": 17.1636646
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "95568603",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 836386656,
+  "center": {
+    "lat": 49.0067137,
+    "lon": 17.1647195
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "2",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "100189822",
+    "source": "cuzk:ruian",
+    "start_date": "1970-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 935759069,
+  "center": {
+    "lat": 49.0032440,
+    "lon": 17.1619586
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "3",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "102317453",
+    "source": "cuzk:ruian",
+    "start_date": "1960-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 975211555,
+  "center": {
+    "lat": 48.9815117,
+    "lon": 17.2278536
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "2",
+    "building:ruian:type": "20",
+    "craft": "winery",
+    "email": "info@vinarstvifiamoli.cz",
+    "mobile": "+420 736 674 315",
+    "name": "Vinařství Fiamoli",
+    "operator": "Martina Fiamoli",
+    "phone": "+420 733 537 685",
+    "ref:ruian:building": "97661392",
+    "roof:shape": "gabled",
+    "source": "cuzk:ruian",
+    "start_date": "2019-06-14",
+    "tourism": "guest_house",
+    "website": "https://www.vinarstvifiamoli.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 1085417969,
+  "center": {
+    "lat": 48.9806117,
+    "lon": 17.2232880
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549499",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1085417970,
+  "center": {
+    "lat": 48.9806127,
+    "lon": 17.2229322
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "contact:mobile": "+420 731 399 111",
+    "craft": "winery",
+    "name": "Vinařství Fridrich",
+    "ref:ruian:building": "34147586",
+    "source": "cuzk:ruian",
+    "website": "https://vinarstvifridrich.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 1085417972,
+  "center": {
+    "lat": 48.9804489,
+    "lon": 17.2228098
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1168229067,
+  "center": {
+    "lat": 48.9819448,
+    "lon": 17.2276167
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147683",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1168229069,
+  "center": {
+    "lat": 48.9818548,
+    "lon": 17.2272034
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "name": "U Franty",
+    "ref:ruian:building": "34147632",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1168229070,
+  "center": {
+    "lat": 48.9819050,
+    "lon": 17.2272305
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "inscription": "1970 U DUŠANA",
+    "ref:ruian:building": "34147641",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1168229071,
+  "center": {
+    "lat": 48.9819636,
+    "lon": 17.2273088
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "34147659",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1184321139,
+  "center": {
+    "lat": 48.9186692,
+    "lon": 16.8459270
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "117793272",
+    "source": "cuzk:ruian",
+    "start_date": "2022-10-31"
+  }
+},
+{
+  "type": "way",
+  "id": 1238694667,
+  "center": {
+    "lat": 50.4636725,
+    "lon": 13.8981695
+  },
+  "tags": {
+    "area": "yes",
+    "craft": "winery",
+    "name": "Johann W, Zámecké vinařství Třebívlice",
+    "name:de": "Johann W, Schloss Weingut Třebívlice",
+    "operator": "Zámecké vinařství Třebívlice, s.r.o.",
+    "website": "https://johannw.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1276137429,
+  "center": {
+    "lat": 48.7838335,
+    "lon": 16.0203276
+  },
+  "tags": {
+    "building": "warehouse",
+    "building:levels": "1",
+    "building:ruian:type": "12",
+    "craft": "winery",
+    "name": "VINICE - HNÁNICE s.r.o.",
+    "ref:ruian:building": "104501995",
+    "source": "cuzk:ruian",
+    "start_date": "2021-04-28"
+  }
+},
+{
+  "type": "way",
+  "id": 1284424088,
+  "center": {
+    "lat": 48.9168498,
+    "lon": 16.8995561
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "1",
+    "craft": "winery",
+    "email": "kafesklep@seznam.cz",
+    "name": "Bařina Rodinné vinařství",
+    "phone": "+420 773 685 499",
+    "roof:material": "grass",
+    "roof:shape": "gabled",
+    "website": "https://vinobarina.cz/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1343865772,
+  "center": {
+    "lat": 49.0065963,
+    "lon": 17.1655559
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:levels": "2",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "105361224",
+    "source": "cuzk:ruian",
+    "start_date": "2021-07-29"
+  }
+},
+{
+  "type": "way",
+  "id": 1344778340,
+  "center": {
+    "lat": 49.0066133,
+    "lon": 17.1675023
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372609462,
+  "center": {
+    "lat": 48.9844534,
+    "lon": 17.1446867
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372609463,
+  "center": {
+    "lat": 48.9837019,
+    "lon": 17.1442477
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372609464,
+  "center": {
+    "lat": 48.9842461,
+    "lon": 17.1445211
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615104,
+  "center": {
+    "lat": 48.9857587,
+    "lon": 17.1455355
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615105,
+  "center": {
+    "lat": 48.9857288,
+    "lon": 17.1449645
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615106,
+  "center": {
+    "lat": 48.9863936,
+    "lon": 17.1437519
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615107,
+  "center": {
+    "lat": 48.9846651,
+    "lon": 17.1447697
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615108,
+  "center": {
+    "lat": 48.9832504,
+    "lon": 17.1429210
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615109,
+  "center": {
+    "lat": 48.9833184,
+    "lon": 17.1434548
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372615110,
+  "center": {
+    "lat": 48.9832743,
+    "lon": 17.1436704
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372623129,
+  "center": {
+    "lat": 49.0052016,
+    "lon": 17.1553080
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372967988,
+  "center": {
+    "lat": 48.9799828,
+    "lon": 17.2294791
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549618",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1372967989,
+  "center": {
+    "lat": 48.9801653,
+    "lon": 17.2308228
+  },
+  "tags": {
+    "building": "yes",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "13549618",
+    "source": "cuzk:ruian"
+  }
+},
+{
+  "type": "way",
+  "id": 1372967990,
+  "center": {
+    "lat": 48.9802148,
+    "lon": 17.2313391
+  },
+  "tags": {
+    "addr:city": "Vracov",
+    "addr:country": "CZ",
+    "addr:postcode": "69642",
+    "addr:street": "Jana Husa",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372967991,
+  "center": {
+    "lat": 48.9802974,
+    "lon": 17.2319136
+  },
+  "tags": {
+    "addr:city": "Vracov",
+    "addr:country": "CZ",
+    "addr:postcode": "69642",
+    "addr:street": "Jana Husa",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1372967992,
+  "center": {
+    "lat": 48.9802581,
+    "lon": 17.2316217
+  },
+  "tags": {
+    "addr:city": "Vracov",
+    "addr:country": "CZ",
+    "addr:housenumber": "40",
+    "addr:postcode": "69642",
+    "addr:street": "Jana Husa",
+    "building": "yes",
+    "craft": "winery",
+    "name": "U FRANTY"
+  }
+},
+{
+  "type": "way",
+  "id": 1374792809,
+  "center": {
+    "lat": 48.9471451,
+    "lon": 17.1200183
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1378883815,
+  "center": {
+    "lat": 48.9809412,
+    "lon": 17.1546513
+  },
+  "tags": {
+    "alt_name": "Domov důchodců",
+    "building": "wine_cellar",
+    "craft": "winery",
+    "historic": "yes",
+    "name": "Šnajdrův sklep",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1408876420,
+  "center": {
+    "lat": 48.9806828,
+    "lon": 17.2211384
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1428063859,
+  "center": {
+    "lat": 48.9808526,
+    "lon": 17.2198941
+  },
+  "tags": {
+    "building": "cellar",
+    "layer": "-1",
+    "location": "surface",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 1448262749,
+  "center": {
+    "lat": 49.0118967,
+    "lon": 17.0491455
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/rvcevela/?locale=cs_CZ",
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Rodinné vinařství Čevela",
+    "url": "https://www.vinazmoravyvinazcech.cz/cs/vinari/5088507-undefined"
+  }
+},
+{
+  "type": "way",
+  "id": 1540792934,
+  "center": {
+    "lat": 49.0065823,
+    "lon": 17.1643420
+  },
+  "tags": {
+    "building": "wine_cellar",
+    "building:ruian:type": "19",
+    "craft": "winery",
+    "ref:ruian:building": "41601858",
+    "source": "cuzk:ruian"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "_om": "Poster som inte är vingårdar och tas bort av exportera_app.py. Namnet ska stämma exakt; land behövs när namnet är vanligt. Lägg till fler när användare rapporterar fel.",
+  "poster": [
+    {
+      "namn": "ARTist im Weinberg",
+      "land": "DE",
+      "skal": "konstnär, inte vingård (rapporterat av Staffan 2026-12-23)"
+    },
+    {
+      "namn": "Musée du Vignoble Nantais",
+      "land": "FR",
+      "skal": "museum"
+    },
+    {
+      "namn": "Atelier de dégustation Wine Corner",
+      "land": "FR",
+      "skal": "provningskurser i stan"
+    },
+    {
+      "namn": "Atelier de dégustation des vins du monde au Métropolitain",
+      "land": "FR",
+      "skal": "provningskurser i stan"
+    },
+    {
+      "namn": "Cidrerie de Menez-Brug",
+      "land": "FR",
+      "skal": "cider"
+    },
+    {
+      "namn": "CAVISTE - VINS COEUR DE LOIRE",
+      "land": "FR",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Vins et Tartines - Caviste",
+      "land": "FR",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Weinhandel Regina Bernhard",
+      "land": "AT",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "röstkork Café & Weinbar",
+      "land": "AT",
+      "skal": "kafé"
+    },
+    {
+      "namn": "Z’HAUS Weinbar",
+      "land": "AT",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "Restaurant & Weinbar Hacker's",
+      "land": "AT",
+      "skal": "restaurang"
+    },
+    {
+      "namn": "Obst Brennerei Urlaub Brandl",
+      "land": "AT",
+      "skal": "fruktbränneri"
+    },
+    {
+      "namn": "Hotel-Restaurant \"Mosella\"",
+      "land": "DE",
+      "skal": "hotell"
+    },
+    {
+      "namn": "Restaurant Hotel Moselsteig",
+      "land": "DE",
+      "skal": "hotell"
+    },
+    {
+      "namn": "Genuss-Weinhandlung",
+      "land": "DE",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Weinhandel Dürrschmitt",
+      "land": "DE",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Weinhandel Heidbüchel",
+      "land": "DE",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Küss Weinhandel Feinkost",
+      "land": "DE",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Weinhandel Trautwein",
+      "land": "DE",
+      "skal": "vinhandlare"
+    },
+    {
+      "namn": "Insieme Weinbar",
+      "land": "DE",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "Weinbar Genusszentrale",
+      "land": "DE",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "Weinbar Dietrich",
+      "land": "DE",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "Destillerie Steinauer",
+      "land": "LI",
+      "skal": "bränneri"
+    },
+    {
+      "namn": "Vinoteca Pur Cepa",
+      "land": "ES",
+      "skal": "vinbutik"
+    },
+    {
+      "namn": "Vinoteca Modena",
+      "land": "IT",
+      "skal": "vinbutik"
+    },
+    {
+      "namn": "Enoteca contemporanea",
+      "land": "IT",
+      "skal": "vinbutik"
+    },
+    {
+      "namn": "Wine Gallery",
+      "land": "IT",
+      "skal": "vinbutik"
+    },
+    {
+      "namn": "Enoteca di San Domenico",
+      "land": "IT",
+      "skal": "vinbutik"
+    },
+    {
+      "namn": "Bastansa – Langa Apartment",
+      "land": "IT",
+      "skal": "lägenhet"
+    },
+    {
+      "namn": "Ballerina Wine&Spirits",
+      "land": "RO",
+      "skal": "vinbutik"
+    },
+    {
+      "namn": "Wine Bar Lofty",
+      "land": "PL",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "SZKŁO natural wine bar",
+      "land": "PL",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "Bar à Vin",
+      "land": "LU",
+      "skal": "vinbar"
+    },
+    {
+      "namn": "Vindom Degustační Enoteca",
+      "land": "CZ",
+      "skal": "vinbutik"
+    }
+  ]
+}

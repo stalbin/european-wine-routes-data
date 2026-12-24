@@ -1,0 +1,5901 @@
+[
+ {
+  "namn": "Hiša vina Pečarič",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://pecaric.com/",
+  "adress": "Čurile 7, 8330 Metlika",
+  "lat": 45.6550557,
+  "lon": 15.3280943,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vina-pecaric/",
+   "https://www.vina-posavja.com/pe268ari268.html",
+   "https://www.openstreetmap.org/way/1420238269"
+  ],
+  "osm": "w1420238269"
+ },
+ {
+  "namn": "Izletniška kmetija Butala",
+  "ort": "Črnomelj",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Petrova vas 18a, 8340 Črnomelj",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/izletniske-kmetije/izletniska-kmetija-butala/"
+  ],
+  "lat": 45.612102,
+  "lon": 15.161373,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Matkovič",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Gornja Lokvica 22a, 8330 Metlika",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/izletniske-kmetije/izletniska-kmetija-matkovic/"
+  ],
+  "lat": 45.672012,
+  "lon": 15.278025,
+  "lage": "adress"
+ },
+ {
+  "namn": "Klet Semiške penine",
+  "ort": "Semič",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://semiskapenina.si/sl/page/8",
+  "adress": "Metliška cesta 12, 8333 Semič",
+  "lat": 45.6500332,
+  "lon": 15.1819168,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/klet-semiske-penine/",
+   "https://www.vina-posavja.com/simoni268.html"
+  ]
+ },
+ {
+  "namn": "Vina Plut",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Drašiči 48, 8330 Metlika",
+  "lat": 45.664965,
+  "lon": 15.3737247,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/plut1.html"
+  ]
+ },
+ {
+  "namn": "Vina Škof",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://www.facebook.com/Vina-%C5%A0kof-Skof-Wines-2024213184477549/?__tn__=%2Cd%2CP-R&eid=ARBmC_1UuciKNE86pTA1ngZk1CajnToF-1Xk3pg9OyD4TMRbShEWi1COfSq3O9m6DI4Ljnk32WQCA4lw",
+  "lat": 45.67573,
+  "lon": 15.3397952,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/scaronkof1.html"
+  ]
+ },
+ {
+  "namn": "Vinarstvo Nemanič",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Slamna vas 1a, Metlika 8330",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinarstvo-nemanic/"
+  ],
+  "lat": 45.673881,
+  "lon": 15.336203,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Dolc 1834",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Drašiči 13, SI-8330 Metlika",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinogradnistvo-dolc/"
+  ],
+  "lat": 45.666297,
+  "lon": 15.36992,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinoteka Semič",
+  "ort": "Semič",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Štefanov trg 7, 8333 Semič",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinoteka-semic/"
+  ],
+  "anmarkning": "vinoteka (prodaja/degustacija)",
+  "lat": 45.651935,
+  "lon": 15.180809,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinoteka Šturm",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://vinasturm.si/",
+  "adress": "Trg svobode 4, 8330 Metlika",
+  "lat": 45.6737136,
+  "lon": 15.3737034,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vina-sturm/",
+   "https://www.vina-posavja.com/scaronturm1.html"
+  ],
+  "anmarkning": "vinoteka (prodaja/degustacija)"
+ },
+ {
+  "namn": "Vinska klet Metlika",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://www.kletmetlika.si/",
+  "adress": "Cesta XV. brigade 2, 8330 Metlika",
+  "lat": 45.6474851,
+  "lon": 15.3133469,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinska-klet-kz-metlika/",
+   "https://www.vina-posavja.com/vinska-klet-metlika.html",
+   "https://www.openstreetmap.org/way/881229383"
+  ]
+ },
+ {
+  "namn": "Vinska klet Prus",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://www.vinaprus.si/",
+  "adress": "Krmačina 6, 8330 Metlika",
+  "lat": 45.6661356,
+  "lon": 15.3842178,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinska-klet-prus/",
+   "https://www.vina-posavja.com/prus1.html"
+  ]
+ },
+ {
+  "namn": "Vinska klet Samoel Malnarič - Nampel",
+  "ort": "Semič",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "https://www.malnaric.si/",
+  "adress": "Vavpča vas 40, 8333 Semič",
+  "lat": 45.6463643,
+  "lon": 15.1749397,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinogradnistvo-malnaric/",
+   "https://www.vina-posavja.com/malnari268.html"
+  ]
+ },
+ {
+  "namn": "Vinska klet Šuklje",
+  "ort": "Metlika",
+  "region": "Bela krajina",
+  "land": "SI",
+  "webb": "http://suklje.com/",
+  "adress": "Trnovec 22, 8330 Metlika",
+  "lat": 45.6663891,
+  "lon": 15.2903014,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/vinska-klet-suklje/",
+   "https://www.vina-posavja.com/scaronuklje1.html"
+  ]
+ },
+ {
+  "namn": "Črnomaljska klet",
+  "ort": "Črnomelj",
+  "region": "Bela krajina",
+  "land": "SI",
+  "adress": "Ulica Mirana Jarca 2, 8340 Črnomelj",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.belakrajina.si/sl/okusite/vinske-kleti/crnomaljska-vinska-klet/"
+  ],
+  "lat": 45.570023,
+  "lon": 15.192728,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hiša frankinje Kerin",
+  "ort": "Krško",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "webb": "https://www.vina-kerin.com",
+  "adress": "Straža pri Krškem 1, 8270 Krško",
+  "lat": 45.976854,
+  "lon": 15.444268,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkrsko.com/vinske-kleti-in-vinotoci/hisa-frankinje-kerin",
+   "https://www.openstreetmap.org/way/491151414"
+  ],
+  "osm": "w491151414"
+ },
+ {
+  "namn": "Izletniška kmetija vinotoč Pavlin",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Orešje na Bizeljskem 58, 8259 Bizeljsko",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.bizeljsko.si/izletniska-kmetija-vinotoc-pavlin/"
+  ],
+  "anmarkning": "bizeljsko.si (vnos posodobljen 2016-02-23, podatki so lahko zastareli); Kapaciteta: 60 ljudi",
+  "lat": 46.014465,
+  "lon": 15.693338,
+  "lage": "ort"
+ },
+ {
+  "namn": "Klet Prinela",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Bizeljska cesta 69, 8259 Bizeljsko",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.bizeljsko.si/klet-prinela/"
+  ],
+  "anmarkning": "bizeljsko.si (vnos posodobljen 2016-02-23, podatki so lahko zastareli); Kapaciteta: 50 ljudi",
+  "lat": 46.014465,
+  "lon": 15.693338,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mastnak",
+  "ort": "Sevnica",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "webb": "https://www.vinamastnak.com/",
+  "adress": "Orešje nad Sevnico 10, 8290 Sevnica",
+  "lat": 46.0467332,
+  "lon": 15.2914666,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/mastnak---frelih.html",
+   "https://www.openstreetmap.org/way/449104408"
+  ],
+  "osm": "w449104408"
+ },
+ {
+  "namn": "Molipachi",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Bizeljska cesta 33, 8259 Bizeljsko",
+  "lat": 46.01081480000001,
+  "lon": 15.694019700000013,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/molipachi1.html"
+  ]
+ },
+ {
+  "namn": "Nujec – Vina z Bizeljskega",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Gregovce 16, 8259 Bizeljsko",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.bizeljsko.si/nujec-vina-z-bizeljskega/"
+  ],
+  "anmarkning": "bizeljsko.si (vnos posodobljen 2016-02-24, podatki so lahko zastareli); Kapaciteta: 45 ljudi",
+  "lat": 46.014465,
+  "lon": 15.693338,
+  "lage": "ort"
+ },
+ {
+  "namn": "Turistična kmetija Pudvoi",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "webb": "http://www.pudvoi.si/",
+  "adress": "Stara vas – Bizeljsko 89, 8259 Bizeljsko",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.bizeljsko.si/turisticna-kmetija-pudvoi/"
+  ],
+  "anmarkning": "bizeljsko.si (vnos posodobljen 2016-02-24, podatki so lahko zastareli); Kapaciteta: 50 ljudi",
+  "lat": 45.991725,
+  "lon": 15.695084,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Dular",
+  "ort": "Zdole",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "webb": "http://www.dular.si",
+  "adress": "Kostanjek 20, 8272 Zdole",
+  "lat": 46.0098907,
+  "lon": 15.5371888,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/dular1.html",
+   "https://www.visitkrsko.com/vinske-kleti-in-vinotoci/vinska-klet-dular"
+  ]
+ },
+ {
+  "namn": "Vina Istenič",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Stara vas 7, 8259 Bizeljsko",
+  "lat": 45.969422,
+  "lon": 15.692177,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/isteni268.html"
+  ]
+ },
+ {
+  "namn": "Vina Kobal",
+  "ort": "Zabukovje nad Sevnico",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Trnovec 12, 8292 Zabukovje nad Sevnico",
+  "lat": 46.0314675,
+  "lon": 15.3784746,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/kobal1.html"
+  ]
+ },
+ {
+  "namn": "Vina Kunej",
+  "ort": "Brestanica",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Cesta prvih borcev 40, 8280 Brestanica",
+  "lat": 46.0022439,
+  "lon": 15.4759728,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/kunej.html"
+  ]
+ },
+ {
+  "namn": "Vina Tajfl",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "lat": 46.03874,
+  "lon": 15.365178,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/tajfl1.html"
+  ]
+ },
+ {
+  "namn": "Vinarstvo in zbirka majolk Babič",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "webb": "https://www.facebook.com/vinarstvobabic/?fref=ts",
+  "adress": "Bukovje 6, 8259 Bizeljsko",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.bizeljsko.si/vinarstvo-babic/"
+  ],
+  "anmarkning": "bizeljsko.si (vnos posodobljen 2016-02-25, podatki so lahko zastareli); Kapaciteta: 50 ljudi",
+  "lat": 46.014465,
+  "lon": 15.693338,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinotoč Juričko",
+  "ort": "Bizeljsko",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.bizeljsko.si/vinotoc-juricko/"
+  ],
+  "anmarkning": "bizeljsko.si (vnos posodobljen 2019-01-18, podatki so lahko zastareli); Kapaciteta: 50 ljudi",
+  "lat": 46.014465,
+  "lon": 15.693338,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinska klet Kodela",
+  "ort": "Krško",
+  "region": "Bizeljsko-Sremič",
+  "land": "SI",
+  "adress": "Sremiška 9, 8270 Krško",
+  "lat": 45.961904,
+  "lon": 15.49948,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkrsko.com/vinske-kleti-in-vinotoci/vinska-klet-kodela"
+  ]
+ },
+ {
+  "namn": "Albiana",
+  "ort": "Leskovec pri Krškem",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://albiana.si/",
+  "adress": "Nemška vas 1, 8273 Leskovec pri Krškem",
+  "lat": 45.9558153,
+  "lon": 15.4239053,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/albiana.html"
+  ]
+ },
+ {
+  "namn": "Arret Wines",
+  "ort": "Šentjernej",
+  "region": "Dolenjska",
+  "land": "SI",
+  "adress": "8310 Šentjernej",
+  "lat": 45.8345392,
+  "lon": 15.3803176,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/arret-wines.html"
+  ]
+ },
+ {
+  "namn": "Domaine Slapšak",
+  "ort": "Tržišče",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.domaine-slapsak.com/sl/",
+  "adress": "Telče 5a, 8295 Tržišče",
+  "lat": 45.9649099,
+  "lon": 15.2541026,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/domaine-slapscaronak1.html"
+  ]
+ },
+ {
+  "namn": "Jarkovič Gadova Peč",
+  "ort": "Podbočje",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.facebook.com/JARKOVICgadovapec/",
+  "adress": "8312 Podbočje",
+  "lat": 45.8670886,
+  "lon": 15.4549969,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/jarkovi268-gadova-pe268.html",
+   "https://www.vina-posavja.com/jarkovi268-vina.html"
+  ]
+ },
+ {
+  "namn": "Kartuzija Pleterje",
+  "ort": "Šentjernej",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://pleter.si",
+  "adress": "Drča 1, 8310 Šentjernej",
+  "lat": 45.8174091,
+  "lon": 15.3532766,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/kartuzija-pleterje1.html"
+  ]
+ },
+ {
+  "namn": "Kerin – Hiša frankinje",
+  "ort": "Krško",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.facebook.com/Vinarstvo-Kerin-560813617336025/",
+  "adress": "Straža pri Krškem 2, 8270 Krško",
+  "lat": 45.97702,
+  "lon": 15.4413233,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/kerin---hiscarona-frankinje.html"
+  ]
+ },
+ {
+  "namn": "Klet Krško",
+  "ort": "Krško",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.klet-krsko.si/degustacije-in-ogledi",
+  "adress": "Rostoharjeva 88, 8270 Krško",
+  "lat": 45.952601,
+  "lon": 15.4692493,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/klet-krscaronko.html",
+   "https://www.visitkrsko.com/vinske-kleti-in-vinotoci/klet-krsko"
+  ]
+ },
+ {
+  "namn": "Pekel – Anton Ajster",
+  "ort": "Krška vas",
+  "region": "Dolenjska",
+  "land": "SI",
+  "adress": "Krška vas 6, 8262 Krška vas",
+  "lat": 45.8913841,
+  "lon": 15.5676818,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/pekel---anton-ajster1.html"
+  ]
+ },
+ {
+  "namn": "Vina Colnar",
+  "ort": "Otočec",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.colnar.si/",
+  "adress": "Lešnica 8, 8222 Otočec",
+  "lat": 45.8293907,
+  "lon": 15.1978127,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/colnar1.html"
+  ]
+ },
+ {
+  "namn": "Vina Frelih",
+  "ort": "Šentrupert",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "http://www.frelih.si",
+  "adress": "Šentrupert 35, 8232 Šentrupert",
+  "lat": 45.9773781,
+  "lon": 15.0887735,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/frelih1.html"
+  ]
+ },
+ {
+  "namn": "Vina Grabnar",
+  "ort": "Raka",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.facebook.com/HisaVinaGrabnar/",
+  "adress": "8274 Raka",
+  "lat": 45.930374,
+  "lon": 15.399391,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/grabnar.html",
+   "https://www.visitkrsko.com/vinske-kleti-in-vinotoci/hisa-vina-grabnar"
+  ]
+ },
+ {
+  "namn": "Vina Huba",
+  "ort": "Studenec",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "https://www.ovinu.si/vino/2316",
+  "adress": "Mala Hubajnica 7a, 8293 Studenec",
+  "lat": 45.9597556,
+  "lon": 15.2914929,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/huba1.html"
+  ]
+ },
+ {
+  "namn": "Vina Jelenič",
+  "ort": "Kostanjevica na Krki",
+  "region": "Dolenjska",
+  "land": "SI",
+  "adress": "Jablance 10, 8311 Kostanjevica na Krki",
+  "lat": 45.847187,
+  "lon": 15.4490249,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/jeleni268.html"
+  ]
+ },
+ {
+  "namn": "Vina Karlovček",
+  "ort": "Šentjernej",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "http://www.karlovcek.com",
+  "adress": "Vrh pri Šentjerneju 5, 8310 Šentjernej",
+  "lat": 45.8417983,
+  "lon": 15.3184825,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/karlov268ek.html"
+  ]
+ },
+ {
+  "namn": "Vina Kozinc",
+  "ort": "Studenec",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "http://www.vino-kozinc.com",
+  "adress": "Dolnje Impolje 5, 8293 Studenec",
+  "lat": 45.9715445,
+  "lon": 15.3159283,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/kozinc1.html"
+  ]
+ },
+ {
+  "namn": "Vina Martinčič",
+  "ort": "Šentjernej",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "http://www.martincic.si/kjesmo.htm#kjesmo",
+  "adress": "8310 Šentjernej",
+  "lat": 45.8460613,
+  "lon": 15.3303879,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/martin268i268.html"
+  ]
+ },
+ {
+  "namn": "Vina Pirc",
+  "ort": "Krško",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "http://www.klet-pirc.si",
+  "adress": "Ravni 3, 8270 Krško",
+  "lat": 45.9452091,
+  "lon": 15.4010715,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/pirc1.html",
+   "https://www.visitkrsko.com/vinske-kleti-in-vinotoci/vinska-klet-pirc"
+  ]
+ },
+ {
+  "namn": "Vina Zajc",
+  "ort": "Novo mesto",
+  "region": "Dolenjska",
+  "land": "SI",
+  "webb": "http://www.zajc.si",
+  "adress": "Pod Trško goro 1, 8000 Novo mesto",
+  "lat": 45.8248002,
+  "lon": 15.1865853,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vina-posavja.com/zajc1.html"
+  ]
+ },
+ {
+  "namn": "Amalia Mavrič",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.mavric.si",
+  "adress": "Šlovrenc 9, 5212 Dobrovo",
+  "lat": 46.008999,
+  "lon": 13.514117,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2026022713285574/amalia-mavric/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Atelier Kramar",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.atelier-kramar.si",
+  "lat": 45.99698,
+  "lon": 13.48972,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2024081714190234/atelier-kramar/"
+  ]
+ },
+ {
+  "namn": "Bjana",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.bjana.si",
+  "adress": "Biljana 38, 5212 Dobrovo",
+  "lat": 45.997961,
+  "lon": 13.534817,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023042612211747/bjana/",
+   "https://www.openstreetmap.org/node/3439296261"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina",
+  "osm": "n3439296261"
+ },
+ {
+  "namn": "Blažič",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.vina-blazic.si",
+  "adress": "Plešivo 30, 5212 Dobrovo",
+  "lat": 45.9806666,
+  "lon": 13.5021343,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040116342549/blazic/",
+   "https://www.openstreetmap.org/node/3439241031"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina",
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n3439241031"
+ },
+ {
+  "namn": "DOBUJE – družinska vinska posest",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.dobuje.com",
+  "adress": "Snežeče 16, 5212 Dobrovo",
+  "lat": 46.00672,
+  "lon": 13.52907,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023030809043171/dobuje-druzinska-vinska-posest/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Danilo Mavrič Wines",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "adress": "Plešivo 36A, 5212 Dobrovo",
+  "lat": 45.98389,
+  "lon": 13.50108,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708184690/danilo-mavric-wines/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Domačija Bizjak",
+  "ort": "Kojsko",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.domacijabizjak.si",
+  "adress": "Brestje 13A, 5211 Kojsko",
+  "lat": 46.00771,
+  "lon": 13.5848,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023030809074552/domacija-bizjak/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Edi Simčič Vinarstvo",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.edisimcic.si",
+  "adress": "Vipolže 29A, 5212 Dobrovo",
+  "lat": 45.971918,
+  "lon": 13.537833,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2025022009400077/edi-simcic-vinarstvo/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Emeran Reya vinska klet in prenočišča",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "adress": "Kozana 2, 5212 Dobrovo",
+  "lat": 45.983087,
+  "lon": 13.538701,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2026050509223859/emeran-reya-vinska-klet-in-prenocisca/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Hiša Štekar",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.stekar.si",
+  "lat": 45.998832,
+  "lon": 13.574736,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023030810075417/hisa-stekar/"
+  ]
+ },
+ {
+  "namn": "Kabaj",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.kabaj.si",
+  "lat": 46.005246,
+  "lon": 13.512707,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2025013112100729/kabaj/"
+  ]
+ },
+ {
+  "namn": "Klet Brda",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "adress": "Zadružna cesta 9, Dobrovo",
+  "lat": 45.998465,
+  "lon": 13.522139,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023031708451120/klet-brda/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina",
+  "osm": "w128384427"
+ },
+ {
+  "namn": "Klet de Baguer",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.debaguer.si",
+  "adress": "Grajska cesta 10, 5212 Dobrovo",
+  "lat": 45.996883,
+  "lon": 13.523907,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023031708503989/klet-de-baguer/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Kmetija Bužinel",
+  "ort": "Dobrovo v Brdih",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "adress": "Plešivo 37 a, 5212 Dobrovo v Brdih",
+  "lat": 45.98238,
+  "lon": 13.5047,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2024022911231728/kmetija-buzinel/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina, po predhodnem naročilu"
+ },
+ {
+  "namn": "Kmetija Mrak",
+  "ort": "Kojsko",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "adress": "Dolnje Cerovo 9a 5211 Kojsko",
+  "lat": 45.978093,
+  "lon": 13.553457,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032707552556/kmetija-mrak/"
+  ],
+  "anmarkning": "brda.si ponudba: nakup vina"
+ },
+ {
+  "namn": "Kmetija Prinčič",
+  "ort": "Dobrovo v Brdih",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.princic.si",
+  "adress": "Kozana 11, 5212 Dobrovo v Brdih",
+  "lat": 45.98538,
+  "lon": 13.544009,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032707575581/kmetija-princic/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "M U L I T vino",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.mulit.si",
+  "adress": "Kozana 11a, 5212 Dobrovo",
+  "lat": 45.985891,
+  "lon": 13.544091,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708154327/m-u-l-i-t-vino/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Medot",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.medot-wines.com",
+  "adress": "Trg 25. maja 8A, 5212 Dobrovo",
+  "lat": 45.99676,
+  "lon": 13.52854,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2024022814502885/medot/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Movia",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.movia.si",
+  "adress": "Ceglo 18, 5212 Dobrovo",
+  "lat": 45.977772,
+  "lon": 13.5199,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708242870/movia/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Patrick Simčič Wines",
+  "ort": "Dobrovo v Brdih",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://patricksimcic.si/",
+  "adress": "Biljana 24, 5212 Dobrovo v Brdih",
+  "lat": 45.99468,
+  "lon": 13.53447,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708332252/patrick-simcic-wines/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Peršolja Vina",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.persolja.com",
+  "adress": "Kozana 19, 5212 Dobrovo",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708362061/persolja-vina/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina",
+  "lat": 45.988164,
+  "lon": 13.54492,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Pintar",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.posestvo-pintar.si",
+  "lat": 46.007943,
+  "lon": 13.584405,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708462226/posestvo-pintar/"
+  ]
+ },
+ {
+  "namn": "Prinčič Damjan",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.princicdamjan.com/",
+  "adress": "Kozana 118a, 5212 Dobrovo",
+  "lat": 45.985754,
+  "lon": 13.543459,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708511775/princic-damjan/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Pulec",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.pulec.com",
+  "adress": "Plešivo 38A, 5212 Dobrovo",
+  "lat": 45.98254,
+  "lon": 13.50987,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708540088/pulec/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Reja Vino",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://rejavino.com",
+  "adress": "Kozana 90, 5212 Dobrovo",
+  "lat": 45.993533,
+  "lon": 13.551387,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2025041812202609/reja-vino/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Ronk",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.vinaronk.si",
+  "adress": "Vipolže 94, 5212 Dobrovo",
+  "lat": 45.980475,
+  "lon": 13.537121,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032712592033/ronk/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Sosolič vina",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.vina-sosolic.com",
+  "adress": "Zali Breg 10a, 5212 Dobrovo",
+  "lat": 46.004,
+  "lon": 13.5398,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040116130788/sosolic-vina/"
+  ],
+  "anmarkning": "brda.si ponudba: nakup vina"
+ },
+ {
+  "namn": "Turistična kmetija Pri Bregarju",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.pri-bregarju.si",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040116243208/turisticna-kmetija-pri-bregarju/"
+  ]
+ },
+ {
+  "namn": "Valentinčič Turizem",
+  "ort": "Kojsko",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.valentincic-turizem.si",
+  "adress": "Podsabotin 48, 5211 Kojsko",
+  "lat": 45.986166,
+  "lon": 13.611142,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023042615073542/valentincic-turizem/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Vina Marko Sirk",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.sirkwine.si",
+  "adress": "Biljana 21, 5212 Dobrovo",
+  "lat": 45.996601,
+  "lon": 13.535268,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040308123131/vina-marko-sirk/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Vinarstvo Dušica Šibav",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.sibauvino.si",
+  "adress": "Fojana 15, 5212 Dobrovo",
+  "lat": 45.995301,
+  "lon": 13.503243,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040308154620/vinarstvo-dusica-sibav/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Vino in turizem Šibav",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.vino-sibav.si",
+  "adress": "Neblo 45, 5212 Dobrovo",
+  "lat": 46.00844,
+  "lon": 13.50325,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040308212944/vino-in-turizem-sibav/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Vinska klet Benedetič",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.benedetic.si",
+  "adress": "Vipolže 65, 5212 Dobrovo",
+  "lat": 45.9758,
+  "lon": 13.53342,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023040308265054/vinska-klet-benedetic/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Vinska klet Ferdinand",
+  "ort": "Kojsko",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.ferdinand.si",
+  "adress": "Gonjače 2c, 5211 Kojsko",
+  "lat": 46.01239,
+  "lon": 13.56719,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023112714115314/vinska-klet-ferdinand/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Zalatel wines",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.zalatel.si",
+  "adress": "Hruševlje 6, 5212 Dobrovo",
+  "lat": 46.012824,
+  "lon": 13.50318,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2025012309505172/zalatel-wines/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Zarova estate",
+  "ort": "Kojsko",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "http://www.zarova.si/",
+  "adress": "Gonjače 1v, 5211 Kojsko",
+  "lat": 46.017685,
+  "lon": 13.564596,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023032708483742/zarova-estate/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Čarga",
+  "ort": "Dobrovo",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.carga.si",
+  "adress": "Pristavo 2, 5212 Dobrovo",
+  "lat": 46.027317,
+  "lon": 13.518023,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2023030808493646/carga-since-1767/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Ščurek Vino-wine",
+  "ort": "Dobrovo v Brdih",
+  "region": "Goriška Brda",
+  "land": "SI",
+  "webb": "https://www.scurek.wine",
+  "adress": "Plešivo 44, 5212 Dobrovo v Brdih",
+  "lat": 45.981341,
+  "lon": 13.508713,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.brda.si/sl/ponudniki/vinarji/2025012111103698/scurek-vino-wine/"
+  ],
+  "anmarkning": "brda.si ponudba: ogled kleti, nakup vina"
+ },
+ {
+  "namn": "Cesarjeva klet",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Utovlje 4, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/cesarjeva-klet_2"
+  ],
+  "lat": 45.754254,
+  "lon": 13.884234,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domačija Bole",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Avber 32, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/domacija-bole_1"
+  ],
+  "lat": 45.780468,
+  "lon": 13.871881,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domačija Furlan",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.domacija-furlan.si",
+  "adress": "Kobjeglava 81, 6222 Štanjel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/domacija-furlan"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.814577,
+  "lon": 13.812472,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domačija Petelin - Rogelja",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.facebook.com/petelinrogelja",
+  "adress": "Tomaj 18, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/domacija-petelin-rogelja"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.754852,
+  "lon": 13.854139,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domačija Pr' Cenetovih",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Tomaj 34, 6221 Dutovlje",
+  "lat": 45.7548867,
+  "lon": 13.8510036,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/domacija-prcenetovih"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Odpiralni čas vse dni v letu po dogovoru."
+ },
+ {
+  "namn": "Domačija Vrabči",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vrabci.si",
+  "adress": "Pliskovica 12, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/domacija-vrabci"
+  ],
+  "lat": 45.771599,
+  "lon": 13.784416,
+  "lage": "adress"
+ },
+ {
+  "namn": "Grajžarjeva marenda",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Štanjel 24, 6222 Štanjel",
+  "lat": 45.8232694,
+  "lon": 13.8462053,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/grajzarjeva-marenda"
+  ]
+ },
+ {
+  "namn": "Izletniška domačija in Catering Mirko",
+  "ort": "Miren",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Nova vas 10, 5291 Miren",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/izletniska-domacija-in-catering-mirko"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.843411,
+  "lon": 13.583039,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Faganeli",
+  "ort": "Miren",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Miren 142, 5291 Miren",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/izletniska-kmetija-faganeli",
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/kmetija-faganeli"
+  ],
+  "lat": 45.890731,
+  "lon": 13.603574,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Kosmina",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Brje pri Komnu 15, 6223 Komen",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/izletniska-kmetija-kosmina"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): MAREC: 6.–9. marec in 13.–16. marec 2026 MAJ: 10.–13. maj in 17.–20. maj 2026 JULIJ: 8.–11. julij in 15.–18. julij 2026 AVGUST: 7.–10. avgust in 14.–17. avgust 2026 OSMICA NA KMETIJI: 10.–19. april 2026 in 9.–18. oktober 2026",
+  "lat": 45.784844,
+  "lon": 13.717787,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Oru",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Avber 2, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/izletniska-kmetija-oru"
+  ],
+  "lat": 45.791806,
+  "lon": 13.887993,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Adamič pr'Švarcvih",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.pika-nogavice.si",
+  "adress": "Tomačevica 45a, 6223 Komen",
+  "lat": 45.8183011,
+  "lon": 13.7701085,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/kmetija-adamic-prsvarcvih"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po vnaprejšnjem dogovoru."
+ },
+ {
+  "namn": "Kmetija Buntovi",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.buntovi.si",
+  "adress": "Škrbina 62, 6223 Komen",
+  "lat": 45.843546,
+  "lon": 13.7342888,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/kmetija-buntovi",
+   "https://www.openstreetmap.org/way/597373372"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w597373372"
+ },
+ {
+  "namn": "Kmetija Mahnič »Šušč«",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.kmetija-mahnic.si",
+  "adress": "Grahovo Brdo 1, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/kmetija-mahnic-sucs"
+  ],
+  "anmarkning": "osmica (odprta le v določenih terminih)",
+  "lat": 45.746037,
+  "lon": 13.896894,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Tonhovi",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.osmica.biz",
+  "adress": "Vrabče 25, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/kmetija-tonhovi"
+  ],
+  "anmarkning": "osmica (odprta le v določenih terminih)",
+  "lat": 45.774039,
+  "lon": 13.961376,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kraška klet Krstan",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Skopo 61, 6221 Dutovlje",
+  "lat": 45.7740709,
+  "lon": 13.8251091,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/kraska-klet-krstan_1",
+   "https://www.openstreetmap.org/node/6459465599"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Kmetija je naš dom. Dobrodošli ste vse dni med tednom v popoldanskem in večernem času ali med vikendi. Da se vam bomo lahko popolnoma posvetili in za vas najbolje poskrbeli, se predhodno najavite.",
+  "osm": "n6459465599"
+ },
+ {
+  "namn": "Lovrenčič vino in osmica",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.lovrencic.it",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/lovrencic-vino-in-osmica"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Osmica je ponavadi odprta junija.; osmica (odprta le v določenih terminih)"
+ },
+ {
+  "namn": "Osmica Kujtna domačija",
+  "ort": "Kostanjevica na Krasu",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Temnica 28, 5296 Kostanjevica na Krasu",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/osmica-kujtna-domacija",
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): 19. 6. - 28. 6. 2026 Kujtna domačija; osmica (odprta le v določenih terminih) | pripravijo tudi osmico",
+  "lat": 45.845233,
+  "lon": 13.67813,
+  "lage": "adress"
+ },
+ {
+  "namn": "Osmica Leban – Lipa",
+  "ort": "Kostanjevica na Krasu",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.tourism-leban.eu",
+  "adress": "Lipa 3a, 5296 Kostanjevica na Krasu",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/osmica-na-lehtah-leban"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): 28. november – 07.december 2025; osmica (odprta le v določenih terminih)",
+  "lat": 45.846472,
+  "lon": 13.703082,
+  "lage": "adress"
+ },
+ {
+  "namn": "Osmica Ostrouška Pelicon",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.ostrouska-pelicon.com",
+  "adress": "Coljava 5, 6223 Komen",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/osmica-ostrouska-pelicon"
+  ],
+  "anmarkning": "osmica (odprta le v določenih terminih)",
+  "lat": 45.803116,
+  "lon": 13.784575,
+  "lage": "adress"
+ },
+ {
+  "namn": "Perinova domačija",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.perinova-kmetija.si",
+  "adress": "Komen 18, 6223 Komen",
+  "lat": 45.8152129,
+  "lon": 13.7497275,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/perinova-domacija"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru."
+ },
+ {
+  "namn": "Renčel boutique wines",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.rencel.si",
+  "adress": "Dutovlje 24, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/rencel-boutique-wines"
+  ],
+  "lat": 45.782553,
+  "lon": 13.833395,
+  "lage": "adress"
+ },
+ {
+  "namn": "Santei Wines & Spirits",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.santei.si",
+  "adress": "Dolanci 9, 6222 Štanjel",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/santei-wines-spirits"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): po dogovoru",
+  "lat": 45.820887,
+  "lon": 13.886484,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Krasberry",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.cotar.si",
+  "adress": "Gorjansko 1d, Gorjansko 84c, 6223 Komen",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/turisticna-kmetija-vanesa-cotar-jez"
+  ],
+  "lat": 45.819253,
+  "lon": 13.790078,
+  "lage": "ort"
+ },
+ {
+  "namn": "Turistična kmetija z nastanitvijo Benčič",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Filipčje Brdo 4, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/turisticna-kmetija-z-nastanitvijo-bencic"
+  ],
+  "lat": 45.737581,
+  "lon": 13.883589,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija z nastanitvijo Petelin – Durcik",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.petelin-durcik.si",
+  "adress": "Pliskovica 93, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/turisticna-kmetija-z-nastanitvijo-petelin-durcik"
+  ],
+  "lat": 45.774733,
+  "lon": 13.78426,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija z nastanitvijo Škerlj",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.tk-skerlj.si",
+  "adress": "Tomaj 53, 6221 Dutovlje",
+  "lat": 45.7560807,
+  "lon": 13.8504041,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitkras.info/turisticna-kmetija-z-nastanitvijo-skerlj",
+   "https://www.openstreetmap.org/node/12588127654"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n12588127654"
+ },
+ {
+  "namn": "Vina Fabjan",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vinafabjan.si",
+  "adress": "Kobdilj 54 d, 6222 Štanjel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vina-fabjan"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.816099,
+  "lon": 13.850439,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Sanabor",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vinasanabor.si",
+  "adress": "Ravnje 10, 6222 Štanjel",
+  "lat": 45.7975262,
+  "lon": 13.8860424,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vina-sanabor"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Vse dni v letu po predhodni rezervaciji."
+ },
+ {
+  "namn": "Vina Škabar",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vinaskabar.si",
+  "adress": "Ponikve 51, 6210 Sežana",
+  "lat": 45.7857665,
+  "lon": 13.8634374,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vina-skabar"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Vse dni v letu po predhodni rezervaciji."
+ },
+ {
+  "namn": "Vina Štoka",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vinastoka.si",
+  "adress": "Krajna vas 1d, 6221 Dutovlje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vina-stoka_1"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru, od ponedeljka do sobote med 10:00 in 18:00 uro. Nedelja zaprto. Vina Stoka - Primoz & Tadej Stoka",
+  "lat": 45.767462,
+  "lon": 13.806291,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Švagelj",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Štanjel 152, 6222 Štanjel",
+  "lat": 45.809769,
+  "lon": 13.827888,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vina-svagelj"
+  ]
+ },
+ {
+  "namn": "Vinakras",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Sejmiška pot 1a, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/klet-vinakras-sezana"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Obvezne rezervacije.",
+  "lat": 45.709387,
+  "lon": 13.871758,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarstvo Rebula",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vinorebula.si",
+  "adress": "Brestovica 32, 6223 Komen",
+  "lat": 45.8100874,
+  "lon": 13.6420925,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/osmica-rebula"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Degustacije po dogovoru."
+ },
+ {
+  "namn": "Vinarstvo Starc",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Tomaj 88, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinarstvo-starc"
+  ],
+  "lat": 45.754354,
+  "lon": 13.854331,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarstvo Širca - Kodrič",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.sirca-kodric.si",
+  "adress": "Dutovlje 1b, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinarstvo-sirca-kodric_1"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Odpiralni čas vse dni v letu po dogovoru.",
+  "lat": 45.767997,
+  "lon": 13.827204,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo in vinarstvo Pipan",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Križ 159, 6210 Sežana",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinogradnistvo-in-vinarstvo-pipan",
+   "https://www.visitkras.info/domacija-zancevi-vinarstvo-pipan",
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinogradnistvo-in-vinarstvo-pipan"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Odpiralni čas vse dni v letu po dogovoru.",
+  "lat": 45.743593,
+  "lon": 13.864568,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo in vinarstvo Trampuž",
+  "ort": "Kostanjevica na Krasu",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Temnica 36, 5296 Kostanjevica na Krasu",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinogradnistvo-in-vinarstvo-trampuz"
+  ],
+  "lat": 45.844349,
+  "lon": 13.680603,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinoteka Grad Štanjel",
+  "ort": "Štanjel",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Štanjel 1a, 6222 Štanjel",
+  "lat": 45.8236277,
+  "lon": 13.8448823,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinoteka-grad-stanjel_1"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Prodaja vin kraških vinarjev: ponedeljek, torek in četrtek 12.00 – 18.00 Degustacije vin in kraških dobrot: petek - nedelja 12.00 - 18.00 Center za obiskovalce Grad Štanjel"
+ },
+ {
+  "namn": "Vinska klet Budin - Tavčar",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Kreplje 11, 6221 Dutovlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinska-klet-budin-tavcar"
+  ],
+  "lat": 45.744543,
+  "lon": 13.835155,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Gulič",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.facebook.com/Klet-Guli%C4%8D-700363543414113/",
+  "adress": "Kopriva 10, 6221 Dutovlje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinska-klet-gulic_1"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Vse dni v letu, po dogovoru.",
+  "lat": 45.781658,
+  "lon": 13.83315,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Orel",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.vinskakletorel.com",
+  "adress": "Avber 10, 6210 Sežana",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinska-klet-orel"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.797582,
+  "lon": 13.885984,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Pri Starčih – Tavčar",
+  "ort": "Sežana",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Križ 158, 6210 Sežana",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinska-klet-pri-starcih-tavcar"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.742723,
+  "lon": 13.863947,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Štok",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "adress": "Dutovlje 40/c, 6221 Dutovlje",
+  "lat": 45.7522077,
+  "lon": 13.8348348,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/vinska-klet-stok_1",
+   "https://www.openstreetmap.org/node/6459474633"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n6459474633"
+ },
+ {
+  "namn": "Čotova klet",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.cotova-klet.si",
+  "adress": "Vrhovlje 14, 6221 Dutovlje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/cotova-klet"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru.",
+  "lat": 45.727803,
+  "lon": 13.824124,
+  "lage": "adress"
+ },
+ {
+  "namn": "Škerlj wine estate",
+  "ort": "Dutovlje",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.skerlj-teran.net",
+  "adress": "Tomaj 46, 6221 Dutovlje",
+  "lat": 45.7562884,
+  "lon": 13.8502228,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/skerlj-wine-estate_1",
+   "https://www.openstreetmap.org/node/12588127654"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po predhodni najavi.",
+  "osm": "n12588127654"
+ },
+ {
+  "namn": "Špacapanova hiša",
+  "ort": "Komen",
+  "region": "Kras",
+  "land": "SI",
+  "webb": "https://www.spacapan.si",
+  "adress": "Komen 85, 6223 Komen",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitkras.info/spacapanova-hisa_1"
+  ],
+  "anmarkning": "Odpiralni čas (visitkras): Po dogovoru",
+  "lat": 45.816714,
+  "lon": 13.745036,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ekološka kmetija Radikon",
+  "ort": "Lendava",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "http://www.kmetija-radikon.si",
+  "adress": "Glavna ul. 186a, Dolga vas, 9220 Lendava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/ekoloska-kmetija-radikon"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): po dogovoru",
+  "lat": 46.587793,
+  "lon": 16.452986,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hiša vina Cuk",
+  "ort": "Lendava",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "http://www.hisa-vina-cuk.si",
+  "adress": "Lendavske Gorice ulica 217, 9220 Lendava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/hisa-vina-cuk"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): Letni (01.04.-31.10.): PET, SOB, NED: 13.00–21.00 Zimski (01.11.-31.03.): PET, SOB, NED: 13.00–19.00 (ostale dni po predhodnem dogovoru)",
+  "lat": 46.565675,
+  "lon": 16.476429,
+  "lage": "namn"
+ },
+ {
+  "namn": "Izletniška kmetija Hadik",
+  "ort": "Lendava",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://www.hadik.si",
+  "adress": "Lendavske Gorice 144, 9220 Lendava",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/izletniska-kmetija-hadik"
+  ],
+  "lat": 46.56591,
+  "lon": 16.465391,
+  "lage": "adress"
+ },
+ {
+  "namn": "Panon galerija vin",
+  "ort": "Bogojina",
+  "region": "Prekmurje",
+  "land": "SI",
+  "adress": "Filovci 430, 9222 Bogojina",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/panon-galerija-vin"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): ob vnaprejšnji najavi – po dogovoru",
+  "lat": 46.668073,
+  "lon": 16.31195,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Passero",
+  "ort": "Moravske Toplice",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://www.passero.si/",
+  "adress": "Tešanovci 24, 9226 Moravske Toplice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/posestvo-passero"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): pon. - sob.: 8.00 - 16.00 ned.: 9.00 - 12.00",
+  "lat": 46.68157,
+  "lon": 16.242789,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Puhan",
+  "ort": "Bogojina",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://turizempuhan.si/",
+  "adress": "Bogojina 311, 9222 Bogojina",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/turisticna-kmetija-puhan"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): pet: 13:00 - 22:00 sob: 12:00 - 22:00 ned: 12:00 - 17:00",
+  "lat": 46.681855,
+  "lon": 16.279432,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Smodiš",
+  "ort": "Mačkovci",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://www.smodis.eu/",
+  "adress": "Otovci 58a, 9202 Mačkovci",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/turisticna-kmetija-smodis"
+  ],
+  "lat": 46.808972,
+  "lon": 16.15701,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Gjerkeš",
+  "ort": "Rogašovci",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "http://www.vina-gjerkes.com/",
+  "adress": "Fikšinci 49, 9262 Rogašovci",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vina-gjerkes"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): po dogovoru",
+  "osm": "w1349146778"
+ },
+ {
+  "namn": "Vina Krampač",
+  "ort": "Črenšovci",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://vina-krampac.si/",
+  "adress": "Gornja Bistrica 148, 9232 Črenšovci",
+  "lat": 46.5559162,
+  "lon": 16.2692509,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vina-krampac",
+   "https://www.openstreetmap.org/way/518782693"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w518782693"
+ },
+ {
+  "namn": "Vinarstvo Varga",
+  "ort": "Kobilje",
+  "region": "Prekmurje",
+  "land": "SI",
+  "adress": "Kobilje 33N, 9227 Kobilje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinarstvo-varga"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): PON - NED: 7:00 - 15:00",
+  "lat": 46.676124,
+  "lon": 16.386179,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Erniša",
+  "ort": "Fokovci",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "http://vino-jani.com/si/index.html",
+  "adress": "Suhi Vrh 103, 9208 Fokovci",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vino-ernisa"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): Odprto od 1. Marca do 1. Decembra: Ponedeljek: 13:00 - 22:00 Torek: ZAPRTO Sreda: ZAPRTO Četrtek: 13:00 - 22:00 Petek: 13:00 - 22:00 Sobota: 13:00 - 22:00 Nedelja: 13:00 - 20:00",
+  "lat": 46.698405,
+  "lon": 16.252854,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradnik Danilo Varga",
+  "ort": "Kobilje",
+  "region": "Prekmurje",
+  "land": "SI",
+  "adress": "Kobilje 33, 9227 Kobilje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinogradnik-danilo-varga"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): Ekološka kmetija Trstenjak Stročja vas | Delovni čas (visitpomurje): Terme 3000 Moravske Toplice Moravske Toplice",
+  "lat": 46.684236,
+  "lon": 16.3923,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Smej",
+  "ort": "Lendava",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://www.facebook.com/vinogradnistvo.smej/about/?_rdr",
+  "adress": "Lendavske gorice 600G, 9220 Lendava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinogradnistvo-smej"
+  ],
+  "lat": 46.555262,
+  "lon": 16.475799,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Kelenc",
+  "ort": "Lendava",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://www.vino-kelenc.com/",
+  "adress": "Lendavske gorice 29b, 9220 Lendava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinska-klet-kelenc",
+   "https://visitpomurje.eu/okusite/vinska-klet-kelenc_1"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): po dogovoru",
+  "lat": 46.5695,
+  "lon": 16.459248,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet in domačija Marof",
+  "ort": "Mačkovci",
+  "region": "Prekmurje",
+  "land": "SI",
+  "webb": "https://www.marof.eu/",
+  "adress": "Mačkovci 35, 9202 Mačkovci",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinska-klet-marof"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): PON – PET: 10.00–16.00 SOB: 13.00–18.00",
+  "lat": 46.781967,
+  "lon": 16.155717,
+  "lage": "adress"
+ },
+ {
+  "namn": "BRAJNIKI",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Bonini 8, 6000 Koper",
+  "lat": 45.525776,
+  "lon": 13.78003,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/janko-in-igor-brajnik/"
+  ]
+ },
+ {
+  "namn": "Domačija Butul",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://butul.net/kontakt/",
+  "adress": "Manžan 10d, 6000 Koper",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/domacija-butul/"
+  ],
+  "lat": 45.511503,
+  "lon": 13.755374,
+  "lage": "adress"
+ },
+ {
+  "namn": "Družina Jurada",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Ilirija 1, 6276 Pobegi",
+  "lat": 45.540085,
+  "lon": 13.790182,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/melinda-in-denis-jurada/"
+  ]
+ },
+ {
+  "namn": "Ekološka kmetija Karlonga",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Potok 4, 6276",
+  "lat": 45.524291,
+  "lon": 13.807622,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/darko-jakomin/"
+  ]
+ },
+ {
+  "namn": "Klet Kavalič",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Kavaliči 7, 6276 Pobegi",
+  "lat": 45.517237,
+  "lon": 13.818692,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/marjeta-kavalic/"
+  ]
+ },
+ {
+  "namn": "Kmetija Franko & Adriano",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Potok 20, 6276 Pobegi",
+  "lat": 45.521385,
+  "lon": 13.807924,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/franko-muzenic-in-adriano-baruca/"
+  ]
+ },
+ {
+  "namn": "Kmetija Kocjančič",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Frenkova ulica 5, 6276 Pobegi",
+  "lat": 45.536033,
+  "lon": 13.794835,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/ido-in-matjaz-kocjancic/"
+  ]
+ },
+ {
+  "namn": "Kmetija Rokava",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Kavaliči 24, 6276 Pobegi",
+  "lat": 45.515507,
+  "lon": 13.824999,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/valter-kodarin/"
+  ]
+ },
+ {
+  "namn": "Kmetija pr’ Mirkota",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Sermin 34, 6000 Koper",
+  "lat": 45.558987,
+  "lon": 13.767964,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinol.si/ponudniki/gracijela-veljkovic/"
+  ]
+ },
+ {
+  "namn": "Kmetija »Pr’ Puho«",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Dvori 3, 6276 Pobegi",
+  "lat": 45.525498,
+  "lon": 13.840415,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/igor-jakomin/"
+  ]
+ },
+ {
+  "namn": "Santomas",
+  "ort": "Šmarje",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://www.santomas.si",
+  "adress": "Šmarje 10, 6274 Šmarje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/santomas/"
+  ],
+  "lat": 45.503749,
+  "lon": 13.706228,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Mlin",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Cesta med vinogradi 44, 6000 Koper",
+  "lat": 45.551015,
+  "lon": 13.787132,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinol.si/ponudniki/slavko-turk/"
+  ]
+ },
+ {
+  "namn": "Vina A.Jakomin",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Cesta 1. Istrske brigade 28, 6276 Pobegi",
+  "lat": 45.539228,
+  "lon": 13.794896,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/aleksi-jakomin/"
+  ]
+ },
+ {
+  "namn": "Vina Bordon",
+  "ort": "Dekani",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://vinabordon.si/",
+  "adress": "Dekani 63, 6271 Dekani",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/vina-bordon/"
+  ],
+  "lat": 45.542978,
+  "lon": 13.818829,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Brič",
+  "ort": "Šmarje",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://vinabric.si",
+  "adress": "Novi Brič 1, 6274 Šmarje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/vina-bric/"
+  ],
+  "lat": 45.500498,
+  "lon": 13.717103,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vina Jogan",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "http://www.jogan.si",
+  "adress": "Cikuti 10, 6276 Pobegi",
+  "lat": 45.538266,
+  "lon": 13.789548,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitkoper.si/sight/vina-jogan/",
+   "https://vinol.si/ponudniki/damijan-jogan/"
+  ]
+ },
+ {
+  "namn": "Vina Juriševič",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Kortina 11, 6276 Pobegi",
+  "lat": 45.536735,
+  "lon": 13.798604,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/marino-jurisevic/"
+  ]
+ },
+ {
+  "namn": "Vina Markežič, Sveti Anton",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Škofarji 16, 6276 Pobegi",
+  "lat": 45.52277,
+  "lon": 13.828305,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/dean-markezic/"
+  ]
+ },
+ {
+  "namn": "Vinakoper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://www.vinakoper.si",
+  "adress": "Šmarska cesta 1",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/vinakoper/"
+  ],
+  "lat": 45.535192,
+  "lon": 13.736652,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska Hiša Rakar",
+  "ort": "Gračišče",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://www.vinarakar.si/",
+  "adress": "Trebeše 4, 6272 Gračišče",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/vinska-hisa-rakar/"
+  ],
+  "lat": 45.46354,
+  "lon": 13.880077,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Hreščak",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Sončna pot 13e, 6000 Koper",
+  "lat": 45.538089,
+  "lon": 13.721038,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/vinska-klet-hrescak/",
+   "https://vinol.si/ponudniki/igor-hrescak/"
+  ]
+ },
+ {
+  "namn": "Vinska klet Kralj",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "webb": "https://vinol.si/ponudniki/matej-kralj/",
+  "adress": "Škocjan 27, 6000 Koper",
+  "lat": 45.53708,
+  "lon": 13.762752,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitkoper.si/sight/vinska-klet-kralj/",
+   "https://visitkoper.si/sight/vina-krmac/",
+   "https://vinol.si/ponudniki/matej-kralj/",
+   "https://vinol.si/ponudniki/andrej-krmac/"
+  ]
+ },
+ {
+  "namn": "Vinska klet Mihelj",
+  "ort": "Koper",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Kurirska cesta 3, 6000 Koper",
+  "lat": 45.539376,
+  "lon": 13.778852,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/bojan-mihelj/"
+  ]
+ },
+ {
+  "namn": "Vinska klet P&E",
+  "ort": "Pobegi",
+  "region": "Slovenska Istra",
+  "land": "SI",
+  "adress": "Potok 19, 6276 Pobegi",
+  "lat": 45.52201,
+  "lon": 13.808219,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinol.si/ponudniki/joze-muzenic-pino/"
+  ]
+ },
+ {
+  "namn": "Anima wine",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.anima-wine.com",
+  "adress": "Lozice 24 e, 5272 Podnanos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/anima-wine"
+  ],
+  "lat": 45.781281,
+  "lon": 14.002238,
+  "lage": "adress"
+ },
+ {
+  "namn": "Baloh vino in sadje",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Vodnikova 20, 5294 Dornberk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/baloh-vino-in-sadje"
+  ],
+  "lat": 45.889328,
+  "lon": 13.739164,
+  "lage": "adress"
+ },
+ {
+  "namn": "Batič",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.batic.si",
+  "adress": "Šempas 130, 5261 Šempas",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.928026,
+  "lon": 13.743532,
+  "lage": "adress"
+ },
+ {
+  "namn": "Božičev hram",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Planina 66, 5270 Ajdovščina",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 30 oseb",
+  "lat": 45.856066,
+  "lon": 13.908226,
+  "lage": "adress"
+ },
+ {
+  "namn": "Cejkotova domačija",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Goče 60, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.822679,
+  "lon": 13.923007,
+  "lage": "adress"
+ },
+ {
+  "namn": "Domačija Kobal",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Budanje 7 a, 5270 Ajdovščina",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 40 oseb",
+  "lat": 45.868572,
+  "lon": 13.942954,
+  "lage": "adress"
+ },
+ {
+  "namn": "Družina Stibilj",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Ustje 37 b, 5270 Ajdovščina",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 50 oseb",
+  "lat": 45.871848,
+  "lon": 13.895166,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ekološka kmetija Mlečnik",
+  "ort": "Volčja Draga",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.mlecnik.eu",
+  "adress": "Bukovica 31, 5293 Volčja Draga",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.898074,
+  "lon": 13.664907,
+  "lage": "adress"
+ },
+ {
+  "namn": "Fervin",
+  "ort": "Črniče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.fervin.si",
+  "adress": "Vrtovin 29 a, 5262 Črniče",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/fervin"
+  ],
+  "lat": 45.894449,
+  "lon": 13.812176,
+  "lage": "adress"
+ },
+ {
+  "namn": "Florjanov hram",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Gradišče pri Vipavi 46, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.835897,
+  "lon": 13.962563,
+  "lage": "adress"
+ },
+ {
+  "namn": "Fortunatov hram",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Planina 96, 5270 Ajdovščina",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 80 oseb",
+  "lat": 45.852034,
+  "lon": 13.912951,
+  "lage": "adress"
+ },
+ {
+  "namn": "Guerila biodynamic wines",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.guerila.si",
+  "adress": "Planina 111, 5270 Ajdovščina",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/posestvo-guerila"
+  ],
+  "lat": 45.849055,
+  "lon": 13.9101,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hiša vin Rondič",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.rondic.si",
+  "adress": "Slap 48, 5271 Vipava",
+  "lat": 45.8397992,
+  "lon": 13.9336714,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/hisa-vin-rondic-",
+   "https://www.openstreetmap.org/way/1347349306",
+   "https://www.rondic.si/en/wine-tasting/"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w1347349306"
+ },
+ {
+  "namn": "Izletniška kmetija z nastanitvijo Srčan Gregorič",
+  "ort": "Prvačina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Prvačina 140, 5297 Prvačina",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.88669,
+  "lon": 13.726049,
+  "lage": "adress"
+ },
+ {
+  "namn": "Jamšek 1887",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.jamsek1887wine.com",
+  "adress": "Manče 5, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/jamsek-1887"
+  ],
+  "lat": 45.820807,
+  "lon": 13.93814,
+  "lage": "adress"
+ },
+ {
+  "namn": "Karara",
+  "ort": "Nova Gorica",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Loke 15, 5000 Nova Gorica",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.958204,
+  "lon": 13.70291,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Cigoj",
+  "ort": "Črniče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://kmetija-cigoj.com",
+  "adress": "Črniče 91, 5262 Črniče",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/kmetija-cigoj"
+  ],
+  "lat": 45.90899,
+  "lon": 13.777755,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Kobal",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Budanje 30, 5270 Ajdovščina",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 20 oseb",
+  "lat": 45.874062,
+  "lon": 13.947122,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Kraljič",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://kmetija-kraljic.si",
+  "adress": "Tabor 1 a, 5294 Dornberk",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/kmetija-kraljic",
+   "https://www.vipavskadolina.si/okusaj/kulinarika/turisticne-kmetije/izletniska-kmetija-z-nastanitvijo-kraljic"
+  ],
+  "lat": 45.882057,
+  "lon": 13.739214,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Rehar",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Lože 9, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/rehar"
+  ],
+  "lat": 45.830911,
+  "lon": 13.93819,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Slavček",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.slavcek.si",
+  "adress": "Potok 29, 5294 Dornberk",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.877474,
+  "lon": 13.739486,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Tomažič",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.kmetija-tomazic.com",
+  "adress": "Vrhpolje 77, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.865705,
+  "lon": 13.963103,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Valič",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://kmetijavalic.si",
+  "adress": "Plače 16, 5270 Ajdovščina",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/kmetija-valic"
+  ],
+  "lat": 45.877191,
+  "lon": 13.872414,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Čehovin – Vina Ana Bella",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://kmetija-cehovin.si",
+  "adress": "Brje 76 b, 5263 Dobravlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/kmetija-cehovin"
+  ],
+  "lat": 45.867263,
+  "lon": 13.827945,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kmetija Černigoj",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Lokavec 76 b, 5270 Ajdovščina",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "pripravijo tudi osmico; degustacije do 60 oseb | pripravijo tudi osmico",
+  "lat": 45.897752,
+  "lon": 13.873603,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lapis",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Brje 90, 5263 Dobravlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinarija-lapis"
+  ],
+  "lat": 45.865299,
+  "lon": 13.822565,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lepa Vida Boutique Winery",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://lepavida.wine",
+  "adress": "Osek 4 b, 5261 Šempas",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/lepa-vida"
+  ],
+  "lat": 45.923016,
+  "lon": 13.757869,
+  "lage": "adress"
+ },
+ {
+  "namn": "Mansus",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.mansus.si",
+  "adress": "Brje 79, 5263 Dobravlje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/mansus-makovec-bogdan"
+  ],
+  "anmarkning": "degustacije do 15 oseb",
+  "lat": 45.866527,
+  "lon": 13.827629,
+  "lage": "adress"
+ },
+ {
+  "namn": "Monvi",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://vina-monvi.weebly.com",
+  "adress": "Duplje 31, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.861518,
+  "lon": 13.946128,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nafa",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.nafa.si",
+  "adress": "Vrhpolje 1, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.857642,
+  "lon": 13.96125,
+  "lage": "adress"
+ },
+ {
+  "namn": "Osmica Ferjančič",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.kmetija-ferjancic.si",
+  "adress": "11. 12. – 20. 12. 2026, Gradišče pri Vipavi 11 a, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/kulinarika/osmice/osmica-ferjancic-"
+  ],
+  "anmarkning": "pripravijo tudi osmico",
+  "lat": 45.82153,
+  "lon": 13.979991,
+  "lage": "ort"
+ },
+ {
+  "namn": "Osmica Pri Krčarju",
+  "ort": "Kostanjevica na Krasu",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.prikrcarju-osmica.si",
+  "adress": "23. 10. – 1. 11. 2026, Sela na Krasu 3, 5296 Kostanjevica na Krasu",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/kulinarika/osmice/osmica-pri-krcarju"
+  ],
+  "anmarkning": "pripravijo tudi osmico",
+  "lat": 45.823885,
+  "lon": 13.618224,
+  "lage": "namn"
+ },
+ {
+  "namn": "Osmica Pri Mimici",
+  "ort": "Volčja Draga",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "16. 10. – 25. 10. 2026, Vogrsko 97, 5293 Volčja Draga",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.906383,
+  "lon": 13.700519,
+  "lage": "namn"
+ },
+ {
+  "namn": "Posestvo Berce",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.posestvo-berce.si",
+  "adress": "Draga 20 a, 5294 Dornberk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/posestvo-berce"
+  ],
+  "lat": 45.886355,
+  "lon": 13.732347,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Burja",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.burjaestate.com",
+  "adress": "Orehovica 46, 5272 Podnanos",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/posestvo-burja"
+  ],
+  "lat": 45.787673,
+  "lon": 13.963892,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Cultus",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.cultus.si",
+  "adress": "Podraga 67, 5272 Podnanos",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/posestvo-cultus"
+  ],
+  "lat": 45.80656,
+  "lon": 13.948468,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Lavrenčič",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.lavrencic-estate.com",
+  "adress": "Duplje 15 a, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.86365,
+  "lon": 13.950029,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Rouna",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vina-rouna.si",
+  "adress": "Slap 15, 5271 Vipava",
+  "lat": 45.8492502,
+  "lon": 13.9333419,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/posestvo-rouna",
+   "https://www.openstreetmap.org/way/143852929"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w143852929"
+ },
+ {
+  "namn": "Posestvo Svetlik",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.svetlik-wine.com",
+  "adress": "Kamnje 42 b, 5263 Dobravlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.901046,
+  "lon": 13.838719,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Štokelj",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.stokelj.si",
+  "adress": "Planina 9, 5270 Ajdovščina",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/posestvo-stokelj"
+  ],
+  "lat": 45.857559,
+  "lon": 13.888958,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pri Nežnih – Vina Potočnik",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Orehovica 24, 5272 Podnanos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 20 oseb",
+  "lat": 45.791362,
+  "lon": 13.966889,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rikotova kmetija",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.rikot.si",
+  "adress": "Zalošče 15 a, 5294 Dornberk",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.889699,
+  "lon": 13.745824,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tilia Estate",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://tiliaestate.si",
+  "adress": "Potoče 41, 5263 Dobravlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/tilia-estate-vinska-klet"
+  ],
+  "lat": 45.891885,
+  "lon": 13.833289,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Gregorič",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.tk-gregoric.si",
+  "adress": "Zalošče 30 g, 5294 Dornberk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/gregoric"
+  ],
+  "lat": 45.885855,
+  "lon": 13.748911,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Malovščevo",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.malovscevo.si",
+  "adress": "Vitovlje 68, 5261 Šempas",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vino-in-turizem-remec-garbari"
+  ],
+  "lat": 45.925791,
+  "lon": 13.756416,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Pri Rjavčevih",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Šempas 158, 5261 Šempas",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.92956,
+  "lon": 13.742308,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Vižintin Ada in Andrej",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Zalošče 42, 5294 Dornberk",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.887595,
+  "lon": 13.744568,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vidmar Tomaž",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Branik 2, 5295 Branik",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.869332,
+  "lon": 13.773928,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Benčina",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinabencina.si",
+  "adress": "Lože 18, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-bencina"
+  ],
+  "lat": 45.828405,
+  "lon": 13.937581,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Bizjak",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Steske 7 a, 5295 Branik",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.87607,
+  "lon": 13.763265,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Cejsar – Lucija & Igor",
+  "ort": "Nova Gorica",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Vinka Vodopivca 35, Kromberk, 5000 Nova Gorica",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vina-cejsar-lucija-igor"
+  ],
+  "lat": 45.957706,
+  "lon": 13.667184,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Colja",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinacolja.si",
+  "adress": "Steske 11, 5295 Branik",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-colja"
+  ],
+  "lat": 45.87518,
+  "lon": 13.764321,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Davin",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Dolga Poljana 2 č, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.87499,
+  "lon": 13.929322,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Erneic",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Ozeljan 65, 5261 Šempas",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-erneic"
+  ],
+  "lat": 45.945392,
+  "lon": 13.727661,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Fornazarič",
+  "ort": "Volčja Draga",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.kmetija-fornazaric.com",
+  "adress": "Vogrsko 167, 5293 Volčja Draga",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-fornazaric"
+  ],
+  "lat": 45.909425,
+  "lon": 13.687132,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Furlan",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Zavino 33, 5295 Branik",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 20 oseb",
+  "lat": 45.852329,
+  "lon": 13.836171,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Guštin",
+  "ort": "Renče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinagustin.si",
+  "adress": "Bilje 124, 5292 Renče",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vina-gustin"
+  ],
+  "lat": 45.896536,
+  "lon": 13.648516,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Kodre",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Goče 41, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-kodre"
+  ],
+  "lat": 45.82217,
+  "lon": 13.924027,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Krapež",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinakrapez.si",
+  "adress": "Vrhpolje 95, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-krapez"
+  ],
+  "lat": 45.867177,
+  "lon": 13.961664,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Lisjak 1956",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinalisjak.si",
+  "adress": "Zalošče 40, 5294 Dornberk",
+  "lat": 45.7540877,
+  "lon": 13.8357498,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-lisjak-1956",
+   "https://www.openstreetmap.org/node/12588127457"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n12588127457"
+ },
+ {
+  "namn": "Vina Mozetič",
+  "ort": "Renče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Tureli 13, 5292 Renče",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 14 oseb",
+  "lat": 45.887588,
+  "lon": 13.670816,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Nusdorfer",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinanusdorfer.si",
+  "adress": "Duplje 1 a, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-nusdorfer"
+  ],
+  "lat": 45.865721,
+  "lon": 13.950838,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Petrič",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vino-petric.com",
+  "adress": "Slap 53 a, 5271 Vipava",
+  "lat": 45.8399123,
+  "lon": 13.9322047,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-petric",
+   "https://www.openstreetmap.org/node/4098457662"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n4098457662"
+ },
+ {
+  "namn": "Vina Poljšak",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinapoljsak.com",
+  "adress": "Gradišče pri Vipavi 39 a, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-poljsak"
+  ],
+  "lat": 45.835457,
+  "lon": 13.966303,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Povh",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinapovh.com",
+  "adress": "Goče 1 c, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.819517,
+  "lon": 13.921393,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Pregeljc",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Slap 52, 5271 Vipava",
+  "lat": 45.840028,
+  "lon": 13.9332215,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-pregeljc",
+   "https://www.openstreetmap.org/node/5623002675"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n5623002675"
+ },
+ {
+  "namn": "Vina San Martin",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://sanmartin-wines.com",
+  "adress": "Brje 84, 5263 Dobravlje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 20 oseb",
+  "lat": 45.865115,
+  "lon": 13.823249,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Sveti Martin",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinasvetimartin.si",
+  "adress": "Brje 121, 5263 Dobravlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-sveti-martin"
+  ],
+  "lat": 45.860529,
+  "lon": 13.812741,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Torkar",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Hrašče 7, 5272 Podnanos",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-torkar"
+  ],
+  "lat": 45.795865,
+  "lon": 13.979433,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Ušaj – Ussai",
+  "ort": "Črniče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Črniče 56, 5262 Črniče",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 50 oseb",
+  "lat": 45.90798,
+  "lon": 13.776531,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Valič",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Cesta 34, 5270 Ajdovščina",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.888806,
+  "lon": 13.910506,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Vidus",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vina-vidus.si",
+  "adress": "Podbreg 18, 5272 Podnanos",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.797054,
+  "lon": 13.974468,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Vodopivec",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Zalošče 2, 5294 Dornberk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.888353,
+  "lon": 13.744229,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina in žganja Koglot",
+  "ort": "Šempeter pri Gorici",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.koglot.si",
+  "adress": "Vrtojba, Ulica 9. septembra 147 a, 5290 Šempeter pri Gorici",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinarstvo-koglot"
+  ],
+  "lat": 45.93034,
+  "lon": 13.639859,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vina Štrancar",
+  "ort": "Ajdovščina",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://strancar.si",
+  "adress": "Planina 20 a, 5270 Ajdovščina",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-strancar"
+  ],
+  "lat": 45.854881,
+  "lon": 13.897473,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina/Wines Ranarum",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.jeij.si",
+  "adress": "Duplje 20, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vina-ranarum"
+  ],
+  "lat": 45.863344,
+  "lon": 13.947553,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarstvo Avin",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.avin.si",
+  "adress": "Gradišče pri Vipavi 39, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.836191,
+  "lon": 13.96546,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarstvo Dora Erzelj",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.doraerzelj.com",
+  "adress": "Erzelj 7, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinarstvo-dora-erzelj"
+  ],
+  "lat": 45.830858,
+  "lon": 13.909845,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarstvo Jejčič",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Spodnja Branica 12, 5295 Branik",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.84486,
+  "lon": 13.825944,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinarstvo Lisjak",
+  "ort": "Dornberk",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Zalošče 63, 5294 Dornberk",
+  "lat": 45.7540877,
+  "lon": 13.8357498,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji",
+   "https://www.openstreetmap.org/node/12588127457"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)"
+ },
+ {
+  "namn": "Vinarstvo Zrzinko",
+  "ort": "Volčja Draga",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Bukovica 47, 5293 Volčja Draga",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 10 oseb",
+  "lat": 45.900363,
+  "lon": 13.66989,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Bric – Frlanova kmetija",
+  "ort": "Volčja Draga",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.bric-vino.si",
+  "adress": "Vogrsko 126, 5293 Volčja Draga",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vino-bric"
+  ],
+  "lat": 45.909924,
+  "lon": 13.701848,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Marc",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinomarc.si",
+  "adress": "Slap 24, 5271 Vipava",
+  "lat": 45.840712,
+  "lon": 13.9345328,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vino-marc",
+   "https://www.openstreetmap.org/node/6388097619"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n6388097619"
+ },
+ {
+  "namn": "Vinogradništvo in kletarstvo Mrmolja Drago",
+  "ort": "Črniče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.agroromana.si/vinarstvo/",
+  "adress": "Selo 28 e, 5262 Črniče",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 12 oseb",
+  "lat": 45.891132,
+  "lon": 13.788517,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo in vinarstvo JNK",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.jnk.si",
+  "adress": "Šempas 57 c, 5261 Šempas",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.929072,
+  "lon": 13.747629,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Koron",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.koron-wine.si",
+  "adress": "Brje 73 a, 5263 Dobravlje",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinska-klet-koron"
+  ],
+  "lat": 45.867165,
+  "lon": 13.827249,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Kosovel",
+  "ort": "Črniče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.kosovel.eu",
+  "adress": "Črniče 84 a, 5262 Črniče",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 20 oseb",
+  "lat": 45.911046,
+  "lon": 13.774812,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Miška",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.miskawines.com",
+  "adress": "Erzelj 22, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinska-klet-miska"
+  ],
+  "lat": 45.835417,
+  "lon": 13.900849,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Sončni škol",
+  "ort": "Renče",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.soncniskol.si",
+  "adress": "Oševljek 20, 5292 Renče",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "degustacije do 15 oseb",
+  "lat": 45.878864,
+  "lon": 13.701101,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Vidmar",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.vinskakletvidmar.si",
+  "adress": "Preserje 3, 5295 Branik",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.862087,
+  "lon": 13.799509,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Wipach",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.wipach.si",
+  "adress": "Lože 18 b, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinska-klet-wipach-"
+  ],
+  "anmarkning": "degustacije do 10 oseb",
+  "lat": 45.828706,
+  "lon": 13.937921,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet in sobe Bregovi",
+  "ort": "Dobravlje",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.bregovi.si",
+  "adress": "Male Žablje 33 a, 5263 Dobravlje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinska-klet-in-sobe-bregovi"
+  ],
+  "lat": 45.877307,
+  "lon": 13.857538,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Škerjanec",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Manče 19 b, 5271 Vipava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinska-klet-skerjanec"
+  ],
+  "lat": 45.819437,
+  "lon": 13.935833,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinska klet Žorž 1696",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Slap 29, 5271 Vipava",
+  "lat": 45.8410135,
+  "lon": 13.9345097,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/vinska-klet-zorz-1696",
+   "https://www.openstreetmap.org/node/4098457663"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n4098457663"
+ },
+ {
+  "namn": "Vrban",
+  "ort": "Šempas",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Šmihel 28 a, 5261 Šempas",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "anmarkning": "pripravijo tudi osmico",
+  "lat": 45.951204,
+  "lon": 13.725668,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wintura",
+  "ort": "Vipava",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.wintura.si",
+  "adress": "Gradišče 18, 5271 Vipava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji"
+  ],
+  "lat": 45.833633,
+  "lon": 13.969955,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zoria",
+  "ort": "Podnanos",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "adress": "Podraga 84, 5272 Podnanos",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/zoria"
+  ],
+  "lat": 45.806599,
+  "lon": 13.949646,
+  "lage": "adress"
+ },
+ {
+  "namn": "Čebron Family Estate",
+  "ort": "Branik",
+  "region": "Vipavska dolina",
+  "land": "SI",
+  "webb": "http://www.cebron.eu",
+  "adress": "Preserje 59, 5295 Branik",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vipavskadolina.si/okusaj/vino/vinarji/cebron-family-estate"
+  ],
+  "lat": 45.872123,
+  "lon": 13.78541,
+  "lage": "adress"
+ },
+ {
+  "namn": "Altum vino",
+  "ort": "Razkrižje",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Razkrižje 23A, 9242 Razkrižje",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit-prlekija.eu/janez-smolkovic"
+  ],
+  "lat": 46.523335,
+  "lon": 16.277193,
+  "lage": "adress"
+ },
+ {
+  "namn": "Dom penine",
+  "ort": "Gornja Radgona",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.dompenine.si/",
+  "adress": "Dom penine, Jurkovičeva ulica 25, 9250 Gornja Radgona",
+  "lat": 46.6830043,
+  "lon": 15.9867564,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/gornja-radgona-dom-penine",
+   "https://visitpomurje.eu/okusite/dom-penine"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): 1. 1.– 31. 3. PON – SOB: 9h – 17h NED in PRAZNIKI: zaprto 1.4. – 31.12. PON – SOB: 9h do 19h NED in PRAZNIKI: zaprto"
+ },
+ {
+  "namn": "Domačija Gora pod lipo",
+  "ort": "Zgornja Ložnica",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Tinjska Gora 80, 2316 Zgornja Ložnica",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6782-domacija-gora-pod-lipo/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–sobota : za skupine po predhodnem dogovoru nedelja in prazniki : zaprto",
+  "lat": 46.386046,
+  "lon": 15.517945,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domačija Jarc",
+  "ort": "Jarenina",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vajgen 30, 2221 Jarenina",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/9277-domacija-jarc/"
+  ],
+  "lat": 46.629467,
+  "lon": 15.698148,
+  "lage": "ort"
+ },
+ {
+  "namn": "Družinska kmetija Leber - Vračko",
+  "ort": "Zg. Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Jedlovnik 28, 2201 Zg. Kungota",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/2010-druzinska-kmetija-leber-vracko/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek-petek: 08:00–18:00 sobota-nedelja: 08:00–16:00 PRAZNIKI: 08:00–16:00",
+  "lat": 46.65645,
+  "lon": 15.581713,
+  "lage": "adress"
+ },
+ {
+  "namn": "Družinska kmetija Črnko",
+  "ort": "Jarenina",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Jareninski vrh 5, 2221 Jarenina",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7336-druzinska-kmetija-crnko/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: ogledi kmetije, stare vinske preše in degustacije po predhodnem dogovoru.",
+  "lat": 46.629467,
+  "lon": 15.698148,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dveri-Pax",
+  "ort": "Jarenina",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://dveri-pax.si/",
+  "adress": "Polički vrh 1, 2221 Jarenina",
+  "lat": 46.6453655,
+  "lon": 15.6943994,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/dveri-pax",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6874-vinska-klet-dveri-pax/",
+   "https://visit-prlekija.eu/dveri-pax-d-o-o-"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Delovni čas restavracije: četrtek–petek : 17:00–2:00 sobota–nedelja : 12:00–17:00 Delovni čas vinoteke: ponedeljek–sobota : 10:00–19:00 nedelja : 11:00–17:00 Prosimo za predhodno rezervacijo."
+ },
+ {
+  "namn": "Ekološka kmetija in vinotoč Hauptman",
+  "ort": "Bresternica",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Šober 3, 2354 Bresternica",
+  "lat": 46.6195358,
+  "lon": 15.5678564,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6885-ekoloska-kmetija-in-vinotoc-hauptman/",
+   "https://www.openstreetmap.org/node/5050745015"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "n5050745015"
+ },
+ {
+  "namn": "Ekološka kmetija Šoster",
+  "ort": "Ivanjkovci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Mali Brebrovnik 10, 2259 Ivanjkovci",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit-prlekija.eu/ekoloska-kmetija-soster"
+  ],
+  "lat": 46.466335,
+  "lon": 16.179693,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ekološka turistična kmetija Valentan",
+  "ort": "Malečnik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vodole 36, 2229 Malečnik",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6756-ekoloska-turisticna-kmetija-valentan/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek : 9:00–17:00 torek–nedelja : 9:00–19:00 Degustacije vin po predhodni najavi vsak dan od 13:00 do 19:00. Za degustacijo vina in nakup izdelkov smo zmeraj odprti, če smo le doma. Naprošamo, da bi nas gostje prej poklicali. Naveden odpiralni ",
+  "lat": 46.567948,
+  "lon": 15.697903,
+  "lage": "adress"
+ },
+ {
+  "namn": "Enoteka Ljutomer",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://visit-prlekija.eu/enoteka-ljutomer",
+  "adress": "Prešernova ulica 1, 9240 Ljutomer",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/enoteka-ljutomer"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): V primeru večjih skupin je potrebna rezervacija: TIC Jeruzalem: (02) 719 45 45 ali 041 461 733 TIC Ljutomer: 051 606 775",
+  "lat": 46.518796,
+  "lon": 16.195582,
+  "lage": "adress"
+ },
+ {
+  "namn": "Familija Estate - Domačija Brodnjak",
+  "ort": "Cirkulane",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://familijaestate.si/",
+  "adress": "Dolane 36, 2282 Cirkulane",
+  "lat": 46.357675,
+  "lon": 16.0002358,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/familija-estate-domacija-brodnjak"
+  ]
+ },
+ {
+  "namn": "Frešer",
+  "ort": "Slovenska Bistrica",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.freser.si/",
+  "adress": "Ritoznoj 17, 2310 Slovenska Bistrica",
+  "lat": 46.4191607,
+  "lon": 15.5863508,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/freser",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6483-vinotoc-freser/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Odprti le po predhodnem naročilu na opisani številki ali elektronskem naslovu."
+ },
+ {
+  "namn": "Gostinstvo in turizem Breznik",
+  "ort": "Cerkvenjak",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://turizembreznik.si/kontakt/",
+  "adress": "Komarnica 4, 2236 Cerkvenjak",
+  "lat": 46.582102,
+  "lon": 15.9461385,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/cerkvenjak-gostinstvo-in-turizem-breznik",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7052-izletniska-kmetija-breznik/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–petek: po predhodnem dogovoru sobota: 12:00–20:00 nedelja: 11:00–18:00"
+ },
+ {
+  "namn": "Hiša Joannes Protner",
+  "ort": "Malečnik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "http://joannes.si/",
+  "adress": "Vodole 34, 2229 Malečnik",
+  "lat": 46.5685171,
+  "lon": 15.6993175,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/hisa-joannes",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6537-turisticna-kmetija-protner/",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6881-hisa-joannes-protner/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek–nedelja : 15:00–21:00 ponedeljek–četrtek : zaprto | Delovni čas (visitmaribor): April–oktober (terasa): četrtek, nedelja : 15:00–20:00 petek–sobota : 15:00–21:00 ostali dnevi : po dogovoru november–marec : po dogovoru Degustacije vin so vsak dan po predhodni najavi od 13:00 do 18:00."
+ },
+ {
+  "namn": "Hiša penin Frangež",
+  "ort": "Gornja Radgona",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://hisapeninfrangez.si/",
+  "adress": "Hercegovščak 41a, 9250 Gornja Radgona",
+  "lat": 46.6741676,
+  "lon": 15.9634992,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/hisa-penin-frangez",
+   "https://www.openstreetmap.org/way/393025619"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): PON - NED : odprto 24 ur",
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w393025619"
+ },
+ {
+  "namn": "Hiša vin Kokol",
+  "ort": "Spodnji Duplek",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ciglence 20, 2241 Spodnji Duplek",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7283-hisa-vin-kokol/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: degustacije vin, ogledi kmetije in oljarne po predhodnem dogovoru.",
+  "lat": 46.503503,
+  "lon": 15.773052,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hiša vina Doppler",
+  "ort": "Zg. Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://doppler.si/sl",
+  "adress": "Kozjak nad Pesnico 79, 2201 Zg. Kungota",
+  "lat": 46.63132359999999,
+  "lon": 15.6318284,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/hisa-vina-doppler",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6877-hisa-vina-doppler/",
+   "https://www.openstreetmap.org/node/933734475"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek : 17:00–22:00 petek : 17:00–22:00 sobota–nedelja : 12:00–22:00 torek–četrtek : zaprto",
+  "osm": "n933734475"
+ },
+ {
+  "namn": "Izletniška kmetija Bajc",
+  "ort": "Malečnik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Trčova 113, 2229 Malečnik",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7282-izletniska-kmetija-bajc/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–četrtek: zaprto petek–nedelja: 15:00–22:00 Za kulinarično ponudbo je potrebna predhodna najava.",
+  "lat": 46.55377,
+  "lon": 15.722263,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Markuš",
+  "ort": "Malečnik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Malečnik 255, 2229 Malečnik",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6882-izletniska-kmetija-markus/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek : 15:00–22:00 sobota : 14:00–22:00 nedelja : 12:00–21:00 ponedeljek–četrtek : zaprto",
+  "lat": 46.56303,
+  "lon": 15.700489,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Na koncu vasi",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.nakoncuvasi.si/",
+  "adress": "Cven 48H, 9240 Ljutomer",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/izletniska-kmetija-na-koncu-vasi",
+   "https://visit-prlekija.eu/kmetija-na-koncu-vasi"
+  ],
+  "lat": 46.543048,
+  "lon": 16.223794,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija Založnik",
+  "ort": "Pristava pri Mestinju",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Orehovec 6, 3253 Pristava pri Mestinju",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitsmarje.si/destinacije/izletniska-kmetija-zaloznik/"
+  ],
+  "anmarkning": "Obratovalni čas (visitsmarje): odprto po predhodnem dogovoru; domače vino",
+  "lat": 46.196469,
+  "lon": 15.596264,
+  "lage": "ort"
+ },
+ {
+  "namn": "Izletniška kmetija hiša Elšnik",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Slatina 16, 2201 Zgornja Kungota",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7370-izletniska-kmetija-hisa-elsnik/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): torek–četrtek: po predhodnem dogovoru za skupine petek–sobota: 12:00–21:00 nedelja: 12:00–18:00 ponedeljek: zaprto Rezervacija je priporočljiva.",
+  "lat": 46.676831,
+  "lon": 15.569745,
+  "lage": "adress"
+ },
+ {
+  "namn": "Izletniška kmetija in vinogradništvo Jamšek",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Svečina 27, 2201 Zgornja Kungota",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7381-izletniska-kmetija-in-vinogradnistvo-jamsek/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: degustacije in skupinski obiski po predhodnem dogovoru. Prodaja vina: po predhodnem dogovoru.",
+  "lat": 46.66952,
+  "lon": 15.567507,
+  "lage": "adress"
+ },
+ {
+  "namn": "Klet Pesnica",
+  "ort": "Pesnica pri Mariboru",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "VINSKA KLET PESNICA, Pesnica pri Mariboru 20, 2211 Pesnica pri Mariboru",
+  "lat": 46.6091268,
+  "lon": 15.6801783,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/pesnica-klet-pesnica"
+  ]
+ },
+ {
+  "namn": "Klet vinske kraljice Slovenije 2015 Sandre Sedmak",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.facebook.com/profile.php?id=100068238159177",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/klet-vinske-kraljice-slovenije-2015-sandre-sedmak"
+  ]
+ },
+ {
+  "namn": "Kmetija Golob",
+  "ort": "Starše",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://visitravnopolje.si/ponudnik/kmetija-golob/",
+  "adress": "Zlatoličje 123, 2205 Starše",
+  "lat": 46.4500556,
+  "lon": 15.7929943,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/starse-kmetija-golob"
+  ]
+ },
+ {
+  "namn": "Kmetija z nastanitvijo Borko Danijela",
+  "ort": "Gornja Radgona",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Črešnjevci 9, 9250 Gornja Radgona",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/kmetija-z-nastanitvijo-borko-danijela"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): za skupine po predhodni najavi",
+  "lat": 46.664627,
+  "lon": 15.991074,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kobal Wines",
+  "ort": "Ptuj",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.kobalwines.si/domov/",
+  "adress": "Prešernova 4, 2250 Ptuj",
+  "lat": 46.4200734,
+  "lon": 15.8695019,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/kobal-wines"
+  ]
+ },
+ {
+  "namn": "Kogl",
+  "ort": "Velika Nedelja",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.kogl.net/si/domov",
+  "adress": "Velika Nedelja 23, 2274 Velika Nedelja",
+  "lat": 46.4258746,
+  "lon": 16.1128353,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/kogl"
+  ]
+ },
+ {
+  "namn": "Krčma Janževina",
+  "ort": "Ptujska Gora",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.janzevina.si/",
+  "adress": "Krčma Janževina, Janški Vrh 27, 2323 Ptujska Gora",
+  "lat": 46.330431,
+  "lon": 15.787088,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/majsperk-krcma-janzevina"
+  ]
+ },
+ {
+  "namn": "MARO Wine",
+  "ort": "Ormož",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://maro-wine.com/",
+  "adress": "Litmerk 44a, 2270 Ormož",
+  "lat": 46.4453964,
+  "lon": 16.1510793,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/maro-wine",
+   "https://visit-prlekija.eu/vinska-klet-maro"
+  ]
+ },
+ {
+  "namn": "Meranovo",
+  "ort": "Limbuš",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vrhov Dol 14, 2341 Limbuš",
+  "lat": 46.5378382,
+  "lon": 15.5574849,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/meranovo"
+  ]
+ },
+ {
+  "namn": "Meum Winery",
+  "ort": "Loče",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.meumwinery.si/",
+  "adress": "Klokočovnik 16, 3215 Loče",
+  "lat": 46.3015376,
+  "lon": 15.477097,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/meum-winery"
+  ]
+ },
+ {
+  "namn": "Okrepčevalnica Meranovo",
+  "ort": "Limbuš",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vrhov dol 14a, 2341 Limbuš",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6748-okrepcevalnica-meranovo/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): četrtek–petek : 13:00–19:00 sobota : 10:00–19:00 nedelja : 10:00–18:00 ponedeljek–sreda : zaprto V zimskem obdobju je delovni čas prilagojen in objavljen na spletni strani.",
+  "lat": 46.541755,
+  "lon": 15.562958,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pep's wine",
+  "ort": "Ivanjkovci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "http://pepswine.com/",
+  "adress": "Svetinje 11, 2259 Ivanjkovci",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/peps-wine"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): Petek: 16h – 20h Sobota: 12h – 20h Nedelja: 14h – 18h Ostalo po dogovoru, po predhodni najavi.",
+  "lat": 46.462584,
+  "lon": 16.170007,
+  "lage": "adress"
+ },
+ {
+  "namn": "Posestvo Mon Royal – Herga",
+  "ort": "Ivanjkovci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.herga.si/",
+  "adress": "Mihalovci 41, 2259 Ivanjkovci",
+  "lat": 46.45666869999999,
+  "lon": 16.1685188,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/herga"
+  ]
+ },
+ {
+  "namn": "Posestvo Rožengrunt pri Miheliču",
+  "ort": "Sv. Ana v Slovenskih goricah",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.rozengrunt.si/",
+  "adress": "Rožengrunt 37, 2233 Sv. Ana v Slovenskih goricah",
+  "lat": 46.6779479,
+  "lon": 15.82483,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/sveta-ana-posestvo-rozengrunt-pri-mihelicu"
+  ]
+ },
+ {
+  "namn": "Ptujska klet",
+  "ort": "Ptuj",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vinarski trg 1, 2250 Ptuj",
+  "lat": 46.4198241,
+  "lon": 15.8743838,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/ptujska-klet"
+  ],
+  "osm": "n3159096661"
+ },
+ {
+  "namn": "Radgonske gorice",
+  "ort": "Gornja Radgona",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://radgonske-gorice.si/",
+  "adress": "Jurkovičeva ulica 5, 9250 Gornja Radgona, Slovenija",
+  "lat": 46.6814514,
+  "lon": 15.9879669,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/radgonske-gorice"
+  ]
+ },
+ {
+  "namn": "S vino",
+  "ort": "Cirkulane",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://svino.si/",
+  "adress": "S vino, Veliki vrh 46, 2282 Cirkulane",
+  "lat": 46.3706605,
+  "lon": 16.013047,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/s-vino"
+  ]
+ },
+ {
+  "namn": "Sanctum",
+  "ort": "Loče",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.sanctum.si/",
+  "adress": "Lipoglav 71, 3215 Loče",
+  "lat": 46.2959956,
+  "lon": 15.4939172,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/sanctum"
+  ]
+ },
+ {
+  "namn": "Sibon Wine & Spa Resort Jeruzalem",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://sibon.si/",
+  "adress": "SIBON Wine & Spa Resort Jeruzalem, Jeruzalem 18 , Ivanjkovci, Slovenia",
+  "lat": 46.4725857,
+  "lon": 16.188996,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/jeruzalem-sibon-wine-spa-resort"
+  ]
+ },
+ {
+  "namn": "Statera Wine Estate",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://stateravino.com/",
+  "adress": "Goričak 25, Zavrč",
+  "lat": 46.3711036,
+  "lon": 16.0654313,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/statera-wine-estate"
+  ]
+ },
+ {
+  "namn": "Steyer Vina",
+  "ort": "Apače",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.steyer.si/",
+  "adress": "Plitvica 10, 9253 Apače",
+  "lat": 46.6767006,
+  "lon": 15.9256295,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/steyer-vina",
+   "https://visitpomurje.eu/okusite/hisa-disecega-traminca-steyer",
+   "https://www.openstreetmap.org/way/1292177565"
+  ],
+  "osm": "w1292177565"
+ },
+ {
+  "namn": "Turistična kmetija Dervarič",
+  "ort": "Razkrižje",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.turisticna-kmetija-dervaric.com/",
+  "adress": "Kopriva 17, 9246 Razkrižje",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/turisticna-kmetija-dervaric"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): po dogovoru",
+  "lat": 46.507949,
+  "lon": 16.263963,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Emil",
+  "ort": "Malečnik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vodole 23, 2229 Malečnik",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7323-turisticna-kmetija-emil/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–četrtek: zaprto petek–sobota: 15:00–22:00 nedelja: 15:00–21:00 Za obisk in kulinarično ponudbo je priporočljiva predhodna rezervacija.",
+  "lat": 46.563284,
+  "lon": 15.688562,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Hlebec",
+  "ort": "KOG",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://hlebec-kog.com/",
+  "adress": "108 Kog, 2276 KOG",
+  "lat": 46.4594832,
+  "lon": 16.2436523,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/kog-turisticna-kmetija-hlebec",
+   "https://visitpomurje.eu/okusite/turisticna-kmetija-hlebec-kog"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): 12.00 - 22.00"
+ },
+ {
+  "namn": "Turistična kmetija Jureš",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://turizemjures.si/",
+  "adress": "Globoka 14, 9240 Ljutomer",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/turisticna-kmetija-jures"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): Po dogovoru",
+  "lat": 46.503419,
+  "lon": 16.246319,
+  "lage": "adress"
+ },
+ {
+  "namn": "Turistična kmetija Lovrec",
+  "ort": "Jiršovci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://lovrec.com/",
+  "adress": "Jiršovci 29, 2253 Jiršovci",
+  "lat": 46.5044044,
+  "lon": 15.8453112,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/destrnik-turisticna-kmetija-lovrec"
+  ]
+ },
+ {
+  "namn": "Turistična kmetija Puklavec",
+  "ort": "Ormož",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "http://www.jeruzalempuklavec.si/",
+  "adress": "Kolodvorska cesta 11, 2270 Ormož",
+  "lat": 46.4546184,
+  "lon": 16.2302073,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/ormoz-turisticna-kmetija-puklavec",
+   "https://www.stajerska.si/puklavec-family-wines",
+   "https://www.openstreetmap.org/node/7194880640"
+  ]
+ },
+ {
+  "namn": "Turistična kmetija Toplak",
+  "ort": "Juršinci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "http://turizem-toplak.si/",
+  "adress": "Juršinci 21, 2256 Juršinci",
+  "lat": 46.4889382,
+  "lon": 15.9729971,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/jursinci-turisticna-kmetija-toplak-moj-dom",
+   "https://www.stajerska.si/winery-toplak",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6926-vinogradniska-kmetija-toplak/",
+   "https://www.openstreetmap.org/way/397707876"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: degustacije za skupine do 10 oseb po predhodnem dogovoru.",
+  "osm": "w397707876"
+ },
+ {
+  "namn": "Turistična kmetija in vinogradništvo Pungračič",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://turizempungracic.si/",
+  "adress": "Turizem Pungračič Drenovec 7, 2283, Zavrč, Slovenija",
+  "lat": 46.3515406,
+  "lon": 16.0755918,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/zavrc-turisticna-kmetija-in-vinogradnistvo-pungracic"
+  ]
+ },
+ {
+  "namn": "Turizem na podeželju Tompa",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.turizemtompa.si/",
+  "adress": "Stara cesta 12 F, 9240 Ljutomer",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/turizem-na-podezelju-tompa-s-prenocisci"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): čet.: 15.00 - 22.00 pet., sob.: 12.00 - 24.00 ned.: 12.00 - 22.00",
+  "lat": 46.503471,
+  "lon": 16.141666,
+  "lage": "adress"
+ },
+ {
+  "namn": "VINOreja Kaučič",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Gresovščak 6, 9240 Ljutomer",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinorejakaucic"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): 7.00-19.00",
+  "lat": 46.492054,
+  "lon": 16.190639,
+  "lage": "adress"
+ },
+ {
+  "namn": "Verus",
+  "ort": "Ormož",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.verusvino.com/index.php",
+  "adress": "Ljutomerska cesta 36, 2270 Ormož",
+  "lat": 46.4102747,
+  "lon": 16.1619128,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/verus",
+   "https://visit-prlekija.eu/verus-vinogradniki-d-o-o-"
+  ]
+ },
+ {
+  "namn": "Vidova klet",
+  "ort": "Videm pri Ptuju",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Videm pri Ptuju 52, 2284 Videm pri Ptuju",
+  "lat": 46.3688582,
+  "lon": 15.9032524,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vidova-klet"
+  ]
+ },
+ {
+  "namn": "Vina BAKUS",
+  "ort": "Juršinci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Zagorci 67a,, 2256 Juršinci",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/9270-vina-bakus/"
+  ],
+  "lat": 46.50881,
+  "lon": 15.977102,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Bračko",
+  "ort": "Jakobski dol",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Sp. Hlapje 22, 2222 Jakobski dol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7383-vina-bracko/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–četrtek: po predhodnem dogovoru, samo za zaključene skupine petek: 15:00–21:00 sobota–nedelja: 12:00–21:00 Pred obiskom je potrebna najava.",
+  "lat": 46.644019,
+  "lon": 15.74095,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Fleisinger",
+  "ort": "Sp. Ivanjci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "http://www.kmetija-fleisinger.si",
+  "adress": "Sp. Ivanjci 31, 9245 Sp. Ivanjci",
+  "lat": 46.5944932,
+  "lon": 15.9914868,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vina-fleisinger"
+  ]
+ },
+ {
+  "namn": "Vina Horn",
+  "ort": "Mala Nedelja",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://foxylejla.wixsite.com/vino-horn",
+  "adress": "Moravci v Slov. goricah 108a, 9243 Mala Nedelja",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vina-horn"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): PON - PET: 8:00 - 22:00 SOB: 8:00 - 23:00 NED: 8:00 - 17:00",
+  "lat": 46.519885,
+  "lon": 16.025385,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vina Kovačič",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.vinakovacic.si/",
+  "adress": "Presika 14, 9240 Ljutomer",
+  "lat": 46.5022592,
+  "lon": 16.2399217,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vina-kovacic",
+   "https://visitpomurje.eu/okusite/vinogradnistvo-kovacic",
+   "https://visit-prlekija.eu/vinogradnistvo-kovacic"
+  ]
+ },
+ {
+  "namn": "Vina Mak",
+  "ort": "Malečnik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://malecnik.si/vinarstvo-in-vinotoc-mak/",
+  "adress": "Vodole 3c, 2229 Malečnik",
+  "lat": 46.5683341,
+  "lon": 15.6929566,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6717-vina-mak/",
+   "https://www.openstreetmap.org/way/493390106"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek–sobota : 15:00–22:00 nedelja in prazniki : 15:00–20:00 ponedeljek–četrtek : zaprto",
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w493390106"
+ },
+ {
+  "namn": "Vina Plateis",
+  "ort": "Jakobski Dol",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.plateis.wine/",
+  "adress": "Zgornje Hlapje 13, 2222 Jakobski Dol",
+  "lat": 46.6505126,
+  "lon": 15.7287632,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vina-plateis",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7353-vina-plateis/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Obiski in degustacije: po predhodnem dogovoru."
+ },
+ {
+  "namn": "Vina Senekovič",
+  "ort": "Jakobski dol",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Spodnji Jakobski Dol 64, 2222 Jakobski dol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7055-vina-senekovic/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: degustacije in obiski po predhodnem dogovoru.",
+  "lat": 46.622531,
+  "lon": 15.740581,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinagova klet",
+  "ort": "Maribor",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Trg svobode 3, 2000 Maribor",
+  "lat": 46.5610741,
+  "lon": 15.6496177,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/maribor-vinagova-klet"
+  ],
+  "osm": "w687618382"
+ },
+ {
+  "namn": "Vinarstvo Avguštin",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7382-vinarstvo-avgustin/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Obiski vinske kleti in degustacije: po predhodnem dogovoru."
+ },
+ {
+  "namn": "Vinarstvo Zorjan",
+  "ort": "Zgornja",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Tinjska gora 90, 2316 Zgornja",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7343-vinarstvo-zorjan/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: obisk po predhodnem dogovoru s ponudnikom.",
+  "lat": 46.002398,
+  "lon": 14.027301,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vino Gaube",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://vino-gaube.si/sl/",
+  "adress": "Špičnik 17, 2201 Zgornja Kungota",
+  "lat": 46.6674827,
+  "lon": 15.5546406,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/gaube",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7015-vino-gaube/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): 1. april–30. oktober četrtek: 13:00–19:00 petek–sobota: 13:00–21:00 1. november–31. marec četrtek: 13:00–18:00 petek–sobota: 13:00–19:00 nedelja–sreda: zaprto za redne obiske rezervacije: obvezna predhodna najava kuhinja: zapre eno uro pred koncem ob"
+ },
+ {
+  "namn": "Vino Hlade",
+  "ort": "Kamnica",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.hlade.si/",
+  "adress": "Šober 15, 2351 Kamnica",
+  "lat": 46.6060471,
+  "lon": 15.5872864,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vino-hlade",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6764-vino-hlade/",
+   "https://www.openstreetmap.org/node/360772245"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Po predhodni najavi.",
+  "osm": "n360772245"
+ },
+ {
+  "namn": "Vino Jamnik",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Svečina 13, 2201 Zgornja Kungota",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6927-vino-jamnik/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: obisk, ogled kleti in degustacije po predhodnem dogovoru.",
+  "lat": 46.681353,
+  "lon": 15.580192,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Jarc",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.facebook.com/vinojarc/?locale=sl_SI",
+  "adress": "Slatina 10, 2201 Zgornja Kungota",
+  "lat": 46.6766199,
+  "lon": 15.5778194,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/vino-jarc",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7328-turisticna-kmetija-jarc/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–četrtek: po predhodnem dogovoru petek: 16:00–22:00 sobota: 12:00–22:00 nedelja: 12:00–20:00 Degustacije vin po predhodni najavi."
+ },
+ {
+  "namn": "Vino Kos",
+  "ort": "Križevci pri Ljutomeru",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ključarovci 66, 9242 Križevci pri Ljutomeru",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit-prlekija.eu/kos"
+  ],
+  "lat": 46.555959,
+  "lon": 16.144667,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Krajnc",
+  "ort": "Ivanjkovci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://vinokrajnc.com/",
+  "adress": "Lahonci 50, 2259 Ivanjkovci",
+  "lat": 46.4816355,
+  "lon": 16.1164265,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vino-krajnc",
+   "https://visit-prlekija.eu/lahon-d-o-o-"
+  ]
+ },
+ {
+  "namn": "Vino Kušter",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://vino-kuster.com/",
+  "adress": "Plač 9, 2201 Zgornja Kungota",
+  "lat": 46.6638821,
+  "lon": 15.5910734,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vino-kuster",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6879-vino-kuster/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Po dogovoru."
+ },
+ {
+  "namn": "Vino Leber",
+  "ort": "Zg. Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://vino-leber.si/",
+  "adress": "Podigrac 19, 2201 Zg. Kungota",
+  "lat": 46.6710516,
+  "lon": 15.6196355,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vino-leber",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7357-vino-leber/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek–nedelja: 10:00–22:00 ponedeljek–četrtek: po predhodnem dogovoru Prodaja vina: vsak dan."
+ },
+ {
+  "namn": "Vino Lilek",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7710-vino-lilek/"
+  ]
+ },
+ {
+  "namn": "Vino Valdhuber",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://valdhuber.si/",
+  "adress": "Svečina 15a, 2201 Zgornja Kungota",
+  "lat": 46.6814309,
+  "lon": 15.5857208,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vino-valdhuber",
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/1946-vino-valdhuber/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek: 15:00–21:00 sobota: 13:00–22:00 nedelja: 13:00–19:00 Obveza je predhodna najava."
+ },
+ {
+  "namn": "Vino Valdhuber Čeh",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ciringa 6, 2201 Zgornja Kungota",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7360-vino-valdhuber-ceh/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: obiski in degustacije po predhodnem dogovoru.",
+  "lat": 46.638865,
+  "lon": 15.614126,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vino in sadje Mukenauer",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Svečina 20, 2201 Zgornja Kungota",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6495-vino-in-sadje-mukenauer/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Po predhodni najavi na telefonsko številko ali preko elektronske pošte.",
+  "lat": 46.670558,
+  "lon": 15.561568,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Štampar",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Miklavž pri Ormožu, 2275",
+  "lat": 46.4583293,
+  "lon": 16.2140368,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/vino-stampar"
+  ]
+ },
+ {
+  "namn": "Vinogradi Horvat",
+  "ort": "Maribor",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Počehova 29, 2000 Maribor",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6769-vinogradi-horvat/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Vinsko doživetje po predhodni najavi.",
+  "lat": 46.580846,
+  "lon": 15.648935,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradniška družina Novak",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.facebook.com/profile.php?id=100057106193621",
+  "adress": "Cezanjevci 14, 9240 Ljutomer",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinogradniska-druzina-novak"
+  ],
+  "lat": 46.51661,
+  "lon": 16.1546,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradniška kmetija Ratek",
+  "ort": "Ivanjkovci",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Mali Brebrovnik 33, 2259 Ivanjkovci",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit-prlekija.eu/ratek-gregor"
+  ],
+  "lat": 46.457866,
+  "lon": 16.189054,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Horn",
+  "ort": "Mala Nedelja",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Moravci 108 a, 9243 Mala Nedelja",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit-prlekija.eu/vinogradnistvo-horn"
+  ],
+  "lat": 46.519885,
+  "lon": 16.025385,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Ivan Dreisiebner",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Špičnik 1, 2201 Zgornja Kungota",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6880-vinogradnistvo-ivan-dreisiebner/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja : 10:00–21:00",
+  "lat": 46.670894,
+  "lon": 15.550748,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Krainz",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ilovci 30, 9240 Ljutomer",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://visit-prlekija.eu/weigl-d-o-o-"
+  ],
+  "lat": 46.485321,
+  "lon": 16.203522,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Kramer",
+  "ort": "Limbuš",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Hrastje 87, 2341 Limbuš",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6932-vinogradnistvo-kramer/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: obisk po predhodnem dogovoru.",
+  "lat": 46.533751,
+  "lon": 15.56161,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Lipovec",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.facebook.com/p/Vinogradni%C5%A1tvo-Lipovec-100057301966540",
+  "adress": "Radomerščak 40a, 9240 Ljutomer",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinogradnistvo-lipovec"
+  ],
+  "lat": 46.496407,
+  "lon": 16.169538,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Mulec",
+  "ort": "Jakobski dol",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ročica 40, 2222 Jakobski dol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7331-vinogradnistvo-mulec/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: vodene degustacije vin po predhodnem dogovoru in potrditvi termina. Za prenočišča in druge aktivnosti je potrebna predhodna rezervacija.",
+  "lat": 46.628192,
+  "lon": 15.735535,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinogradništvo Ozmec",
+  "ort": "Ljutomer",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ilovci 6, 9240 Ljutomer",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinogradnistvo-ozmec",
+   "https://visit-prlekija.eu/robert-olmec"
+  ],
+  "anmarkning": "Delovni čas (visitpomurje): Stari hrast Radomerje | Delovni čas (visitpomurje): Okrepčevalnica Cuffi Bukovniško jezero, Občina Dobrovnik",
+  "lat": 46.485376,
+  "lon": 16.219331,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Očkerl",
+  "ort": "Šentilj",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Sokolska ulica 5, 2212 Šentilj",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7348-vinogradnistvo-ockerl/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Obiski vinske kleti: termini in pogoji obiska niso potrjeni. Potrebna je predhodna preverba pri ponudniku.",
+  "lat": 46.681459,
+  "lon": 15.648929,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Pečovnik-Martinus",
+  "ort": "Slovenska Bistrica",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Ritoznoj 22, 2310 Slovenska Bistrica",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7384-vinogradnistvo-pecovnik-martinus/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: obisk po predhodnem dogovoru.",
+  "lat": 46.420298,
+  "lon": 15.586919,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Ramšak",
+  "ort": "Maribor",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Počehova 35, 2000 Maribor",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6884-vinogradnistvo-ramsak/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek–sobota : 14:00–20:00 nedelja–četrtek : zaprto",
+  "lat": 46.584553,
+  "lon": 15.651116,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo in vinotoč Jaunik",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6568-vinogradnistvo-in-vinotoc-jaunik/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): Po dogovoru ponujamo vodene degustacije ter pestro izbiro vrhunskih buteljčnih vin in penin."
+ },
+ {
+  "namn": "Vinogradništvo in vinotoč Savič",
+  "ort": "Maribor",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Rošpoh 38/a, 2000 Maribor",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6886-vinogradnistvo-in-vinotoc-savic/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek–sobota : 10:00–22:00 nedelja : 12:00–20:00 ponedeljek–četrtek : zaprto",
+  "lat": 46.592399,
+  "lon": 15.639647,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinogradništvo Štefan Krampač",
+  "ort": "Razkrižje",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://www.facebook.com/VinoKrampac",
+  "adress": "Kopriva 1, 9246 Razkrižje",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitpomurje.eu/okusite/vinogradnistvo-stefan-krampac"
+  ],
+  "lat": 46.51553,
+  "lon": 16.262339,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinotoč Gorjup",
+  "ort": "Zavrč",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://vinogorjup.com/",
+  "adress": "Vinotoč Gorjup, Belski Vrh 85, 2283 Zavrč",
+  "lat": 46.3656717,
+  "lon": 16.0163617,
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.stajerska.si/vinotoc-gorjup"
+  ]
+ },
+ {
+  "namn": "Vinotoč Pliberšek",
+  "ort": "Zgodnja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Svečina 4, 2201 Zgodnja Kungota",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6695-vinotoc-plibersek/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): petek–sobota : 13:00–22:00 nedelja : 11:00–20:00 ponedeljek–četrtek : zaprto",
+  "lat": 46.677325,
+  "lon": 15.587556,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vinotoč pri razglednem stolpu na Plačkem vrhu",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/7364-vinotoc-pri-razglednem-stolpu-na-plackem-vrhu/"
+  ],
+  "anmarkning": "Delovni čas (visitmaribor): ponedeljek–nedelja: obiski po predhodnem dogovoru."
+ },
+ {
+  "namn": "Vinska klet Ducal",
+  "ort": "Zgornja Kungota",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://ducalwines.com/",
+  "adress": "Svečina 22, 2201 Zgornja Kungota",
+  "lat": 46.6828509,
+  "lon": 15.5882341,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.visitmaribor.si/sl/ponudba/kulinarika/6878-vinska-klet-ducal/",
+   "https://www.openstreetmap.org/way/937390884"
+  ],
+  "licens": "ODbL 1.0 (koordinater från OpenStreetMap)",
+  "osm": "w937390884"
+ },
+ {
+  "namn": "Vinski raj Glavinič – resort na ekološki kmetiji",
+  "ort": "Miklavž pri Ormožu",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Vinski Vrh 6, 2275 Miklavž pri Ormožu",
+  "lat": 46.4441356,
+  "lon": 16.2043487,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/glavinic"
+  ]
+ },
+ {
+  "namn": "Zlati Grič",
+  "ort": "Slovenske Konjice",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "webb": "https://zlatigric.si/",
+  "adress": "Škalce 80, 3210 Slovenske Konjice",
+  "lat": 46.3457339,
+  "lon": 15.4224842,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.stajerska.si/zlati-gric",
+   "https://www.openstreetmap.org/node/12389743028"
+  ],
+  "osm": "n12389743028"
+ },
+ {
+  "namn": "Šmarska vinska klet",
+  "ort": "Šmarje pri Jelšah",
+  "region": "Štajerska Slovenija",
+  "land": "SI",
+  "adress": "Celjska cesta 6, 3240 Šmarje pri Jelšah",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitsmarje.si/destinacije/smarska-vinska-klet/"
+  ],
+  "anmarkning": "Obratovalni čas (visitsmarje): odprto po predhodnem dogovoru; degustacija vin lokalnih vinogradnikov (društvo Trta)",
+  "lat": 46.229707,
+  "lon": 15.500911,
+  "lage": "adress"
+ }
+]

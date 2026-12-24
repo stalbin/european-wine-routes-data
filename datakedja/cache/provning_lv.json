@@ -1,0 +1,91 @@
+{
+ "https://www.facebook.com/cirulisi": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/kauciswinery": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/durbesveltes": {
+  "status": "andras"
+ },
+ "https://durbesveltes.lv/": {
+  "status": "ok",
+  "ord": 527,
+  "provning": "degustaciju",
+  "utdrag": "51. ir pieejamas ari tikai likieru degustacijas. cena par degustaciju – grupa lidz 5 cilvekiem – 50 eur – grupai 6 lidz 12 (ies",
+  "pris": "stacijas. cena par degustaciju – grupa lidz 5 cilvekiem – 50 eur – grupai 6 lidz 12"
+ },
+ "https://krimuldasmuiza.lv/vina-daritava": {
+  "status": "ok",
+  "ord": 2033,
+  "provning": "wine tastings",
+  "utdrag": "winery award-winning fruit, berry, and flower wine tastings. wine tasting experiences",
+  "provningssida": "https://www.krimuldasmuiza.lv/SERVICES#Winery",
+  "pris": "uration: 1.5 hours | €50.00 per group + vat | wine tasting: €10.00 per person + vat) t"
+ },
+ "https://vietabar.lv/": {
+  "status": "ok",
+  "ord": 1
+ },
+ "https://www.facebook.com/mazburkas": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/drubazasvins": {
+  "status": "andras"
+ },
+ "https://visit.valmiera.lv/objekti/vina-daritava-matilde/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.facebook.com/vinadaritavalauskis": {
+  "status": "andras"
+ },
+ "http://www.vinakalns.lv": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.spilves.lv": {
+  "status": "ok",
+  "ord": 532
+ },
+ "https://www.abavas.lv": {
+  "status": "ok",
+  "ord": 868
+ },
+ "https://www.vinicurlandia.com/": {
+  "status": "ok",
+  "ord": 250
+ },
+ "https://www.dzimtasvins.lv": {
+  "status": "ok",
+  "ord": 182
+ },
+ "http://www.nauksenuvini.lv/": {
+  "status": "ok",
+  "ord": 893
+ },
+ "https://aizputesvins.lv/en/home/": {
+  "status": "ok",
+  "ord": 290
+ },
+ "https://www.zilver.lv": {
+  "status": "ok",
+  "ord": 536,
+  "provningssida": "https://www.zilver.lv/lv/ciemosanas/pie-vindara",
+  "provning": "degustaciju",
+  "utdrag": "r piedavajuma vismaz 10 vinu veidi un ari stiprie dzerieni. degustaciju cena vienai personai: 10€ – 7 vini, 5€ – abolu sula, bernie",
+  "pris": "un ari stiprie dzerieni. degustaciju cena vienai personai: 10€ – 7 vini, 5€ – abol"
+ },
+ "https://tevinumajasvins.lv": {
+  "status": "ok",
+  "ord": 453
+ },
+ "https://www.ligatnesvinadaritava.lv": {
+  "status": "ok",
+  "ord": 988
+ },
+ "https://windauwines.lv/": {
+  "status": "ok",
+  "ord": 183
+ }
+}

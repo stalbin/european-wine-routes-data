@@ -1,0 +1,235 @@
+[
+ {
+  "namn": "Caspian Coast",
+  "ort": "",
+  "region": "",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/caspian-coast-winery"
+  ],
+  "anmarkning": "Listad på azerbaijan.travel utan innehåll",
+  "lat": 40.849529,
+  "lon": 46.03931,
+  "lage": "namn"
+ },
+ {
+  "namn": "Grante",
+  "ort": "",
+  "region": "",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/grante-winery"
+  ],
+  "anmarkning": "Listad på azerbaijan.travel utan innehåll"
+ },
+ {
+  "namn": "Marandi",
+  "ort": "",
+  "region": "",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/marandi-winery"
+  ],
+  "anmarkning": "Listad på azerbaijan.travel utan innehåll"
+ },
+ {
+  "namn": "Tugh",
+  "ort": "",
+  "region": "",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/tugh-winery"
+  ],
+  "anmarkning": "Listad på azerbaijan.travel utan innehåll",
+  "lat": 39.587007,
+  "lon": 46.965438,
+  "lage": "namn"
+ },
+ {
+  "namn": "Absheron-Sharab",
+  "ort": "Mehdiabad",
+  "region": "Absheron",
+  "land": "AZ",
+  "webb": "http://www.absheron-sharab.az",
+  "adress": "1 Dostlug Street, Mehdiabad settlement, AZ 0118 Absheron",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/absheron-sharab-winery"
+  ],
+  "anmarkning": "Vingården öppen mån-lör 09-17; provningsrum i Icherisheher (gamla stan, Baku) öppet dagligen 11-19; kartkoordinaten på sidan (40.36456, 49.83384) pekar troligen på provningsrummet i Baku och har därför utelämnats",
+  "lat": 40.496265,
+  "lon": 49.849748,
+  "lage": "ort"
+ },
+ {
+  "namn": "Azgranata",
+  "ort": "Agsu",
+  "region": "Agsu",
+  "land": "AZ",
+  "lat": 40.58621472780677,
+  "lon": 48.38824797654941,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/azgranata-winery"
+  ],
+  "anmarkning": "Granatäpplevin m.m.; besök efter överenskommelse; provningsrum"
+ },
+ {
+  "namn": "Gabala Wine",
+  "ort": "Gabala",
+  "region": "Gabala",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/gabala-winery"
+  ],
+  "anmarkning": "Sidan saknar innehåll; dess kartkoordinat (40.705571, 47.900381) sammanfaller nästan med Chabiants och har utelämnats",
+  "lat": 41.043728,
+  "lon": 47.871008,
+  "lage": "namn"
+ },
+ {
+  "namn": "Savalan (ASPI)",
+  "ort": "Gabala",
+  "region": "Gabala",
+  "land": "AZ",
+  "lat": 40.787055484984045,
+  "lon": 47.62067035225607,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/savalan-winery"
+  ],
+  "anmarkning": "25 km söder om Gabala; turer på engelska och ryska, museum, restaurang nära vingården; även Savalan Tasting Room i Baku"
+ },
+ {
+  "namn": "Ganja Sharab-2",
+  "ort": "Ganja",
+  "region": "Ganja",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/ganja-sharab-2-winery"
+  ],
+  "anmarkning": "Listad på azerbaijan.travel utan innehåll",
+  "lat": 40.679808,
+  "lon": 46.359718,
+  "lage": "ort"
+ },
+ {
+  "namn": "Goygol Winery",
+  "ort": "Goygol",
+  "region": "Goygol",
+  "land": "AZ",
+  "webb": "http://www.xan.az",
+  "adress": "2, H. Aliyev ave., Goygol",
+  "lat": 40.59534799284525,
+  "lon": 46.32205122649634,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/goygol-winery"
+  ],
+  "anmarkning": "Öppet mån-fre 11-18; provningar i källaren, paket med ridning/vagnstur"
+ },
+ {
+  "namn": "Chabiant",
+  "ort": "Hajihatamli",
+  "region": "Ismayilli",
+  "land": "AZ",
+  "adress": "Hajihatamli village, Ismayilli",
+  "lat": 40.70562924428846,
+  "lon": 47.9006797688281,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/chabiant-winery"
+  ],
+  "anmarkning": "Vingården öppen dagligen 10-20; gästhus öppet året runt; provningsrum, turer, skördefest i slutet av augusti, Vino Nuovo i slutet av november"
+ },
+ {
+  "namn": "Jalilabad Sharab-2",
+  "ort": "Jalilabad",
+  "region": "Jalilabad",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/jalilabad-sharab-2-winery"
+  ],
+  "anmarkning": "Listad på azerbaijan.travel utan innehåll",
+  "lat": 39.210393,
+  "lon": 48.505059,
+  "lage": "ort"
+ },
+ {
+  "namn": "Sheki Sharab",
+  "ort": "Shaki",
+  "region": "Shaki",
+  "land": "AZ",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/sheki-sharab-winery"
+  ],
+  "lat": 41.203222,
+  "lon": 47.180327,
+  "lage": "ort"
+ },
+ {
+  "namn": "Meysari (Shirvan Wines)",
+  "ort": "Shamakhi",
+  "region": "Shamakhi",
+  "land": "AZ",
+  "lat": 40.65247515845364,
+  "lon": 48.57325748452605,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/meysari-winery"
+  ],
+  "anmarkning": "Väster om Shamakhi; museum, restaurang Abgora och gästhus; turer med provning"
+ },
+ {
+  "namn": "Sharg Ulduzu",
+  "ort": "Shamkir",
+  "region": "Shamkir",
+  "land": "AZ",
+  "webb": "http://www.shargulduzu.com",
+  "adress": "Baku-Gazakh highway 388th km, Shamkir",
+  "lat": 40.84912061359648,
+  "lon": 46.05701546917579,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/sharg-ulduzu-winery"
+  ],
+  "anmarkning": "Öppet mån-lör 09-18; turer, provning med tilltugg, museum. Originalskrift: Şərq Ulduzu"
+ },
+ {
+  "namn": "Tovuz Baltiya",
+  "ort": "Tovuz",
+  "region": "Tovuz",
+  "land": "AZ",
+  "lat": 40.94262817532355,
+  "lon": 45.742109990969404,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://azerbaijan.travel/wineries-main-page/tovuz-baltiya-winery"
+  ],
+  "anmarkning": "Turer efter förbokning; angivna öppettider mån-lör 09-19 och adress Shamsi Badalbeyli 96, Baku gäller butiken i Baku"
+ }
+]

@@ -1,0 +1,932 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:17:06Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2272380824,
+  "lat": 41.8076241,
+  "lon": 45.7505897,
+  "tags": {
+    "craft": "winery",
+    "name": "ნუმისის მარანი მუზეუმი",
+    "name:en": "Numisi Wine museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 2726646746,
+  "lat": 41.9414918,
+  "lon": 44.5848574,
+  "tags": {
+    "craft": "winery",
+    "loc_name": "Shato Mukhrani",
+    "name": "Château Mukhrani",
+    "name:ka": "შატო მუხრანი"
+  }
+},
+{
+  "type": "node",
+  "id": 4184987523,
+  "lat": 41.8454401,
+  "lon": 45.6603151,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4515015814,
+  "lat": 43.1091035,
+  "lon": 40.6108715,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Гудаутский вино-водочный завод",
+    "name:en": "Winery",
+    "name:pl": "Winiarnia Gudauta",
+    "name:ru": "Гудаутский вино-водочный завод",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4683833155,
+  "lat": 42.0394687,
+  "lon": 45.5033056,
+  "tags": {
+    "amenity": "restaurant",
+    "craft": "winery",
+    "name": "Twins Old Cellar",
+    "source:name": "booking",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5652347608,
+  "lat": 41.8075630,
+  "lon": 45.7504392,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5739141464,
+  "lat": 42.3206627,
+  "lon": 42.5921439,
+  "tags": {
+    "addr:city": "Tskaltubo",
+    "addr:housenumber": "1",
+    "addr:postcode": "5400",
+    "addr:street": "ხელოვნების ქუჩა",
+    "craft": "winery",
+    "name": "ოტიას ეზო",
+    "name:en": "Otias Ezo",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 6156801169,
+  "lat": 43.0435688,
+  "lon": 42.7231981,
+  "tags": {
+    "addr:city": "მესტია",
+    "addr:housenumber": "2",
+    "addr:postcode": "3200",
+    "addr:street": "ბეთლემის ქუჩა",
+    "amenity": "cafe",
+    "contact:mobile": "+995 574 92 41 41",
+    "cuisine": "regional;georgian;bar_and_grill;wine;breakfast",
+    "email": "daelihotel@list.ru",
+    "internet_access": "wlan",
+    "name": "New Cafe Daeli",
+    "opening_hours": "Mo-Su 08:00-23:30",
+    "payment:cash": "yes",
+    "smoking": "outside",
+    "takeaway": "yes",
+    "tourism": "wine_cellar",
+    "website": "https://www.tripadvisor.ru/Restaurant_Review-g1902860-d15368235-Reviews-New_Cafe_Daeli-Mestia_Upper_Svaneti_Samegrelo_Zemo_Svaneti_Region.html"
+  }
+},
+{
+  "type": "node",
+  "id": 6567240432,
+  "lat": 42.0562984,
+  "lon": 45.5234224,
+  "tags": {
+    "check_date": "2026-03-14",
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6567856493,
+  "lat": 42.0168341,
+  "lon": 45.6746663,
+  "tags": {
+    "addr:city": "გრემი",
+    "addr:postcode": "4806",
+    "charge": "Degustation 10 GEL, red wine 40 GEL, white wine 35 GEL",
+    "contact:mobile": "+995 591 63 36 33",
+    "craft": "winery",
+    "description": "winery producing organic kvevri wines",
+    "email": "contact@temi-community.org",
+    "name": "Temi Community Winery",
+    "name:ka": "თემის მაღანი",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "product": "wine;food;juice",
+    "source": "local knowledge",
+    "website": "https://www.temi-community.org"
+  }
+},
+{
+  "type": "node",
+  "id": 6615340409,
+  "lat": 41.8076275,
+  "lon": 45.7505626,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 6709761185,
+  "lat": 41.6899706,
+  "lon": 44.7962390,
+  "tags": {
+    "check_date": "2026-09-09",
+    "craft": "winery",
+    "description": "Wine Store",
+    "internet_access": "wlan",
+    "name:en": "Wine Shop",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "shop": "wine",
+    "website": "https://www.facebook.com/winemarketgeorgia",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6772415258,
+  "lat": 41.7137063,
+  "lon": 45.4727771,
+  "tags": {
+    "craft": "winery",
+    "name": "Manavi wine cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 6835564687,
+  "lat": 42.1192326,
+  "lon": 42.9568378,
+  "tags": {
+    "craft": "winery",
+    "name": "Daviti"
+  }
+},
+{
+  "type": "node",
+  "id": 6849482778,
+  "lat": 41.9111784,
+  "lon": 45.4715881,
+  "tags": {
+    "craft": "winery",
+    "name": "Wine Cellar Guglux"
+  }
+},
+{
+  "type": "node",
+  "id": 7029382866,
+  "lat": 42.0339727,
+  "lon": 45.2080782,
+  "tags": {
+    "addr:city": "ახმეტა",
+    "addr:country": "GE",
+    "addr:housenumber": "38",
+    "addr:postcode": "0900",
+    "addr:street": "რუსთაველის ქუჩა",
+    "contact:mobile": "+995 599 00 12 12",
+    "craft": "winery",
+    "email": "akhmetawinehouse@gmail.com",
+    "name": "Akhmeta Wine House",
+    "name:ka": "ახმეტის ღვინის სახლი",
+    "name:ru": "Винный дом Ахмета",
+    "note": "Most used entrance from Leselidze (Chanturia ) Street",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "operator": "Akhmeta Wine House LTD",
+    "product": "wine;chacha",
+    "source": "www.akhmetawine.ge;www.akhmetawinehouse.ge;https://www.facebook.com/akhmetawine/",
+    "website": "http://akhmetawinehouse.ge/"
+  }
+},
+{
+  "type": "node",
+  "id": 9127047960,
+  "lat": 41.9351561,
+  "lon": 44.4250787,
+  "tags": {
+    "contact:mobile": "+995 551 59 70 00",
+    "craft": "winery",
+    "int_name": "Merebashvili’s Marani",
+    "name": "მერებაშვილის მარანი",
+    "name:en": "Merebashvili’s Marani",
+    "website": "https://merebashvili.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10171084928,
+  "lat": 42.2739945,
+  "lon": 42.6660216,
+  "tags": {
+    "contact:mobile": "+995 571 31 89 98",
+    "craft": "winery",
+    "name": "Mate's Wine Cellar",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "website": "http://www.facebook.com/winecellarmate"
+  }
+},
+{
+  "type": "node",
+  "id": 10834384323,
+  "lat": 41.7204159,
+  "lon": 45.4637109,
+  "tags": {
+    "addr:city": "მანავი",
+    "contact:email": "info@giuaani.ge",
+    "contact:facebook": "https://www.facebook.com/giuaaniwinery/",
+    "contact:phone": "+995 32 204 00 20",
+    "contact:website": "http://giuaani.ge/",
+    "craft": "winery",
+    "name": "Giuaani",
+    "name:de": "Giuaani",
+    "name:en": "Giuaani",
+    "restaurant": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10834409061,
+  "lat": 41.9619596,
+  "lon": 45.4041042,
+  "tags": {
+    "addr:city": "Telavi",
+    "addr:housenumber": "12",
+    "addr:street": "Napareuli",
+    "contact:email": "pareshagiorgi@gmail.com",
+    "contact:mobile": "+995 595 66 66 09",
+    "contact:website": "https://ruispiris-marani.com/",
+    "craft": "winery",
+    "description": "Biodynamic",
+    "name": "Marani Ruispiri",
+    "organic": "only"
+  }
+},
+{
+  "type": "node",
+  "id": 10997167801,
+  "lat": 42.2202705,
+  "lon": 42.8244589,
+  "tags": {
+    "craft": "winery",
+    "name": "Nikoladzeebis Marani"
+  }
+},
+{
+  "type": "node",
+  "id": 11188906216,
+  "lat": 42.1180575,
+  "lon": 42.9462326,
+  "tags": {
+    "contact:instagram": "lokokina.ge",
+    "contact:mobile": "+995 511 17 70 54",
+    "craft": "winery",
+    "name": "Lokokina Winery",
+    "name:ru": "Lokokina Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 11812602454,
+  "lat": 41.4668374,
+  "lon": 46.1050661,
+  "tags": {
+    "contact:facebook": "facebook.com/NasrashviliWinery",
+    "craft": "winery",
+    "name": "ნასრაშვილების საოჯახო მეღვინეობა",
+    "name:en": "Nasrashvili Family Winery",
+    "name:ka": "ნასრაშვილების საოჯახო მეღვინეობა"
+  }
+},
+{
+  "type": "node",
+  "id": 12758555541,
+  "lat": 42.5158873,
+  "lon": 42.7993016,
+  "tags": {
+    "addr:postcode": "5109",
+    "addr:street": "ტვიში",
+    "contact:mobile": "+995 551 31 05 75",
+    "craft": "winery",
+    "description": "Family-owned winery in Tvishi, Georgia. Produces wines from local grape varieties including Tsolikouri (both dry and semi-sweet Tvishi) and the rare red Derchula. Also produces natural honey. Wine tastings and local food available on site.",
+    "description:ka": "ოჯახური მარანი სოფელ ტვიშში, საქართველო. მზადდება ღვინო ადგილობრივი ჯიშის ყურძნიდან — ცოლიკოური (მშრალი და ნახევრადტკბილი ტვიში) და იშვიათი წითელი ჯიში დერჩულა. ასევე იწარმოება ბუნებრივი თაფლი. ადგილზე შესაძლებელია დეგუსტაცია და ადგილობრივი სამზარეულო.",
+    "description:ru": "Семейная винодельня в деревне Твиши, Грузия. Производятся вина из местных сортов винограда, включая Цоликоури (сухое и полусладкое Твиши) и редкий красный сорт Дерчула. Также производится натуральный мёд. На месте доступны дегустации и домашние закуски.",
+    "name": "Gocha Nemstsveridze's Marani",
+    "name:ka": "გოჩა ნემსწვერიძის მარანი",
+    "name:ru": "Винодельня Гочи Немсцверидзе",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "product": "wine;honey"
+  }
+},
+{
+  "type": "node",
+  "id": 13144844360,
+  "lat": 41.6961192,
+  "lon": 45.5059909,
+  "tags": {
+    "craft": "winery",
+    "facebook": "gvinashvilebi",
+    "name:en": "Ghvinashvilis' Wine Cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 13144848381,
+  "lat": 41.7085642,
+  "lon": 45.5273514,
+  "tags": {
+    "craft": "winery",
+    "facebook": "vellinowines",
+    "name:en": "Vellino Wine Cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 13690601281,
+  "lat": 41.8807474,
+  "lon": 45.5725300,
+  "tags": {
+    "addr:city": "Telavi",
+    "addr:postcode": "2200",
+    "addr:street": "Kvemo Khodasheni",
+    "contact:mobile": "+995 599 23 55 55",
+    "craft": "winery",
+    "name": "Ugly Fellas' Wine",
+    "operator": "Ugly Fellas' Wine",
+    "website": "https://www.uglyfellas.wine/"
+  }
+},
+{
+  "type": "node",
+  "id": 13959272829,
+  "lat": 42.5210422,
+  "lon": 43.1510697,
+  "tags": {
+    "check_date": "2026-06-23",
+    "craft": "winery",
+    "name": "როიალ ხვანჭკარა",
+    "name:en": "Royal Khvanchkara"
+  }
+},
+{
+  "type": "node",
+  "id": 14050673801,
+  "lat": 41.8051255,
+  "lon": 41.7806709,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "კინტრიშის II შესახვევი",
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14055546268,
+  "lat": 42.5420076,
+  "lon": 43.0752321,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14121770115,
+  "lat": 41.9310154,
+  "lon": 44.5610621,
+  "tags": {
+    "addr:city": "MTSKHETA",
+    "addr:street": "MUKHRANI",
+    "craft": "winery",
+    "name": "Winery Old Mukhrani, მეღვინეობა ძველი მუხრანი",
+    "opening_hours": "MO-SU 12:00-20:00",
+    "operator": "ALEKSANDRE DALAKISHVILI",
+    "phone": "+995 598511155",
+    "website": "https://www.instagram.com/winery_old_mukhranii"
+  }
+},
+{
+  "type": "way",
+  "id": 117175459,
+  "center": {
+    "lat": 41.5586417,
+    "lon": 41.7410620
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "wine house",
+    "name:ru": "Винный дом"
+  }
+},
+{
+  "type": "way",
+  "id": 195910667,
+  "center": {
+    "lat": 41.9228861,
+    "lon": 45.4081724
+  },
+  "tags": {
+    "building": "hotel",
+    "craft": "winery",
+    "name": "Château Mere",
+    "name:ru": "Шато-Мере",
+    "opening_hours": "24/7",
+    "tourism": "hotel",
+    "website": "https://mere.ge/"
+  }
+},
+{
+  "type": "way",
+  "id": 304980522,
+  "center": {
+    "lat": 42.1670900,
+    "lon": 42.9426506
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Winery Khareba"
+  }
+},
+{
+  "type": "way",
+  "id": 444636930,
+  "center": {
+    "lat": 41.9357388,
+    "lon": 45.8338314
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 467735863,
+  "center": {
+    "lat": 41.7612690,
+    "lon": 45.7694395
+  },
+  "tags": {
+    "description": "https://www.facebook.com/Zaoty/\n",
+    "name": "Simonay Zaoty",
+    "name:ka": "სიმონაი ზაოტი",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 516613343,
+  "center": {
+    "lat": 41.8998671,
+    "lon": 45.5406036
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Schuchmann Winery3"
+  }
+},
+{
+  "type": "way",
+  "id": 561849895,
+  "center": {
+    "lat": 41.8352890,
+    "lon": 45.9708502
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Zangaura Winery",
+    "website": "https://georgianwines.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 562384754,
+  "center": {
+    "lat": 41.9464981,
+    "lon": 45.8130186
+  },
+  "tags": {
+    "addr:city": "ყვარელი",
+    "addr:housenumber": "55",
+    "addr:postcode": "4800",
+    "addr:street": "ილია ჭავჭავაძის გამზირი",
+    "barrier": "wall",
+    "industrial": "winery",
+    "landuse": "industrial",
+    "name": "Corporation kindzmarauli",
+    "name:ka": "კორპორაცია ქინძმარაული",
+    "name:ru": "Корпорация Киндзмараули",
+    "tourism": "wine_cellar",
+    "website": "https://www.kindzmaraulicorporation.ge/"
+  }
+},
+{
+  "type": "way",
+  "id": 570221890,
+  "center": {
+    "lat": 41.9004571,
+    "lon": 45.5679396
+  },
+  "tags": {
+    "addr:city": "წინანდალი",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Shumi",
+    "name:en": "Shumi",
+    "name:ka": "შუმი",
+    "name:ru": "Шуми"
+  }
+},
+{
+  "type": "way",
+  "id": 570238826,
+  "center": {
+    "lat": 41.9160734,
+    "lon": 45.7713089
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name:en": "Kindzmarauli Marani",
+    "name:ka": "ქინძმარაულის მარანი",
+    "tourism": "attraction",
+    "website": "http://www.kmwine.ge"
+  }
+},
+{
+  "type": "way",
+  "id": 601731879,
+  "center": {
+    "lat": 41.5999724,
+    "lon": 41.9412636
+  },
+  "tags": {
+    "area": "yes",
+    "craft": "winery",
+    "name": "KTW"
+  }
+},
+{
+  "type": "way",
+  "id": 691256345,
+  "center": {
+    "lat": 41.7377412,
+    "lon": 45.2339994
+  },
+  "tags": {
+    "craft": "winery",
+    "industrial": "factory",
+    "landuse": "industrial",
+    "name": "KTW Factory"
+  }
+},
+{
+  "type": "way",
+  "id": 693192053,
+  "center": {
+    "lat": 41.9540949,
+    "lon": 45.7384084
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "description": "wine making",
+    "name": "Shaverge",
+    "name:ka": "შავერგე",
+    "name:ru": "Шаверге",
+    "opening_hours": "24/7",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "way",
+  "id": 696853759,
+  "center": {
+    "lat": 41.9716873,
+    "lon": 45.7026702
+  },
+  "tags": {
+    "addr:city": "Kvareli",
+    "addr:country": "GE",
+    "addr:place": "Silda",
+    "building": "yes",
+    "contact:mobile": "+995 577 40 90 41",
+    "craft": "winery",
+    "email": "info@shcellar.ge",
+    "name": "Shaloshvili Cellar",
+    "operator": "Shaloshvili Marani Ltd",
+    "payment:cash": "yes",
+    "website": "http://www.shcellar.ge/"
+  }
+},
+{
+  "type": "way",
+  "id": 792918570,
+  "center": {
+    "lat": 41.9228266,
+    "lon": 45.4372463
+  },
+  "tags": {
+    "building": "yes",
+    "contact:facebook": "facebook.com/profile.php?id=100089850141771",
+    "craft": "winery",
+    "name": "სეხნიკა",
+    "name:en": "Sekhnika",
+    "name:ka": "სეხნიკა"
+  }
+},
+{
+  "type": "way",
+  "id": 824813123,
+  "center": {
+    "lat": 41.9021991,
+    "lon": 45.5093147
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Шалаури",
+    "opening_hours": "sunrise-sunset"
+  }
+},
+{
+  "type": "way",
+  "id": 895986500,
+  "center": {
+    "lat": 41.8448701,
+    "lon": 45.6438450
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 958850941,
+  "center": {
+    "lat": 41.9302029,
+    "lon": 45.8135014
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1003499184,
+  "center": {
+    "lat": 41.8494281,
+    "lon": 44.5970029
+  },
+  "tags": {
+    "addr:city": "ძეგვი",
+    "craft": "winery",
+    "name": "Bantle's wines"
+  }
+},
+{
+  "type": "way",
+  "id": 1025954727,
+  "center": {
+    "lat": 41.6828793,
+    "lon": 45.8884158
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1068010177,
+  "center": {
+    "lat": 42.1044962,
+    "lon": 42.8820098
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "ობჩის ყოფილი ღვინის ქარხანა"
+  }
+},
+{
+  "type": "way",
+  "id": 1189232148,
+  "center": {
+    "lat": 41.8121584,
+    "lon": 45.7002623
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1205192201,
+  "center": {
+    "lat": 41.6366041,
+    "lon": 45.6803331
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1289132406,
+  "center": {
+    "lat": 42.5411548,
+    "lon": 42.6563648
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard"
+  }
+},
+{
+  "type": "way",
+  "id": 1342113176,
+  "center": {
+    "lat": 41.7983950,
+    "lon": 44.7980411
+  },
+  "tags": {
+    "contact:phone": "+995 32 265 53 00",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "სს ბაგრატიონი 1882",
+    "name:de": "Bagrationi 1882 AG",
+    "name:en": "JSC Bagrationi 1882",
+    "name:ka": "სს ბაგრატიონი 1882",
+    "name:ru": "АО Багратиони 1882",
+    "website": "https://www.bagrationi.ge/",
+    "wine": "champagne"
+  }
+},
+{
+  "type": "way",
+  "id": 1354665241,
+  "center": {
+    "lat": 43.2195490,
+    "lon": 40.2855806
+  },
+  "tags": {
+    "addr:city": "Алахадзы",
+    "addr:housenumber": "16",
+    "addr:street": "улица Туманяна",
+    "building": "house",
+    "building:levels": "1",
+    "craft": "winery",
+    "height": "5",
+    "house": "bungalow",
+    "name": "Гостевой дом \"Белые ночи\""
+  }
+},
+{
+  "type": "way",
+  "id": 1365802830,
+  "center": {
+    "lat": 41.9696386,
+    "lon": 45.3422918
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "ბადაგონი",
+    "name:en": "Badagoni",
+    "name:ka": "ბადაგონი",
+    "name:ru": "Бадагони"
+  }
+},
+{
+  "type": "way",
+  "id": 1393912208,
+  "center": {
+    "lat": 42.5350941,
+    "lon": 43.1127806
+  },
+  "tags": {
+    "addr:housenumber": "80",
+    "addr:street": "1-ლი ქუჩა",
+    "building": "yes",
+    "craft": "winery",
+    "name:en": "Wine Palace"
+  }
+},
+{
+  "type": "way",
+  "id": 1445002085,
+  "center": {
+    "lat": 41.8505818,
+    "lon": 45.6435747
+  },
+  "tags": {
+    "building": "yes",
+    "contact:mobile": "+995 551 10 44 55",
+    "craft": "winery",
+    "name": "Ibero Winery",
+    "website": "https://iberowinery.ge"
+  }
+},
+{
+  "type": "way",
+  "id": 1446544431,
+  "center": {
+    "lat": 41.9004027,
+    "lon": 45.5719261
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "შოთას მარანი",
+    "name:en": "Shota's Marani",
+    "name:ka": "შოთას მარანი"
+  }
+},
+{
+  "type": "way",
+  "id": 1528111241,
+  "center": {
+    "lat": 42.8168869,
+    "lon": 41.3927927
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1546687718,
+  "center": {
+    "lat": 42.5417298,
+    "lon": 43.0886075
+  },
+  "tags": {
+    "building": "yes",
+    "contact": "yes",
+    "contact:email": "info.ghviarawinery@gmail.com",
+    "contact:phone": "+995 599 04 26 00;+995 599 50 80 15",
+    "contact:website": "https://ghviarawinery.com/",
+    "name": "Ghviara Winery",
+    "name:en": "Ghviara Winery",
+    "name:ka": "ღვიარის მარანი",
+    "name:ru": "Винодельня Гвиара",
+    "shop": "wine",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "relation",
+  "id": 17781562,
+  "center": {
+    "lat": 41.4482419,
+    "lon": 44.5502791
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

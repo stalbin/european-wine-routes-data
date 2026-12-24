@@ -1,0 +1,238 @@
+[
+ {
+  "namn": "Voie Vin",
+  "ort": "Kristiansand",
+  "region": "Agder",
+  "land": "NO",
+  "webb": "https://www.voievin.no",
+  "adress": "Voie 2, 4623 Kristiansand",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/voie-vin/"
+  ],
+  "anmarkning": "Druvvin; visning och provning av 3 viner (ca 1,5 h), max 27 pers.; flest arrangemang ca 25 juni–10 augusti; bokning via webbplatsen.",
+  "lat": 58.112487,
+  "lon": 7.961792,
+  "lage": "adress"
+ },
+ {
+  "namn": "Egge Gård",
+  "ort": "Lier",
+  "region": "Buskerud",
+  "land": "NO",
+  "webb": "https://www.egge.as",
+  "adress": "Baneveien 16, 3405 Lier",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/egge-gaard-as/"
+  ],
+  "anmarkning": "Mousserande druvvin \"Egge Gård ONE\" (ca 21 000 vinplantor), cider och sprit; gårdsbutik.",
+  "lat": 59.815023,
+  "lon": 10.221218,
+  "lage": "adress"
+ },
+ {
+  "namn": "Haula vingård",
+  "ort": "Viddal (Hjørundfjorden)",
+  "region": "Møre og Romsdal (Volda)",
+  "land": "NO",
+  "webb": "",
+  "adress": "Viddal 50, 6190",
+  "lat": 62.140125,
+  "lon": 6.616784,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.fjordnorway.com/en/see-and-do/visit-haula-vineyard-in-hjorundfjorden"
+  ],
+  "anmarkning": "Guidad vingårdstur med provning; grupper 1–5 och 6–20 pers.; säsong vår–höst; båttransfer möjlig."
+ },
+ {
+  "namn": "Norheim vingård",
+  "ort": "Stokmarknes (Hadseløya)",
+  "region": "Nordland (Vesterålen)",
+  "land": "NO",
+  "webb": "https://www.norheimgard.no",
+  "adress": "Yttersida 758, 8450 Stokmarknes",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/norheim-vingaard-og-okolonialen/"
+  ],
+  "anmarkning": "Frukt-/bärvin; vinförsäljning och butik; enstaka smakningsarrangemang.",
+  "lat": 68.576863,
+  "lon": 14.65946,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hebnes vingard",
+  "ort": "Hebnes",
+  "region": "Rogaland (Suldal)",
+  "land": "NO",
+  "webb": "https://hebnesvingard.no",
+  "adress": "Hebnesvegen 1797, 4235 Hebnes",
+  "lat": 59.358213,
+  "lon": 5.96414,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/hebnes-vingard/",
+   "https://www.fjordnorway.com/de/sehen-und-erleben/wine-tasting-at-the-vineyard-hebnes-vingard-in-ryfylke"
+  ],
+  "anmarkning": "Druvvin (\"Midtsommar vin\"); vingårdstur med provning av tre viner, lunch kan beställas; gårdsbutik; grupper nov–sep, individuell bokning juli–mitten av augusti; snabbåt från Stavanger."
+ },
+ {
+  "namn": "Lerkekåsa Vingård",
+  "ort": "Gvarv",
+  "region": "Telemark (Midt-Telemark)",
+  "land": "NO",
+  "webb": "https://lerkekasa.no",
+  "adress": "",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.godt.no/aktuelt/i/RRElxJ/paa-denne-vingaarden-i-telemark-lages-det-norsk-vin"
+  ],
+  "anmarkning": "Druvvin (ca 25 sorter) samt frukt-/bärvin; försäljning av flaskor och glas på plats; övernattning i vintankar. Egen webbplats kunde inte läsas (certifikatfel); visitnorway-listningen blockerad av bot-skydd.",
+  "lat": 59.389238,
+  "lon": 9.177959,
+  "lage": "ort"
+ },
+ {
+  "namn": "Druehagen Gård",
+  "ort": "Larvik",
+  "region": "Vestfold",
+  "land": "NO",
+  "webb": "https://www.druehagen.no",
+  "adress": "Askeskogen 71, 3267 Larvik",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/druehagen-as/"
+  ],
+  "anmarkning": "Ekologisk druvvin och cider; vin- och cidersmakning erbjuds.",
+  "osm": "n14364678251"
+ },
+ {
+  "namn": "Grubbestad Gård",
+  "ort": "Sandefjord",
+  "region": "Vestfold",
+  "land": "NO",
+  "webb": "https://www.grubbestad.no",
+  "adress": "Grubbestadveien 49, 3242 Sandefjord",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/grubbestad-gaard-as/",
+   "https://grubbestad.no/"
+  ],
+  "anmarkning": "Mousserande druvvin (traditionell metod), ca 6000 vinstockar; provning med visning efter avtal; lokal för ca 40 gäster.",
+  "lat": 59.138289,
+  "lon": 10.172203,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tjøme Vingård",
+  "ort": "Tjøme",
+  "region": "Vestfold",
+  "land": "NO",
+  "webb": "https://www.facebook.com/tjomevingaard.no",
+  "adress": "Vestveien 174, 3145 Tjøme",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/tjome-vingaard/"
+  ],
+  "anmarkning": "Druvvin (Solaris, planterad 2021); planerade vinprovningar från sommaren 2025; stigar runt vinodlingen.",
+  "lat": 59.157045,
+  "lon": 10.388966,
+  "lage": "adress"
+ },
+ {
+  "namn": "Villstrå Vinmakeri",
+  "ort": "Tjøme",
+  "region": "Vestfold",
+  "land": "NO",
+  "webb": "https://www.villstra.no",
+  "adress": "Ødekjære, 3145 Tjøme",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/villstraa-vinmakeri-sa/"
+  ],
+  "anmarkning": "Druvvin, uppstartsprojekt; gårdsbesök planerade men ännu inte erbjudna.",
+  "lat": 59.099814,
+  "lon": 10.412525,
+  "lage": "adress"
+ },
+ {
+  "namn": "Baldervoll frukt- og vingard",
+  "ort": "Leikanger",
+  "region": "Vestland (Sogndal)",
+  "land": "NO",
+  "webb": "",
+  "adress": "Strandavegen 46, 6863 Leikanger",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/baldervoll-frukt-og-vingard/"
+  ],
+  "anmarkning": "Druvvin (främst Solaris), mousserande; visning och provning efter avtal; servering ute och inne möjlig.",
+  "lat": 61.185594,
+  "lon": 6.808328,
+  "lage": "adress"
+ },
+ {
+  "namn": "Husabø Vingard",
+  "ort": "Leikanger",
+  "region": "Vestland (Sogndal)",
+  "land": "NO",
+  "webb": "https://www.instagram.com/husabo_vingard/",
+  "adress": "Strandavegen, 6863 Leikanger",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/husabo-vingard-as/"
+  ],
+  "anmarkning": "Druvvin (främst Solaris); vingårdsvisning med provning; serverings- och skänkningstillstånd.",
+  "lat": 61.184144,
+  "lon": 6.805317,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vingarden på Jølst (Vestavin)",
+  "ort": "Skei",
+  "region": "Vestland (Sunnfjord)",
+  "land": "NO",
+  "webb": "https://www.vestavin.no",
+  "adress": "Jølstravegen 2380, 6843 Skei",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.vestavin.no/"
+  ],
+  "anmarkning": "Frukt-/bärvin; visning med provning för grupper året runt efter förfrågan; måltider och enkel övernattning; ingen gårdsbutik för närvarande.",
+  "lat": 61.54205,
+  "lon": 6.340839,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ytre Hvaler Vingård",
+  "ort": "Søndre Sandøy (Hvaler)",
+  "region": "Østfold",
+  "land": "NO",
+  "webb": "https://www.ytre.vin",
+  "adress": "Stuvikveien 21, 1692 Nedgården",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.hanen.no/bedrift/ytre-hvaler-vingaard/"
+  ],
+  "anmarkning": "Mousserande vin av druvor och rabarber (planterad 2022); besök ej beskrivna.",
+  "lat": 59.009813,
+  "lon": 11.076729,
+  "lage": "ort"
+ }
+]

@@ -1,0 +1,1035 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:33:20Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1935263293,
+  "lat": 45.5260964,
+  "lon": 25.3712486,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinothek"
+  }
+},
+{
+  "type": "node",
+  "id": 2935232518,
+  "lat": 46.1640073,
+  "lon": 23.4952466,
+  "tags": {
+    "building": "church",
+    "craft": "winery",
+    "denomination": "orthodox",
+    "name": "Vinăria Țelna"
+  }
+},
+{
+  "type": "node",
+  "id": 3102558104,
+  "lat": 45.7485282,
+  "lon": 21.2222447,
+  "tags": {
+    "addr:city": "Timișoara",
+    "addr:housenumber": "9",
+    "addr:street": "Splaiul Tudor Vladimirescu",
+    "craft": "winery",
+    "name": "Grappe"
+  }
+},
+{
+  "type": "node",
+  "id": 3221785014,
+  "lat": 45.2422601,
+  "lon": 28.1553892,
+  "tags": {
+    "addr:housenumber": "2A",
+    "addr:street": "Strada Viticultori",
+    "craft": "winery",
+    "name": "Vinuri de Măcin Crama Dobrogeană",
+    "phone": "0240 573 368",
+    "website": "http://www.vinuridemacin.ro/"
+  }
+},
+{
+  "type": "node",
+  "id": 3799021262,
+  "lat": 45.8664419,
+  "lon": 25.7872706,
+  "tags": {
+    "addr:city": "Sfântu Gheorghe",
+    "addr:housenumber": "2",
+    "addr:postcode": "520008",
+    "addr:postcode:source": "Date de la Poșta Română, publicate sub Licența pentru Guvernare Deschisă v1.0 la http://date.gov.ro/organization/posta-romana",
+    "addr:street": "Piața Libertății",
+    "craft": "winery",
+    "name": "INdiVINO",
+    "opening_hours": "12:00-24:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4131428217,
+  "lat": 46.1240769,
+  "lon": 21.5995881,
+  "tags": {
+    "man_made": "cellar_entrance",
+    "name": "Podgoria Balla Géza",
+    "tourism": "wine_cellar"
+  }
+},
+{
+  "type": "node",
+  "id": 4750734272,
+  "lat": 46.7203197,
+  "lon": 25.5931895,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5728854100,
+  "lat": 44.3065024,
+  "lon": 23.8603917,
+  "tags": {
+    "addr:city": "Craiova",
+    "addr:street": "Aleea 2 Drumul Muntenilor",
+    "craft": "winery",
+    "name": "Stațiunea Didactică Banu Mărăcine"
+  }
+},
+{
+  "type": "node",
+  "id": 5844932109,
+  "lat": 45.7981928,
+  "lon": 24.1480555,
+  "tags": {
+    "addr:city": "Sibiu",
+    "addr:housenumber": "11",
+    "addr:street": "Strada Târgu Vinului",
+    "craft": "winery",
+    "name": "Wine Not?"
+  }
+},
+{
+  "type": "node",
+  "id": 6987569368,
+  "lat": 44.6968220,
+  "lon": 24.1567456,
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Magureni"
+  }
+},
+{
+  "type": "node",
+  "id": 8258409406,
+  "lat": 47.3404545,
+  "lon": 26.9101690,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinăria Cotnari"
+  }
+},
+{
+  "type": "node",
+  "id": 8258411444,
+  "lat": 47.3540122,
+  "lon": 26.9269711,
+  "tags": {
+    "craft": "winery",
+    "name": "Casa de Vinuri Cotnari"
+  }
+},
+{
+  "type": "node",
+  "id": 8727834502,
+  "lat": 44.4351640,
+  "lon": 24.3710682,
+  "tags": {
+    "craft": "winery",
+    "market": "MAGANZI VINURI",
+    "name": "CRISFARM MAGAZIN VINURI"
+  }
+},
+{
+  "type": "node",
+  "id": 9016681217,
+  "lat": 44.3838036,
+  "lon": 26.1154190,
+  "tags": {
+    "addr:city": "București",
+    "addr:street": "Bulevardul Alexandru Obregia",
+    "craft": "winery",
+    "name": "Crama Mozaic"
+  }
+},
+{
+  "type": "node",
+  "id": 9040488867,
+  "lat": 44.6389995,
+  "lon": 24.2088930,
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Avincis",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 9589806350,
+  "lat": 45.1496468,
+  "lon": 26.8109587,
+  "tags": {
+    "addr:city": "Buzău",
+    "addr:street": "Strada Spiru Haret",
+    "craft": "winery",
+    "name": "Ballerina Wine&Spirits"
+  }
+},
+{
+  "type": "node",
+  "id": 9789558307,
+  "lat": 45.5928759,
+  "lon": 25.4619868,
+  "tags": {
+    "addr:city": "Râșnov",
+    "addr:housenumber": "27BIS",
+    "addr:postcode": "505400",
+    "addr:street": "Strada Republicii",
+    "craft": "winery",
+    "name": "Cramele Recaș"
+  }
+},
+{
+  "type": "node",
+  "id": 9796568784,
+  "lat": 45.0651971,
+  "lon": 26.4792811,
+  "tags": {
+    "craft": "winery",
+    "name": "Domeniile Blaga",
+    "operator": "Domeniile Blaga",
+    "phone": "0213673062",
+    "website": "https://domeniileblaga.ro/"
+  }
+},
+{
+  "type": "node",
+  "id": 9945672275,
+  "lat": 46.1318878,
+  "lon": 21.6018489,
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Daiconi"
+  }
+},
+{
+  "type": "node",
+  "id": 10304842473,
+  "lat": 45.1855683,
+  "lon": 28.6434147,
+  "tags": {
+    "addr:city": "Somova",
+    "addr:country": "RO",
+    "contact:facebook": "https://www.facebook.com/lasapata",
+    "craft": "winery",
+    "email": "cramadd@gmail.com",
+    "fax": "+40 239 623010",
+    "mobile": "+40 763 696618",
+    "name": "La Sapata Crama Delta Dunarii SRL.",
+    "operator": "Roberto Di Filippo",
+    "phone": "+40 763 696618",
+    "website": "https://www.lasapata.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10584560270,
+  "lat": 45.9569618,
+  "lon": 23.5717501,
+  "tags": {
+    "addr:city": "Sebeș",
+    "addr:street": "Bulevardul Lucian Blaga",
+    "craft": "winery",
+    "name": "Cramă Vin"
+  }
+},
+{
+  "type": "node",
+  "id": 10586625179,
+  "lat": 44.3853989,
+  "lon": 26.1399228,
+  "tags": {
+    "addr:city": "București",
+    "craft": "winery",
+    "name": "Crama vin din Moldova"
+  }
+},
+{
+  "type": "node",
+  "id": 10595020096,
+  "lat": 47.6607795,
+  "lon": 22.4514924,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinăria Jugrestan"
+  }
+},
+{
+  "type": "node",
+  "id": 10798720680,
+  "lat": 44.3866177,
+  "lon": 26.1102812,
+  "tags": {
+    "craft": "winery",
+    "name": "Cramele Recaș"
+  }
+},
+{
+  "type": "node",
+  "id": 10811006277,
+  "lat": 44.3917350,
+  "lon": 26.1213474,
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Sudului"
+  }
+},
+{
+  "type": "node",
+  "id": 11101597941,
+  "lat": 47.1731071,
+  "lon": 27.5453698,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 11534989172,
+  "lat": 44.4138007,
+  "lon": 26.1644746,
+  "tags": {
+    "addr:city": "București",
+    "craft": "winery",
+    "name": "Casa Beciu"
+  }
+},
+{
+  "type": "node",
+  "id": 11540015771,
+  "lat": 46.3104278,
+  "lon": 23.7168417,
+  "tags": {
+    "craft": "winery",
+    "email": "andrasmilan@plebanos.ro",
+    "facebook": "https://www.facebook.com/plebanoswinery?paipv=0&eav=AfYLpq_1ZEmObB1bIyK1waV91kCJhPcAA7fIV1pnyOTMfTYuVU-xyaqn65Udz4CU9uI&_rdr",
+    "name": "Plebanos - Pivnitele Logos",
+    "phone": "+40 258865069"
+  }
+},
+{
+  "type": "node",
+  "id": 11837260560,
+  "lat": 47.0948786,
+  "lon": 27.6074882,
+  "tags": {
+    "craft": "winery",
+    "name": "Gramma Wines",
+    "phone": "+40725149762",
+    "website": "https://grammawines.ro/"
+  }
+},
+{
+  "type": "node",
+  "id": 12110618554,
+  "lat": 45.8003616,
+  "lon": 24.1499331,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 12168916049,
+  "lat": 45.0344589,
+  "lon": 26.4760235,
+  "tags": {
+    "craft": "winery",
+    "name": "The Iconic Estate",
+    "old_name": "Halewood",
+    "operator": "Alexandrion Group"
+  }
+},
+{
+  "type": "node",
+  "id": 12168916050,
+  "lat": 45.0390211,
+  "lon": 26.4802667,
+  "tags": {
+    "craft": "winery",
+    "email": "rama@domeniilesahateni.com",
+    "name": "Domeniile Săhăteni",
+    "phone": "+40 726 111 956",
+    "website": "https://aureliavisinescu.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12246608223,
+  "lat": 45.1072710,
+  "lon": 26.6242555,
+  "tags": {
+    "addr:housenumber": "77",
+    "addr:street": "Șoseaua Vinului",
+    "contact:facebook": "https://www.facebook.com/p/Crama-Copaci-100063276697681/?locale=ro_RO",
+    "contact:instagram": "https://www.instagram.com/crama_copaci/",
+    "craft": "winery",
+    "email": "i_copaci@yahoo.com",
+    "name": "Crama Copaci",
+    "phone": "0725 525 686"
+  }
+},
+{
+  "type": "node",
+  "id": 12802698818,
+  "lat": 45.2042945,
+  "lon": 24.2424491,
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Dacilor"
+  }
+},
+{
+  "type": "node",
+  "id": 13098794487,
+  "lat": 45.1137309,
+  "lon": 24.3699944,
+  "tags": {
+    "check_date": "2025-08-26",
+    "craft": "winery",
+    "name": "Casa De Vinuri Basarab"
+  }
+},
+{
+  "type": "node",
+  "id": 13171762485,
+  "lat": 45.1783578,
+  "lon": 28.8043534,
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Liuta, Podgoria Babadag",
+    "opening_hours": "Tu-Sa 09:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13198124270,
+  "lat": 45.1112802,
+  "lon": 24.3631126,
+  "tags": {
+    "check_date": "2026-10-23",
+    "check_date:opening_hours": "2026-10-23",
+    "craft": "winery",
+    "name": "Partener Cramele Recaș",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-16:00; Su off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13266419780,
+  "lat": 45.8265283,
+  "lon": 21.5267213,
+  "tags": {
+    "craft": "winery",
+    "email": "office@recaswine.ro",
+    "name": "Cramele Recaș",
+    "name:en": "Recaș Wineries",
+    "opening_hours": "Mo-Fr 08:00-18:00, Sa 08:00-14:00",
+    "phone": "0256330100",
+    "website": "http://www.recaswine.ro/"
+  }
+},
+{
+  "type": "node",
+  "id": 13556427034,
+  "lat": 45.0959170,
+  "lon": 24.3737171,
+  "tags": {
+    "check_date": "2026-08-15",
+    "check_date:opening_hours": "2026-08-15",
+    "contact:instagram": "https://www.instagram.com/hanul.domnesc.panciu",
+    "craft": "winery",
+    "name": "Crama Hanul Domnesc Panciu",
+    "opening_hours": "Mo-Fr 09:00-13:00,16:00-20:00; Sa 09:00-12:00; Su off"
+  }
+},
+{
+  "type": "node",
+  "id": 13626983767,
+  "lat": 45.3516856,
+  "lon": 25.5493587,
+  "tags": {
+    "addr:city": "Sinaia",
+    "addr:street": "Bulevardul Carol I",
+    "craft": "winery",
+    "name": "Crama Rina"
+  }
+},
+{
+  "type": "node",
+  "id": 14317552204,
+  "lat": 46.8821455,
+  "lon": 24.6549662,
+  "tags": {
+    "addr:city": "Batoș",
+    "craft": "winery",
+    "name": "Liliac Winery",
+    "operator": "AMB WINE COMPANY SRL"
+  }
+},
+{
+  "type": "node",
+  "id": 14388718209,
+  "lat": 46.6293020,
+  "lon": 27.7276834,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14431102412,
+  "lat": 45.0477309,
+  "lon": 26.3953933,
+  "tags": {
+    "craft": "winery",
+    "name": "Licorna Winehouse"
+  }
+},
+{
+  "type": "way",
+  "id": 263353419,
+  "center": {
+    "lat": 45.8273197,
+    "lon": 21.5257426
+  },
+  "tags": {
+    "addr:city": "Recaș",
+    "addr:postcode": "307340",
+    "addr:street": "Complex de Vinificatie CP1",
+    "check_date": "2026-07-01",
+    "craft": "winery",
+    "description": "Sosind in inima Banatului, descoperiti Viile de la Cramele Recas iar daca va aventurati in hrubele subterane, acestea va vor oferi toata splendoarea lor, decorul sublim si vinul de calitate va rezerva zile si seri de neuitat, sala de degustare.",
+    "email": "office@recaswine.ro",
+    "name": "Cramele Recaș",
+    "opening_hours": "Mo-Fr 08:00-18:00, Sa 08:00-14:00",
+    "phone": "+40 256 330 100",
+    "shop": "wine",
+    "source": "Owner",
+    "tourism": "attraction",
+    "website": "www.recaswine.ro"
+  }
+},
+{
+  "type": "way",
+  "id": 361680257,
+  "center": {
+    "lat": 45.0728473,
+    "lon": 26.4687488
+  },
+  "tags": {
+    "addr:city": "Fințești",
+    "addr:housenumber": "434",
+    "craft": "winery",
+    "name": "Lacerta Winery",
+    "website": "https://www.lacertawinery.ro/"
+  }
+},
+{
+  "type": "way",
+  "id": 361683473,
+  "center": {
+    "lat": 45.0497694,
+    "lon": 26.4262833
+  },
+  "tags": {
+    "addr:city": "Gura Vadului",
+    "barrier": "fence",
+    "craft": "winery",
+    "name": "Domeniile Tohani",
+    "website": "http://www.domeniiletohani.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 361683564,
+  "center": {
+    "lat": 45.0392723,
+    "lon": 26.4055547
+  },
+  "tags": {
+    "addr:city": "Gura Vadului",
+    "addr:housenumber": "472",
+    "craft": "winery",
+    "name": "Budureasca",
+    "website": "https://budureasca.ro/"
+  }
+},
+{
+  "type": "way",
+  "id": 373851514,
+  "center": {
+    "lat": 45.0474555,
+    "lon": 26.4264894
+  },
+  "tags": {
+    "addr:city": "Gura Vadului",
+    "barrier": "fence",
+    "craft": "winery",
+    "name": "Domeniile Tohani",
+    "website": "http://www.domeniiletohani.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 373851516,
+  "center": {
+    "lat": 45.0455206,
+    "lon": 26.4303200
+  },
+  "tags": {
+    "addr:city": "Gura Vadului",
+    "barrier": "fence",
+    "craft": "winery",
+    "name": "Domeniile Tohani",
+    "website": "http://www.domeniiletohani.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 477150589,
+  "center": {
+    "lat": 46.1601270,
+    "lon": 21.5964298
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinăria Ghioroc (2006)"
+  }
+},
+{
+  "type": "way",
+  "id": 477150590,
+  "center": {
+    "lat": 46.1602740,
+    "lon": 21.5952284
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinăria Veche din Ghioroc"
+  }
+},
+{
+  "type": "way",
+  "id": 509939392,
+  "center": {
+    "lat": 43.8950261,
+    "lon": 28.5952338
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domeniile Clos Des Colombes"
+  }
+},
+{
+  "type": "way",
+  "id": 509948134,
+  "center": {
+    "lat": 44.5386756,
+    "lon": 28.0427026
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "valentin.chiru@CramaDarie.Ro",
+    "name": "CRAMA DARIE",
+    "operator": "Valentin Chiru",
+    "phone": "040 741 208 770",
+    "website": "https://cramadarie.ro/"
+  }
+},
+{
+  "type": "way",
+  "id": 509960473,
+  "center": {
+    "lat": 44.3117312,
+    "lon": 28.0329575
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "email": "office@cramatrantu.ro",
+    "name": "Crama Trantu",
+    "phone": "+40 241-237222",
+    "website": "https://www.cramatrantu.ro/contact/"
+  }
+},
+{
+  "type": "way",
+  "id": 627506419,
+  "center": {
+    "lat": 47.1631562,
+    "lon": 22.7298791
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506420,
+  "center": {
+    "lat": 47.1631569,
+    "lon": 22.7300179
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506421,
+  "center": {
+    "lat": 47.1630644,
+    "lon": 22.7302381
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506422,
+  "center": {
+    "lat": 47.1631462,
+    "lon": 22.7299495
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506423,
+  "center": {
+    "lat": 47.1631366,
+    "lon": 22.7300598
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pivnițe de vin",
+    "name:hu": "Pincesor"
+  }
+},
+{
+  "type": "way",
+  "id": 627506425,
+  "center": {
+    "lat": 47.1631458,
+    "lon": 22.7297882
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506426,
+  "center": {
+    "lat": 47.1633874,
+    "lon": 22.7294442
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506427,
+  "center": {
+    "lat": 47.1633776,
+    "lon": 22.7295025
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pivnițe de vin",
+    "name:hu": "Pincesor"
+  }
+},
+{
+  "type": "way",
+  "id": 627506428,
+  "center": {
+    "lat": 47.1633643,
+    "lon": 22.7295635
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506429,
+  "center": {
+    "lat": 47.1633547,
+    "lon": 22.7295849
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 627506430,
+  "center": {
+    "lat": 47.1633499,
+    "lon": 22.7296052
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 753891547,
+  "center": {
+    "lat": 44.1034012,
+    "lon": 23.7196274
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "check_date": "2026-07-22",
+    "craft": "winery",
+    "name": "Domeniile Coroanei Segarcea"
+  }
+},
+{
+  "type": "way",
+  "id": 786937687,
+  "center": {
+    "lat": 44.3376348,
+    "lon": 28.0200864
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Crama Rasova",
+    "website": "https://cramarasova.ro/"
+  }
+},
+{
+  "type": "way",
+  "id": 1066901005,
+  "center": {
+    "lat": 45.0343743,
+    "lon": 26.5213040
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Majestic Agrowine"
+  }
+},
+{
+  "type": "way",
+  "id": 1144979449,
+  "center": {
+    "lat": 45.7546801,
+    "lon": 27.0774007
+  },
+  "tags": {
+    "addr:city": "Odobești",
+    "addr:housenumber": "5",
+    "addr:street": "Strada Beciul Domnesc",
+    "building": "yes",
+    "craft": "winery",
+    "description": "Ctitori: Ștefan cel Mare; Mihai Sturza Descriere: Monument istoric ce face parte din patrimoniul UNESCO, Beciul Domnesc este una dintre cele mai vechi crame din țară. Condiții de vizitare: cu cerere specială, numai în grupuri organizate",
+    "heritage": "2",
+    "heritage:operator": "lmi",
+    "name": "Beciul Domnesc",
+    "ref:RO:lmi": "VN-II-m-A-06525"
+  }
+},
+{
+  "type": "way",
+  "id": 1157016205,
+  "center": {
+    "lat": 44.8141393,
+    "lon": 24.3632195
+  },
+  "tags": {
+    "building": "house",
+    "craft": "winery",
+    "name": "Cramele Sâmburești"
+  }
+},
+{
+  "type": "way",
+  "id": 1157016206,
+  "center": {
+    "lat": 44.8143982,
+    "lon": 24.3628461
+  },
+  "tags": {
+    "building": "house",
+    "craft": "winery",
+    "name": "Cramele Sâmburești"
+  }
+},
+{
+  "type": "way",
+  "id": 1157016207,
+  "center": {
+    "lat": 44.8135114,
+    "lon": 24.3631817
+  },
+  "tags": {
+    "addr:city": "Sâmburești",
+    "building": "yes",
+    "building:levels": "1",
+    "craft": "winery",
+    "name": "Cramele Sâmburești"
+  }
+},
+{
+  "type": "way",
+  "id": 1209833022,
+  "center": {
+    "lat": 45.0454162,
+    "lon": 26.5086411
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domeniile Franco-Române"
+  }
+},
+{
+  "type": "way",
+  "id": 1278853445,
+  "center": {
+    "lat": 45.1032975,
+    "lon": 26.5889766
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1324981611,
+  "center": {
+    "lat": 47.2068438,
+    "lon": 26.3759992
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1445371101,
+  "center": {
+    "lat": 45.6331066,
+    "lon": 21.6270806
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Crama Thesaurus"
+  }
+},
+{
+  "type": "way",
+  "id": 1477846081,
+  "center": {
+    "lat": 46.2927589,
+    "lon": 21.6871503
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Crama Elite Wine",
+    "phone": "+40 724 231 515",
+    "website": "https://www.elitewine.ro/"
+  }
+},
+{
+  "type": "way",
+  "id": 1477846996,
+  "center": {
+    "lat": 46.2956241,
+    "lon": 21.6896096
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1479169953,
+  "center": {
+    "lat": 45.6096567,
+    "lon": 21.6184128
+  },
+  "tags": {
+    "addr:city": "Silagiu",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Crama Varvara"
+  }
+},
+{
+  "type": "way",
+  "id": 1549464089,
+  "center": {
+    "lat": 47.5207680,
+    "lon": 23.0008141
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+}
+
+  ]
+}

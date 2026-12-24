@@ -1,0 +1,86 @@
+{
+ "https://kodas.ee/": {
+  "status": "ok",
+  "ord": 953
+ },
+ "https://umatettu.ee/seto-siider/": {
+  "status": "ok",
+  "ord": 412
+ },
+ "https://kallomae.ee/et": {
+  "status": "ok",
+  "ord": 102
+ },
+ "https://www.veinitalu.ee/": {
+  "status": "ok",
+  "ord": 290
+ },
+ "https://habaja.ee/": {
+  "status": "ok",
+  "ord": 740,
+  "provning": "tasting",
+  "utdrag": "ng the visit, we offer to at least five different wines for tasting with snacks and introduce the secrets of winemaking. on wee",
+  "bokning": "booking",
+  "pris": "ing snacks and a guided tour of the winemaking rooms. price 20 € per taster. for gro"
+ },
+ "https://rajuve.ee": {
+  "status": "ok",
+  "ord": 229
+ },
+ "https://jaristeveinitalu.com/": {
+  "status": "ok",
+  "ord": 193
+ },
+ "https://www.alatskivimaitsed.ee/": {
+  "status": "ok",
+  "ord": 190
+ },
+ "https://pindivein.ee/": {
+  "status": "ok",
+  "ord": 192
+ },
+ "https://www.allikukivi.ee/": {
+  "status": "ok",
+  "ord": 478
+ },
+ "https://www.rooswaldred.eu": {
+  "status": "ok",
+  "ord": 395
+ },
+ "https://ulgetalu.ee/": {
+  "status": "ok",
+  "ord": 506
+ },
+ "https://uuesaaluse.ee": {
+  "status": "ok",
+  "ord": 1068
+ },
+ "https://alajuusa.ee/": {
+  "status": "ok",
+  "ord": 528
+ },
+ "https://veinitall.ee/": {
+  "status": "ok",
+  "ord": 156
+ },
+ "https://veinimae.ee/": {
+  "status": "ok",
+  "ord": 550
+ },
+ "https://langemaa.ee/": {
+  "status": "ok",
+  "ord": 790
+ },
+ "https://www.ideafarm.ee/": {
+  "status": "ok",
+  "ord": 454
+ },
+ "https://murimaevein.ee/": {
+  "status": "ok",
+  "ord": 459
+ },
+ "https://www.veinivilla.ee/": {
+  "status": "ok",
+  "ord": 308
+ }
+}

@@ -1,0 +1,666 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:12:02Z",
+    "timestamp_areas_base": "2026-12-23T02:00:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5656176582,
+  "lat": 50.9301770,
+  "lon": 5.1618217,
+  "tags": {
+    "addr:city": "Herk-De-Stad",
+    "addr:country": "BE",
+    "addr:housenumber": "52",
+    "addr:postcode": "3540",
+    "addr:province": "Limburg",
+    "addr:street": "Rummenweg",
+    "addr:unit": "1",
+    "craft": "winery",
+    "name": "Wijndomein De Caybergh",
+    "phone": "+32 11 34 34 54",
+    "website": "https://www.decaybergh.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9270660292,
+  "lat": 50.8235689,
+  "lon": 5.1428005,
+  "tags": {
+    "craft": "winery",
+    "name": "Wijndomein Gloire de Duras"
+  }
+},
+{
+  "type": "node",
+  "id": 9595683956,
+  "lat": 50.2569129,
+  "lon": 4.9164234,
+  "tags": {
+    "craft": "winery",
+    "name": "Piotr en Jeanette Van der Steen"
+  }
+},
+{
+  "type": "node",
+  "id": 9651286620,
+  "lat": 50.8709322,
+  "lon": 4.3501549,
+  "tags": {
+    "contact:email": "info@gudule-winery.brussels",
+    "contact:mobile": "+32 474 32 44 11",
+    "contact:website": "https://gudule-winery.brussels/",
+    "craft": "winery",
+    "name": "Gudule Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 9925471546,
+  "lat": 51.1641412,
+  "lon": 5.1345021,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Jorishoevenweg",
+    "craft": "winery",
+    "name": "Verlooy Winery",
+    "operator": "Verlooy Winery",
+    "phone": "+32 14 71 53 54",
+    "website": "https://www.chappel.be/"
+  }
+},
+{
+  "type": "node",
+  "id": 10728506657,
+  "lat": 51.0614180,
+  "lon": 3.7528020,
+  "tags": {
+    "craft": "winery",
+    "name": "ElenQVino",
+    "website": "https://elenqvino.be/"
+  }
+},
+{
+  "type": "node",
+  "id": 10799689700,
+  "lat": 50.7275706,
+  "lon": 5.6223518,
+  "tags": {
+    "craft": "winery",
+    "name": "Vin de Liège"
+  }
+},
+{
+  "type": "node",
+  "id": 10799689701,
+  "lat": 50.7112622,
+  "lon": 5.5914117,
+  "tags": {
+    "craft": "winery",
+    "name": "Tour de Tilice",
+    "phone": "+32 474 93 27 93",
+    "website": "https://www.tourdetilice.be/en_GB"
+  }
+},
+{
+  "type": "node",
+  "id": 10828159451,
+  "lat": 50.8341059,
+  "lon": 5.4933411,
+  "tags": {
+    "craft": "winery",
+    "name": "Wijngaard De Ranker",
+    "website": "https://www.deranker.be/"
+  }
+},
+{
+  "type": "node",
+  "id": 11187498769,
+  "lat": 51.0612428,
+  "lon": 3.0945479,
+  "tags": {
+    "addr:city": "Torhout",
+    "addr:housenumber": "27",
+    "addr:postcode": "8820",
+    "addr:street": "Vredelaan",
+    "craft": "winery",
+    "name": "Thurholt",
+    "phone": "+32 50 22 24 72",
+    "website": "https://www.wijngoedthurholt.be"
+  }
+},
+{
+  "type": "node",
+  "id": 11266577693,
+  "lat": 50.7644899,
+  "lon": 2.7695148,
+  "tags": {
+    "addr:city": "Heuvelland",
+    "addr:housenumber": "15",
+    "addr:postcode": "8951",
+    "addr:street": "Koudekotstraat",
+    "craft": "winery",
+    "name": "Koudekot wijnmaker",
+    "phone": "+32 475 600 264",
+    "website": "https://www.koudekot.be"
+  }
+},
+{
+  "type": "node",
+  "id": 11323720205,
+  "lat": 49.5068217,
+  "lon": 5.4742253,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine Eclipse"
+  }
+},
+{
+  "type": "node",
+  "id": 11329643866,
+  "lat": 49.5072969,
+  "lon": 5.4759074,
+  "tags": {
+    "craft": "winery",
+    "name": "Poirier du Loup"
+  }
+},
+{
+  "type": "node",
+  "id": 11431714375,
+  "lat": 50.9300862,
+  "lon": 3.5902771,
+  "tags": {
+    "addr:housenumber": "38",
+    "addr:street": "Boeregemstraat",
+    "check_date": "2026-04-05",
+    "contact:facebook": "https://www.facebook.com/CRUYSEM/",
+    "contact:instagram": "https://www.instagram.com/cruysem/",
+    "craft": "winery",
+    "email": "info@cruysem.be",
+    "name": "Wijndomein Cruysem",
+    "phone": "+32 476 58 74 92",
+    "website": "https://cruysem.be/"
+  }
+},
+{
+  "type": "node",
+  "id": 12141878217,
+  "lat": 50.9872431,
+  "lon": 3.3706551,
+  "tags": {
+    "addr:city": "Tielt",
+    "addr:housenumber": "5",
+    "addr:postcode": "8700",
+    "addr:street": "Goed te Karelsstraat",
+    "craft": "winery",
+    "name": "Wijndomein 't Karelsgoed"
+  }
+},
+{
+  "type": "node",
+  "id": 12161548636,
+  "lat": 50.7178684,
+  "lon": 5.6172560,
+  "tags": {
+    "craft": "winery",
+    "name": "Vignoble des Trois Rois",
+    "phone": "+32 497 32 11 04",
+    "website": "https://www.vignoble3rois.be/"
+  }
+},
+{
+  "type": "node",
+  "id": 13546517443,
+  "lat": 50.8276308,
+  "lon": 4.3689377,
+  "tags": {
+    "craft": "winery",
+    "name": "Rebel",
+    "opening_hours": "We-Su 18:00-01:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13959848718,
+  "lat": 50.7193165,
+  "lon": 5.9018321,
+  "tags": {
+    "craft": "winery",
+    "name": "Château Berlieren"
+  }
+},
+{
+  "type": "node",
+  "id": 14386888232,
+  "lat": 50.5403029,
+  "lon": 5.8130180,
+  "tags": {
+    "addr:city": "Theux",
+    "addr:housenumber": "2",
+    "addr:postcode": "4910",
+    "addr:street": "Rue Charles Rittwéger",
+    "alt_name": "Fleur de Franchimont",
+    "craft": "winery",
+    "email": "info@fleurdefranchimont.be",
+    "name": "Les Vins & Élixirs de Franchimont",
+    "operator": "Les Vins & Élixirs de Franchimont SCRL",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "phone": "+32 478 53 09 92",
+    "shop": "wine",
+    "website": "https://www.fleurdefranchimont.be/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14408690101,
+  "lat": 50.6366662,
+  "lon": 4.3463332,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:postcode": "1428",
+    "addr:street": "Rue de l'Epine Pucelle",
+    "check_date": "2026-11-23",
+    "contact:instagram": "la_vigne_est_belle_vignoble",
+    "craft": "winery",
+    "name": "La vigne est belle",
+    "website": "https://www.lavigneestbelle.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14506648314,
+  "lat": 50.8949911,
+  "lon": 3.5842180,
+  "tags": {
+    "addr:housenumber": "48",
+    "addr:street": "Driesstraat",
+    "craft": "winery",
+    "name": "Les Hauts de Corbie",
+    "phone": "+32 475 67 38 45",
+    "website": "https://leshautsdecorbie.be/node/1"
+  }
+},
+{
+  "type": "way",
+  "id": 50646488,
+  "center": {
+    "lat": 51.1033864,
+    "lon": 5.8026557
+  },
+  "tags": {
+    "addr:housenumber": "81",
+    "addr:street": "Hamontweg",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Wijndomein Aldeneyck",
+    "website": "https://wijndomein-aldeneyck.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 153966572,
+  "center": {
+    "lat": 50.5180539,
+    "lon": 4.7905746
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "designation": "Domaîne du Ry d'Argent",
+    "name": "Domaine du Ry d'Argent"
+  }
+},
+{
+  "type": "way",
+  "id": 204402281,
+  "center": {
+    "lat": 50.9118510,
+    "lon": 3.5061495
+  },
+  "tags": {
+    "addr:city": "Kruishoutem",
+    "addr:housenumber": "2",
+    "addr:postcode": "9770",
+    "addr:street": "IJzerbergweg",
+    "building": "yes",
+    "contact:email": "info@feromonto.be",
+    "craft": "winery",
+    "name": "Wijndomein Feromonto",
+    "phone": "+32(0)473 63 46 48",
+    "website": "https://www.feromonto.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 256209735,
+  "center": {
+    "lat": 50.5144063,
+    "lon": 4.7987943
+  },
+  "tags": {
+    "addr:city": "Émines",
+    "addr:country": "BE",
+    "addr:housenumber": "1",
+    "addr:postcode": "5080",
+    "addr:street": "Rue du Chenoy",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine du Chenoy"
+  }
+},
+{
+  "type": "way",
+  "id": 287047614,
+  "center": {
+    "lat": 50.8089783,
+    "lon": 3.0288291
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Wijndomein Ravenstein",
+    "operator": "Wijndomein Ravenstein",
+    "website": "https://www.wijndomein-ravenstein.be/nl/"
+  }
+},
+{
+  "type": "way",
+  "id": 312407481,
+  "center": {
+    "lat": 50.8813744,
+    "lon": 2.9745694
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 317126991,
+  "center": {
+    "lat": 51.2344564,
+    "lon": 3.2648364
+  },
+  "tags": {
+    "addr:city": "Brugge",
+    "addr:housenumber": "4",
+    "addr:postcode": "8310",
+    "addr:street": "Blauwezaalhoek",
+    "building": "yes",
+    "craft": "winery",
+    "layer": "-1",
+    "name": "Mérula",
+    "operator": "Mérula",
+    "phone": "+32 50 82 74 49",
+    "website": "https://www.merulawines.com"
+  }
+},
+{
+  "type": "way",
+  "id": 344600783,
+  "center": {
+    "lat": 50.8378608,
+    "lon": 5.4326576
+  },
+  "tags": {
+    "addr:housenumber": "37",
+    "addr:street": "Kersendaelstraat",
+    "building": "house",
+    "craft": "winery",
+    "name": "Schorpion wijnen",
+    "shop": "wine",
+    "source:geometry:date": "2011-06-28",
+    "source:geometry:ref": "Gbg/2753493",
+    "website": "http://www.schorpion.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 359833372,
+  "center": {
+    "lat": 51.0471196,
+    "lon": 4.8986873
+  },
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:postcode": "2230",
+    "addr:street": "Kapittelbergstraat",
+    "building": "house",
+    "craft": "winery",
+    "name": "Ten Kapittelberg"
+  }
+},
+{
+  "type": "way",
+  "id": 429050379,
+  "center": {
+    "lat": 50.8583085,
+    "lon": 3.3606099
+  },
+  "tags": {
+    "addr:city": "Deerlijk",
+    "addr:housenumber": "95",
+    "addr:postcode": "8540",
+    "addr:street": "Paanderstraat",
+    "building": "house",
+    "craft": "winery",
+    "name": "Sentier74",
+    "website": "https://sites.google.com/view/sentier74/home"
+  }
+},
+{
+  "type": "way",
+  "id": 509177951,
+  "center": {
+    "lat": 50.3813765,
+    "lon": 3.9648588
+  },
+  "tags": {
+    "addr:city": "Quévy-le-Grand",
+    "addr:housenumber": "58",
+    "addr:postcode": "7040",
+    "addr:street": "Grand'Route",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Le Chant d'Eole",
+    "website": "https://www.chantdeole.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 538324885,
+  "center": {
+    "lat": 50.7281441,
+    "lon": 5.6221815
+  },
+  "tags": {
+    "building": "detached",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 695558423,
+  "center": {
+    "lat": 50.2580102,
+    "lon": 4.9694125
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Château Bon Baron",
+    "phone": "+32 497 70 03 03",
+    "source:geometry:date": "2017-02-21",
+    "source:geometry:ref": "Picc/2819298",
+    "website": "http://www.fr.chateaubonbaron.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 779999263,
+  "center": {
+    "lat": 51.1270298,
+    "lon": 2.7707065
+  },
+  "tags": {
+    "addr:city": "Nieuwpoort",
+    "addr:housenumber": "11",
+    "addr:postcode": "8620",
+    "addr:street": "Ambachtstraat",
+    "addr:suburb": "Sint-Joris",
+    "building": "industrial",
+    "craft": "winery",
+    "name": "WINEtime",
+    "opening_hours": "Fr, Sa 10:00-18:00; Th 10:00-17:00",
+    "source:geometry:date": "2014-09-15",
+    "source:geometry:ref": "Gbg/4822487",
+    "website": "https://www.winetime.be"
+  }
+},
+{
+  "type": "way",
+  "id": 793897031,
+  "center": {
+    "lat": 50.5095900,
+    "lon": 5.6276686
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vignoble de Lincé",
+    "operator": "Coteaux de Lincé",
+    "website": "https://coteauxdelince.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 850280197,
+  "center": {
+    "lat": 50.9364613,
+    "lon": 5.0414835
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Kluisberg"
+  }
+},
+{
+  "type": "way",
+  "id": 877917847,
+  "center": {
+    "lat": 50.8056646,
+    "lon": 3.4113142
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lijsternest"
+  }
+},
+{
+  "type": "way",
+  "id": 1075340942,
+  "center": {
+    "lat": 50.9922769,
+    "lon": 3.7158410
+  },
+  "tags": {
+    "addr:housenumber": "44",
+    "addr:street": "Hondelee",
+    "building": "house",
+    "craft": "winery",
+    "name": "Wijndomein Waes",
+    "source:geometry:date": "2023-01-09",
+    "source:geometry:ref": "Gbg/7193603",
+    "website": "https://www.wijndomeinwaes.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 1081930578,
+  "center": {
+    "lat": 50.3929536,
+    "lon": 4.3658351
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine du Blanc Caillou",
+    "phone": "+32 71 56 04 10",
+    "website": "https://www.domainedublanccaillou.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 1084617467,
+  "center": {
+    "lat": 50.3946639,
+    "lon": 4.3666677
+  },
+  "tags": {
+    "building": "cabin",
+    "craft": "winery",
+    "name": "Domaine du Blanc Caillou",
+    "phone": "+32 71 56 04 10",
+    "website": "https://www.domainedublanccaillou.be/"
+  }
+},
+{
+  "type": "way",
+  "id": 1132051635,
+  "center": {
+    "lat": 50.7272330,
+    "lon": 5.8287807
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Zwaeneberg",
+    "source:geometry:date": "2021-04-08",
+    "source:geometry:ref": "Gbg/6934697"
+  }
+},
+{
+  "type": "way",
+  "id": 1148155547,
+  "center": {
+    "lat": 50.5403113,
+    "lon": 5.8131900
+  },
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "Rue Charles Rittwéger",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1180592420,
+  "center": {
+    "lat": 50.5205972,
+    "lon": 5.1316213
+  },
+  "tags": {
+    "addr:city": "Couthuin",
+    "addr:housenumber": "8",
+    "addr:postcode": "4218",
+    "addr:street": "Rue des Theysses",
+    "building": "house",
+    "craft": "winery",
+    "name": "Chai Domaine XXV",
+    "website": "https://xxv.be/nl/wijndomein-vins-des-cinq/"
+  }
+}
+
+  ]
+}

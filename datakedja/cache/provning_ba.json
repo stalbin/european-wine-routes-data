@@ -1,0 +1,146 @@
+{
+ "http://podrumivukoje1982.com": {
+  "status": "ok",
+  "ord": 532
+ },
+ "https://marijanovic.ba": {
+  "status": "ok",
+  "ord": 947,
+  "provning": "wine tastings",
+  "utdrag": "r great products. vilde nyseth 06 one of the best wine tastings we have ever had! the owner was very knowledgable and the w",
+  "provningssida": "https://marijanovic.ba/osnovna-degustacija/",
+  "bokning": "rezerv"
+ },
+ "https://vinarijapajic.com/": {
+  "status": "ok",
+  "ord": 329,
+  "provningssida": "https://vinarijapajic.com/vinarija/degustacija/",
+  "provning": "degustacija",
+  "utdrag": "rezervacije rezervacije su obavezne! vrijeme odrzavanja degustacija: od ponedjeljka do subote; 12:00-18:00 specijalne rezerva",
+  "bokning": "rezerv",
+  "pris": "janika, caberne sauvignon) cena: 15 €"
+ },
+ "http://www.ag-travel.org": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.facebook.com/profile.php?id=100023152166477": {
+  "status": "andras"
+ },
+ "http://www.sivric.net": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vilinka.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.z-keza.com/": {
+  "status": "ok",
+  "ord": 165
+ },
+ "https://www.podrumivukoje1982.com/": {
+  "status": "ok",
+  "ord": 532
+ },
+ "http://www.obzor.medjugorje.tel.net.ba": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.knebuwinery.com/": {
+  "status": "ok",
+  "ord": 259,
+  "provningssida": "https://www.knebuwinery.com/hr/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije - knebu"
+ },
+ "https://www.vinarija-citluk.ba/": {
+  "status": "ok",
+  "ord": 525
+ },
+ "https://www.vinarijajungic.com/sr": {
+  "status": "ok",
+  "ord": 1641
+ },
+ "https://tvrdos.com": {
+  "status": "ok",
+  "ord": 257,
+  "provningssida": "https://tvrdos.com/degustacija-vina-podruma-manastira-tvrdos-u-cikagu/",
+  "provning": "дегустација",
+  "utdrag": "дегустација вина подрума манастира тврдош у чикагу - подруми манастира"
+ },
+ "https://www.podrum-begic.com/": {
+  "status": "ok",
+  "ord": 231
+ },
+ "http://www.vinogradinuic.com/": {
+  "status": "ok",
+  "ord": 475
+ },
+ "https://www.hotel-cesarica.com/en/": {
+  "status": "ok",
+  "ord": 672,
+  "provning": "wine tasting",
+  "utdrag": "o offer you organized wine tours throughout hercegovina and wine tasting of our very own selected premium “carska vina” wines."
+ },
+ "https://www.emporia.ba/": {
+  "status": "ok",
+  "ord": 232
+ },
+ "http://www.tolj.ba/": {
+  "status": "ok",
+  "ord": 14
+ },
+ "https://domano.ba/": {
+  "status": "ok",
+  "ord": 399
+ },
+ "https://www.rubis.ba/": {
+  "status": "ok",
+  "ord": 35
+ },
+ "https://hepok-mostar.ba/": {
+  "status": "ok",
+  "ord": 346
+ },
+ "https://www.winerymajic.com/": {
+  "status": "ok",
+  "ord": 845,
+  "provning": "wine tastings",
+  "utdrag": "uber uns wine tastings news",
+  "provningssida": "https://winerymajic.com/pages/contact",
+  "bokning": "buchen",
+  "pris": "aslinovo ulje i izbor sireva / cijena po osobi: 40,00 km - 20,00€"
+ },
+ "https://andjelicvinarija.com/": {
+  "status": "ok",
+  "ord": 475,
+  "provningssida": "https://andjelicvinarija.com/portfolio/vinski-podrum/",
+  "provning": "degustacije",
+  "utdrag": "na vise od 1500 m2 novoizgrađenih objekata. individualne degustacije u ponudi su organizovane i individualne degustacije vina"
+ },
+ "http://www.podrumostojic.ba/": {
+  "status": "ok",
+  "ord": 313
+ },
+ "https://podrumiandrija.com/": {
+  "status": "ok",
+  "ord": 716,
+  "provning": "degustacije",
+  "utdrag": "ljnije slide 3 facebook twitter instagram 5-6 lipanj, 2022 degustacije i vinske ture nase najvece zadovoljstvo proizlazi iz susret",
+  "provningssida": "https://podrumiandrija.com/degustacije/",
+  "bokning": "rezerv"
+ },
+ "http://www.brkic.ba": {
+  "status": "ok",
+  "ord": 330
+ },
+ "https://www.puntarwines.com/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://vinarijamatic.com/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ }
+}

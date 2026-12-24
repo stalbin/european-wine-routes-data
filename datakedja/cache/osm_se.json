@@ -1,0 +1,75 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:33:20Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5223692851,
+  "lat": 57.0649410,
+  "lon": 12.5575678,
+  "tags": {
+    "craft": "winery",
+    "name": "Ästad Vingård"
+  }
+},
+{
+  "type": "node",
+  "id": 14165053545,
+  "lat": 56.1043360,
+  "lon": 14.4075994,
+  "tags": {
+    "craft": "winery",
+    "name": "Ivögarden",
+    "website": "https://www.ivogarden.se/"
+  }
+},
+{
+  "type": "way",
+  "id": 135905723,
+  "center": {
+    "lat": 57.7289755,
+    "lon": 12.0010699
+  },
+  "tags": {
+    "addr:city": "Göteborg",
+    "addr:country": "SE",
+    "addr:place": "Slakthuset",
+    "addr:postcode": "415 02",
+    "addr:unit": "F",
+    "building": "commercial",
+    "craft": "winery",
+    "name": "Wine Mechanics",
+    "operator": "Wine Mechanics AB",
+    "source": "bing",
+    "website": "https://winemechanics.se/"
+  }
+},
+{
+  "type": "way",
+  "id": 633657416,
+  "center": {
+    "lat": 56.2666350,
+    "lon": 12.5746863
+  },
+  "tags": {
+    "addr:city": "Arild",
+    "addr:country": "SE",
+    "addr:housenumber": "71",
+    "addr:postcode": "263 73",
+    "addr:street": "Lilla vägen",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Arilds Vingård",
+    "phone": "+46 42 34 64 20",
+    "website": "https://arildsvingard.se/"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,593 @@
+{
+ "http://winnicakorol.pl/": {
+  "status": "ok",
+  "ord": 604
+ },
+ "http://winnica-szawapier.com": {
+  "status": "ok",
+  "ord": 129
+ },
+ "http://burgundia.com.pl/start": {
+  "status": "ok",
+  "ord": 1349,
+  "provningssida": "https://burgundia.com.pl/pl/blog/Degustacja-w-ciemno.-Kiedy-etykieta-milczy-a-kieliszek-zaczyna-mowic./120",
+  "provning": "degustacja",
+  "utdrag": "blog - degustacja w ciemno. kiedy etykieta milczy a kieliszek zaczyna mowic."
+ },
+ "http://winnicanowizny.pl/": {
+  "status": "ok",
+  "ord": 841
+ },
+ "http://www.facebook.com/Winnica-Jakubowa-106105270990896/": {
+  "status": "andras"
+ },
+ "http://www.facebook.com/WinnicaGrono": {
+  "status": "andras"
+ },
+ "http://www.minogapalac.pl": {
+  "status": "ok",
+  "ord": 214,
+  "provningssida": "https://www.minogapalac.pl/pl/winnica/degustacja,p1254055866",
+  "provning": "degustacja",
+  "utdrag": "degustacja - winnica - minoga pałac"
+ },
+ "http://www.ekoagro.pl": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.folga.farm": {
+  "status": "ok",
+  "ord": 891
+ },
+ "http://www.agro-mlyn.pl": {
+  "status": "ok",
+  "ord": 155
+ },
+ "http://www.silensi.pl": {
+  "status": "ok",
+  "ord": 549
+ },
+ "http://www.55100.pl": {
+  "status": "ok",
+  "ord": 14
+ },
+ "http://www.winnicabielawska.pl": {
+  "status": "ok",
+  "ord": 506
+ },
+ "http://www.winnicaamonit.pl": {
+  "status": "ok",
+  "ord": 53
+ },
+ "http://www.winnicachronow.pl": {
+  "status": "ok",
+  "ord": 239,
+  "provningssida": "https://www.winnicachronow.pl/degustacja-win-małopolska",
+  "provning": "degustacja",
+  "utdrag": "norosli. poznaj nasze winne szczepy oraz metody ich uprawy. degustacja poznaj tradycyjne potrawy i inne przysmaki ziemi wisnickiej"
+ },
+ "http://www.winnicaaries.pl": {
+  "status": "ok",
+  "ord": 26
+ },
+ "http://www.winnicagodyla.pl": {
+  "status": "ok",
+  "ord": 154
+ },
+ "http://www.winnicajasiel.pl/": {
+  "status": "ok",
+  "ord": 275
+ },
+ "http://www.winnicakapias.pl": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.niewinnepole.pl": {
+  "status": "ok",
+  "ord": 210
+ },
+ "http://www.winnica-anna.pl": {
+  "status": "ok",
+  "ord": 327,
+  "provning": "degustacji",
+  "utdrag": "win (patrz zakładka: degustacja) - mozliwosc zakupu oraz degustacji sokow naturalnych oraz owocow (w sezonie) zapytaj o nocle"
+ },
+ "http://www.krokoszowka-gorska.pl": {
+  "status": "ok",
+  "ord": 493,
+  "provningssida": "https://www.krokoszowka-gorska.pl/zwiedzanie-winnicy-i-degustacja-wina/",
+  "provning": "degustacja",
+  "utdrag": "zwiedzanie winnicy i degustacja wina - winnica krokoszowka gorska"
+ },
+ "http://www.winnicajanowice.pl": {
+  "status": "ok",
+  "ord": 287,
+  "provningssida": "https://www.winnicajanowice.pl/news/41/Degustacje-win",
+  "provning": "degustacje",
+  "utdrag": "akt aktualnosci degustacje win 2025-06-06 comiesieczne degustacje win, w trakcie"
+ },
+ "http://www.winnicakresy.com": {
+  "status": "ok",
+  "ord": 140,
+  "provningssida": "http://www.winnicakresy.com/nasza-oferta/degustacje",
+  "provning": "degustacji",
+  "utdrag": "wytworcow z ktorymi wspołpracujemy sery i wedliny. cennik degustacji i wynajmu przestrzeni w winnicy kresy oraz nasze aktualne"
+ },
+ "http://www.winnicagoja.pl": {
+  "status": "ok",
+  "ord": 628,
+  "provning": "degustacji",
+  "utdrag": "do produkcji oraz degustacji naszych win. dołacz do naszych degustacji, gdzie opowiemy ci fascynujace historie o naszych winach i",
+  "provningssida": "https://www.winnicagoja.pl/degustacje/"
+ },
+ "http://www.winnicamotanka.pl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winnicadoslonce.pl": {
+  "status": "ok",
+  "ord": 623
+ },
+ "http://www.winnica-katarzyna.pl": {
+  "status": "ok",
+  "ord": 376,
+  "provningssida": "https://winnica-katarzyna.pl/dla-odwiedzajacych/",
+  "provning": "degustacje",
+  "utdrag": "zł o nas enoturystyka degustacje i odwiedziny imprezy, ogniska i inne warsztaty fo"
+ },
+ "http://www.winnicalopera.pl": {
+  "status": "ok",
+  "ord": 402
+ },
+ "http://www.miskrosno.pl": {
+  "status": "ok",
+  "ord": 476
+ },
+ "http://www.winnicamichlewicz.pl": {
+  "status": "ok",
+  "ord": 1
+ },
+ "http://www.winnicarupiowka.pl": {
+  "status": "ok",
+  "ord": 98
+ },
+ "http://www.winnicakindler.pl": {
+  "status": "ok",
+  "ord": 464
+ },
+ "http://www.winnicajadwiga.pl": {
+  "status": "ok",
+  "ord": 685,
+  "provningssida": "https://winnicajadwiga.pl/enoturystyka/",
+  "provning": "degustacje",
+  "utdrag": "1 069 biuro@winnicajadwiga.pl sklep degustacje i zwiedzanie degustacje i zwiedzanie degustac"
+ },
+ "http://www.winnicawiarus.pl/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winnicaadoria.pl": {
+  "status": "ok",
+  "ord": 1100,
+  "provningssida": "https://winnicaadoria.pl/degustacja-w-winnicy-wroclaw/",
+  "provning": "degustacja",
+  "utdrag": "degustacja wina pod wrocławiem | winnica adoria"
+ },
+ "http://www.winnicazamojska.pl/": {
+  "status": "ok",
+  "ord": 188
+ },
+ "http://www.winnicachodorowa.pl": {
+  "status": "ok",
+  "ord": 539
+ },
+ "http://www.winnicatrzebnicka.pl": {
+  "status": "ok",
+  "ord": 48
+ },
+ "https://2bratanki.pl/": {
+  "status": "ok",
+  "ord": 219
+ },
+ "https://btwino.pl/": {
+  "status": "ok",
+  "ord": 1168,
+  "provning": "degustacje",
+  "utdrag": "cz a filmy z a1⁄4ycia winnicy winobranie, degustacje i kulisy powstawania wina a nasze filmy i najnowsze wpisy",
+  "provningssida": "https://www.btwino.pl/zwiedzanie-i-degustacje.html"
+ },
+ "https://centrumwiniarstwa.pl/": {
+  "status": "ok",
+  "ord": 289
+ },
+ "https://giedz.pl": {
+  "status": "ok",
+  "ord": 519
+ },
+ "https://jntgroup.com/": {
+  "status": "ok",
+  "ord": 571
+ },
+ "https://kazimierskiewzgorza.pl/": {
+  "status": "ok",
+  "ord": 509,
+  "provning": "degustacje",
+  "utdrag": "pl en winnica & uprawa odwiedz nas degustacje i zwiedzanie dla gosci indywidualnych degustacje i progra",
+  "provningssida": "https://kazimierskiewzgorza.pl/odwiedz-nas/degustacje-i-zwiedzanie-dla-gosci-indywidualnych/"
+ },
+ "https://panawina.com/": {
+  "status": "ok",
+  "ord": 617,
+  "provning": "degustacja",
+  "utdrag": "czytaj wiecej sezon zwiedzania 2027 zwiedzanie z degustacja od 1 maja do 31 pazdziernika 2027, w soboty i niedziele,",
+  "provningssida": "https://panawina.com/winokrag/"
+ },
+ "https://wina-mp.pl/": {
+  "status": "ok",
+  "ord": 2323
+ },
+ "https://winebar-lofty.pl/": {
+  "status": "ok",
+  "ord": 47
+ },
+ "https://winnica-charbinowice.pl/": {
+  "status": "ok",
+  "ord": 213
+ },
+ "https://winnica-orle.pl/": {
+  "status": "ok",
+  "ord": 365,
+  "provning": "degustacja",
+  "utdrag": "katalog win noclegi łowisko zwiedzanie i degustacja cennik galeria kontakt",
+  "provningssida": "https://winnica-orle.pl/oferta/zwiedzanie-i-degustacja"
+ },
+ "http://www.winnicaswidnicka.pl": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://winnica.dworzno.pl/": {
+  "status": "ok",
+  "ord": 270,
+  "provning": "degustacja",
+  "utdrag": "mozna sprawdzic terminy standardowego zwiedzania winnicy z degustacja.) bilety wydarzenie na facebooku fas fa-arrow-down wy"
+ },
+ "http://www.winnicavanellus.pl/": {
+  "status": "ok",
+  "ord": 459,
+  "provning": "degustacji",
+  "utdrag": "sza rezerwacja terminu (dla grup powya1⁄4ej 5 osa3b, cena degustacji – 70 za. od osoby). degustacje odbywaja w plenerze, w alt"
+ },
+ "https://winnicaamelie.pl": {
+  "status": "ok",
+  "ord": 2368,
+  "provning": "degustacji",
+  "utdrag": "kiej. szczegoły i terminy znajdziesz na stronie wydarzen i degustacji oraz na facebooku . nowe roczniki · limitowane serie",
+  "provningssida": "https://winnicaamelie.pl/wydarzenia/"
+ },
+ "https://winnicaingrid.pl/": {
+  "status": "ok",
+  "ord": 1062,
+  "provningssida": "https://winnicaingrid.pl/degustacje/",
+  "provning": "degustacje",
+  "utdrag": "degustacje - ingrid"
+ },
+ "http://www.winnicamalicki.pl": {
+  "status": "ok",
+  "ord": 1022,
+  "provning": "degustacje",
+  "utdrag": "pdf lub list) zestawy prezentowe o nas na swieta łyk wiedzy degustacje i wydarzenia winnica w obiektywie szukaj konto wizyta o n",
+  "provningssida": "https://winnicamalicki.pl/degustacja-wina-pod-wroclawiem/"
+ },
+ "https://winnicakrucza.pl/": {
+  "status": "ok",
+  "ord": 41
+ },
+ "https://winnicamichel.pl/": {
+  "status": "ok",
+  "ord": 513
+ },
+ "https://winnicamilosz.pl/": {
+  "status": "ok",
+  "ord": 292,
+  "provningssida": "https://winnicamilosz.pl/degustacje/",
+  "provning": "degustacje",
+  "utdrag": "degustacje | winnica miłosz"
+ },
+ "https://winnicanapolanie.pl/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://winnicanatale.pl": {
+  "status": "ok",
+  "ord": 1280
+ },
+ "http://Winnicasilesian.pl": {
+  "status": "ok",
+  "ord": 2182,
+  "provningssida": "https://www.winnicasilesian.pl/degustacja/",
+  "provning": "degustacja",
+  "utdrag": "esiaca zapraszamy na grupowe zwiedzanie winnicy silesian z degustacja jezeli jednak wolisz odwiedzic nas w dogodnym dla ciebie te"
+ },
+ "https://winnicasaganum.pl/": {
+  "status": "ok",
+  "ord": 75,
+  "provningssida": "https://winnicasaganum.pl/degustacje",
+  "provning": "degustacje",
+  "utdrag": "degustacje | winnica saganum - polskie wina premium, atrakcje, zagan,"
+ },
+ "https://winnicasandomierska.pl/": {
+  "status": "ok",
+  "ord": 825,
+  "provning": "degustacja",
+  "utdrag": "arni (ok 40min) – 30 zł/os zwiedzanie winnicy, winiarni + degustacja 5 rodzajow win (ok 1h) – 60 zł/os deska serow sandomiers"
+ },
+ "https://winnicazagrabie.pl/": {
+  "status": "ok",
+  "ord": 180
+ },
+ "https://winniceczajkowski.pl/": {
+  "status": "ok",
+  "ord": 189
+ },
+ "https://winnica-zawadka.localo.site/#": {
+  "status": "ok",
+  "ord": 470,
+  "provning": "degustacje",
+  "utdrag": "5,0 polecam serdecznie miałysmy degustacje win jako atrakcje wieczoru panienskiego. sala była pieknie"
+ },
+ "https://www.dworkombornia.pl/pl/wino-i-czekolada/salon-win-karpackich": {
+  "status": "ok",
+  "ord": 1339,
+  "provningssida": "https://kombornia.pl/restauracja/bilety-na-degustacje-win/",
+  "provning": "degustacje",
+  "utdrag": "bilety na degustacje win - hotel kombornia hot"
+ },
+ "https://www.facebook.com/LaneWino/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Winnica.Wzgorze.Lanckoronskie/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/WinnicaJakubek": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/WinnicaNina/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/na.dziole": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/p/Winnica-Fryderyk-61553727252868/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100047022625791": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057325184884": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057359901921": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057378441059": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100063558849818": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100063769081642": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100069808906252": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100081194253639": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100083081813720": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61573017422943": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=61589370012409": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinoteka.elblag/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicaakosmos": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicaalvarium/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicabania": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicagierowa": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicakoniusza": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicamanru": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/winnicauj": {
+  "status": "andras"
+ },
+ "https://www.hople.pl": {
+  "status": "ok",
+  "ord": 162
+ },
+ "https://www.agro-podkowka.pl/onas.html": {
+  "status": "ok",
+  "ord": 508
+ },
+ "https://www.karpackiszlakwina.pl/pl/winnica-lany": {
+  "status": "ok",
+  "ord": 973
+ },
+ "https://winnica.urk.edu.pl/": {
+  "status": "ok",
+  "ord": 1178
+ },
+ "http://www.winnicaswjana.pl": {
+  "status": "ok",
+  "ord": 366
+ },
+ "https://www.slonceiwiatr.pl/": {
+  "status": "ok",
+  "ord": 522
+ },
+ "https://www.winajarosz.pl/": {
+  "status": "ok",
+  "ord": 741,
+  "provning": "degustacji",
+  "utdrag": "bardzo dobra ocena, ogromny plus za mozliwosc degustacji przed zakupem, kupione wino uswietniło wazna uroczystosc i",
+  "provningssida": "https://www.winajarosz.pl/about-us/degustacje/"
+ },
+ "https://www.winnica.golesz.pl": {
+  "status": "ok",
+  "ord": 313
+ },
+ "https://www.winnicagranice.pl/": {
+  "status": "ok",
+  "ord": 1020,
+  "provningssida": "https://winnicagranice.pl/nocleg/",
+  "provning": "degustacja",
+  "utdrag": "scia powitamy panstwa wraz z czworonoznym pupilem! degustacja jako winnica z degustacja organizujemy degustacje d"
+ },
+ "https://www.winnicagrodek.pl/": {
+  "status": "ok",
+  "ord": 37
+ },
+ "http://www.winnicamateria.pl": {
+  "status": "ok",
+  "ord": 297
+ },
+ "https://www.jaslo.pl": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winnicanobilis.pl/": {
+  "status": "ok",
+  "ord": 320
+ },
+ "https://winnicajura.pl/": {
+  "status": "ok",
+  "ord": 958,
+  "provning": "wine tasting",
+  "utdrag": "winnicy — prosto z opinii google. ★★★★★ „serdecznie polecam wine tasting ze zwiedzaniem winnicy- ogromna dawka wiedzy, przepiekne wn",
+  "provningssida": "https://winnicajura.pl/zwiedzanie-winnicy-i-degustacja-wina/"
+ },
+ "https://www.winnicaterra.pl/": {
+  "status": "ok",
+  "ord": 122,
+  "provningssida": "https://www.winnicaterra.pl/wino",
+  "provning": "degustacje",
+  "utdrag": "top of page wino sklep degustacje dla biznesu zwiedzanie bistro o nas o winnicy o nas kontakt"
+ },
+ "https://www.winnicawidokowa.pl/": {
+  "status": "ok",
+  "ord": 688
+ },
+ "https://www.winnicejaworek.pl/": {
+  "status": "ok",
+  "ord": 557,
+  "provningssida": "https://www.winnicejaworek.pl/zwiedzanie-i-degustacja/",
+  "provning": "degustacja",
+  "utdrag": "zwiedzanie i degustacja – winnice jaworek"
+ },
+ "https://www.polomia.pl/": {
+  "status": "ok",
+  "ord": 212,
+  "provning": "degustacje",
+  "utdrag": "e polskie wina oferta cennik noclegow słupki akacjowe degustacje zestawy win galeria atrakcje kontakt dojazd e",
+  "provningssida": "https://www.polomia.pl/degustacja-wina-polskie-podkarpacie"
+ },
+ "https://www.winnicamilena.pl/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winnicazagardle.pl": {
+  "status": "ok",
+  "ord": 3676
+ },
+ "http://www.fantasticview.pl": {
+  "status": "ok",
+  "ord": 1292,
+  "provningssida": "https://fantasticview.pl/degustacje-wina/",
+  "provning": "degustacje",
+  "utdrag": "fantastic view degustacje wina sa miejsca, ktore oglada sie z zewn"
+ },
+ "https://www.piwniceantoniego.pl/": {
+  "status": "ok",
+  "ord": 465,
+  "provningssida": "https://www.piwniceantoniego.pl/winnica/degustacje/",
+  "provning": "degustacje",
+  "utdrag": "piwnice antoniego małopolska winnica degustacje dla grup zorganizowanych : – prezentacja winnicy, d"
+ },
+ "https://winnicaprzybyslawice.pl/": {
+  "status": "ok",
+  "ord": 1862,
+  "provningssida": "https://przybyslawice.eu/pages/zwiedzanie-i-degustacja",
+  "provning": "degustacja",
+  "utdrag": "do budynku nowej winiarni, aby sprobowac kilku moich win. degustacja: 5 rodzajow win, pieczywo, lokalne sery cena podczas deg"
+ },
+ "http://www.winnicanovi.pl": {
+  "status": "ok",
+  "ord": 764,
+  "provning": "degustacje",
+  "utdrag": "jurajska winnica novi wino, degustacje i noclegi w cianowicach pod krakowem. wesela w winnicy orga",
+  "provningssida": "https://winnicanovi.pl/produkt/zwiedzanie-i-degustacja/"
+ },
+ "http://www.winnicasrebrnagora.pl": {
+  "status": "ok",
+  "ord": 499
+ },
+ "http://www.winnicalibiaz.pl": {
+  "status": "ok",
+  "ord": 1245,
+  "provningssida": "https://winnicalibiaz.pl/degustacje/",
+  "provning": "degustacja",
+  "utdrag": "lub oryginalny prezent. zarezerwuj termin degustacja na wysokim poziomie zapraszamy na wyjatkowa degustacje w"
+ },
+ "http://www.winnicaczechowscy.pl": {
+  "status": "ok",
+  "ord": 1221,
+  "provning": "degustacje",
+  "utdrag": "o winnicy kontakt rezerwuj piknik en a wine bar pikniki i degustacje nasze wina dla grup o winnicy kontakt rezerwuj piknik wino",
+  "provningssida": "https://winnicaczechowscy.pl/oferta/#degustacje-pikniki"
+ },
+ "http://www.winosabat.pl": {
+  "status": "ok",
+  "ord": 666,
+  "provningssida": "https://winosabat.pl/degustacje-wina/",
+  "provning": "degustacje",
+  "utdrag": "acer oferta poznaj nasze wina pokoje goscinne degustacje wina beczki po winie imprezy okolicznosciowe gdzi"
+ },
+ "https://www.winnicatalaska.pl/": {
+  "status": "ok",
+  "ord": 859,
+  "provningssida": "https://www.winnicatalaska.pl/degustacja-mikolajkowa-5-grudnia-w-winnicy-talaska/",
+  "provning": "degustacji",
+  "utdrag": "wiatecznymi oraz niespodziankami dla uczestnikow. szczegoły degustacji udostepnilismy w ogłoszeniu na naszym profilu na facebooku."
+ },
+ "https://www.winnicarodzinystecow.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.winospodslezy.pl": {
+  "status": "ok",
+  "ord": 44
+ },
+ "http://www.winnicaniemczanska.pl": {
+  "status": "ok",
+  "ord": 447,
+  "provningssida": "https://winnicaniemczanska.pl/services/tasting-tours/",
+  "provning": "degustacji",
+  "utdrag": "powyzej 10 osob) oferujemy mozliwosc zorganizowania takiej degustacji na zyczenie, w indywidualnie ustalonym terminie. to swietna"
+ }
+}

@@ -1,0 +1,2480 @@
+{
+ "http://cairnomohr.homestead.com/": {
+  "status": "ok",
+  "ord": 10
+ },
+ "http://www.bookersvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 48
+ },
+ "http://claylands.org.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://gourmetleaves.co.uk/vineyard/4580975663": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fonthillglebewines.co.uk/pages/contact.html": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chapelhousevineyard.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.exmoor-excellence.com/dunkery/home.htm": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://jonescoffeehouse.com/": {
+  "status": "sparrad"
+ },
+ "http://clayhillvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 29
+ },
+ "http://halevalleywine.com/": {
+  "status": "ok",
+  "ord": 1151
+ },
+ "http://scaddowsfarm.co.uk/vineyard.php": {
+  "status": "sparrad"
+ },
+ "http://barnsgatemanor.weebly.com/": {
+  "status": "ok",
+  "ord": 176
+ },
+ "http://ambervalleywines.co.uk": {
+  "status": "ok",
+  "ord": 37
+ },
+ "http://www.harbournevineyard.co.uk": {
+  "status": "ok",
+  "ord": 164,
+  "provning": "cellar door",
+  "utdrag": "ished 1979 . email- harbournevineyard@gmail.com the cellar door shop at wittersham will close/has closed on 31st october 2"
+ },
+ "http://www.highdownvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.greatloxhill.co.uk": {
+  "status": "ok",
+  "ord": 85
+ },
+ "http://www.kentonvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 692
+ },
+ "http://www.goodworthwine.com": {
+  "status": "ok",
+  "ord": 196
+ },
+ "http://althorneestate.com": {
+  "status": "ok",
+  "ord": 252
+ },
+ "http://www.fortyhallvineyard.com": {
+  "status": "ok",
+  "ord": 275,
+  "provningssida": "https://www.fortyhallvineyard.com/pages/from-the-cellar-door",
+  "provning": "tasting",
+  "utdrag": "eers and her about london's vineyard. we also run tour and tasting sessions. please book ahead ."
+ },
+ "http://www.chilfordhall.co.uk": {
+  "status": "ok",
+  "ord": 797
+ },
+ "http://www.groveestatevineyard.co.uk/": {
+  "status": "ok",
+  "ord": 538,
+  "provning": "tasting",
+  "utdrag": "ou will be able to taste at least 4 of our wines during the tasting. to book a tour, or buy a gift voucher either contact us",
+  "pris": "an accommodate groups between 2 and 15 people and they cost £60 per person, of whic"
+ },
+ "http://murmurymor.co.uk/": {
+  "status": "ok",
+  "ord": 348,
+  "provningssida": "http://murmurymor.co.uk/bookings-2/",
+  "provning": "tastings",
+  "utdrag": "tours & tastings | murmur y mor",
+  "bokning": "reservation"
+ },
+ "http://www.priorsdeanvineyard.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ludlowvineyard.co.uk": {
+  "status": "ok",
+  "ord": 166
+ },
+ "http://www.perchhillvineyard.com/": {
+  "status": "ok",
+  "ord": 3
+ },
+ "http://www.littleoakvineyard.co.uk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.sealwoodcottage.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://rodingtonvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 448
+ },
+ "http://www.gwynfydmon.cymru/": {
+  "status": "ok",
+  "ord": 4
+ },
+ "http://www.beetreevineyard.co.uk": {
+  "status": "ok",
+  "ord": 1005,
+  "provning": "tastings",
+  "utdrag": "n, east sussex, we offer a very limited number of tours and tastings for small groups on thursdays, fridays and saturdays by app",
+  "provningssida": "https://www.sugruesouthdowns.com/products/tours-tastings",
+  "bokning": "booking",
+  "pris": "m, thursday, friday & saturday | duration: 2 hours | price: £55 per person tours &"
+ },
+ "http://www.ukvines.co.uk/vineyards/wylye.htm": {
+  "status": "ok",
+  "ord": 4107
+ },
+ "http://www.valewine.co.uk": {
+  "status": "ok",
+  "ord": 597
+ },
+ "http://www.dillionsvineyard.co.uk": {
+  "status": "ok",
+  "ord": 1028,
+  "provning": "tasting",
+  "utdrag": "ecoce, pinot meunier and cabaret noir tasting and serving how to taste, serving temperature, glassw",
+  "provningssida": "https://dillionsvineyard.co.uk/pages/tasting-and-serving"
+ },
+ "http://www.pewleydownvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 684
+ },
+ "http://www.wickhamvineyard.com/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "http://www.pebblebed.co.uk/": {
+  "status": "ok",
+  "ord": 1108,
+  "provningssida": "https://www.dartsfarm.co.uk/discover-darts/food-hall/the-cidery",
+  "provning": "tasting",
+  "utdrag": "tasting selections"
+ },
+ "http://www.shawsgate.co.uk/": {
+  "status": "ok",
+  "ord": 185
+ },
+ "http://yearlstone.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.squerryes.co.uk": {
+  "status": "ok",
+  "ord": 39
+ },
+ "https://Coming soon": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://thedellvineyard.co.uk": {
+  "status": "ok",
+  "ord": 791,
+  "provning": "wine tasting",
+  "utdrag": "beauty of our monmouthshire vineyard with a guided tour and wine tasting. explore the vines, learn about growing grapes in wales and",
+  "provningssida": "https://thedellvineyard.co.uk/vineyard-tour-wales-wine-tasting/",
+  "pris": "nd every bottle. important details cost – £25 per person please",
+  "bokning": "booking"
+ },
+ "http://www.thelnethamvineyard.com": {
+  "status": "ok",
+  "ord": 29
+ },
+ "http://www.newhallwines.co.uk/": {
+  "status": "ok",
+  "ord": 460,
+  "provning": "cellar door",
+  "utdrag": "acres now under vine and an impressive newly built winery, cellar door and tasting room on site, new hall has firmly established a",
+  "provningssida": "https://www.newhallwines.com/copy-of-cellar-door-shop-1",
+  "bokning": "book now",
+  "pris": "shop now quick view barons lane white 2024 regular price £14.50 sale price £13.05 q"
+ },
+ "https://banthamestate.co.uk/": {
+  "status": "ok",
+  "ord": 909,
+  "provning": "cellar door",
+  "utdrag": "cation history bantham vineyard toggle sub menu expand_more cellar door vineyard experiences community harvest wine club vouchers o",
+  "provningssida": "https://banthamestate.co.uk/bantham-vineyard/cellar-door/"
+ },
+ "https://abberleyhillsvineyard.co.uk": {
+  "status": "ok",
+  "ord": 86,
+  "provningssida": "https://abberleyhillsvineyard.co.uk/index.php/tours-and-tasting/",
+  "provning": "tasting",
+  "utdrag": "ers meet the team mistletoe & wine news our wines tours and tasting tours and tasting welcome",
+  "bokning": "book now",
+  "pris": "a selection of canapes to compliment each wine tour cost £28.00 per person maxim"
+ },
+ "https://biddendenvineyards.com/": {
+  "status": "ok",
+  "ord": 328
+ },
+ "http://www.velfreyvineyard.com": {
+  "status": "ok",
+  "ord": 399,
+  "provning": "wine tastings",
+  "utdrag": "brokeshire explore memberships experiences vineyard tours & wine tastings enjoy a unique grape to glass experience and why not stay f",
+  "provningssida": "https://www.velfreyvineyard.com/visit-us-vineyard-tour",
+  "bokning": "book now",
+  "pris": ". quick view rhosyn 2023 welsh sparkling rose wine price £42.00 quick view"
+ },
+ "http://www.wayfarerwines.com": {
+  "status": "ok",
+  "ord": 307,
+  "provning": "tasting room",
+  "utdrag": "passion in every pour from the vineyard to the tasting room, folkestone harbour arm and beyond, we put passion, care an"
+ },
+ "http://www.thedownhouse.co.uk/vineyard.html": {
+  "status": "ok",
+  "ord": 156
+ },
+ "https://arkwines.co.uk/": {
+  "status": "ok",
+  "ord": 676
+ },
+ "http://www.wooltonfarm.co.uk": {
+  "status": "ok",
+  "ord": 570,
+  "provning": "tastings",
+  "utdrag": "4 vintage kentish pip cider and sodas tours and tastings event tickets gift cards wine b",
+  "provningssida": "https://www.wooltonfarm.co.uk/products/cider-tour-and-tasting-for-two-gift",
+  "pris": "for two (physical gift card) regular price £54.00 £54.00",
+  "bokning": "book now"
+ },
+ "https://baileyhills.co.uk/": {
+  "status": "ok",
+  "ord": 461,
+  "provning": "tasting room",
+  "utdrag": "us create experiences to remember at bailey hills our tasting room lends itself beautifully to private events. whether you're",
+  "provningssida": "https://baileyhills.co.uk/products/vineyard-tour-and-tasting",
+  "bokning": "book now"
+ },
+ "http://www.highclandon.co.uk": {
+  "status": "ok",
+  "ord": 1790,
+  "provning": "cellar door",
+  "utdrag": "visit high clandon twice winners of cellar door of the year experience our tour, talk, tasting fr",
+  "bokning": "by appointment"
+ },
+ "https://breakybottom.co.uk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://blackmountainvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 5142
+ },
+ "https://chafor.co.uk/": {
+  "status": "ok",
+  "ord": 495,
+  "provning": "wine tasting",
+  "utdrag": "we offer a full programme of guided tours and wine tasting events throughout the summer find out more"
+ },
+ "https://blackbookwinery.com": {
+  "status": "ok",
+  "ord": 271,
+  "provning": "winery tour",
+  "utdrag": "visit winery tour & tasting bar",
+  "provningssida": "https://www.blackbookwinery.com/visit",
+  "pris": "questions. price : £25 per person time & d"
+ },
+ "https://birchdenvineyards.co.uk/": {
+  "status": "ok",
+  "ord": 1590,
+  "provning": "tasting",
+  "utdrag": "ook your railway experience vineyard tour and tasting step into the world of english wine with a guided tou",
+  "provningssida": "https://birchdenvineyards.co.uk/products/vineyard-tours-tastings-exp",
+  "pris": "regular price £35.00 regula",
+  "bokning": "booking"
+ },
+ "https://bluemoonwines.co.uk": {
+  "status": "ok",
+  "ord": 204
+ },
+ "https://bhretreats.co.uk/vineyard-wine-tasting/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://carltontowers.co.uk/our-vineyard/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.itascawines.com": {
+  "status": "ok",
+  "ord": 483,
+  "provning": "cellar door",
+  "utdrag": "can transform your business. discover our cellar door in case you didn’t know, a ‘cellar door’ is the colloquia",
+  "provningssida": "https://www.itascawines.com/our-winery/tasting-notes-reviews/"
+ },
+ "https://chateaumonty.com/chevelswarde/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bridevalleyvineyard.com/": {
+  "status": "ok",
+  "ord": 506
+ },
+ "https://chilworthmanorvineyard.com/": {
+  "status": "ok",
+  "ord": 1332,
+  "provning": "cellar door",
+  "utdrag": "merry christmas! our cellar door is closed 24th - 28th december. orders placed by midnight o",
+  "provningssida": "https://chilworthmanorvineyard.com/collections/tour-tasting"
+ },
+ "https://ambrielsparkling.com/": {
+  "status": "ok",
+  "ord": 133
+ },
+ "https://coddingtonvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 381,
+  "provning": "wine tasting",
+  "utdrag": "s from 11-3 march until the 3rd october. the last day for wine tasting this year is the 3rd october. re-open again on march 26th",
+  "provningssida": "https://coddingtonvineyard.co.uk/vineyard-tours-tastings/"
+ },
+ "http://www.renishaw-hall.co.uk/vineyard/": {
+  "status": "ok",
+  "ord": 434,
+  "provning": "wine tastings",
+  "utdrag": "history and the wines produced, followed by a selection of wine tastings to enjoy. with free, ample parking available on site, visit"
+ },
+ "http://www.herberthall.co.uk/the-vineyard/": {
+  "status": "ok",
+  "ord": 147
+ },
+ "https://domainehugo.co.uk/": {
+  "status": "ok",
+  "ord": 121
+ },
+ "http://www.sandridgebarton.com": {
+  "status": "ok",
+  "ord": 857,
+  "provning": "cellar door",
+  "utdrag": "ustainability runs through everything we do. our winery and cellar door are powered by solar energy, with water sourced from our ow",
+  "provningssida": "https://sandridgebarton.com/select-a-tour/",
+  "bokning": "book now"
+ },
+ "https://castlewoodvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 121,
+  "provningssida": "https://www.castlewoodvineyard.co.uk/tours-tastings",
+  "provning": "cellar door",
+  "utdrag": "the axe valley. we then make our way down to our 150yr old cellar door at the farm for a guided wine tasting accompanied with loca",
+  "bokning": "book now"
+ },
+ "https://dovertebrook.co.uk/": {
+  "status": "ok",
+  "ord": 89
+ },
+ "https://fossebridgevineyard.com": {
+  "status": "ok",
+  "ord": 212
+ },
+ "https://bolneywineestate.com": {
+  "status": "ok",
+  "ord": 1300,
+  "provning": "wine tasting",
+  "utdrag": "bolney wine estate | vineyard tours, wine tasting & english wine",
+  "provningssida": "https://bolneywineestate.com/wine-tastings-tours",
+  "bokning": "book now"
+ },
+ "https://harrowandhope.com/": {
+  "status": "ok",
+  "ord": 436,
+  "provning": "winery tours",
+  "utdrag": "our story our wines our vineyard vineyard evenings winery tours our winery gifts pre-release contact",
+  "provningssida": "https://harrowandhope.com/2026-winery-tours",
+  "bokning": "booking"
+ },
+ "http://www.wraxallvineyard.co.uk": {
+  "status": "ok",
+  "ord": 1041,
+  "provning": "wine tasting",
+  "utdrag": "hours visit the vineyard join us at the view@wraxall for a wine tasting, a tour, or to enjoy a drink and lunch. bookings events on",
+  "provningssida": "https://wraxallvineyard.co.uk/cellar-door/",
+  "bokning": "booking"
+ },
+ "https://cobblehillnorfolk.com": {
+  "status": "ok",
+  "ord": 817,
+  "provning": "tasting",
+  "utdrag": "ough the lens of the norfolk landscape via a fully tailored tasting and tour. visits can be as hands-on as you want – get dow",
+  "provningssida": "https://www.cobblehillnorfolk.com/events/lunch-is-served",
+  "bokning": "book now"
+ },
+ "https://eglantinevineyard.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://goosebeck.co.uk": {
+  "status": "ok",
+  "ord": 503,
+  "provning": "tastings",
+  "utdrag": "scroll our tours and tastings have now finished for 2026. we will be open again from may",
+  "provningssida": "https://goosebeck.co.uk/vineyard-tour-and-wine-tasting/",
+  "bokning": "booking",
+  "pris": "contact us for group bookings (10+) £30.00 per person booki"
+ },
+ "https://hamstreetwines.co.uk/": {
+  "status": "ok",
+  "ord": 198
+ },
+ "https://hundredhills.wine/": {
+  "status": "ok",
+  "ord": 704,
+  "provning": "cellar door",
+  "utdrag": "xclusive friends of hundred hills events, purchase wines at cellar door prices and more, please log in to your account below. reg"
+ },
+ "https://gratsburyvineyard.co.uk": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://healeyscyder.co.uk/tregoninny-vineyard/": {
+  "status": "ok",
+  "ord": 794
+ },
+ "https://cotswoldmanorestate.com/the-manor-vineyard/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://gwinllanconwy.co.uk": {
+  "status": "ok",
+  "ord": 1180,
+  "provning": "wine tasting",
+  "utdrag": "vineyard tour wine tasting experience wine tasting exper",
+  "bokning": "book now"
+ },
+ "https://froginwellvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 822
+ },
+ "https://hentilbea.com": {
+  "status": "ok",
+  "ord": 114
+ },
+ "https://info@brookhillvineyard.co.uk": {
+  "status": "ok",
+  "ord": 15
+ },
+ "https://claytonhills.co.uk/": {
+  "status": "ok",
+  "ord": 253
+ },
+ "https://langhamwine.co.uk": {
+  "status": "ok",
+  "ord": 747,
+  "provning": "cellar door",
+  "utdrag": "lly is a special place to visit. visit for guided tours and cellar door sales, enjoy a delicious lunch at smiths kitchen or join on"
+ },
+ "https://londoncru.co.uk/": {
+  "status": "ok",
+  "ord": 221
+ },
+ "https://leckfordestate.co.uk/produce/grapes": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://hawkswoodvineyards.co.uk/": {
+  "status": "ok",
+  "ord": 298,
+  "provning": "cellar door",
+  "utdrag": "p to content home tours, tastings & cellar door sales our wines our story latest news contact us",
+  "provningssida": "https://hawkswoodvineyards.co.uk/tours-tastings-and-cellar-door-sales/",
+  "pris": "ery and tasting of 4 or 5 award-winning wines. this costs £25 per person for the",
+  "bokning": "by appointment"
+ },
+ "https://furleighestate.co.uk/": {
+  "status": "ok",
+  "ord": 612,
+  "provning": "winery tours",
+  "utdrag": ". stock the cellar book a visit vineyard and winery tours at furleigh during 2026 run from easter until the end of oc",
+  "provningssida": "https://furleighestate.co.uk/our-tours/",
+  "bokning": "booking",
+  "pris": "o 4pm on monday to saturday. our self-guided tastings cost £10 per person . book"
+ },
+ "https://hanleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 253
+ },
+ "https://lavenhambrook.co.uk/": {
+  "status": "ok",
+  "ord": 354
+ },
+ "https://lokkelebery.co.uk": {
+  "status": "ok",
+  "ord": 434
+ },
+ "https://kingscoteestate.com/": {
+  "status": "ok",
+  "ord": 424,
+  "provning": "tastings",
+  "utdrag": "tours & tastings visit our beautiful viney",
+  "provningssida": "https://kingscoteestate.com/pages/private-tour-tasting"
+ },
+ "https://mvwinery.co.uk/": {
+  "status": "ok",
+  "ord": 479,
+  "provningssida": "https://mvwinery.co.uk/vineyard-winery-tours/",
+  "provning": "winery tours",
+  "utdrag": "gramme of events open to the general public. vineyard and winery tours start at 10.30 a.m. on saturdays from march through to octo",
+  "pris": "on saturdays from march through to october. the tour fee of £35 per person includes"
+ },
+ "https://merseaislandvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 875
+ },
+ "https://heron-farm.co.uk/": {
+  "status": "ok",
+  "ord": 1280
+ },
+ "https://oastbrook.com/": {
+  "status": "ok",
+  "ord": 1074,
+  "provning": "winery tour",
+  "utdrag": "shop events corporate events visit winery tour and tastings nov-april wine tastings vineyard tours and",
+  "provningssida": "https://oastbrook.com/visit/wine-tasting-in-sussex-oastbrook-estate-vineyard/",
+  "bokning": "book now",
+  "pris": "ailable saturdays from 1st november through to end of march £35 per person we off"
+ },
+ "https://oldwallsvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 589
+ },
+ "https://mountfieldwinery.com/": {
+  "status": "ok",
+  "ord": 454,
+  "provning": "tasting room",
+  "utdrag": "there is no delay from vine to press. the tasting room is in the stables next to the house and is a great room to",
+  "provningssida": "https://mountfieldwinery.com/tours.html"
+ },
+ "https://minervawine.com/": {
+  "status": "ok",
+  "ord": 250
+ },
+ "https://raimes.co.uk/": {
+  "status": "ok",
+  "ord": 215,
+  "provning": "cellar door",
+  "utdrag": "the south downs in hampshire. buy online, call into our cellar door shop at the vineyard or pop into one of our stockists .",
+  "provningssida": "https://raimes.co.uk/corporate-wine-tasting-events/",
+  "bokning": "booking",
+  "pris": "save £ 7 christmas mixed case £ 227.00 original price wa"
+ },
+ "https://dingledenvineyard.com/": {
+  "status": "ok",
+  "ord": 252
+ },
+ "https://hattingleyvalley.co.uk": {
+  "status": "ok",
+  "ord": 626,
+  "provningssida": "https://hattingleyvalley.com/pages/hattingley-tour-and-tasting-faqs",
+  "provning": "winery tour",
+  "utdrag": "hattingley valley winery tour & tasting faq's – hattingley valley wines",
+  "bokning": "booking",
+  "pris": "e? our winey tour and tasting experience is priced at £30.00 per person. please"
+ },
+ "https://setleyridge.co.uk/": {
+  "status": "ok",
+  "ord": 331,
+  "provning": "wine tasting",
+  "utdrag": "ew forest local produce in our farm shop wine tasting our own winery tea room garden cen",
+  "provningssida": "https://setleyridge.co.uk/vineyard-tours/",
+  "bokning": "booking"
+ },
+ "https://northbrookvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 394,
+  "provning": "cellar door",
+  "utdrag": "basket cellar door open in december welcome to our vineyard",
+  "provningssida": "https://northbrookvineyard.co.uk/blogs/northbrook-almanac/christmas-cellar-door-opening"
+ },
+ "https://mallardpoint.co.uk": {
+  "status": "ok",
+  "ord": 840,
+  "provningssida": "https://mallardpoint.co.uk/collections/tours-tasting",
+  "provning": "winery tour",
+  "utdrag": "ity. product details vineyard & winery tour tour our stunning vineyard and our latest wines and spi",
+  "bokning": "book now"
+ },
+ "https://shiresvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://sites.google.com/site/farmshopsussex/about-us": {
+  "status": "andras"
+ },
+ "https://nyetimber.com/": {
+  "status": "ok",
+  "ord": 1554,
+  "provning": "wine tasting",
+  "utdrag": "your choice, one of our ambassadors will host an exclusive wine tasting for you and your friends or colleagues.",
+  "provningssida": "https://nyetimber.com/experiences/wine-events-and-festivals/"
+ },
+ "https://shinyvine.com": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://shotleyvineyard.co.uk": {
+  "status": "ok",
+  "ord": 530,
+  "provning": "wine tasting",
+  "utdrag": "m £5.00 wine tasting flight from £10.00",
+  "provningssida": "https://shotleyvineyard.co.uk/collections/tasting-tours",
+  "bokning": "booking",
+  "pris": "grazing boards regular price £15.00"
+ },
+ "https://saffrongrange.com": {
+  "status": "ok",
+  "ord": 287
+ },
+ "https://sugarloafvineyards.co.uk/": {
+  "status": "ok",
+  "ord": 243
+ },
+ "https://looevalleyvineyard.co.uk": {
+  "status": "ok",
+  "ord": 6
+ },
+ "https://smithandevans.co.uk": {
+  "status": "ok",
+  "ord": 1265,
+  "provning": "tasting room",
+  "utdrag": "ple and a maximum of fourteen due to size contraints of our tasting room. we’re sorry that we can’t accomodate any smaller numbers a",
+  "provningssida": "https://www.smithandevans.co.uk/vineyard-tours-and-tastings",
+  "pris": "r gorgeous wines. the cost for tasting two of our wines is £8.00 per person. specia"
+ },
+ "https://sherbornecastle.com": {
+  "status": "ok",
+  "ord": 566
+ },
+ "https://terlinghamvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 2632,
+  "provning": "wine tastings",
+  "utdrag": "main menu gift vouchers shop wine tastings about us contact trade enquiries news my account",
+  "provningssida": "https://terlinghamvineyard.co.uk/wine-tasting/",
+  "bokning": "book now",
+  "pris": "of our sparkling and still english wines. our tastings are £40 per person, with a"
+ },
+ "https://loumacountryhotel.co.uk": {
+  "status": "ok",
+  "ord": 865
+ },
+ "https://tillingham.com/": {
+  "status": "ok",
+  "ord": 282,
+  "provning": "tastings",
+  "utdrag": "taste the 2023/24 vintage. tastings and tours available via booking",
+  "bokning": "booking"
+ },
+ "https://sticlevineyard.co.uk/": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://trevibbanmill.com/": {
+  "status": "ok",
+  "ord": 2067,
+  "provning": "tasting room",
+  "utdrag": "ng of 5 of our selected wines in the beautiful south facing tasting room. book wine or cider tasting visit us this yea",
+  "provningssida": "https://trevibbanmill.com/wine-tasting/",
+  "pris": "wine or cider tasting £17.50 per person - approx",
+  "bokning": "booking"
+ },
+ "https://sharpham.com/": {
+  "status": "ok",
+  "ord": 857,
+  "provning": "cellar door",
+  "utdrag": "ustainability runs through everything we do. our winery and cellar door are powered by solar energy, with water sourced from our ow",
+  "provningssida": "https://sandridgebarton.com/select-a-tour/",
+  "bokning": "book now"
+ },
+ "https://thesecretvineyard.com/": {
+  "status": "ok",
+  "ord": 495
+ },
+ "https://trottonestatevineyards.com/estate/": {
+  "status": "ok",
+  "ord": 156,
+  "provning": "tastings",
+  "utdrag": "we are so sorry but our tours and tastings 2023 are now fully booked. however, your voucher is still v"
+ },
+ "https://somerbyvineyards.com/": {
+  "status": "ok",
+  "ord": 294
+ },
+ "https://wardenvineyard.org.uk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://thebrownfarmer.com": {
+  "status": "ok",
+  "ord": 382,
+  "provningssida": "https://www.thebrownfarmer.com/tours-and-tastings",
+  "provning": "tastings",
+  "utdrag": "tours and tastings | the brown farmer"
+ },
+ "https://whitecastlevineyard.com/": {
+  "status": "ok",
+  "ord": 514,
+  "provning": "wine tasting",
+  "utdrag": "p of our vineyard. find out more vineyard tour and wine tasting our wine tasting and vineyard tours are led by robb or",
+  "provningssida": "https://whitecastlevineyard.com/product/wine-tasting-vouchers/",
+  "bokning": "booking",
+  "pris": "aking processes. booking advised: additional cost of £4 postage uk mainlan"
+ },
+ "https://thorringtonmill.co.uk/": {
+  "status": "ok",
+  "ord": 435,
+  "provning": "tastings",
+  "utdrag": "sparkling chardonnay 2025 visit the shop tours and tastings toggle navigation shop tours & tastings events private hire",
+  "provningssida": "https://thorringtonmill.co.uk/tours-and-tastings/",
+  "pris": "sting of a selection of our wines. tours and tastings are £30 per person. graz",
+  "bokning": "booking"
+ },
+ "https://waltonbrook.com/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://wharie.co.uk": {
+  "status": "ok",
+  "ord": 58
+ },
+ "https://crouchridge.com": {
+  "status": "ok",
+  "ord": 1199,
+  "provning": "cellar door",
+  "utdrag": ". drink the wine list cellar door shop eat cellar door menu cafe bar menu cella",
+  "provningssida": "https://crouchridge.com/cellar-door-menu/",
+  "bokning": "book now"
+ },
+ "https://winnerhillvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://welland-valley-vineyard.com": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://weyborne.com/": {
+  "status": "ok",
+  "ord": 402,
+  "provningssida": "https://www.weyborne.com/tasting-notes",
+  "provning": "tasting",
+  "utdrag": "tasting notes | the weyborne estate | premium english sparkling win"
+ },
+ "https://whitworth-hall.com/": {
+  "status": "ok",
+  "ord": 642
+ },
+ "https://woodchurchwine.co.uk": {
+  "status": "ok",
+  "ord": 788,
+  "provning": "wine tastings",
+  "utdrag": "essage. woodchurch wine estate | kent wine tours | kent wine tastings woodchurch wine estate is a family-run vineyard in kent",
+  "provningssida": "https://woodchurchwine.co.uk/pages/visit-us",
+  "bokning": "booking",
+  "pris": "kent wine. tours last about 1 hour and 30 minutes and cost £30 per person. book"
+ },
+ "https://woottonvineyard.com/#": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://tanhurstestate.co.uk/our-vineyard/": {
+  "status": "ok",
+  "ord": 566,
+  "provningssida": "https://tanhurstestate.co.uk/vineyard-tours-and-tasting/",
+  "provning": "tastings",
+  "utdrag": "t 7 days in advance of your tour date. unfortunately, group tastings are not suitable for children.",
+  "pris": "vineyard tours and tasting group tours - £25 per person ou",
+  "bokning": "booking"
+ },
+ "https://woodreedvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://windingwoodvineyard.co.uk": {
+  "status": "ok",
+  "ord": 1463,
+  "provning": "tasting room",
+  "utdrag": "tember 24, 2024 we had 100 guests to the vineyard tasting room (our barn) for the launch of christopher’s book about the c",
+  "provningssida": "https://www.windingwoodvineyard.co.uk/visit",
+  "bokning": "book now",
+  "pris": "pace availability. run by the owners or a vineyard partner. £30/person."
+ },
+ "https://www.adgestonevineyard.co.uk/home": {
+  "status": "ok",
+  "ord": 449,
+  "provning": "wine tasting",
+  "utdrag": "e the vineyard vineyard tours, wine tasting classes, live music and a great menu that pair’s with our a"
+ },
+ "https://wroxetervineyard.co.uk/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://lympstonemanor.co.uk/vineyard-and-wine/the-vineyard/": {
+  "status": "ok",
+  "ord": 1759
+ },
+ "https://www.abergavennyvineyards.co.uk/": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://www.1276wines.co.uk": {
+  "status": "ok",
+  "ord": 789,
+  "provning": "wine tasting",
+  "utdrag": "y of grapes involved in the winemaking at 1276 - we did the wine tasting which was informative and fun and really well paired with t",
+  "provningssida": "https://www.1276wines.co.uk/wine-tours",
+  "bokning": "booking",
+  "pris": "​ friday 2pm - 4pm saturday 2pm - 4pm ​ £40 per person bookin"
+ },
+ "https://wresslevineyard.com/": {
+  "status": "ok",
+  "ord": 807,
+  "provning": "wine tastings",
+  "utdrag": ". be first to know... wine tastings & events sign up to our list and never miss out",
+  "provningssida": "https://wresslevineyard.com/pages/tastings-and-events",
+  "bokning": "booking",
+  "pris": "flavour-filled evening of wine tasting and artisan cheese. £30.00 per person."
+ },
+ "https://knotfieldvines.com/": {
+  "status": "ok",
+  "ord": 1032,
+  "provningssida": "https://knotfieldvines.com/tours-tasting/",
+  "provning": "tastings",
+  "utdrag": "to the small batch production runs of each of our vintages, tastings are subject to stock levels at the time of your visit, and"
+ },
+ "https://www.alburyvineyard.com": {
+  "status": "ok",
+  "ord": 2142,
+  "provning": "wine tasting",
+  "utdrag": "wine club gifts gift vouchers corporate gifting wine tasting wine tasting experiences wine flight tasting wine",
+  "provningssida": "https://www.alburyvineyard.com/pages/wine-tasting-in-surrey",
+  "pris": "ummer months. english wine & cheese tasting £34.95 per person join a",
+  "bokning": "booking"
+ },
+ "https://www.ashlingpark.co.uk/": {
+  "status": "ok",
+  "ord": 333,
+  "provning": "tasting",
+  "utdrag": "ings celebration of life book book now tour & tasting cocktail making dining lodge stay gin making course",
+  "provningssida": "https://ashlingpark.co.uk/book/#book-tour",
+  "bokning": "book now"
+ },
+ "https://www.ancrehillestates.co.uk": {
+  "status": "ok",
+  "ord": 869
+ },
+ "https://www.abingworthvineyard.com": {
+  "status": "ok",
+  "ord": 831
+ },
+ "https://wildsharkvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 1178,
+  "provning": "wine tasting",
+  "utdrag": "3 hours £ 69.50 pp enjoy a relaxed vineyard bbq & wine tasting experience at wildshark vineyard, one of the most scenic ke",
+  "provningssida": "https://wildsharkvineyard.co.uk/experience/sparkling-afternoon-tea-tasting-for-2/",
+  "pris": "more info tour & bbq 3 hours £ 69.50 pp enjoy a"
+ },
+ "https://smockalley.co.uk": {
+  "status": "ok",
+  "ord": 551,
+  "provning": "cellar door",
+  "utdrag": "ock alley sparkling wines, securely shipped direct from our cellar door to you. discover our wines un",
+  "provningssida": "https://www.smockalley.co.uk/product/vineyard-tour-and-tasting/",
+  "bokning": "booking",
+  "pris": "tour details & pricing price: £20 per person."
+ },
+ "https://www.allangels.com": {
+  "status": "ok",
+  "ord": 1038,
+  "provning": "cellar door",
+  "utdrag": "astings or by appointment for private & corporate tours and cellar door sales. click here to book your tour",
+  "provningssida": "https://www.allangels.com/blogs/news/cellar-door-open-sat-5th-december-try-before-buying",
+  "bokning": "by appointment"
+ },
+ "https://www.barnsole.co.uk/": {
+  "status": "ok",
+  "ord": 251,
+  "provning": "tastings",
+  "utdrag": "home about us our wines shop tastings and tours visiting hours contact us",
+  "provningssida": "https://www.barnsole.co.uk/visits.html",
+  "pris": "group tour every saturday at 12.00 noon (max 30 people) at a£20 per person. if you"
+ },
+ "https://www.babusvineyard.co.uk": {
+  "status": "ok",
+  "ord": 482,
+  "provning": "tastings",
+  "utdrag": "ing awarded 3 silvers and a bronze find out more tours and tastings in 2019 we first opened our doors to welcome you to our vi"
+ },
+ "https://www.bayvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 305,
+  "provning": "wine tasting",
+  "utdrag": "yard too, established in 2008.. book a vineyard tour & wine tasting, breakfast, lunch, afternoon tea or dinner, why not add an",
+  "bokning": "booking"
+ },
+ "https://www.bibendum-wine.co.uk/": {
+  "status": "ok",
+  "ord": 743
+ },
+ "https://littlewaddonvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 561
+ },
+ "https://www.artelium.com/": {
+  "status": "ok",
+  "ord": 1905,
+  "provning": "tasting tour",
+  "utdrag": "s to exclusive premium events annual summer bbq & christmas tasting tour & tasting voucher for 4 people (one per membership year) c",
+  "provningssida": "https://www.artelium.com/visit-us/east-sussex-vineyard-tours-and-wine-tastings"
+ },
+ "https://www.aldervineyard.uk": {
+  "status": "ok",
+  "ord": 2927,
+  "provning": "wine tasting",
+  "utdrag": "ose 2025 £ 14.95 view product vineyard tour + wine tasting gift voucher £ 20.00 view product vineyard to",
+  "provningssida": "https://www.aldervineyard.uk/product/wine-tasting-gift-voucher/",
+  "bokning": "booking"
+ },
+ "https://www.beacondown.co.uk/": {
+  "status": "ok",
+  "ord": 2861,
+  "provning": "winery tours",
+  "utdrag": "2019 “many of us had visited vineyards and undertaken winery tours before, but we all agreed that your tour was exceptional an",
+  "provningssida": "https://www.beacondown.co.uk/vineyard-tour-tasting-picnic"
+ },
+ "https://www.bewlwatervineyard.co.uk/": {
+  "status": "ok",
+  "ord": 130
+ },
+ "https://www.balfourwinery.com": {
+  "status": "ok",
+  "ord": 1217,
+  "provning": "wine tastings",
+  "utdrag": "welcome to balfour winery tours & wine tastings get to know balfour, one glass at a time. explore our vin"
+ },
+ "https://www.beaulieu.co.uk/groups/tours/": {
+  "status": "ok",
+  "ord": 642
+ },
+ "https://www.blackdownridge.co.uk/": {
+  "status": "ok",
+  "ord": 145,
+  "provning": "tastings",
+  "utdrag": "contact us we welcome visitors to the estate for tastings and tours... award-winning wine"
+ },
+ "https://www.blabershall.co.uk/": {
+  "status": "ok",
+  "ord": 427,
+  "provning": "wine tastings",
+  "utdrag": "top of page home shop gift card & experiences wine tastings & tours open days & events q & a social media gallery trade",
+  "provningssida": "https://www.blabershall.co.uk/book-online",
+  "bokning": "book now",
+  "pris": "white wine! more info loading days... 22.50 british pounds £22.50 book now christmas"
+ },
+ "https://www.boyces-manstree.co.uk/vineyard/": {
+  "status": "ok",
+  "ord": 414
+ },
+ "https://www.bothyvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.albourneestate.co.uk": {
+  "status": "ok",
+  "ord": 570,
+  "provning": "wine tastings",
+  "utdrag": "visit us for wine tastings & vineyard tours near brighton"
+ },
+ "https://www.aldwickestate.co.uk": {
+  "status": "ok",
+  "ord": 392,
+  "provning": "wine tasting",
+  "utdrag": "courtyard, the gardens and the two vineyards host weddings, wine tasting, parties and away days throughout the year. you'll be looke"
+ },
+ "https://plasdinas.co.uk": {
+  "status": "ok",
+  "ord": 198
+ },
+ "https://www.broadlanddrinks.com/": {
+  "status": "ok",
+  "ord": 328
+ },
+ "https://www.bowinthecloud.co.uk/": {
+  "status": "ok",
+  "ord": 481,
+  "provning": "cellar door",
+  "utdrag": "l and sparkling bottles a year, which are for sale from our cellar door, here on the website and through selected independent stock"
+ },
+ "https://www.brenleywine.com/": {
+  "status": "ok",
+  "ord": 243,
+  "provningssida": "https://www.brenleywine.com/tours-tastings",
+  "provning": "wine tasting",
+  "utdrag": "gift voucher - tour & wine tasting for 2 £50.00"
+ },
+ "https://www.bsixtwelve.co.uk/home": {
+  "status": "ok",
+  "ord": 396
+ },
+ "https://www.buresvalleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 291,
+  "provningssida": "https://www.buresvalleyvineyard.co.uk/vineyard-tours-tastings",
+  "provning": "tastings",
+  "utdrag": "buy our wine vineyard tours & tastings events the bure"
+ },
+ "https://www.blackchalkwine.co.uk": {
+  "status": "ok",
+  "ord": 701,
+  "provning": "tasting room",
+  "utdrag": "b visit book a tour tasting room events venue hire about",
+  "provningssida": "https://blackchalkwine.co.uk/pages/vineyard-tours-and-wine-tasting",
+  "bokning": "booking",
+  "pris": "tour + tasting tour + tasting £30.00 sale price"
+ },
+ "https://www.bluebellvineyard.org": {
+  "status": "ok",
+  "ord": 613,
+  "provning": "cellar door",
+  "utdrag": "ines visit bluebell vineyard estates tours & tastings | cellar door | gift vouchers the vineyard and woods are normally open",
+  "provningssida": "https://bluebellwines.com/pages/scheduling"
+ },
+ "https://www.bluestonevineyards.co.uk": {
+  "status": "ok",
+  "ord": 369,
+  "provning": "tasting room",
+  "utdrag": "s gifting plan your visit vineyard tours & tastings the tasting room events contact & directions faqs the wine club about",
+  "provningssida": "https://bluestonevineyards.co.uk/pages/tasting-room"
+ },
+ "https://www.camelvalley.com/": {
+  "status": "ok",
+  "ord": 588,
+  "provning": "tasting",
+  "utdrag": "tours book a guided tour or a grand tour and tasting here. book a tour discover our wi"
+ },
+ "https://www.buzzards-valley.co.uk/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.astleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 838,
+  "provning": "cellar door",
+  "utdrag": "l city of worcester. we produce our own wine, have a cosy cellar door shop, and host acclaimed vineyard tours. scroll",
+  "provningssida": "https://astleyvineyard.co.uk/tours-tastings/",
+  "pris": "vineyard tour & wine tasting £40 per person"
+ },
+ "https://www.chapeldown.com/": {
+  "status": "ok",
+  "ord": 1151,
+  "provning": "wine tasting",
+  "utdrag": "stma... read more wine tasting in kent: discover chapel down's award-winning cellar door",
+  "provningssida": "https://chapeldown.com/blogs/news/wine-tasting-in-kent-discover-chapel-downs-award-winning-cellar-door",
+  "pris": "flights are a lovely way to spend part of your visit. for £15 per person, you can",
+  "bokning": "booking"
+ },
+ "https://www.charlespalmer-vineyards.co.uk": {
+  "status": "ok",
+  "ord": 599,
+  "provning": "cellar door",
+  "utdrag": "triangle bus tours cellar door stay",
+  "provningssida": "https://charlespalmer-vineyards.co.uk/pages/wine-tastings",
+  "bokning": "booking",
+  "pris": "3 wine tasting experience wednesday - saturday at 11am £23 per person pre-b"
+ },
+ "https://www.charthamvineyard.co.uk": {
+  "status": "ok",
+  "ord": 315,
+  "provning": "cellar door",
+  "utdrag": "neyard shop open saturdays 10.30 to 5.00. buy wine at our cellar door in the old courtyard. ample free parking ...",
+  "provningssida": "https://www.charthamvineyard.co.uk/group_tours_and_tastings.html"
+ },
+ "https://www.busijacobsohn.com/": {
+  "status": "ok",
+  "ord": 788,
+  "provning": "tasting room",
+  "utdrag": "wine estate has invested in frost protection technology and tasting room which is part funded by the european agricultural fund for"
+ },
+ "https://www.bosuevineyard.co.uk": {
+  "status": "ok",
+  "ord": 433,
+  "provning": "cellar door",
+  "utdrag": "p to content the vineyard about cellar door sales the winery stockists contact shop",
+  "provningssida": "https://www.bosuevineyard.co.uk/cellar-door-sales/"
+ },
+ "https://www.brightwellvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 546,
+  "provning": "wine tastings",
+  "utdrag": "year and, during the summer, we provide vineyard tours and wine tastings on most weekends. explore and buy wine",
+  "provningssida": "https://www.brightwellvineyard.co.uk/vineyard-tours.html",
+  "bokning": "booking",
+  "pris": "in our online shop vineyard tour & tasting £15 per person a half-h"
+ },
+ "https://woldswineestate.com": {
+  "status": "ok",
+  "ord": 422,
+  "provning": "tastings",
+  "utdrag": "tes group & hen parties glamping gift card faqs tastings & events tour & tasting private & corporate tours g",
+  "provningssida": "https://woldswineestate.com/product/vineyard-tour-and-tastings",
+  "bokning": "book now"
+ },
+ "https://www.burnvalleyvineyard.co.uk": {
+  "status": "ok",
+  "ord": 509,
+  "provning": "cellar door",
+  "utdrag": "out us our wines shop trade events memberships loyalty club cellar door gift card members log in more use tab to navigate through t",
+  "provningssida": "https://www.burnvalleyvineyard.co.uk/contact-6",
+  "bokning": "by appointment"
+ },
+ "https://www.burnthousevineyard.co.uk": {
+  "status": "ok",
+  "ord": 449,
+  "provning": "tasting room",
+  "utdrag": "op gifting & hampers wine club gift card vineyard kitchen & tasting room vineyard kitchen & tasting room table reservations visit us",
+  "provningssida": "https://www.burnthousevineyard.co.uk/vineyardkitchentastingroom",
+  "bokning": "reservation"
+ },
+ "https://www.bridewellgardens.co.uk/": {
+  "status": "ok",
+  "ord": 827
+ },
+ "https://www.chilcombvalley.co.uk": {
+  "status": "ok",
+  "ord": 543
+ },
+ "https://www.chaseendwine.com/": {
+  "status": "ok",
+  "ord": 337,
+  "provningssida": "https://www.chaseendwine.com/about-1",
+  "provning": "tastings",
+  "utdrag": "top of page home chase end vineyard our wines tours & tastings contact visit chase end vineyard private tours and tastings",
+  "bokning": "by appointment"
+ },
+ "https://www.cwm-deri.co.uk/": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://www.coesfarm.co.uk/": {
+  "status": "ok",
+  "ord": 429,
+  "provning": "wine tasting",
+  "utdrag": "door pool with hot tub, sauna, games room, tennis court and wine tasting space. come and stay wines, cider & vermouth book a swi",
+  "provningssida": "https://www.coesfarm.co.uk/book-a-vineyard-tour",
+  "pris": "on at coes swimming & private hire 8am - 1pm, mon-fri from £12 per person, per hou"
+ },
+ "https://www.corylet.com": {
+  "status": "ok",
+  "ord": 17
+ },
+ "https://www.coolhurstvineyards.com": {
+  "status": "ok",
+  "ord": 1517
+ },
+ "https://www.cottonworth.co.uk/": {
+  "status": "ok",
+  "ord": 24
+ },
+ "https://www.brabournewine.com": {
+  "status": "ok",
+  "ord": 1597,
+  "provning": "tasting room",
+  "utdrag": "rly if the weather is bad. the outside tables are above the tasting room which is roughly a 100m walk over mowed grass. contact us",
+  "provningssida": "https://brabournewine.com/shop/experiences/tour-and-tasting/",
+  "bokning": "booking"
+ },
+ "https://www.davenportvineyards.co.uk": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://www.danebury.com/": {
+  "status": "ok",
+  "ord": 707,
+  "provningssida": "https://www.danebury.com/tours-and-tastings/",
+  "provning": "wine tastings",
+  "utdrag": "llery tours & tastings danebury summer vineyard tours and wine tastings. we are delighted to offer a rare opportunity to see behin"
+ },
+ "https://www.courtgarden.com": {
+  "status": "ok",
+  "ord": 517
+ },
+ "https://www.diogenesthedog.co.uk/": {
+  "status": "ok",
+  "ord": 501,
+  "provning": "wine tastings",
+  "utdrag": "top of page wine shop wine tastings small intimate tastings group tasting experiences ticketed",
+  "provningssida": "https://www.diogenesthedog.co.uk/wine-tasting-flights",
+  "bokning": "booking"
+ },
+ "https://www.calancombe-estate.com/": {
+  "status": "ok",
+  "ord": 1470,
+  "provning": "wine tasting",
+  "utdrag": "h hams. join us for tours of the winery, wine flights and wine tasting as well as delicious lunches and specialised tastings in ou",
+  "provningssida": "https://calancombe-estate.com/tours-tasting-experiences/",
+  "bokning": "book now",
+  "pris": "es in our winery. available wednesday – saturday from 11am. £25 per person. b"
+ },
+ "https://www.carvershillestate.com": {
+  "status": "ok",
+  "ord": 592,
+  "provning": "wine tastings",
+  "utdrag": "book a guided tour of the vineyard – with wine tastings and complementary local produce to match. a tranquil escape",
+  "provningssida": "https://carvershillestate.com/tours-tasting/",
+  "bokning": "book now",
+  "pris": "guided tour & tasting £35 per person | 90 min"
+ },
+ "https://www.castlebrookvineyard.co.uk": {
+  "status": "ok",
+  "ord": 908
+ },
+ "https://www.chilternvalley.co.uk/": {
+  "status": "ok",
+  "ord": 792,
+  "provning": "winery tour",
+  "utdrag": "rful place\" tour guest august 2024 \"visited for winery tour and stay in b and b. can’t fault any part of it. courtyard",
+  "provningssida": "https://www.chilternvalley.co.uk/tours",
+  "bokning": "booking"
+ },
+ "https://www.dropmorevineyard.co.uk": {
+  "status": "ok",
+  "ord": 386
+ },
+ "https://www.deerparkwines.co.uk": {
+  "status": "ok",
+  "ord": 624,
+  "provning": "tastings",
+  "utdrag": "ook a wine tour gallery reviews car club event days tours & tastings events christmas wreath making sunday wine lounge stay acti",
+  "provningssida": "https://www.deerparkwines.co.uk/tours",
+  "pris": "s or oak pavilion dependant on the weather. prices start at £35 per person for a gr",
+  "bokning": "booking"
+ },
+ "https://www.denbies.co.uk": {
+  "status": "ok",
+  "ord": 1431,
+  "provning": "wine tasting",
+  "utdrag": "ernoons 1pm-4pm, evenings 6pm-8pm gallery restaurant cellar wine tasting & lunch selected dates throughout winter santa express nove",
+  "provningssida": "https://www.denbies.co.uk/pages/explore-tours-and-tastings",
+  "pris": "d, the winemaking process, and the flavours in every glass. £16.95 per person find o",
+  "bokning": "booking"
+ },
+ "https://www.elysianfieldsvineyard.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domaineevremond.com": {
+  "status": "ok",
+  "ord": 511,
+  "provning": "cellar door",
+  "utdrag": "ine visit us news & gallery shop discover what’s on at our cellar door upcoming events who we are amongst friends domaine evremond",
+  "provningssida": "https://www.domaineevremond.com/visit-us#upcoming-events",
+  "bokning": "booking",
+  "pris": "13th december £140 per person book gif"
+ },
+ "https://www.dunesforde.com": {
+  "status": "ok",
+  "ord": 568,
+  "provning": "tastings",
+  "utdrag": "es mixed cases gift vouchers visit us tours & tastings wine bar events private events venue hire & e",
+  "provningssida": "https://www.dunesforde.com/book-tour",
+  "pris": "dunesforde still wine experience price: £29.00 per person enjoy a"
+ },
+ "https://www.eastmeonvineyard.co.uk": {
+  "status": "ok",
+  "ord": 137
+ },
+ "https://www.facebook.com/ArdeonaigHotel/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Brynne-Vineyard-369987796523108/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Commonwood-Vineyard-123119395079434/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/FinchingfieldVineyard/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/LulhamWines/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Sidbury-Vineyard-670733479982572/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/ToddingtonVIneyard/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/alderridgevineyard/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/birchenwood/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/devilshillvineyard": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/hollowlanevineyard": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100091507789408": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/quancewines/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/upperbigsweirvinyard/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/womacksofsookholme/": {
+  "status": "andras"
+ },
+ "https://www.dunleavyvineyards.co.uk": {
+  "status": "ok",
+  "ord": 326
+ },
+ "https://www.fairmilevineyard.co.uk/": {
+  "status": "ok",
+  "ord": 457,
+  "provning": "cellar door",
+  "utdrag": "5.0 stars vivino 4.1 stars evendo 5.0 stars wine cellar door sales as a boutique vineyard, you won't find our multi aw"
+ },
+ "https://www.downsviewvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 364
+ },
+ "https://www.fennycastlevineyard.co.uk": {
+  "status": "ok",
+  "ord": 41
+ },
+ "https://www.evolutionwinery.com/": {
+  "status": "ok",
+  "ord": 789,
+  "provning": "wine tasting",
+  "utdrag": "y of grapes involved in the winemaking at 1276 - we did the wine tasting which was informative and fun and really well paired with t",
+  "provningssida": "https://www.1276wines.co.uk/wine-tours",
+  "bokning": "booking",
+  "pris": "​ friday 2pm - 4pm saturday 2pm - 4pm ​ £40 per person bookin"
+ },
+ "http://www.hopevalleyvineyard.co.uk/Home.aspx": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.failand.farm": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.chetvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 3508,
+  "provning": "wine tasting",
+  "utdrag": "wedding wine vouchers tours & tasting picnics wine tasting tours vouchers vine leasing venue hire wedding",
+  "provningssida": "https://chetvineyard.co.uk/product/wine-tasting-tour-ticket/",
+  "pris": "guided wine tasting tours, led by a senior member of staff. £30 per person for the",
+  "bokning": "booking"
+ },
+ "https://www.forestedgevineyard.co.uk/": {
+  "status": "ok",
+  "ord": 988
+ },
+ "https://www.extonparkvineyard.com": {
+  "status": "ok",
+  "ord": 462,
+  "provning": "tastings",
+  "utdrag": "10% off menu buy wine tours & tastings exton hall exton hall our rooms brochure",
+  "provningssida": "https://extonparkvineyard.com/pages/tours-tastings",
+  "pris": "iew all tour & tasting - fridays sale price £50.00"
+ },
+ "https://www.fleurfields.co.uk/": {
+  "status": "ok",
+  "ord": 752,
+  "provningssida": "https://www.fleurfields.co.uk/product-page/tasting-our-ten-wines-and-tour",
+  "provning": "tasting",
+  "utdrag": "price £14.75 quick view fleur fields phoenix out of stock tasting our eight wines and tour sku: 0011 price per person booking",
+  "bokning": "booking",
+  "pris": "price £28.00 quick view champs"
+ },
+ "https://www.foxburyfields.co.uk": {
+  "status": "ok",
+  "ord": 278
+ },
+ "https://www.fourdaughters.co.uk/": {
+  "status": "ok",
+  "ord": 512
+ },
+ "https://kingsthorne.co.uk": {
+  "status": "ok",
+  "ord": 632,
+  "provning": "cellar door",
+  "utdrag": "ent booking calendar news vineyards flaxley – cellar door & finn wine house – future developments longney a",
+  "provningssida": "https://www.kingsthorne.co.uk/cellar-door/",
+  "bokning": "booking",
+  "pris": "e! the festive trio £ 77.00 original price wa"
+ },
+ "https://www.englishoakvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 432,
+  "provning": "tastings",
+  "utdrag": "ter and quality tours & tastings discover east dorset’s best kept secret visitor attra"
+ },
+ "https://www.freedomofthepress.co.uk/": {
+  "status": "ok",
+  "ord": 400,
+  "provning": "tasting",
+  "utdrag": "owing perfect grapes for cool climate still wines. buying, tasting and visiting. we hold regular tasting events where we discu"
+ },
+ "https://www.flintvineyard.com": {
+  "status": "ok",
+  "ord": 1654,
+  "provning": "cellar door",
+  "utdrag": "delivery free delivery for orders over 6 bottles (or £200) cellar door open tues-sun 10am-4pm",
+  "provningssida": "https://flintvineyard.com/products/flint-wine-tasting",
+  "bokning": "booking"
+ },
+ "https://www.digby-fine-english.com": {
+  "status": "ok",
+  "ord": 584,
+  "provning": "tasting room",
+  "utdrag": "ity vineyard portfolio our wines shop visit tasting room events digby club corporate corporate gifting",
+  "provningssida": "https://digby-fine-english.com/visit/tasting-room/",
+  "bokning": "booking"
+ },
+ "https://www.greyfriarsvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 566,
+  "provning": "tasting room",
+  "utdrag": "wines visit buy tour tickets tasting room and cellar door shop vineyard events self-g",
+  "provningssida": "https://www.greyfriarsvineyard.co.uk/pages/visit#tasting-room"
+ },
+ "https://www.godstonevineyards.com": {
+  "status": "ok",
+  "ord": 555
+ },
+ "https://www.galleywood.wine/": {
+  "status": "ok",
+  "ord": 612,
+  "provning": "winery tour",
+  "utdrag": "ing & refunds store policy tours & afternoon tea vineyard & winery tour sparkling afternoon tea angels share contact us contact sub",
+  "provningssida": "https://www.galleywood.wine/vineyard-winery-tour",
+  "bokning": "booking"
+ },
+ "https://www.groombridgeplace.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.halfpennygreen.co.uk/": {
+  "status": "ok",
+  "ord": 553,
+  "provning": "wine tasting",
+  "utdrag": "& tastings public guided tours private group tours wine tasting gin tasting restaurant eat here high teas p",
+  "provningssida": "https://www.halfpennygreen.co.uk/wine-tasting/",
+  "pris": "wine tasting experiences £25.00 per person in",
+  "bokning": "booking"
+ },
+ "https://www.fifthtrust.co.uk": {
+  "status": "ok",
+  "ord": 859
+ },
+ "https://www.dedhamvalevineyard.com": {
+  "status": "ok",
+  "ord": 585,
+  "provning": "wine tastings",
+  "utdrag": "events throughout the year across our beautiful site. from wine tastings and vineyard tours to live music evenings and seasonal cele",
+  "provningssida": "https://dedhamvalevineyard.com/tour-tasting/"
+ },
+ "https://www.greatlodge.co.uk": {
+  "status": "ok",
+  "ord": 658,
+  "provning": "tasting",
+  "utdrag": "home shop wine shop vineyard tour & tasting alpaca wool weddings booking form accommodation vineyard ab",
+  "provningssida": "https://www.greatlodge.co.uk/vineyard-tour-and-tasting/",
+  "bokning": "booking"
+ },
+ "https://www.gorsleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 82
+ },
+ "https://www.dalwoodvineyard.co.uk": {
+  "status": "ok",
+  "ord": 320
+ },
+ "https://www.gusbourne.com": {
+  "status": "ok",
+  "ord": 1734,
+  "provning": "cellar door",
+  "utdrag": "pecial events corporate private events the nest - our cellar door vineyard platter for two what’s on gifts al",
+  "provningssida": "https://www.gusbourne.com/about/corporate-wine-tastings-experiences-hospitality"
+ },
+ "https://www.boltoncastle.co.uk/yorkshire-gardens/medieval-herb-gardens/": {
+  "status": "ok",
+  "ord": 20141
+ },
+ "https://www.hiddenspring.co.uk/": {
+  "status": "ok",
+  "ord": 1179,
+  "provning": "tasting room",
+  "utdrag": "e enjoying the serene, idyllic views from our purpose-built tasting room and terrace. schedule your voucher to be delivered straight",
+  "provningssida": "https://hiddenspring.co.uk/pages/tours",
+  "pris": "iews from our purpose-built tasting room and terrace. 274,47 kr regular price",
+  "bokning": "book now"
+ },
+ "https://www.highwealdwine.com/": {
+  "status": "ok",
+  "ord": 389,
+  "provning": "cellar door",
+  "utdrag": "10% off) visit tours & tastings cellar door shop the garden bar what's on at highweald",
+  "provningssida": "https://highwealdwine.com/pages/tours-tastings",
+  "bokning": "booking"
+ },
+ "https://www.giffordshall.co.uk": {
+  "status": "ok",
+  "ord": 1828,
+  "provning": "cellar door",
+  "utdrag": "content too late for the post? collect from the cellar door until midday on christmas eve send a giffords hall gift car",
+  "provningssida": "https://giffordshall.co.uk/pages/cellar-door-christmas"
+ },
+ "https://www.hebronvineyard.com/": {
+  "status": "ok",
+  "ord": 382,
+  "provning": "tasting",
+  "utdrag": "es | west wales | visit wales hidden gem | vineyard tour tasting and tapas | food & wine pairing"
+ },
+ "https://www.guildengate.co.uk/": {
+  "status": "ok",
+  "ord": 120
+ },
+ "https://www.henners.com": {
+  "status": "ok",
+  "ord": 555,
+  "provning": "cellar door",
+  "utdrag": "p warm for a guided tour and tasting, then settle in at the cellar door with a glass of award-winning english sparkling wine. winte",
+  "pris": "e bundle – english sparkling wine for up to 30 guests price £935.00 henners cloudy gi"
+ },
+ "https://www.hencote.com/shropshire-vineyard/": {
+  "status": "ok",
+  "ord": 2408,
+  "provning": "wine tasting",
+  "utdrag": "shropshire vineyard experience & wine tasting | hencote",
+  "provningssida": "https://www.hencote.com/wp-content/uploads/2026/10/Booking-a-Wine-Tasting-at-Hencote.pdf",
+  "bokning": "booking",
+  "pris": "our ‘wine & cheese or charcuterie board’ experience. from £30 per person. l"
+ },
+ "https://www.hambledonvineyard.co.uk": {
+  "status": "ok",
+  "ord": 1321,
+  "provning": "cellar door",
+  "utdrag": "cellar door shop",
+  "provningssida": "https://hambledonvineyard.co.uk/pages/cellar-door-shop",
+  "bokning": "booking"
+ },
+ "https://www.dawshillvineyard.co.uk": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.huxbear.co.uk/": {
+  "status": "ok",
+  "ord": 351
+ },
+ "https://www.kerryvalevineyard.co.uk/": {
+  "status": "ok",
+  "ord": 203
+ },
+ "https://www.kinsbrookvineyard.com": {
+  "status": "ok",
+  "ord": 419,
+  "provning": "tastings",
+  "utdrag": "vineyard.com (nb - trade enquiries only, please ). tours & tastings email: bookings@kinsbrookvineyard.com phone: +44 (0)1403 9",
+  "bokning": "booking"
+ },
+ "https://www.intheloopdrinks.co.uk": {
+  "status": "ok",
+  "ord": 766
+ },
+ "https://www.kentsgreenwine.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.housecoren.co.uk/": {
+  "status": "ok",
+  "ord": 749
+ },
+ "https://www.holmfirthvineyard.com": {
+  "status": "ok",
+  "ord": 344,
+  "provning": "wine tasting",
+  "utdrag": ", dining, stays and weddings book a vineyard tour and wine tasting, then stay for breakfast, lunch, afternoon tea or dinner in"
+ },
+ "https://www.glyndwrvineyard.co.uk/home": {
+  "status": "ok",
+  "ord": 415,
+  "provning": "wine tasting",
+  "utdrag": "with a talk, vineyard tour, fresh locally sourced lunch and wine tasting as a special celebration or a corporate event. book a t"
+ },
+ "https://www.leighparkhotel.co.uk/": {
+  "status": "ok",
+  "ord": 255
+ },
+ "https://www.larkhillvineyard.co.uk": {
+  "status": "ok",
+  "ord": 319,
+  "provning": "tastings",
+  "utdrag": "p shop our wines delivery/t's&c's our vineyard story tours, tastings & events visit us local accommodation local transport news",
+  "provningssida": "https://www.larkhillvineyard.co.uk/toursandtastings",
+  "bokning": "booking"
+ },
+ "https://www.knightor.com": {
+  "status": "ok",
+  "ord": 312,
+  "provning": "cellar door",
+  "utdrag": "ing english wine, made in cornwall. visit us, taste at the cellar door , or shop online . knighto",
+  "provningssida": "https://www.knightor.com/tours.html",
+  "bokning": "booking",
+  "pris": "with a tutored tasting. runtime: approx. 90 minutes. cost: £22 per person. ​ sunda"
+ },
+ "https://www.everflyht.com/": {
+  "status": "ok",
+  "ord": 546,
+  "provning": "tasting",
+  "utdrag": "experience everflyht tours & tasting special offer – buy 4, get 1 free! book tour events visit e"
+ },
+ "https://www.fouracresestate.co.uk/": {
+  "status": "ok",
+  "ord": 853
+ },
+ "https://www.hanwellwine.co.uk": {
+  "status": "ok",
+  "ord": 1154,
+  "provning": "wine tasting",
+  "utdrag": "renew your vows tour & taste book a tour & wine tasting celebration wine tasting private group tour and tasting",
+  "provningssida": "https://www.hanwellwine.co.uk/product/tour/",
+  "bokning": "booking"
+ },
+ "https://www.leventhorpevineyard.co.uk": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.leonardsleegardens.co.uk/": {
+  "status": "ok",
+  "ord": 1675,
+  "provning": "wine tasting",
+  "utdrag": "wine leonardslee family vineyards wine tasting wine club benguela cove s",
+  "bokning": "by appointment"
+ },
+ "https://www.hungerhillvineyard.com/": {
+  "status": "ok",
+  "ord": 1181,
+  "provning": "winery tours",
+  "utdrag": "hungerhill vineyard winter winery tours & tastings",
+  "provningssida": "https://hungerhillvineyard.com/products/winter-winery-tours-tastings?variant=53838614397274",
+  "bokning": "booking"
+ },
+ "https://www.limeburnhillvineyard.co.uk": {
+  "status": "ok",
+  "ord": 981,
+  "provning": "tastings",
+  "utdrag": "ring, summer and autumn, we offer a range of wine tours and tastings, food events, workshops and online courses. we hope this gl",
+  "provningssida": "https://www.limeburnhillvineyard.co.uk/tours-tastings",
+  "bokning": "booking",
+  "pris": "information and prices tickets costs £20 per person plus £4"
+ },
+ "https://www.laurel-vines.co.uk": {
+  "status": "ok",
+  "ord": 1249,
+  "provningssida": "https://www.laurel-vines.co.uk/tastingtrail",
+  "provning": "wine tastings",
+  "utdrag": "guided tasting trail through the vineyard & winery 6 wine tastings (3 whites, 1 rose, 1 red, 1 sparkling) freshly prepar",
+  "bokning": "booking",
+  "pris": "trail (first 2027 date now avaiable) tickets: standard - £40 per person design"
+ },
+ "https://www.lilyfarmvineyard.com": {
+  "status": "ok",
+  "ord": 178
+ },
+ "https://www.helmeedgevineyard.co.uk": {
+  "status": "ok",
+  "ord": 321,
+  "provning": "tastings",
+  "utdrag": "rd the vineyard our wines alan’s blog contact where to stay tastings tours and tastings gift vouchers the family product has be",
+  "provningssida": "https://helmeedgevineyard.co.uk/tours-and-tastings/",
+  "bokning": "booking",
+  "pris": "ices: our tastings: 11am: charcuterie tasting (lunch)- £35 per person 2pm:"
+ },
+ "https://www.hendredvineyard.co.uk": {
+  "status": "ok",
+  "ord": 923
+ },
+ "https://www.fromevalleyvineyard.co.uk": {
+  "status": "ok",
+  "ord": 353,
+  "provning": "wine tastings",
+  "utdrag": "tours & tastings we hold vineyard tours and wine tastings for groups of up to 20 people. each experience lasts aroun",
+  "provningssida": "https://www.fromevalleyvineyard.co.uk/tours-tastings/",
+  "bokning": "book now",
+  "pris": "tember and last approximately one to two hours. tickets are £30 per person, and fre"
+ },
+ "https://www.marlowvalleyvineyard.co.uk/the-vineyard/": {
+  "status": "ok",
+  "ord": 1787,
+  "provning": "wine tasting",
+  "utdrag": "milestone birthday for a key family member: our very first wine tasting and blending session. there was plenty of trial and error a"
+ },
+ "https://www.maudheathvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 59,
+  "provning": "tastings",
+  "utdrag": "bout maud heath visit the vineyard meet our team tours and tastings gallery contact us ​ stockists blog jessie@maudheathvineya",
+  "provningssida": "https://www.maudheathvineyard.co.uk/coming-soon-03"
+ },
+ "https://www.meadowgrove.com/vineyard.htm": {
+  "status": "ok",
+  "ord": 213
+ },
+ "https://www.lymebaywinery.co.uk": {
+  "status": "ok",
+  "ord": 1099,
+  "provning": "cellar door",
+  "utdrag": "rum gifting exploration promotions about us cellar door gifting news / events cocktails awards prior vint",
+  "provningssida": "https://lymebaywinery.co.uk/events/cellar-door/"
+ },
+ "https://www.merrytom.co.uk/": {
+  "status": "ok",
+  "ord": 376
+ },
+ "https://www.longdownvineyard.com": {
+  "status": "ok",
+  "ord": 560
+ },
+ "https://www.marlbankvineyard.com": {
+  "status": "ok",
+  "ord": 482
+ },
+ "https://www.leonardslee.co.uk": {
+  "status": "ok",
+  "ord": 1002,
+  "provning": "wine tasting",
+  "utdrag": "wine tasting",
+  "provningssida": "https://shop.leonardslee.co.uk/pages/tasting-experiences",
+  "pris": "at the vineyard kitchen. the leonardslee estate buggy tour, £36.50 per person, 12pm, w",
+  "bokning": "book now"
+ },
+ "https://www.montgomeryvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 209
+ },
+ "https://www.oak-hill-wines.co.uk/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.libavineyard.co.uk": {
+  "status": "ok",
+  "ord": 448
+ },
+ "https://www.oatleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 544,
+  "provning": "cellar door",
+  "utdrag": "merset ta5 2nl closed to visitors until spring. ​ for cellar door sales please call or email further information pr",
+  "provningssida": "https://www.oatleyvineyard.co.uk/product-page/tasting-six-something-of-everything"
+ },
+ "https://www.missinggate.com/": {
+  "status": "ok",
+  "ord": 1353,
+  "provning": "wine tasting",
+  "utdrag": "over missing gate vineyard through an unforgettable tour or wine tasting experience, or shop our award-winning wines online and enjo",
+  "provningssida": "https://www.missinggate.com/tours-tastings-events",
+  "bokning": "book now",
+  "pris": "ledgeable team. vineyard tour options: tour + wine flight – £ 45 per person *a frien"
+ },
+ "https://www.nine-oaks.co.uk/": {
+  "status": "ok",
+  "ord": 471,
+  "provning": "wine tastings",
+  "utdrag": "ng travelling wine tastings events",
+  "provningssida": "https://www.nine-oaks.co.uk/tours-tastings-booking",
+  "bokning": "booking"
+ },
+ "https://www.offbeatwines.co.uk/": {
+  "status": "ok",
+  "ord": 59,
+  "provning": "cellar door",
+  "utdrag": "wines, made by hand contact: hello@offbeatwines.co.uk cellar door sales by appointment distributed in the uk by keeling and",
+  "bokning": "by appointment"
+ },
+ "https://www.oastwoodwine.com": {
+  "status": "ok",
+  "ord": 411,
+  "provning": "tasting room",
+  "utdrag": "the tasting room the tasting room is located in a beautifully re",
+  "provningssida": "https://www.oastwoodwine.com/toursandtastings",
+  "bokning": "booking"
+ },
+ "https://www.mousehall.com": {
+  "status": "ok",
+  "ord": 627,
+  "provning": "wine tasting",
+  "utdrag": "wines and mousehall spirits are made. join us for a guided wine tasting, a spirits tasting or the complete mousehall experience, br",
+  "provningssida": "https://www.mousehall.com/products/distillery-tour-tasting",
+  "bokning": "book now"
+ },
+ "https://www.oxneyestate.com/": {
+  "status": "ok",
+  "ord": 803,
+  "provning": "tastings",
+  "utdrag": "oxney english sparkling and still wine on guided tours and tastings and drop in wineflights from tuesday-saturday. you can also"
+ },
+ "https://www.oldoak-farm.co.uk/vineyard": {
+  "status": "ok",
+  "ord": 375
+ },
+ "https://www.llanerch.co.uk": {
+  "status": "ok",
+  "ord": 511,
+  "provning": "tasting room",
+  "utdrag": "llanerch signature experience experiences the tasting room",
+  "provningssida": "https://llanerch.co.uk/the-tasting-room",
+  "bokning": "book now"
+ },
+ "https://www.littlewoldvineyard.co.uk": {
+  "status": "ok",
+  "ord": 890,
+  "provning": "tasting room",
+  "utdrag": "s, little wold vineyard is the perfect setting for you. our tasting room is the kind of blank canvas upon which your creativity can"
+ },
+ "https://www.mereworthwines.co.uk": {
+  "status": "ok",
+  "ord": 768,
+  "provning": "tastings",
+  "utdrag": "tours & tastings enjoy a fully guided tour of mereworth wines",
+  "provningssida": "https://mereworth.co.uk/pages/tours-and-tastings",
+  "bokning": "booking",
+  "pris": "the winter warmer wine expereince £35.00 unit price"
+ },
+ "https://www.pantdu.co.uk/": {
+  "status": "ok",
+  "ord": 170
+ },
+ "https://www.painshill.co.uk/": {
+  "status": "ok",
+  "ord": 966
+ },
+ "https://www.pinkmeadestate.co.uk": {
+  "status": "ok",
+  "ord": 404
+ },
+ "https://www.parvafarm.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.plumptonwine.co.uk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.offthelinevineyard.com/": {
+  "status": "ok",
+  "ord": 598,
+  "provning": "tastings",
+  "utdrag": "off the line, buy our wines online, visit us for tours and tastings. visit our online shop",
+  "provningssida": "https://www.offthelinevineyard.com/collections/tours-and-tastings",
+  "pris": "ift voucher regular price £50.00 gbp re"
+ },
+ "https://www.nutbournevineyards.com/": {
+  "status": "ok",
+  "ord": 648,
+  "provning": "cellar door",
+  "utdrag": "t our farm, where our range can be tasted and bought at the cellar door. the wines are also available online, in our local & wild",
+  "provningssida": "https://nutbournevineyards.com/pages/contact",
+  "bokning": "booking"
+ },
+ "https://www.otiumwineestate.com": {
+  "status": "ok",
+  "ord": 421
+ },
+ "https://www.rathfinnyestate.com": {
+  "status": "ok",
+  "ord": 1078,
+  "provning": "wine tasting",
+  "utdrag": "ing room the hut tour tour & tasting sussex wine tasting cellar door shop walking trail stay flint b",
+  "provningssida": "https://rathfinnyestate.com/tour/wine-tasting/",
+  "pris": "es across our still and sparkling portfolio. 45 minutes | £30 per person",
+  "bokning": "booking"
+ },
+ "https://titchfieldvineyard.co.uk/home/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.plumpton.ac.uk/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.redhillestate.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.prettyfields.com/": {
+  "status": "ok",
+  "ord": 210,
+  "provning": "tasting",
+  "utdrag": "ce awaits in every sip and bite. book a tour & tasting →"
+ },
+ "https://www.quoinsvineyard.co.uk": {
+  "status": "ok",
+  "ord": 305
+ },
+ "https://www.pattinghamvineyard.co.uk": {
+  "status": "ok",
+  "ord": 354,
+  "provning": "wine tasting",
+  "utdrag": "tasting award-winning english wines vineyard tour & wine tasting event our wines sip at pattin",
+  "provningssida": "https://www.pattinghamvineyard.co.uk/products/vineyard-tour-wine-tasting-event"
+ },
+ "https://www.rhs.org.uk/": {
+  "status": "ok",
+  "ord": 734
+ },
+ "https://www.poultonhillestate.co.uk": {
+  "status": "ok",
+  "ord": 628,
+  "provning": "cellar door",
+  "utdrag": "can select ‘local pick up’ – last collection date from the cellar door is saturday 19 th",
+  "provningssida": "https://www.poultonhillestate.co.uk/the-cellar-door/",
+  "bokning": "by appointment"
+ },
+ "https://www.jabajak.co.uk": {
+  "status": "ok",
+  "ord": 265,
+  "provning": "cellar door",
+  "utdrag": "bar lounge on-site vineyard with award winning wines and cellar door tasting attentive friendly service free wi-fi corpora"
+ },
+ "https://www.redwharfbayvineyard.co.uk": {
+  "status": "ok",
+  "ord": 198,
+  "provning": "tasting",
+  "utdrag": "top of page home free tasting event tours book a tour shop wine ceramics about us contact",
+  "provningssida": "https://www.redwharfbayvineyard.co.uk/copy-of-contact"
+ },
+ "https://www.sedlescombeorganic.com/": {
+  "status": "ok",
+  "ord": 679,
+  "provning": "wine tasting",
+  "utdrag": "enjoy a vineyard tour & wine tasting at england's oldest organic vineyard",
+  "provningssida": "https://www.sedlescombeorganic.com/collections/tour-tasting-vouchers/products/sedlescombe-organic-vineyard-tour-wine-tasting-voucher",
+  "bokning": "booking"
+ },
+ "https://www.salixfarmturkeys.co.uk/our-story": {
+  "status": "ok",
+  "ord": 358
+ },
+ "https://www.shirefarm.co.uk/": {
+  "status": "ok",
+  "ord": 145
+ },
+ "https://www.secret-valley.co.uk": {
+  "status": "ok",
+  "ord": 1052,
+  "provning": "wine tasting",
+  "utdrag": "head outdoors the simple pleasures vineyard and farm tours, wine tasting, woodland and countryside walks. then a friendly game or tw"
+ },
+ "https://www.sombornevalley.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.silverhandestate.com": {
+  "status": "ok",
+  "ord": 373,
+  "provning": "cellar door",
+  "utdrag": "cellar door sunday-thursday 11:00am – 6:00pm friday-saturda",
+  "provningssida": "https://silverhandestate.com/visit-us/",
+  "bokning": "book now"
+ },
+ "https://www.rowlesvineyard.co.uk": {
+  "status": "ok",
+  "ord": 1112,
+  "provningssida": "https://www.rowlesvineyard.co.uk/collections/tours-tastings",
+  "provning": "wine tasting",
+  "utdrag": "rowles wine tasting | coming soon",
+  "pris": "ming soon regular price £45.00 regu"
+ },
+ "https://www.oakengrovevineyard.co.uk": {
+  "status": "ok",
+  "ord": 1258,
+  "provning": "wine tasting",
+  "utdrag": "acts. why not also combine work with play and arrange a wine tasting of our award- winning english still and sparkling wines or",
+  "provningssida": "https://oakengrovevineyard.co.uk/tours-tastings/",
+  "bokning": "booking",
+  "pris": "our cellar door shop. costs vineyard tour and wine tasting £30 per person. cheese"
+ },
+ "https://www.stanlakepark.com/": {
+  "status": "ok",
+  "ord": 2177,
+  "provning": "cellar door",
+  "utdrag": "grape to the bottle. learn more » opening times wine bar & cellar door monday closed (*) tuesday 09:00 - 18:00 wednesday 09:00 - 1",
+  "provningssida": "https://stanlakepark.com/category/wine-tasting/",
+  "bokning": "booking"
+ },
+ "https://www.rowtonvineyard.co.uk": {
+  "status": "ok",
+  "ord": 226,
+  "provning": "cellar door",
+  "utdrag": "get in touch today cellar door: rowton barns, rowton, shrewsbury, sy5 9ew what3words: //"
+ },
+ "https://www.rothleywine.com": {
+  "status": "ok",
+  "ord": 434
+ },
+ "https://www.simpsonswine.com": {
+  "status": "ok",
+  "ord": 488
+ },
+ "https://www.roebuckestates.co.uk": {
+  "status": "ok",
+  "ord": 812,
+  "provning": "cellar door",
+  "utdrag": "rience. buy a gift card the cellar door while our vineyard experiences return in spring, our",
+  "provningssida": "https://www.roebuckestates.co.uk/visit-cellar-door/"
+ },
+ "https://www.stonepitvineyard.co.uk": {
+  "status": "ok",
+  "ord": 326,
+  "provning": "tastings",
+  "utdrag": "t the wines locally. our first summer open days and private tastings proved to be popular so watch out for the summer 2023 sched"
+ },
+ "https://www.sugruesouthdowns.com": {
+  "status": "ok",
+  "ord": 1016,
+  "provning": "tastings",
+  "utdrag": "anuary will be dispatched on 5th january 2027 tours & tastings – book now free uk delivery on orders over £75",
+  "provningssida": "https://www.sugruesouthdowns.com/products/tours-tastings",
+  "bokning": "booking",
+  "pris": "m, thursday, friday & saturday | duration: 2 hours | price: £55 per person tours &"
+ },
+ "https://www.stmartinsvineyard.co.uk": {
+  "status": "ok",
+  "ord": 777,
+  "provning": "tastings",
+  "utdrag": "d toast the view \" countryfile magazine, 2022 ​ tours & tastings visit our beautiful wildflower-filled vineyard above",
+  "provningssida": "https://www.stmartinsvineyard.co.uk/visit",
+  "pris": "ard! ​ the self-guided tour and tasting combined costs £12 per person and und"
+ },
+ "https://www.suttonridgevineyard.co.uk (not currently live)": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ridgeview.co.uk": {
+  "status": "ok",
+  "ord": 2082,
+  "provning": "cellar door",
+  "utdrag": "ll. shop the gift set events tours and tastings cellar door the rows & vine restaurant how to get to ridgeview opening",
+  "provningssida": "https://www.ridgeview.co.uk/visit/visiting-us/cellar-door/",
+  "bokning": "booking"
+ },
+ "https://www.sthilaryvineyard.wales": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://www.stonyfieldwine.co.uk": {
+  "status": "ok",
+  "ord": 288
+ },
+ "https://www.polgoon.com": {
+  "status": "ok",
+  "ord": 451,
+  "provning": "tastings",
+  "utdrag": "gifts gift vouchers visit vineyard tours and tastings events weddings about about us ethos and su",
+  "provningssida": "https://www.polgoon.com/vineyard-tour-tastings/",
+  "bokning": "booking"
+ },
+ "https://www.sunnyhillvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 471,
+  "provning": "wine tasting",
+  "utdrag": "gs and weekends. booking required. group vineyard tours and wine tasting of our organic produce tours £35.00 per person to include",
+  "provningssida": "https://www.sunnyhillvineyard.co.uk/tours-tastings/",
+  "pris": "ese and nibbles. all grown organically and sourced locally. £35.00 per person lasts ap",
+  "bokning": "booking"
+ },
+ "https://www.swanaford.com/": {
+  "status": "ok",
+  "ord": 425,
+  "provning": "wine tastings",
+  "utdrag": "rward to welcoming you to swanaford. our vineyard tours and wine tastings are both family-friendly and dog-friendly, with guided expe",
+  "provningssida": "https://www.swanaford.com/book-a-tour/tour-tasting-experience",
+  "pris": "es. the tour and tasting takes around 90 minutes and costs £20 per person. childre"
+ },
+ "https://www.theatlanticvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 204,
+  "provning": "tastings",
+  "utdrag": "ique vineyard inspired products unwine'd open for tours and tastings, by appointment only. contact us the atlantic vin",
+  "bokning": "by appointment"
+ },
+ "https://www.newlodgevineyard.co.uk": {
+  "status": "ok",
+  "ord": 1122,
+  "provning": "wine tasting",
+  "utdrag": "home events tasting experience sparkling wine tasting wine tasting experience honey tasting experience",
+  "provningssida": "https://newlodgevineyard.co.uk/product/sparkling-wine-tasting/",
+  "pris": "eak. – vegetarian & vegan pairing options also available. £75 per person 11th o"
+ },
+ "https://www.quobpark.com": {
+  "status": "ok",
+  "ord": 1583,
+  "provning": "winery tour",
+  "utdrag": "vineyard & winery tour",
+  "provningssida": "https://www.quobpark.com/dining/",
+  "bokning": "booking",
+  "pris": "n course for £45. dinner – a starter and main course for £45. desserts and chee"
+ },
+ "https://www.llaethliw.co.uk": {
+  "status": "ok",
+  "ord": 304,
+  "provning": "wine tasting",
+  "utdrag": "reviews ” we had a wine tasting afternoon... was amazing. the owners were so lovely... they"
+ },
+ "https://www.tickeragewine.co.uk/": {
+  "status": "ok",
+  "ord": 1688,
+  "provning": "wine tasting",
+  "utdrag": "vouchers experiences & gifts open days private wine tasting experience info & support faqs contact us trade",
+  "provningssida": "https://www.tickeragewine.co.uk/private-wine-tasting-experience",
+  "bokning": "booking"
+ },
+ "https://www.therowfantvineyard.co.uk": {
+  "status": "ok",
+  "ord": 91,
+  "provning": "tastings",
+  "utdrag": "e gbp (£) home about us our story gallery faq visit tours & tastings shop all products tour & tasting voucher adopt a vine news",
+  "provningssida": "https://www.therowfantvineyard.co.uk/event-list"
+ },
+ "https://www.jojosvineyard.co.uk": {
+  "status": "ok",
+  "ord": 611,
+  "provning": "tastings",
+  "utdrag": "our wines & shop tastings events visit us vine tech contact us",
+  "provningssida": "https://jojosvineyard.co.uk/tastings-at-jojos/",
+  "pris": "wine tastings at jojo's from £25 per person · chilte",
+  "bokning": "booking"
+ },
+ "https://www.therutlandvineyard.com/": {
+  "status": "ok",
+  "ord": 721,
+  "provning": "tasting",
+  "utdrag": "we’re your place! ​ we would love to see you in the tasting barn this week. no bookings needed, just turn up and relax",
+  "bokning": "booking"
+ },
+ "https://www.southpickenham.co.uk/": {
+  "status": "ok",
+  "ord": 74
+ },
+ "https://www.tilsmore.co.uk/": {
+  "status": "ok",
+  "ord": 445,
+  "provning": "cellar door",
+  "utdrag": "ped by the harvest and the season. available online, at our cellar door, and through selected stockists, every bottle features a un"
+ },
+ "https://www.stophamvineyard.co.uk": {
+  "status": "ok",
+  "ord": 503,
+  "provning": "winery tour",
+  "utdrag": "n our pinot gris 2024 buy the pinot gris → the vineyard the winery tour bookings take a look at our selection of wines",
+  "bokning": "booking"
+ },
+ "https://www.toppesfieldvineyard.co.uk": {
+  "status": "ok",
+  "ord": 503,
+  "provning": "cellar door",
+  "utdrag": "ailers (physical and online) and by appointment at the wine cellar door. our story our story started in the winter of 2011 when w",
+  "bokning": "by appointment"
+ },
+ "https://www.tinwoodestate.com": {
+  "status": "ok",
+  "ord": 432,
+  "provning": "tasting",
+  "utdrag": "method. open all year round, enjoy a vineyard tour and wine-tasting experience, sip award-winning english wine with food pairin"
+ },
+ "https://www.themountvineyard.co.uk": {
+  "status": "ok",
+  "ord": 636,
+  "provning": "wine tastings",
+  "utdrag": "restaurant gift vouchers wine tastings ten acres shop christmas 2026 events upcoming eve",
+  "provningssida": "https://www.themountvineyard.co.uk/wine-tastings-in-kent/",
+  "pris": "19:00 lasting approximately an hour and a half and costing £38 per person. betw",
+  "bokning": "reservation"
+ },
+ "https://www.tenacresvineyardcamping.co.uk/": {
+  "status": "ok",
+  "ord": 394,
+  "provning": "winery tours",
+  "utdrag": "skip to main content home glamping camping vineyard & winery tours the devon wine shack the area about us contact",
+  "provningssida": "https://www.tenacresvineyardcamping.co.uk/vineyard-winery-tours.html",
+  "pris": "aturday at 4.30pm during the camping season. the tours are £14 per person and paym"
+ },
+ "https://www.vagabondwines.co.uk": {
+  "status": "ok",
+  "ord": 471
+ },
+ "https://www.vinwinemerchants.com/": {
+  "status": "fel",
+  "fel": "HTTP 530"
+ },
+ "https://www.tyringhamwine.co.uk/": {
+  "status": "ok",
+  "ord": 115
+ },
+ "https://www.southormsbyestate.co.uk": {
+  "status": "ok",
+  "ord": 589
+ },
+ "https://www.valleyfarmvineyards.co.uk": {
+  "status": "ok",
+  "ord": 334,
+  "provning": "cellar door",
+  "utdrag": "e single estate and can be bought from the vineyard at the 'cellar door', or ordered online and delivered to your door",
+  "provningssida": "https://www.valleyfarmvineyards.co.uk/toursandtasting",
+  "bokning": "book now"
+ },
+ "https://www.thegrangewine.co.uk": {
+  "status": "ok",
+  "ord": 436,
+  "provning": "tasting",
+  "utdrag": "\" book a tour & tasting at the vineyard & winery book a tou",
+  "provningssida": "https://www.thegrangewine.co.uk/vineyard/tours"
+ },
+ "https://www.welcombehills.co.uk/home": {
+  "status": "ok",
+  "ord": 529
+ },
+ "https://www.thornfalcon.com/": {
+  "status": "ok",
+  "ord": 342,
+  "provningssida": "https://www.thornfalcon.com/experiences/tours-and-tastings/",
+  "provning": "tastings",
+  "utdrag": "falcon book now tours and tastings",
+  "bokning": "book now",
+  "pris": "e coming soon. the details £25 per person."
+ },
+ "https://www.wellhayesvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 177
+ },
+ "https://www.vennvalleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 358,
+  "provning": "wine tastings",
+  "utdrag": "inery & vineyard tour shop eat vineyard tours & wine tastings we love to share the story of our vineyard, its w"
+ },
+ "https://www.valevineyard.co.uk": {
+  "status": "ok",
+  "ord": 519,
+  "provning": "wine tasting",
+  "utdrag": "vale vineyard denbigh, wine tasting wales, vineyard north wales",
+  "provningssida": "https://valevineyard.co.uk/products/vineyard-tours",
+  "pris": "e platter regular price £32.00 gbp"
+ },
+ "https://www.wayfordvineyard.com": {
+  "status": "ok",
+  "ord": 273,
+  "provning": "cellar door",
+  "utdrag": ".com nyarrin, dunsham lane, wayford, somerset, ta18 8qn cellar door 10am-10pm (please phone before visiting) tel: 01460 743",
+  "pris": "ew case of 6 wayford brut pinot noir (2019 vintage) price £145.00 order online terms"
+ },
+ "https://www.veenow.co.uk": {
+  "status": "ok",
+  "ord": 685,
+  "provning": "tastings",
+  "utdrag": "visit the vineyard explore sustainability act tours & tastings discover private hire celebrate the family meet",
+  "provningssida": "https://veenow.co.uk/wine-bar/#tours",
+  "bokning": "booking"
+ },
+ "https://www.westfisher.co.uk/": {
+  "status": "ok",
+  "ord": 791,
+  "provning": "tasting room",
+  "utdrag": "meras, security lighting and obviously fitting out a modest tasting room with toilets. there will be no industrial use on site, we a",
+  "provningssida": "https://www.westfisher.co.uk/bookings.html",
+  "bokning": "booking",
+  "pris": "with an additional carcuterie board for a light lunch for a£70, for four the price"
+ },
+ "https://www.whitternfarms.co.uk or www.whiteheronestate.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tamarvalleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 490
+ },
+ "https://www.weststreetvineyard.co.uk": {
+  "status": "ok",
+  "ord": 170,
+  "provning": "wine tastings",
+  "utdrag": "age west street vineyard home shop wine weddings restaurant wine tastings contact us blog more... use tab to navigate through the men",
+  "provningssida": "https://www.weststreetvineyard.co.uk/events"
+ },
+ "https://www.tuffonhall.co.uk": {
+  "status": "ok",
+  "ord": 527,
+  "provning": "cellar door",
+  "utdrag": "uffon hall our wines weddings experiences accommodation the cellar door shop single wine bottles wine cases spirits accessories",
+  "provningssida": "https://tuffonhall.co.uk/cellar-door/"
+ },
+ "https://www.southcottvineyard.co.uk": {
+  "status": "ok",
+  "ord": 198
+ },
+ "https://www.woodchestervalleyvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 819,
+  "provning": "cellar door",
+  "utdrag": "w open! winter getaway vineyard stay offers cellar door now open 7 days a week 5% discount on 6+ bottles",
+  "provningssida": "https://www.woodchestervalleyvineyard.co.uk/pages/cellar-door-shop",
+  "bokning": "booking"
+ },
+ "https://www.uppertonvineyards.co.uk/": {
+  "status": "ok",
+  "ord": 437
+ },
+ "https://www.warehornevineyard.co.uk": {
+  "status": "ok",
+  "ord": 1374,
+  "provning": "wine tasting",
+  "utdrag": "what our customers say about us! \"exceptional wine tasting with my parents today. this is definitely the best british",
+  "provningssida": "https://www.warehornevineyard.co.uk/products/wine-tasting-experience-evening-at-hamstreet-village-hall",
+  "bokning": "booking"
+ },
+ "https://www.wildwoodvineyard.co.uk": {
+  "status": "ok",
+  "ord": 319,
+  "provning": "cellar door",
+  "utdrag": "sex cheese plate paired with our wines, buy direct from our cellar door and let the kids try out our nature trail, or have a wander",
+  "provningssida": "https://www.wildwoodvineyard.co.uk/book-online",
+  "bokning": "booking",
+  "pris": "team or diesel train. ​ ​ ​ tour and guided tasting £20 per person ​ ​"
+ },
+ "https://www.whitternfarms.co.uk/vineyards/": {
+  "status": "ok",
+  "ord": 673
+ },
+ "https://www.vrankenpommery.com/our-vineyard#hampshire": {
+  "status": "ok",
+  "ord": 282
+ },
+ "https://www.westwellwines.com": {
+  "status": "ok",
+  "ord": 2090,
+  "provning": "cellar door",
+  "utdrag": "s, wine shopping and dispatching new year’s orders. our cellar door will then be closed for a winter break, reopening on saturd",
+  "provningssida": "https://www.westwellwines.com/products/winter-winery-tour-wine-tasting"
+ },
+ "https://www.winklestone.co.uk/": {
+  "status": "ok",
+  "ord": 609
+ },
+ "https://www.whirlowhallfarm.org/": {
+  "status": "ok",
+  "ord": 6
+ },
+ "https://www.wykenvineyards.co.uk": {
+  "status": "ok",
+  "ord": 248
+ },
+ "https://www.woodvalleyvineyards.co.uk/": {
+  "status": "ok",
+  "ord": 1643,
+  "provning": "cellar door",
+  "utdrag": "how to find us stockists facebook instagram cellar door winter opening times: our cellar door is now closed"
+ },
+ "https://www.whinyardrocks.com": {
+  "status": "ok",
+  "ord": 883
+ },
+ "https://www.whitehallvineyard.co.uk/": {
+  "status": "ok",
+  "ord": 6590,
+  "provning": "wine tasting",
+  "utdrag": "ou like... (optional) marquee or tipi vineyard tour wine tasting live music camping stay at granary cottage stay at",
+  "bokning": "booking"
+ },
+ "https://www.woodfinewine.com/": {
+  "status": "ok",
+  "ord": 285,
+  "provning": "tasting",
+  "utdrag": "our wines tours & tasting events visit",
+  "provningssida": "https://www.woodfinewine.com/tours",
+  "pris": "pricing tickets are priced at £42pp including a food",
+  "bokning": "booking"
+ },
+ "https://www.wythallestate.co.uk": {
+  "status": "ok",
+  "ord": 1241,
+  "provning": "wine tasting",
+  "utdrag": "uvee 2022 recent awards tours & tasting tours & wine tasting events wine garden sundays dine in the vines",
+  "provningssida": "https://wythallestate.co.uk/vineyard.html",
+  "bokning": "booking",
+  "pris": "e wine. price vineyard tour and wine tasting a£25.00 pp book here"
+ },
+ "https://yorkshireheart.com": {
+  "status": "ok",
+  "ord": 1132,
+  "provning": "wine tasting",
+  "utdrag": "picnic tours & tastings vineyard tour & wine tasting cellar door wine tasting brewery tour & tasting",
+  "provningssida": "https://yorkshireheart.com/product/vineyard-tour-wine-tasting/",
+  "pris": "tours & tasting vineyard tour & wine tasting from £ 30.00 per person a£"
+ },
+ "https://www.wistonestate.com": {
+  "status": "ok",
+  "ord": 1381,
+  "provning": "winery tour",
+  "utdrag": "er weddings private bookings chalk the wiston winery tour & tasting explore our award wining tour find us our",
+  "provningssida": "https://www.wistonestate.com/product/gift-vouchers/",
+  "bokning": "booking",
+  "pris": "december magnum offer build your own case of 3 and save £45! gift vouch"
+ },
+ "https://www.winbirri.com/": {
+  "status": "ok",
+  "ord": 761,
+  "provning": "tasting",
+  "utdrag": "shop visit us tours and tasting cheese and wine pairing evening bacchus vertical tastin",
+  "provningssida": "https://www.winbirri.com/vineyard-tours/",
+  "pris": "ion available, please add a note to your order. the cost is £22.50 per person, these w",
+  "bokning": "booking"
+ },
+ "https://www.yotescourt.co.uk": {
+  "status": "ok",
+  "ord": 597,
+  "provning": "wine tastings",
+  "utdrag": "it wine barn & paddock lawn events vineyard tours and wine tastings garden tours corporate events winter visits clu",
+  "provningssida": "https://yotescourt.co.uk/vineyard-tours-and-wine-tastings/",
+  "pris": "family and dog friendly vineyard tour price £12pp duration approx",
+  "bokning": "book now"
+ },
+ "https://www.laverstokepark.co.uk/our-vineyard/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.polmassickvineyard.co.uk/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.threechoirs.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ }
+}

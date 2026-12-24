@@ -1,0 +1,242 @@
+{
+ "http://www.domainekox.lu/": {
+  "status": "ok",
+  "ord": 38
+ },
+ "http://www.desom.lu/": {
+  "status": "ok",
+  "ord": 603
+ },
+ "http://www.cavesstmartin.lu/": {
+  "status": "ok",
+  "ord": 488,
+  "provning": "visites et degustation",
+  "utdrag": "caves st martin - caves et vignobles a remich - visites et degustation"
+ },
+ "http://www.caves-sunnen.lu": {
+  "status": "ok",
+  "ord": 17
+ },
+ "http://www.duhrfreres.lu": {
+  "status": "ok",
+  "ord": 585,
+  "provning": "degustation",
+  "utdrag": "ns 2018 ouverture de la nouvelle salle de degustation et de la terrasse / lieu de fete (max. 40 pers.). 20"
+ },
+ "http://www.cavesries.lu": {
+  "status": "ok",
+  "ord": 249
+ },
+ "http://www.gloden.net": {
+  "status": "ok",
+  "ord": 397
+ },
+ "http://www.cavesberna.lu": {
+  "status": "ok",
+  "ord": 262,
+  "provning": "weinproben",
+  "utdrag": "nce l-5401 ahn t: +352760208 info@cavesberna.lu ​ weinproben nach vereinbarung bis maximal 12 personen. ©2026 by caves",
+  "bokning": "nach vereinbarung"
+ },
+ "http://www.chateau-de-schengen.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.haeremillen.lu": {
+  "status": "ok",
+  "ord": 763
+ },
+ "http://www.pavillonsaintmartin.lu/": {
+  "status": "ok",
+  "ord": 115
+ },
+ "http://www.domaine-ruppert.lu": {
+  "status": "ok",
+  "ord": 1445,
+  "provning": "weinproben",
+  "utdrag": "alentiny. glasweiser ausschank a la carte. kommentierte weinproben: 4 weine ihrer wahl 16€ / 6 weine ihrer wahl 22€ ne",
+  "bokning": "reservier",
+  "pris": "ab februar 2026 offene kellerfuhrungen mit weinprobe 29 € /person – wir entfu"
+ },
+ "http://www.levignoble.lu": {
+  "status": "ok",
+  "ord": 84
+ },
+ "http://www.kohll.lu": {
+  "status": "ok",
+  "ord": 194
+ },
+ "http://www.clos-des-rochers.com": {
+  "status": "ok",
+  "ord": 268
+ },
+ "http://www.cepdor.lu": {
+  "status": "ok",
+  "ord": 391
+ },
+ "http://www.krier-welbes.lu": {
+  "status": "ok",
+  "ord": 88
+ },
+ "http://www.legill.lu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://benoitclaude.lu/": {
+  "status": "ok",
+  "ord": 345
+ },
+ "https://biowenzer.wixsite.com/biowenzer": {
+  "status": "ok",
+  "ord": 195
+ },
+ "https://cavesrenebentz.lu/": {
+  "status": "ok",
+  "ord": 436,
+  "provning": "degustation de nos vins",
+  "utdrag": "waimoart au centre culturel machera a grevenmacher avec une degustation de nos vins et cremants. de 10 a 12 heures et de 15 a 21 heures.",
+  "provningssida": "https://cavesrenebentz.lu/evenements"
+ },
+ "http://www.alice-hartmann.lu": {
+  "status": "ok",
+  "ord": 244
+ },
+ "https://gales.lu/": {
+  "status": "ok",
+  "ord": 612
+ },
+ "https://krierfreres.lu/": {
+  "status": "ok",
+  "ord": 638
+ },
+ "http://www.pundel-hoffeld.lu": {
+  "status": "ok",
+  "ord": 189,
+  "provning": "degustation et vente",
+  "utdrag": "ne viticole pundel-hoffeld / caves pundel-err degustation et vente sur rendez-vous - ​ ​copyright © domaine viticole pund",
+  "bokning": "sur rendez-vous"
+ },
+ "https://www.bentz.lu/": {
+  "status": "ok",
+  "ord": 10
+ },
+ "https://www.baravin.lu/": {
+  "status": "ok",
+  "ord": 389,
+  "provningssida": "https://www.baravin.lu/degustations/",
+  "provning": "degustations",
+  "utdrag": "accueil sommelier et maison prestations degustations offres speciales la presse references contact aller au"
+ },
+ "https://www.bernard-massard.lu": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bernard-massard.lu/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.caves-kox.lu/": {
+  "status": "ok",
+  "ord": 360
+ },
+ "https://www.mathisbastian.lu/": {
+  "status": "ok",
+  "ord": 541,
+  "provning": "wine tasting",
+  "utdrag": "rds with a tasting. ⇒ corporate workshop with discovery & wine tasting, winemaker's aperitif or wine and cheese pairing room h",
+  "bokning": "reservation",
+  "pris": "tasting : \"entre bulles et vignes\" 1 cremant and 1 wine €15 incl. vat per perso"
+ },
+ "https://www.schumacher-knepper.lu/index.php/de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.mathes.lu": {
+  "status": "ok",
+  "ord": 351
+ },
+ "http://www.vinsmoselle.lu": {
+  "status": "ok",
+  "ord": 1403,
+  "provning": "degustations",
+  "utdrag": "urisme decouvrir la moselle luxembourgeoise visites & degustations location de salles mon panier",
+  "provningssida": "https://domainesvinsmoselle.lu/visites-degustations/",
+  "bokning": "reserver"
+ },
+ "http://www.vin-gloden.lu": {
+  "status": "ok",
+  "ord": 14
+ },
+ "https://www.visitmoselle.lu/": {
+  "status": "ok",
+  "ord": 472,
+  "provningssida": "https://www.visitmoselle.lu/wine-terroir/wine-hikes-tastings",
+  "provning": "wine tasting",
+  "utdrag": "ries of hikes through the moselles vineyards, complete with wine tasting at a local winegrower. on these trails – some of which have"
+ },
+ "http://www.winery-jeffkonsbruck.lu": {
+  "status": "ok",
+  "ord": 399,
+  "provning": "weinproben",
+  "utdrag": "top of page start shop winebar uber uns weinproben veranstaltungen partner search \"jederzeit ist w",
+  "provningssida": "https://www.winery-jeffkonsbruck.lu/about-7",
+  "pris": "5 glaser kleines probierglas wein/ cremant inkl. wasser 15 € p.p. ​ ​ jetzt"
+ },
+ "http://www.alyduhr.lu": {
+  "status": "ok",
+  "ord": 1091
+ },
+ "http://www.domaineschram.lu": {
+  "status": "ok",
+  "ord": 23
+ },
+ "https://domaine64.lu/": {
+  "status": "ok",
+  "ord": 661
+ },
+ "http://www.caves-leuck.lu": {
+  "status": "ok",
+  "ord": 338
+ },
+ "http://www.pundel-vinspurs.lu": {
+  "status": "ok",
+  "ord": 603,
+  "provning": "degustations",
+  "utdrag": "dez-vous, nous vous accueillons aussi avec plaisir pour des degustations de nos vins et cremants. vous pourrez les decouvrir dans",
+  "bokning": "sur rendez-vous"
+ },
+ "http://www.schumacher-lethal.lu": {
+  "status": "ok",
+  "ord": 510
+ },
+ "https://www.schmit-fohl.lu": {
+  "status": "ok",
+  "ord": 243,
+  "provningssida": "https://schmit-fohl.lu/fr/weekend-degustation-a-ahn/",
+  "provning": "degustation",
+  "utdrag": "evenements du 14/11/2026 au 15/11/2026 journees degustation les 14 et 15 novembre, nous vous accueillons dans nos cav"
+ },
+ "http://www.stronck-pinnel.lu": {
+  "status": "ok",
+  "ord": 486,
+  "provning": "degustation",
+  "utdrag": "et cremants. nous serons ravis de vous accueillir pour une degustation directement chez nous et... mehr lesen about vinotheque",
+  "provningssida": "https://www.stronck-pinnel.lu/journees-de-degustation-2025/"
+ },
+ "http://www.caves-schlink.lu": {
+  "status": "ok",
+  "ord": 77
+ },
+ "http://www.max-lahr.lu": {
+  "status": "ok",
+  "ord": 326
+ },
+ "http://www.kohll-reuland.lu": {
+  "status": "ok",
+  "ord": 201,
+  "provningssida": "http://www.kohll-reuland.lu/-Verkostung-Weinbar-3-?lang=de",
+  "provning": "weinprobe",
+  "utdrag": ") und vom 15. - 30. august 2026 (inklusive). verkostung | weinprobe auf anfrage ( mkohll@pt.lu , t: +352 26 74 77 72) sitzpl",
+  "bokning": "nach vereinbarung"
+ }
+}

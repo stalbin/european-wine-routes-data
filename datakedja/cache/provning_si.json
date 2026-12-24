@@ -1,0 +1,1195 @@
+{
+ "http://vino-jani.com/si/index.html": {
+  "status": "ok",
+  "ord": 95
+ },
+ "http://www.avin.si": {
+  "status": "ok",
+  "ord": 1005
+ },
+ "http://kmetija-cehovin.si": {
+  "status": "ok",
+  "ord": 185
+ },
+ "http://joannes.si/": {
+  "status": "ok",
+  "ord": 1083,
+  "provning": "degustacija",
+  "utdrag": "ljubezni, ki nas tako strastno povezuje. preberi vec degustacija vin rezerviraj 11. vinska kraljica slovenija, mari",
+  "provningssida": "http://joannes.si/degustacije/",
+  "bokning": "rezerv"
+ },
+ "http://lepavida.wine": {
+  "status": "ok",
+  "ord": 66,
+  "provning": "wine tasting",
+  "utdrag": "lepa vida wine tasting camper stop our wines handpicked wine boxes ai sommelier ab",
+  "provningssida": "https://lepavida.wine/wine-tasting",
+  "bokning": "book now"
+ },
+ "http://www.bregovi.si": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://vina-monvi.weebly.com": {
+  "status": "ok",
+  "ord": 33,
+  "provningssida": "https://vina-monvi.weebly.com/degustacija.html",
+  "provning": "degustacija",
+  "utdrag": "degustacija"
+ },
+ "http://www.constantini.si": {
+  "status": "ok",
+  "ord": 2
+ },
+ "http://turizem-toplak.si/": {
+  "status": "ok",
+  "ord": 226
+ },
+ "http://www.anima-wine.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.burjaestate.com": {
+  "status": "ok",
+  "ord": 2280
+ },
+ "http://tiliaestate.si": {
+  "status": "ok",
+  "ord": 29
+ },
+ "http://kmetija-kraljic.si": {
+  "status": "ok",
+  "ord": 303
+ },
+ "http://kmetijavalic.si": {
+  "status": "ok",
+  "ord": 703
+ },
+ "http://suklje.com/": {
+  "status": "ok",
+  "ord": 158
+ },
+ "http://www.cultus.si": {
+  "status": "ok",
+  "ord": 427,
+  "provning": "wine tasting",
+  "utdrag": "s wine tasting e",
+  "provningssida": "http://www.cultus.si/wine-tasting.html",
+  "bokning": "booking"
+ },
+ "http://www.doraerzelj.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bric-vino.si": {
+  "status": "ok",
+  "ord": 1479,
+  "provning": "degustacija",
+  "utdrag": "a a a \"audovite sobe, lep spa, odliaen zajtrk, super degustacija, izredno gostoljubje a¦ :)\" n nea3⁄4a booking.com a a a",
+  "provningssida": "https://www.bric-vino.si/obiscite-nas/degustacije",
+  "bokning": "rezerv"
+ },
+ "http://sanmartin-wines.com": {
+  "status": "ok",
+  "ord": 657,
+  "provning": "degustacije",
+  "utdrag": "tavni predel s celotno ponudbo nasih vin. termin in obseg degustacije lahko povsem prilagodimo vasim zeljam, tako da stopite z na",
+  "provningssida": "https://sanmartin-wines.com/kontakt",
+  "bokning": "rezerv"
+ },
+ "http://www.jeij.si": {
+  "status": "ok",
+  "ord": 887
+ },
+ "http://www.karlovcek.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://kmetija-cigoj.com": {
+  "status": "ok",
+  "ord": 313
+ },
+ "http://www.klinec.si": {
+  "status": "ok",
+  "ord": 1657
+ },
+ "http://www.klet-pirc.si": {
+  "status": "ok",
+  "ord": 6
+ },
+ "http://www.cebron.eu": {
+  "status": "ok",
+  "ord": 515
+ },
+ "http://www.jnk.si": {
+  "status": "ok",
+  "ord": 76
+ },
+ "http://www.kmetija-radikon.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.jeruzalempuklavec.si/": {
+  "status": "ok",
+  "ord": 200
+ },
+ "http://www.kmetija-fleisinger.si": {
+  "status": "ok",
+  "ord": 312
+ },
+ "http://www.koglot.si": {
+  "status": "ok",
+  "ord": 248,
+  "provningssida": "http://www.koglot.si/degustacije",
+  "provning": "degustacije",
+  "utdrag": "z nje ustvarjajo a3⁄4lahtno kapljico. degustacije potekajo po predhodnem dogovoru. za termin, ponudbo in skup",
+  "bokning": "rezerv"
+ },
+ "http://www.kmetija-tomazic.com": {
+  "status": "ok",
+  "ord": 392,
+  "provningssida": "https://www.kmetija-tomazic.com/ogled-vinske-kleti-in-degustacija/",
+  "provning": "degustacija",
+  "utdrag": "ogled vinske kleti in degustacija￼ | kmetija tomazic narocite si nasa vina na dom pog"
+ },
+ "http://www.kraska-kmetija.si/": {
+  "status": "ok",
+  "ord": 77
+ },
+ "http://www.batic.si": {
+  "status": "ok",
+  "ord": 246
+ },
+ "http://www.kmetija-ferjancic.si": {
+  "status": "ok",
+  "ord": 13
+ },
+ "http://www.jamsek1887wine.com": {
+  "status": "ok",
+  "ord": 774,
+  "provning": "wine tasting",
+  "utdrag": "p quality wine, get to know members of wine estates, join a wine tasting. — be one of our happy customers #vipava valley wine tastin",
+  "provningssida": "https://jamsek1887wine.com/products/Wine-tasting-Degustacija-p657494318",
+  "bokning": "reservation"
+ },
+ "http://www.guerila.si": {
+  "status": "ok",
+  "ord": 1772,
+  "provningssida": "https://guerila.si/estate/degustacija-vin/",
+  "provning": "degustacije",
+  "utdrag": "00€ rezervacije: za skupine in degustacije zunaj sezone (december – marec) je potrebna predhodna rezer",
+  "bokning": "rezerv"
+ },
+ "http://www.kmetija-fornazaric.com": {
+  "status": "ok",
+  "ord": 181
+ },
+ "http://www.malovscevo.si": {
+  "status": "ok",
+  "ord": 462
+ },
+ "http://www.miskawines.com": {
+  "status": "ok",
+  "ord": 28
+ },
+ "http://www.nafa.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kosovel.eu": {
+  "status": "ok",
+  "ord": 141
+ },
+ "http://www.posestvo-berce.si": {
+  "status": "ok",
+  "ord": 1362,
+  "provning": "degustazione di vini",
+  "utdrag": "e-mail* email a quale degustazione sei interessato? degustazione di vini pregiati degustazione di liquori degustazione di confetture",
+  "provningssida": "https://www.posestvo-berce.si/degustacije/",
+  "pris": "zevalno vinsko dozivetje z enologinjo stanko berce cena: 50 € na osebo trajanje:",
+  "bokning": "rezerv"
+ },
+ "http://www.pudvoi.si/": {
+  "status": "ok",
+  "ord": 214
+ },
+ "http://www.prikrcarju-osmica.si": {
+  "status": "ok",
+  "ord": 274
+ },
+ "http://www.soncniskol.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.steyer.si/index.php": {
+  "status": "ok",
+  "ord": 636
+ },
+ "http://www.mansus.si": {
+  "status": "ok",
+  "ord": 254,
+  "provningssida": "https://mansus.si/novice/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije"
+ },
+ "http://www.slavcek.si": {
+  "status": "ok",
+  "ord": 548
+ },
+ "http://www.tk-gregoric.si": {
+  "status": "ok",
+  "ord": 3
+ },
+ "http://www.vina-gjerkes.com": {
+  "status": "ok",
+  "ord": 79,
+  "provning": "degustacije",
+  "utdrag": "tehnoloa¡ko napredne kleti, ter spremljevalnih prostorov za degustacije. facebook \"va¡eakajte\" nas... ...",
+  "provningssida": "http://www.vina-gjerkes.com/Degustacije.html",
+  "bokning": "rezerv"
+ },
+ "http://pepswine.com/": {
+  "status": "ok",
+  "ord": 42
+ },
+ "http://www.stokelj.si": {
+  "status": "ok",
+  "ord": 2730
+ },
+ "http://www.dular.si": {
+  "status": "ok",
+  "ord": 203,
+  "provningssida": "https://dular.si/degustacija/",
+  "provning": "degustacija",
+  "utdrag": "degustacija - vina dular skip to content"
+ },
+ "http://www.vinacolja.si": {
+  "status": "ok",
+  "ord": 281
+ },
+ "http://www.lavrencic-estate.com": {
+  "status": "ok",
+  "ord": 322,
+  "provning": "wine tastings",
+  "utdrag": "bogotsche cru) visit us wine tastings & wine purchases / degustacije in nakup vina by appointme",
+  "provningssida": "https://lavrencic-estate.com/wp-content/uploads/2026/07/Lavrencic_estate_degustacije_nakup_vina-1.jpg",
+  "bokning": "by appointment"
+ },
+ "http://www.fervin.si": {
+  "status": "ok",
+  "ord": 791
+ },
+ "http://www.jogan.si": {
+  "status": "ok",
+  "ord": 418,
+  "provningssida": "https://jogan.si/degustacija/",
+  "provning": "degustacija",
+  "utdrag": "degustacija - jogan",
+  "bokning": "rezerv"
+ },
+ "http://www.vina-vidus.si": {
+  "status": "ok",
+  "ord": 22
+ },
+ "http://www.martincic.si/kjesmo.htm#kjesmo": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vinapoljsak.com": {
+  "status": "ok",
+  "ord": 367
+ },
+ "http://www.vino-kozinc.com": {
+  "status": "ok",
+  "ord": 459
+ },
+ "http://www.frelih.si": {
+  "status": "ok",
+  "ord": 540
+ },
+ "http://www.vinagustin.si": {
+  "status": "ok",
+  "ord": 446,
+  "provningssida": "https://vinagustin.si/en/degustacije",
+  "provning": "degustacije",
+  "utdrag": "degustacije | vina gustin"
+ },
+ "http://www.vinanusdorfer.si": {
+  "status": "ok",
+  "ord": 376,
+  "provning": "degustacije",
+  "utdrag": "hrama, s pokusino vin. sprejmemo do 25 oseb. o ponudba vina degustacije copyright ©2024, vina nusdorfer. all rights reserved. stran",
+  "provningssida": "https://www.vinanusdorfer.si/degustacije"
+ },
+ "http://www.koron-wine.si": {
+  "status": "ok",
+  "ord": 567,
+  "provning": "degustacija",
+  "utdrag": "degustacijo je vkljucen voden ogled vinske kleti in vodena degustacija vin v kamniti degustacijski sobi. rezerviraj",
+  "provningssida": "https://koron-wine.si/degustacije/",
+  "pris": "lama,panceta,sir) in domaci kruh. cas trajanja 1,5h , cena 25€/osebo degustacija 2",
+  "bokning": "rezerv"
+ },
+ "http://www.mlecnik.eu": {
+  "status": "ok",
+  "ord": 7
+ },
+ "http://www.vinapovh.com": {
+  "status": "ok",
+  "ord": 398
+ },
+ "http://www.rikot.si": {
+  "status": "ok",
+  "ord": 460
+ },
+ "http://www.zlati-gric.si/": {
+  "status": "ok",
+  "ord": 1744,
+  "provning": "degustacije",
+  "utdrag": "nasa vina degustacije in ogledi rezervirajte svoje prenocisce golf gostilna",
+  "provningssida": "https://zlatigric.si/si#tours",
+  "bokning": "rezerv"
+ },
+ "http://www.svetlik-wine.com": {
+  "status": "ok",
+  "ord": 81,
+  "provningssida": "https://svetlik-wine.com/degustacije-in-nasa-vina/",
+  "provning": "degustacije",
+  "utdrag": "svetlik wine | degustacije in nasa vina"
+ },
+ "https://bjana.si/": {
+  "status": "ok",
+  "ord": 486,
+  "provning": "degustacija",
+  "utdrag": "egustacijo sobota ob 11:00 in ob 15:00 (ogled dveh kleti in degustacija s prigrizkom) zakljucene skupine za rezervacijo prostora na",
+  "provningssida": "https://bjana.si/degustacije",
+  "bokning": "rezerv"
+ },
+ "https://albiana.si/": {
+  "status": "ok",
+  "ord": 19
+ },
+ "http://www.vinabencina.si": {
+  "status": "ok",
+  "ord": 557,
+  "provning": "degustacije",
+  "utdrag": "la, laski rizling, modri pino, bencinovo rdece, cabernet... degustacije za skupine do 50 ljudi. zazelena je predhodna najava. dom"
+ },
+ "https://ducalwines.com/": {
+  "status": "ok",
+  "ord": 847
+ },
+ "http://www.wintura.si": {
+  "status": "ok",
+  "ord": 316,
+  "provningssida": "https://www.wintura.si/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije – wintura"
+ },
+ "https://doppler.si/sl": {
+  "status": "ok",
+  "ord": 346
+ },
+ "https://foxylejla.wixsite.com/vino-horn": {
+  "status": "ok",
+  "ord": 287
+ },
+ "https://herbersteinova-klet.si/": {
+  "status": "ok",
+  "ord": 774,
+  "provning": "degustacije",
+  "utdrag": "j vsake kapljice. rezerviraj herbersteinova klet obisk in degustacije med neokrnjeno naravo in vinogradi vas pricakuje nasa klet",
+  "provningssida": "https://herbersteinova-klet.si/degustacije/",
+  "bokning": "rezerv"
+ },
+ "https://dveri-pax.si/": {
+  "status": "ok",
+  "ord": 573,
+  "provning": "degustacija",
+  "utdrag": "restavracija spletna prodaja vinoteka jareninski dvor degustacija vin kontakt darilni boni",
+  "bokning": "rezerv"
+ },
+ "https://familijaestate.si/": {
+  "status": "ok",
+  "ord": 256
+ },
+ "http://www.vinomarc.si": {
+  "status": "ok",
+  "ord": 29
+ },
+ "https://malecnik.si/vinarstvo-in-vinotoc-mak/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vino-petric.com": {
+  "status": "ok",
+  "ord": 168,
+  "provning": "wine tasting",
+  "utdrag": "toggle navigation home about us wines wine tasting boutique rooms & apartments contact my account",
+  "provningssida": "https://vino-petric.com/en/wine-tasting",
+  "pris": "the vipava valley. classic wine tasting · 5 wines 25 € / person enqui"
+ },
+ "http://www.zajc.si": {
+  "status": "ok",
+  "ord": 415
+ },
+ "https://pecaric.com/": {
+  "status": "ok",
+  "ord": 499,
+  "provningssida": "https://pecaric.com/degustacije/",
+  "provning": "degustacija",
+  "utdrag": "borom. dozivite belo krajino tudi preko nase vinske zgodbe! degustacija opis cena na osebo botricija 5 vin koncamo z botricijo – i"
+ },
+ "http://www.vinskakletvidmar.si": {
+  "status": "ok",
+  "ord": 149
+ },
+ "https://butul.net/kontakt/": {
+  "status": "ok",
+  "ord": 445,
+  "provningssida": "https://butul.net/kategorija-izdelka/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "pite zase ali kot darilni bon. termin se dogovori naknadno. degustacije izvajamo za najmanj 4 osebe; pozimi sprejmemo najvec 15 ose"
+ },
+ "http://www.vinakrapez.si": {
+  "status": "ok",
+  "ord": 817,
+  "provningssida": "https://vinakrapez.si/degustacija-vin-vipavska-dolina",
+  "provning": "degustacije",
+  "utdrag": "grizkih boste odkrivali raznolikost okusov vipavske doline. degustacije potekajo po predhodnem dogovoru. rezervirajte degustacijo",
+  "bokning": "rezerv"
+ },
+ "https://pleter.si": {
+  "status": "ok",
+  "ord": 492
+ },
+ "https://radgonske-gorice.si/": {
+  "status": "ok",
+  "ord": 1271,
+  "provning": "degustacije",
+  "utdrag": "vabljeni degustacije raziscite svet radgonskih penin in razvajajte",
+  "provningssida": "https://radgonske-gorice.si/degustacije/",
+  "bokning": "rezerv"
+ },
+ "https://hisapeninfrangez.si/": {
+  "status": "ok",
+  "ord": 850,
+  "provning": "degustacija",
+  "utdrag": "aga kontakt navigacija domaca stran trgovina degustacija hisa penin nasa penina kosarica",
+  "provningssida": "https://hisapeninfrangez.si/degustacija-penin-frangez/"
+ },
+ "https://svino.si/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://hlebec-kog.com/": {
+  "status": "ok",
+  "ord": 611
+ },
+ "http://www.zarova.si/": {
+  "status": "ok",
+  "ord": 53
+ },
+ "http://www.hisa-vina-cuk.si": {
+  "status": "ok",
+  "ord": 1511
+ },
+ "https://maro-wine.com/": {
+  "status": "ok",
+  "ord": 2356
+ },
+ "http://www.vinalisjak.si": {
+  "status": "ok",
+  "ord": 1168
+ },
+ "https://vina-kerin.si/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "https://turizempungracic.si/": {
+  "status": "ok",
+  "ord": 2357
+ },
+ "https://vina-rouna.si/": {
+  "status": "ok",
+  "ord": 1024
+ },
+ "https://turizembreznik.si/kontakt/": {
+  "status": "ok",
+  "ord": 9
+ },
+ "https://vinabordon.si/": {
+  "status": "ok",
+  "ord": 722
+ },
+ "https://vinakodele.si": {
+  "status": "ok",
+  "ord": 1495
+ },
+ "https://vinarstvosostaric.si/": {
+  "status": "ok",
+  "ord": 17
+ },
+ "https://vina-krampac.si/": {
+  "status": "ok",
+  "ord": 163
+ },
+ "https://lovrec.com/": {
+  "status": "ok",
+  "ord": 912
+ },
+ "http://www.agroromana.si/vinarstvo/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://strancar.si": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://vino-gaube.si/sl/": {
+  "status": "ok",
+  "ord": 170
+ },
+ "https://vinasturm.si/": {
+  "status": "ok",
+  "ord": 208
+ },
+ "http://www.vinasvetimartin.si": {
+  "status": "ok",
+  "ord": 424,
+  "provningssida": "https://vinasvetimartin.si/degustacije-sveti-martin/",
+  "provning": "degustacije",
+  "utdrag": "degustacije - vina sveti martin"
+ },
+ "https://vinovracko.si/": {
+  "status": "ok",
+  "ord": 202
+ },
+ "https://sibon.si/": {
+  "status": "ok",
+  "ord": 1253,
+  "provningssida": "https://sibon.si/vinska-degustacija-zidanica-malek/",
+  "provning": "degustacija",
+  "utdrag": "i okolice team building jeruzalem kontakt rezerviraj vinska degustacija – zidanica malek vinska degustacija – zidanica malek vins",
+  "bokning": "rezerv"
+ },
+ "https://turizemjures.si/": {
+  "status": "ok",
+  "ord": 779
+ },
+ "https://vino-leber.si/": {
+  "status": "ok",
+  "ord": 161
+ },
+ "https://turizempuhan.si/": {
+  "status": "ok",
+  "ord": 546,
+  "provningssida": "https://turizempuhan.si/vinske-degustacije/",
+  "provning": "degustacije",
+  "utdrag": "vinske degustacije – turisticna kmetija puhan",
+  "bokning": "rezerv"
+ },
+ "https://www.buntovi.si": {
+  "status": "ok",
+  "ord": 182
+ },
+ "https://vinokrajnc.com/": {
+  "status": "ok",
+  "ord": 507,
+  "provningssida": "https://vinokrajnc.com/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije – vino krajnc",
+  "bokning": "rezerv"
+ },
+ "https://visit-prlekija.eu/enoteka-ljutomer": {
+  "status": "ok",
+  "ord": 301
+ },
+ "https://visitravnopolje.si/ponudnik/kmetija-golob/": {
+  "status": "ok",
+  "ord": 353
+ },
+ "https://vinabric.si": {
+  "status": "ok",
+  "ord": 347,
+  "provning": "degustacije",
+  "utdrag": "domov vinska klet nasa vina degustacije poroke darilni program kontakt domov",
+  "provningssida": "https://vinabric.com/degustacije/"
+ },
+ "https://www.countess-emiliana.com/": {
+  "status": "ok",
+  "ord": 43
+ },
+ "https://semiskapenina.si/sl/page/8": {
+  "status": "ok",
+  "ord": 402,
+  "provningssida": "https://semiskapenina.si/sl/reservation",
+  "provning": "degustacije",
+  "utdrag": "o peninah ponudba blog galerija degustacije kontakt sl en prij",
+  "bokning": "rezerv"
+ },
+ "https://vino-kuster.com/": {
+  "status": "ok",
+  "ord": 406,
+  "provning": "tasting",
+  "utdrag": "res poezija. kapo dol!\" - al \"we had an amazing tasting and visit. the wine is fantastic! if you want to visit a wi"
+ },
+ "https://valdhuber.si/": {
+  "status": "ok",
+  "ord": 347,
+  "provningssida": "https://valdhuber.si/vino/#degustacije",
+  "provning": "degustacije",
+  "utdrag": "vino sveza vina jamertal vina rdeca vina penine degustacije druzina kulinarika apartmaji svecina kontakt"
+ },
+ "https://www.colnar.si/": {
+  "status": "ok",
+  "ord": 365,
+  "provning": "degustacija",
+  "utdrag": "en nasa zgodba vina vinogradi degustacija vinoteka colnar 1747 spozn",
+  "provningssida": "https://www.colnar.si/degustacija/",
+  "bokning": "rezerv"
+ },
+ "https://www.domacija-furlan.si": {
+  "status": "ok",
+  "ord": 194
+ },
+ "http://www.wipach.si": {
+  "status": "ok",
+  "ord": 21
+ },
+ "https://patricksimcic.si/": {
+  "status": "ok",
+  "ord": 822,
+  "provning": "wine tasting",
+  "utdrag": "x preveri, ali je izvorni vir ocene google. we went for a wine tasting with the two of us at patrick's vineyard. the wines were ex",
+  "provningssida": "https://patricksimcic.si/degustacije/",
+  "pris": "vodena degustacija 4 jeziki sl · en · it · hr cena na osebo 25 € / osebo sest vin z",
+  "bokning": "rezerv"
+ },
+ "https://www.facebook.com/HisaVinaGrabnar/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/JARKOVICgadovapec/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Klet-Guli%C4%8D-700363543414113/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Vina-%C5%A0kof-Skof-Wines-2024213184477549/?__tn__=%2Cd%2CP-R&eid=ARBmC_1UuciKNE86pTA1ngZk1CajnToF-1Xk3pg9OyD4TMRbShEWi1COfSq3O9m6DI4Ljnk32WQCA4lw": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/Vinarstvo-Kerin-560813617336025/": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/VinoKrampac": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/p/Vinogradni%C5%A1tvo-Lipovec-100057301966540": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/petelinrogelja": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/profile.php?id=100057106193621": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinarstvobabic/?fref=ts": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vino.kugler": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinogradnistvo.smej/about/?_rdr": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/vinojarc/?locale=sl_SI": {
+  "status": "andras"
+ },
+ "https://www.debaguer.si": {
+  "status": "ok",
+  "ord": 472,
+  "provningssida": "https://www.debaguer.si/degustacije",
+  "provning": "degustacije",
+  "utdrag": "sm@klet-brda.si . dodatne informacije degustacije z ogledom kleti de baguer samo ob predhodni najavi za skupi"
+ },
+ "https://www.ferdinand.si": {
+  "status": "ok",
+  "ord": 390
+ },
+ "https://www.domaine-slapsak.com/sl/": {
+  "status": "ok",
+  "ord": 285
+ },
+ "https://vinogorjup.com/": {
+  "status": "ok",
+  "ord": 621,
+  "provningssida": "https://vinogorjup.com/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "priznanja cenik novice kontakt preplet okusov in tradicije degustacije prirejamo v degustacijski sobi za 35 oseb, po zelji gostov",
+  "bokning": "rezerv"
+ },
+ "https://www.freser.si/": {
+  "status": "ok",
+  "ord": 472,
+  "provning": "degustacije",
+  "utdrag": "vin nas lahko obiscete vsak dan od ponedeljka do sobote, za degustacije pa vas vabimo, da predhodno rezervirate termin prihoda.",
+  "provningssida": "https://www.freser.si/ponudba/degustacije",
+  "bokning": "rezerv"
+ },
+ "https://www.edisimcic.si": {
+  "status": "ok",
+  "ord": 48,
+  "provning": "degustacije",
+  "utdrag": "cetki regija klet vinogradi art & wine vina degustacije wine stay press objave kontakt open menu prodaj",
+  "provningssida": "https://edisimcic.si/degustacije/",
+  "pris": "den ogled vinske kleti in prigrizke ob vinu. cena na osebo: 35 eur cena vkljucuje ddv"
+ },
+ "https://www.cotova-klet.si": {
+  "status": "ok",
+  "ord": 9
+ },
+ "https://www.herga.si/": {
+  "status": "ok",
+  "ord": 713,
+  "provningssida": "https://www.herga.si/herga-experience",
+  "provning": "wine tasting",
+  "utdrag": "rd view was pure magic. the estate has a soul, and lenart’s wine tasting was unforgettable! great place to relax and enjoy.\" neil us",
+  "bokning": "rezerv"
+ },
+ "https://www.dompenine.si/": {
+  "status": "ok",
+  "ord": 745,
+  "provningssida": "https://www.dompenine.si/ponudba/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "domov ponudba degustacije degustacije"
+ },
+ "https://www.carga.si": {
+  "status": "ok",
+  "ord": 268
+ },
+ "https://stateravino.com/": {
+  "status": "ok",
+  "ord": 2247
+ },
+ "https://www.benedetic.si": {
+  "status": "ok",
+  "ord": 590
+ },
+ "https://www.hlade.si/": {
+  "status": "ok",
+  "ord": 182
+ },
+ "https://www.domacijabizjak.si": {
+  "status": "ok",
+  "ord": 504
+ },
+ "https://www.cotar.si": {
+  "status": "ok",
+  "ord": 88
+ },
+ "https://www.hadik.si": {
+  "status": "ok",
+  "ord": 272
+ },
+ "https://www.kogl.net/si/domov": {
+  "status": "ok",
+  "ord": 62
+ },
+ "https://www.mavric.si": {
+  "status": "ok",
+  "ord": 140
+ },
+ "https://www.marof.eu/": {
+  "status": "ok",
+  "ord": 4
+ },
+ "https://www.kmetija-mahnic.si": {
+  "status": "ok",
+  "ord": 2277
+ },
+ "https://vinol.si/ponudniki/matej-kralj/": {
+  "status": "ok",
+  "ord": 304,
+  "provningssida": "https://vinol.si/iskanje-ponudnikov-degustacije/",
+  "provning": "degustacije",
+  "utdrag": "iskanje ponudnikov: degustacije - vinol"
+ },
+ "https://www.mulit.si": {
+  "status": "ok",
+  "ord": 31
+ },
+ "https://www.osmica.biz": {
+  "status": "ok",
+  "ord": 530
+ },
+ "https://www.kletmetlika.si/": {
+  "status": "ok",
+  "ord": 849,
+  "provningssida": "https://kletmetlika.si/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "jka do sobote po predhodni rezervaciji. ogled kleti brez degustacije je 4 € na osebo. v ceni je vkljucen ddv. posamezna cena deg",
+  "bokning": "rezerv"
+ },
+ "https://www.nakoncuvasi.si/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://rejavino.com": {
+  "status": "ok",
+  "ord": 390,
+  "provning": "wine tasting",
+  "utdrag": "home about us our wines wine tasting language slovenscina",
+  "provningssida": "https://rejavino.com/wine-tasting/",
+  "pris": "tasting 5 wine samples small platter of cold cuts 25€ per person this ty",
+  "bokning": "booking"
+ },
+ "https://www.ovinu.si/vino/2316": {
+  "status": "sparrad"
+ },
+ "https://www.medot-wines.com": {
+  "status": "ok",
+  "ord": 380
+ },
+ "https://www.petelin-durcik.si": {
+  "status": "ok",
+  "ord": 598
+ },
+ "https://www.persolja.com": {
+  "status": "ok",
+  "ord": 638,
+  "provning": "degustacije",
+  "utdrag": "iscu je dovolj prostora za avtobus. rezervacija degustacije ali srecanja n a s a p r e m i",
+  "provningssida": "https://www.persolja.com/sl/kontakt/",
+  "bokning": "rezerv"
+ },
+ "https://www.passero.si/": {
+  "status": "ok",
+  "ord": 915
+ },
+ "https://www.movia.si": {
+  "status": "ok",
+  "ord": 229,
+  "provning": "degustacije",
+  "utdrag": "vina druzina vinoteka zivljenje degustacije kozarci zgodbe info",
+  "provningssida": "https://movia.si/sl/degustacije",
+  "bokning": "rezerv"
+ },
+ "https://www.ostrouska-pelicon.com": {
+  "status": "ok",
+  "ord": 74
+ },
+ "https://www.pullus.si/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.posestvo-pintar.si": {
+  "status": "ok",
+  "ord": 304,
+  "provningssida": "https://www.posestvo-pintar.si/dozivetja/briski-dan#head",
+  "provning": "degustacije",
+  "utdrag": "osestvu pintar dozivite... vinski sprehodi in degustacije nepozabne izkusnje prireditve znamenitosti v blizini"
+ },
+ "https://www.rokawinery.com/": {
+  "status": "ok",
+  "ord": 138,
+  "provningssida": "https://www.rokawinery.com/tastings",
+  "provning": "tasting room",
+  "utdrag": "winery \"you'll receive a warm welcome at roka winery. their tasting room is a great place to hang out. whiling away hours on their b",
+  "bokning": "by appointment"
+ },
+ "https://www.rondic.si/": {
+  "status": "ok",
+  "ord": 425,
+  "provning": "wine tasting",
+  "utdrag": "soba enjoy your private culinary experience book now! wine tasting klet enjoy your private culinary experience book now! wine",
+  "provningssida": "https://www.rondic.si/en/wine-tasting/",
+  "bokning": "reservation"
+ },
+ "https://www.kabaj.si": {
+  "status": "ok",
+  "ord": 193
+ },
+ "https://www.dobuje.com": {
+  "status": "ok",
+  "ord": 316
+ },
+ "https://www.princicdamjan.com/": {
+  "status": "ok",
+  "ord": 96
+ },
+ "https://www.plateis.wine/": {
+  "status": "ok",
+  "ord": 578
+ },
+ "https://www.atelier-kramar.si": {
+  "status": "ok",
+  "ord": 256
+ },
+ "https://www.kobalwines.si/domov/": {
+  "status": "ok",
+  "ord": 663,
+  "provningssida": "https://www.kobalwines.si/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije – kobal wines"
+ },
+ "https://www.scurek.wine": {
+  "status": "ok",
+  "ord": 331
+ },
+ "https://www.santei.si": {
+  "status": "ok",
+  "ord": 1690,
+  "provning": "wine tasting",
+  "utdrag": "santei wine tasting place"
+ },
+ "https://www.sirkwine.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.princic.si": {
+  "status": "ok",
+  "ord": 3006
+ },
+ "https://www.meumwinery.si/": {
+  "status": "ok",
+  "ord": 604
+ },
+ "https://www.td-kamnica.si/vinotoc-jost/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.smodis.eu/": {
+  "status": "ok",
+  "ord": 229
+ },
+ "https://www.stekar.si": {
+  "status": "ok",
+  "ord": 1062,
+  "provning": "degustacija",
+  "utdrag": "rvacije za minimalno 2 noaitvi. rezerviraj degustacija in ogled kleti klasiana degustacija penea",
+  "bokning": "rezerv"
+ },
+ "https://www.santomas.si": {
+  "status": "ok",
+  "ord": 526,
+  "provning": "degustacije",
+  "utdrag": "o nas vinska klet degustacije ponudba vin apartmaji poroke oljarna dosezk",
+  "provningssida": "https://santomas.si/vinska-klet/#degustacije"
+ },
+ "https://www.tk-skerlj.si": {
+  "status": "ok",
+  "ord": 187
+ },
+ "https://www.turisticna-kmetija-dervaric.com/": {
+  "status": "ok",
+  "ord": 174
+ },
+ "https://www.spacapan.si": {
+  "status": "ok",
+  "ord": 473,
+  "provningssida": "https://www.spacapan.si/mirotova-klet/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "rezervacije zelis recept meseca? degustacije vina, salame in kraski",
+  "bokning": "rezerv",
+  "pris": "gustacija vina, suhih mesnin, sira, zganic in kisa cena: 37,00 €/osebo v degustaci"
+ },
+ "https://www.vina-blazic.si/": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://www.vina-kerin.com/": {
+  "status": "ok",
+  "ord": 332,
+  "provningssida": "https://www.vina-kerin.com/degustacije.html",
+  "provning": "degustacije",
+  "utdrag": "degustacije - vina kerin"
+ },
+ "https://www.vina-kuncic.hr/": {
+  "status": "ok",
+  "ord": 551
+ },
+ "https://www.vina-serbinek.si/en/wine-from-the-heart/": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://www.turizemtompa.si/": {
+  "status": "ok",
+  "ord": 1527,
+  "provning": "degustacija",
+  "utdrag": "v dolinici pod nami. 14.00 popoldne kolo, pohod po goricah, degustacija v obokani kleti. 19.15 zlata ura kozarec sipona, ko se sonc"
+ },
+ "https://www.rencel.si": {
+  "status": "ok",
+  "ord": 284,
+  "provning": "degustacije",
+  "utdrag": "ec pri josku rencelu degustacije, ki jo pripravi josko rencel, clovek ne pozabi do konca svo"
+ },
+ "https://www.pika-nogavice.si": {
+  "status": "ok",
+  "ord": 1016
+ },
+ "https://www.vinakovacic.si/": {
+  "status": "ok",
+  "ord": 514
+ },
+ "https://www.sirca-kodric.si": {
+  "status": "ok",
+  "ord": 1203
+ },
+ "https://www.vinakoper.si": {
+  "status": "ok",
+  "ord": 781,
+  "provningssida": "https://www.vinakoper.si/sl/obiscite-nas/ogledi-in-degustacije/",
+  "provning": "degustacije",
+  "utdrag": "ino nasih vin, ki so na voljo na dveh sodobnih vinomatih. degustacije v vinskem butiku so na voljo ob nakupu kuponcka na blagajni",
+  "bokning": "rezerv"
+ },
+ "https://www.vina-sosolic.com": {
+  "status": "ok",
+  "ord": 189
+ },
+ "https://www.vinaprus.si/": {
+  "status": "ok",
+  "ord": 567,
+  "provningssida": "https://www.vinaprus.si/sl/ogled-vinske-kleti-in-vodene-degustacije",
+  "provning": "degustacija",
+  "utdrag": "t in vse prostore v novi vinski kleti. nato sledi vodena degustacija vrhunskih vin ob belokranjski pogaci in narezku ali le ob p"
+ },
+ "https://www.perinova-kmetija.si": {
+  "status": "ok",
+  "ord": 239,
+  "provningssida": "https://perinova-kmetija.si/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije borut 2026-01-14t13:40:59+01:00 degustacije in dozivetja za degustacije, ogled kleti, ter dozivetja je",
+  "bokning": "rezerv"
+ },
+ "https://www.vinaskabar.si": {
+  "status": "ok",
+  "ord": 57
+ },
+ "https://www.vinastoka.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.pulec.com": {
+  "status": "ok",
+  "ord": 1334,
+  "provning": "degustacije",
+  "utdrag": "domov vina klet degustacije kontakt email phone facebook domov"
+ },
+ "https://www.malnaric.si/": {
+  "status": "ok",
+  "ord": 271,
+  "provningssida": "https://www.malnaric.si/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "degustacije | malnaric"
+ },
+ "https://www.tourism-leban.eu": {
+  "status": "ok",
+  "ord": 423
+ },
+ "https://www.vino-kelenc.com/": {
+  "status": "ok",
+  "ord": 1474,
+  "provningssida": "https://www.vino-kelenc.com/degustacije",
+  "provning": "degustacije",
+  "utdrag": "eli kaj novega. za vas smo pripravili pet razlicnih menijev degustacije: sommelier cena 9€/osebo hitra pokusnja vina brez narezka d",
+  "pris": "ripravili pet razlicnih menijev degustacije: sommelier cena 9€/osebo hitra pokusnj"
+ },
+ "https://www.vinasanabor.si": {
+  "status": "ok",
+  "ord": 149
+ },
+ "https://www.sibauvino.si": {
+  "status": "ok",
+  "ord": 100
+ },
+ "https://www.vino-sibav.si": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vrabci.si": {
+  "status": "ok",
+  "ord": 208,
+  "provning": "degustacije",
+  "utdrag": "kar delamo.a -nona rezerviraj termin degustacije prepusti se esenci krasa v objemu pristne domaanosti.",
+  "bokning": "rezerv"
+ },
+ "https://www.vinamastnak.com/": {
+  "status": "ok",
+  "ord": 370
+ },
+ "https://www.klet-krsko.si/degustacije-in-ogledi": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.vinafabjan.si": {
+  "status": "ok",
+  "ord": 471,
+  "provningssida": "https://www.vinafabjan.si/degustacija-nagrajenih-vin/",
+  "provning": "degustacija",
+  "utdrag": "degustacija vin in penin – vina fabjan"
+ },
+ "https://www.vinorebula.si": {
+  "status": "ok",
+  "ord": 370,
+  "provningssida": "https://vinorebula.si/degustacije/",
+  "provning": "degustacije",
+  "utdrag": "kraskega vinogradnika. degustacije so na voljo za manjse in srednje skupine. za termin degusta",
+  "bokning": "rezerv"
+ },
+ "https://www.sanctum.si/": {
+  "status": "ok",
+  "ord": 182,
+  "provningssida": "https://www.sanctum.si/dogodki/",
+  "provning": "degustacija",
+  "utdrag": "elavne dni vnaprej. po predhodni najavi mozen tudi ogled in degustacija/praznovanje za vecje skupine. cena razbitega kozraca je 10",
+  "pris": "ija/praznovanje za vecje skupine. cena razbitega kozraca je 10 €. vsaka degustacija"
+ },
+ "https://www.zalatel.si": {
+  "status": "ok",
+  "ord": 119,
+  "provning": "degustacije",
+  "utdrag": "e novice kontakt domov nasa zgodba zgodovina vinogradi vina degustacije novice kontakt zalatel · brda na cistem. doma v brdih.",
+  "provningssida": "https://zalatel.si/degustacije/",
+  "bokning": "rezerv"
+ },
+ "https://www.vinarakar.si/": {
+  "status": "ok",
+  "ord": 298,
+  "provningssida": "https://vinarakar.si/testimonial/",
+  "provning": "degustacije",
+  "utdrag": "degustacije – vina rakar",
+  "bokning": "reservation"
+ },
+ "https://www.vinaronk.si": {
+  "status": "ok",
+  "ord": 630,
+  "provning": "tasting",
+  "utdrag": "about us terroir wines tasting contact book tasting slo",
+  "bokning": "booking"
+ },
+ "https://www.janzevina.si/": {
+  "status": "ok",
+  "ord": 376
+ },
+ "https://www.verusvino.com/index.php": {
+  "status": "ok",
+  "ord": 304
+ },
+ "https://www.vinskakletorel.com": {
+  "status": "ok",
+  "ord": 574,
+  "provning": "wine tasting",
+  "utdrag": "als at the vino slovenija wine assessment. we offer guided wine tasting (also available in english and italian) for groups of up"
+ },
+ "https://www.valentincic-turizem.si": {
+  "status": "ok",
+  "ord": 470
+ },
+ "https://www.rozengrunt.si/": {
+  "status": "fel",
+  "fel": "SSLError"
+ }
+}

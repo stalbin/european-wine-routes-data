@@ -1,0 +1,1091 @@
+{
+ "http://www.ktimaroussos.gr": {
+  "status": "ok",
+  "ord": 1513,
+  "provning": "γευσιγνωσια",
+  "utdrag": "επισκεψιμο χωρο με θεα τους αμπελωνες στον οποιο παρεχεται γευσιγνωσια καθ’ ολη τη διαρκεια του ετους. gallery discove"
+ },
+ "http://danaonwines.gr/": {
+  "status": "ok",
+  "ord": 144
+ },
+ "http://www.meteorowinery.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.mercouri.gr/": {
+  "status": "ok",
+  "ord": 58
+ },
+ "http://www.mediterrawines.gr/": {
+  "status": "ok",
+  "ord": 768
+ },
+ "http://www.clauss.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domaine-lazaridi.gr/": {
+  "status": "ok",
+  "ord": 16
+ },
+ "http://www.avantisestate.gr/": {
+  "status": "ok",
+  "ord": 127,
+  "provning": "wine tasting",
+  "utdrag": "latest news harvest 2018 visits touring wine tasting avantis estate the winery",
+  "provningssida": "https://www.avantiswines.gr/el/content/οινοτουρισμοσ"
+ },
+ "http://www.chateau-lazaridi.com/": {
+  "status": "ok",
+  "ord": 546
+ },
+ "http://malvasiawines.gr": {
+  "status": "ok",
+  "ord": 511,
+  "provning": "γευσιγνωσια",
+  "utdrag": "ξεναγηση/γευσιγνωσια",
+  "provningssida": "https://www.monemvasiawinery.gr/tour-tasting/",
+  "bokning": "κρατησ"
+ },
+ "http://troupiswinery.gr": {
+  "status": "ok",
+  "ord": 669,
+  "provningssida": "https://www.troupiswinery.gr/xenagisi/#geusignosia",
+  "provning": "γευσιγνωσια",
+  "utdrag": "τορια οινοποιηση αμπελοτοπια οινοι ξεναγηση γευσιγνωσια εικονικη περιηγηση ο τοπος μας τα νεα μας αντιπ"
+ },
+ "http://www.ktimamilea.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://nemeawines.gr": {
+  "status": "ok",
+  "ord": 704
+ },
+ "http://tanouris.gr": {
+  "status": "ok",
+  "ord": 69
+ },
+ "http://hatzidakiswines.gr": {
+  "status": "ok",
+  "ord": 455
+ },
+ "http://www.minoswines.gr": {
+  "status": "ok",
+  "ord": 28
+ },
+ "https://alpha-estate.com/arxiki": {
+  "status": "ok",
+  "ord": 749
+ },
+ "http://www.zeyki.gr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://anoskeli.gr/": {
+  "status": "ok",
+  "ord": 764,
+  "provning": "tasting",
+  "utdrag": "ision brand production philosophy our estate tasting packages what's new e-shop our products contact",
+  "provningssida": "https://anoskeli.gr/tasting-packages",
+  "bokning": "reservation",
+  "pris": "the signature tasting duration: 90 minutes | price: €18.00/ person embark on"
+ },
+ "http://www.portocarraswines.gr/": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "https://afytaiongaia.weebly.com/": {
+  "status": "ok",
+  "ord": 344
+ },
+ "https://artemiskaramolegos-winery.com/": {
+  "status": "ok",
+  "ord": 852,
+  "provning": "tasting room",
+  "utdrag": "ection fine selection single vineyards view all tasting room wine tour wine tasting food & wine pairing ar",
+  "provningssida": "https://www.artemiskaramolegos-winery.com/en/tasting-room/",
+  "bokning": "book now"
+ },
+ "https://ambelonas-corfu.gr/": {
+  "status": "ok",
+  "ord": 655,
+  "provning": "wine tasting",
+  "utdrag": "on-sat: 12:00 - 15:00 sunday: closed reserve shared wine tasting mon-sat: 12:00 reserve shared cooking classes mon:",
+  "bokning": "reservation"
+ },
+ "https://bairaktariswines.gr/": {
+  "status": "ok",
+  "ord": 387
+ },
+ "http://www.ktimakatsarou.gr/": {
+  "status": "ok",
+  "ord": 942
+ },
+ "https://boutari.gr": {
+  "status": "ok",
+  "ord": 620
+ },
+ "https://cair.gr/": {
+  "status": "ok",
+  "ord": 701
+ },
+ "http://www.mywines.gr/": {
+  "status": "ok",
+  "ord": 163
+ },
+ "http://www.rira.gr/": {
+  "status": "ok",
+  "ord": 455
+ },
+ "http://www.ktimafoundi.gr/": {
+  "status": "ok",
+  "ord": 276
+ },
+ "https://cp-domaine.gr/": {
+  "status": "ok",
+  "ord": 72
+ },
+ "https://chatzivaritis.gr/": {
+  "status": "ok",
+  "ord": 438
+ },
+ "https://cecropswines.gr": {
+  "status": "ok",
+  "ord": 46
+ },
+ "https://ariousios.gr/": {
+  "status": "ok",
+  "ord": 601,
+  "provning": "γευσιγνωσιες",
+  "utdrag": "στις εγκαταστασεις διοργανωνονται δρασεις οινοτουρισμου και γευσιγνωσιες των κρασιων μας (κατοπιν συννενοησης). η επισκεψη στο οιν"
+ },
+ "https://dourakiswinery.gr": {
+  "status": "ok",
+  "ord": 870,
+  "provning": "wine tasting",
+  "utdrag": "wine tasting in chania crete - dourakis winery",
+  "provningssida": "https://dourakiswinery.gr/book-tour-winetasting-iconic-winery-chania-crete/",
+  "bokning": "by appointment",
+  "pris": "16,00 € per person"
+ },
+ "https://douroswinery.gr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://dougos.gr/": {
+  "status": "ok",
+  "ord": 11
+ },
+ "https://davarisestate.com": {
+  "status": "ok",
+  "ord": 224
+ },
+ "http://www.ktima-pavlidis.gr/": {
+  "status": "ok",
+  "ord": 276
+ },
+ "http://www.oenopswines.gr/": {
+  "status": "ok",
+  "ord": 653
+ },
+ "https://gaia-wines.gr/": {
+  "status": "ok",
+  "ord": 7766
+ },
+ "https://garaliswinery.gr/": {
+  "status": "ok",
+  "ord": 384,
+  "provning": "γευσιγνωσιες",
+  "utdrag": "οινοτουρισμος επισκεψεις γευσιγνωσιες & περιηγησεις στον λημνιακο αμπελωνα και στο οινοποιειο μας"
+ },
+ "https://afianeswines.gr/": {
+  "status": "ok",
+  "ord": 1162
+ },
+ "https://globoswinery.gr/": {
+  "status": "ok",
+  "ord": 1473
+ },
+ "https://arvanitidis-estate.gr/": {
+  "status": "ok",
+  "ord": 381,
+  "provning": "tasting",
+  "utdrag": "n askos, thessaloniki. 12/03/2026 wine & cheese tasting at the thessaloniki nautical club! on thursday, march 12,",
+  "provningssida": "https://arvanitidis-estate.gr/en/news/Wine-Cheese-Tasting-at-the-Thessaloniki-Nautical-Club.34/"
+ },
+ "https://bibliachora.gr/": {
+  "status": "ok",
+  "ord": 579
+ },
+ "https://etaireia.aua.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wineart.gr/": {
+  "status": "ok",
+  "ord": 510
+ },
+ "https://armathos.gr/": {
+  "status": "ok",
+  "ord": 198
+ },
+ "https://karavitakiswines.com/": {
+  "status": "ok",
+  "ord": 298,
+  "provning": "wine tasting",
+  "utdrag": "chania wine tours - premium wine tasting | karavitakis winery"
+ },
+ "https://emery.gr/": {
+  "status": "ok",
+  "ord": 446,
+  "provning": "wine tasting",
+  "utdrag": "reation a journey of fine wine tasting, explore our labels view our wines"
+ },
+ "https://kiryianni.gr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://ampeloeis.gr/": {
+  "status": "ok",
+  "ord": 931
+ },
+ "https://gentilini.gr/": {
+  "status": "ok",
+  "ord": 220
+ },
+ "https://hatziemmanouil.gr/": {
+  "status": "ok",
+  "ord": 400,
+  "provning": "wine tasting",
+  "utdrag": "as hosted individual, group, and organized tours, including wine tasting in the tasting area, guided tours of the facilities and vin",
+  "bokning": "by appointment"
+ },
+ "https://filiagi.com/": {
+  "status": "ok",
+  "ord": 751
+ },
+ "http://www.ktima-pantou.gr/": {
+  "status": "ok",
+  "ord": 367
+ },
+ "https://kourtiswinery.com/": {
+  "status": "ok",
+  "ord": 194
+ },
+ "https://kounakiwines.gr/": {
+  "status": "ok",
+  "ord": 383,
+  "provning": "wine tasting",
+  "utdrag": "winery rhodes - wine tasting - kounaki wines",
+  "provningssida": "https://kounakiwines.gr/wine-tasting-booking-rhodes/",
+  "bokning": "booking",
+  "pris": "selection wine of the week 17 wines · premium collection · €20 / person our premiu"
+ },
+ "https://karsanikos.gr/": {
+  "status": "ok",
+  "ord": 312,
+  "provning": "tasting",
+  "utdrag": "epilogus tasting & tours karsanikos winery is open to the public in order to"
+ },
+ "https://halkia.wine": {
+  "status": "ok",
+  "ord": 939,
+  "provning": "tasting",
+  "utdrag": "n for you! contact us today to book your unforgettable wine-tasting experience. while we do accept walk-ins, we highly recommen",
+  "bokning": "reservation"
+ },
+ "https://grammenosfamily-wines.com/": {
+  "status": "ok",
+  "ord": 620,
+  "provning": "wine tasting",
+  "utdrag": "the summer atmosphere. incredibly good choice for a summer wine tasting. hilda b. μια οικογενειακη επιχειρηση που παρ"
+ },
+ "https://ktima-iatridi.gr/": {
+  "status": "ok",
+  "ord": 96
+ },
+ "https://ktimamanolaki.gr": {
+  "status": "ok",
+  "ord": 433
+ },
+ "https://jimawinery.com/": {
+  "status": "ok",
+  "ord": 37
+ },
+ "https://kamarawinery.com/": {
+  "status": "ok",
+  "ord": 803
+ },
+ "https://ktimarapti.gr/": {
+  "status": "ok",
+  "ord": 218,
+  "provning": "γευσιγνωσιας",
+  "utdrag": "ριστε τον κοσμο του κρασιου μεσα απο μια ξεχωριστη εμπειρια γευσιγνωσιας. προγραμματιστε επισκεψη συλλογη προβολη ολων"
+ },
+ "https://diofili.gr/": {
+  "status": "ok",
+  "ord": 861
+ },
+ "https://koutsoumpakis.gr/": {
+  "status": "ok",
+  "ord": 260
+ },
+ "https://ktimatatsis.gr/": {
+  "status": "ok",
+  "ord": 162
+ },
+ "https://kokotosestate.gr": {
+  "status": "ok",
+  "ord": 123,
+  "provning": "γευσιγνωσια",
+  "utdrag": "ο “μεγαλος” περιπατος τα κρασια μας επισκεψη γευσιγνωσια δραστηριοτητες διακρισεις εκπαιδευτικα young",
+  "provningssida": "https://kokotosestate.gr/winetasting/",
+  "bokning": "κρατησ",
+  "pris": "ξεναγηση & γευσιγνωσια 3 κρασιων κοστος: 20€ ανα ατομο διαρκεια"
+ },
+ "https://lacovino.gr/?lang=en": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://lafazanis.gr/": {
+  "status": "ok",
+  "ord": 435
+ },
+ "https://ktimapapoutsi.gr/": {
+  "status": "ok",
+  "ord": 178
+ },
+ "https://evinoswines.gr": {
+  "status": "ok",
+  "ord": 118
+ },
+ "http://www.babatzim.gr/": {
+  "status": "ok",
+  "ord": 899
+ },
+ "https://lykoswines.gr/": {
+  "status": "ok",
+  "ord": 81
+ },
+ "https://maggel.gr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://ktimapapathanasiou.gr/": {
+  "status": "ok",
+  "ord": 97
+ },
+ "https://liepouriswines.gr": {
+  "status": "ok",
+  "ord": 6
+ },
+ "https://manolesakis.gr/xenagiseis/": {
+  "status": "ok",
+  "ord": 604,
+  "provning": "γευσιγνωσιες",
+  "utdrag": "ημα μανωλεσακη κρατηση καθημερινα σας προσφερουμε γευσιγνωσιες και ξεναγησεις κατοπιν ραντεβου, το οποιο μπορειτε να κλεισ",
+  "bokning": "κρατησ"
+ },
+ "https://nestorwines.gr/": {
+  "status": "ok",
+  "ord": 771
+ },
+ "https://domaine-migas.gr/": {
+  "status": "ok",
+  "ord": 743,
+  "provningssida": "https://domaine-migas.gr/experiences/tasting-room/",
+  "provning": "γευσιγνωσιας",
+  "utdrag": "αιθουσα γευσιγνωσιας – domaine d. migas",
+  "bokning": "κρατησ"
+ },
+ "https://agrovision-dk.gr/": {
+  "status": "ok",
+  "ord": 257
+ },
+ "https://ktima-livadioti.gr/": {
+  "status": "ok",
+  "ord": 308
+ },
+ "https://oenogenesis.gr": {
+  "status": "ok",
+  "ord": 818,
+  "provningssida": "https://oenogenesis.gr/geeusignosies/",
+  "provning": "γευσιγνωσιες",
+  "utdrag": "γευσιγνωσιες – oenogenesis.gr"
+ },
+ "https://liakouwinery.gr/": {
+  "status": "ok",
+  "ord": 350,
+  "provning": "wine tasting",
+  "utdrag": "kou about us location visit us wine list contact us private wine tasting experience-meteora home winery liakou a",
+  "provningssida": "https://liakouwinery.gr/private-wine-tasting-experience/"
+ },
+ "https://oinos-mina.webnode.gr": {
+  "status": "ok",
+  "ord": 296
+ },
+ "https://palivos.gr/": {
+  "status": "ok",
+  "ord": 771
+ },
+ "https://panagiotopouloswines.com": {
+  "status": "ok",
+  "ord": 508
+ },
+ "https://oenop.gr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://oinosgrigoriadi.gr/": {
+  "status": "ok",
+  "ord": 773
+ },
+ "https://patoinos.ch/": {
+  "status": "ok",
+  "ord": 448
+ },
+ "https://ktimaspiropoulos.com": {
+  "status": "ok",
+  "ord": 111
+ },
+ "https://nisyroswines.com/": {
+  "status": "ok",
+  "ord": 555,
+  "provning": "tastings",
+  "utdrag": "can, but we're often out in the vineyard... visits & tastings by appointment we welcome curious visitors. we prefer r",
+  "bokning": "by appointment"
+ },
+ "https://manaliswinery.gr/": {
+  "status": "ok",
+  "ord": 770,
+  "provning": "γευσιγνωσια",
+  "utdrag": "15 οκτωβριου, απο τις 18:00 εως αργα το βραδυ, προσφεροντας γευσιγνωσια στις βεραντες με φοντο ενα απο τα ομορφοτερα ηλιοβασιλεματα"
+ },
+ "https://pontiglio.gr": {
+  "status": "ok",
+  "ord": 690,
+  "provning": "tasting",
+  "utdrag": "ook at the winemaking process, a visit to our cellar, and a tasting of our wines paired with light local snacks. set within the"
+ },
+ "https://klonaswinery.gr/": {
+  "status": "ok",
+  "ord": 135
+ },
+ "https://polychroswinery.gr/": {
+  "status": "ok",
+  "ord": 535
+ },
+ "https://ktimatapostoli.gr/": {
+  "status": "ok",
+  "ord": 391
+ },
+ "https://olenosestate.gr/": {
+  "status": "ok",
+  "ord": 291
+ },
+ "https://kostakiwinery.gr/": {
+  "status": "ok",
+  "ord": 323
+ },
+ "https://papagiannakos.gr": {
+  "status": "ok",
+  "ord": 261
+ },
+ "https://stilianouwines.gr/": {
+  "status": "ok",
+  "ord": 1575
+ },
+ "https://limnoswines.gr/": {
+  "status": "ok",
+  "ord": 1000
+ },
+ "https://titakis.gr/": {
+  "status": "ok",
+  "ord": 415,
+  "provning": "winery tour",
+  "utdrag": "α συλλογη τιτακη συλλογη sixteria συλλογη μηλιαρακη fabrika winery tour & tastings εταιρικα δωρα επικοινωνια αρχικη m p 2026-04-2",
+  "provningssida": "https://titakis.gr/fabrika-experience/#about",
+  "bokning": "κρατησ"
+ },
+ "https://vakakiswines.gr/": {
+  "status": "ok",
+  "ord": 589
+ },
+ "https://vaptistiswinery.com/": {
+  "status": "ok",
+  "ord": 703
+ },
+ "https://vassilioudomaine.gr": {
+  "status": "ok",
+  "ord": 3843
+ },
+ "https://pyrgospetreza.gr": {
+  "status": "ok",
+  "ord": 693
+ },
+ "https://vegoritis.com/": {
+  "status": "ok",
+  "ord": 1281
+ },
+ "https://venetsanoswinery.com/": {
+  "status": "ok",
+  "ord": 473,
+  "provning": "wine tasting",
+  "utdrag": "or $195 and above shop now the winery wine tasting visit the first industrial winery on the island and",
+  "bokning": "book now"
+ },
+ "https://ktimagrampsa.gr/": {
+  "status": "ok",
+  "ord": 540,
+  "provning": "wine tasting",
+  "utdrag": "white wines rose wines red wines wine orders wine tasting wine tasting packages avli premium grampsas aged",
+  "provningssida": "https://ktimagrampsa.gr/en-wine-tasting",
+  "bokning": "book now",
+  "pris": "tasting wine tasting premium € 29 per person"
+ },
+ "https://www.achaiaclauss.gr": {
+  "status": "ok",
+  "ord": 176
+ },
+ "https://saintannawinery.gr/": {
+  "status": "ok",
+  "ord": 267
+ },
+ "https://sokoswines.gr": {
+  "status": "ok",
+  "ord": 673
+ },
+ "https://tarazas.gr/": {
+  "status": "ok",
+  "ord": 973,
+  "provning": "degustation",
+  "utdrag": "incroyable ! nous avons ete tres bien recu, la visite et la degustation sont tout simplement incroyable ! allez y sans hesiter, tou"
+ },
+ "https://sarriswinery.com/": {
+  "status": "ok",
+  "ord": 357,
+  "provning": "wine tasting",
+  "utdrag": "the authentic spirit and wild elegance of our island. wine tasting enjoy our wine tasting experience. learn all ab",
+  "provningssida": "https://sarriswinery.com/wine-tasting-kefalonia/wine-tasting-experience/",
+  "bokning": "reservation",
+  "pris": "wine tasting options “from vine to glass experience” – 35€ / person availabl"
+ },
+ "https://panagiotouwinery.gr": {
+  "status": "ok",
+  "ord": 689
+ },
+ "https://methymnaeos.com/": {
+  "status": "ok",
+  "ord": 380,
+  "provning": "winery tours",
+  "utdrag": "orange red white history dealers webstores winery tours contact since 1",
+  "provningssida": "https://methymnaeos.com/winery-tours/"
+ },
+ "https://www.anagennisiwines.gr": {
+  "status": "ok",
+  "ord": 747
+ },
+ "https://www.argatia.gr/": {
+  "status": "ok",
+  "ord": 184
+ },
+ "https://porfyrousa.gr/": {
+  "status": "ok",
+  "ord": 1732
+ },
+ "https://www.barafakaswinery.gr/": {
+  "status": "ok",
+  "ord": 476,
+  "provning": "γευσιγνωσια",
+  "utdrag": "εξυπηρετηση πελατων διαθεση επισκεψη ξεναγηση – γευσιγνωσια σεμιναρια events χαρτης copyrig",
+  "provningssida": "https://www.barafakaswinery.gr/episkepsi/xenagisi-geysignosia/"
+ },
+ "https://www.biziosestate.gr": {
+  "status": "ok",
+  "ord": 279
+ },
+ "https://petrawine.gr/": {
+  "status": "ok",
+  "ord": 488
+ },
+ "https://www.boutari.gr/": {
+  "status": "ok",
+  "ord": 620
+ },
+ "https://www.canavaroussos.gr/": {
+  "status": "ok",
+  "ord": 27
+ },
+ "https://www.cavino.gr/": {
+  "status": "ok",
+  "ord": 389
+ },
+ "https://vatistaswinery.com/": {
+  "status": "ok",
+  "ord": 662
+ },
+ "https://www.argyriouwinery.gr/": {
+  "status": "ok",
+  "ord": 223
+ },
+ "https://www.dalamara.gr/": {
+  "status": "ok",
+  "ord": 60
+ },
+ "https://www.chrisohoou.com/": {
+  "status": "sparrad"
+ },
+ "https://www.domainedereskos.gr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.domaineflorian.com": {
+  "status": "ok",
+  "ord": 978,
+  "provning": "tasting",
+  "utdrag": "uzia, picked on the same day and pressed together. book a tasting enjoy responsibly. coming up at the estate no event",
+  "provningssida": "https://domaineflorian.com/book?category=wine_tasting",
+  "bokning": "booking"
+ },
+ "https://www.estatetheodorakakos.gr/": {
+  "status": "ok",
+  "ord": 289
+ },
+ "https://www.f-iero.gr/": {
+  "status": "ok",
+  "ord": 3124
+ },
+ "https://www.facebook.com/Dasakliswinery/": {
+  "status": "andras"
+ },
+ "https://www.bassiswines.gr": {
+  "status": "ok",
+  "ord": 304
+ },
+ "https://www.gavalaswines.gr/": {
+  "status": "ok",
+  "ord": 180,
+  "provning": "wine tasting",
+  "utdrag": "s awards wines white wines rose wines red wines sweet wines wine tasting news gallery contact a tradition of three centuries family",
+  "provningssida": "https://www.gavalaswines.gr/wine-tasting",
+  "bokning": "book now"
+ },
+ "https://www.chrysoloras.gr/": {
+  "status": "ok",
+  "ord": 131
+ },
+ "https://www.gerovassiliou.gr/": {
+  "status": "ok",
+  "ord": 198
+ },
+ "https://www.giannikoswinery.com": {
+  "status": "ok",
+  "ord": 164
+ },
+ "https://www.bosinakis.gr/": {
+  "status": "ok",
+  "ord": 26
+ },
+ "https://www.allagiannis.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ikarianwine.gr/": {
+  "status": "ok",
+  "ord": 621,
+  "provning": "tasting",
+  "utdrag": "ests and visitors. we take pride in our cooking lessons and tasting activities, but we also offer our guests the chance to part"
+ },
+ "https://www.karanika.com/": {
+  "status": "ok",
+  "ord": 479
+ },
+ "https://www.karanikolaswines.gr/": {
+  "status": "ok",
+  "ord": 348
+ },
+ "https://sclavoswines.gr/": {
+  "status": "ok",
+  "ord": 232,
+  "provningssida": "https://sclavoswines.gr/el/oinopoieio-kefalonia-krasia-kefalonia-geusignosia",
+  "provning": "γευσιγνωσια",
+  "utdrag": "ικα με εμας τα προιοντα μας γευσιγνωσια φωτογραφιες βιντεο",
+  "pris": "ροζε • 1 ερυθρο • πλατο αλλαντικων με τοπικα προιοντα 16€ ανα ατομο 2."
+ },
+ "https://petrakopouloswines.gr/": {
+  "status": "ok",
+  "ord": 111
+ },
+ "https://www.hatzimichalis.com/": {
+  "status": "ok",
+  "ord": 364
+ },
+ "https://www.geowines.gr": {
+  "status": "ok",
+  "ord": 2
+ },
+ "https://www.angelou-wines.gr": {
+  "status": "ok",
+  "ord": 240
+ },
+ "https://www.barafakaswinery.gr": {
+  "status": "ok",
+  "ord": 476,
+  "provning": "γευσιγνωσια",
+  "utdrag": "εξυπηρετηση πελατων διαθεση επισκεψη ξεναγηση – γευσιγνωσια σεμιναρια events χαρτης copyrig",
+  "provningssida": "https://www.barafakaswinery.gr/episkepsi/xenagisi-geysignosia/"
+ },
+ "https://www.kellari.gr": {
+  "status": "ok",
+  "ord": 250
+ },
+ "https://www.koutsodimos.com/": {
+  "status": "ok",
+  "ord": 421
+ },
+ "https://www.ktimakelesidi.gr/el/index.htm": {
+  "status": "ok",
+  "ord": 233
+ },
+ "https://www.kikones.gr/": {
+  "status": "ok",
+  "ord": 35
+ },
+ "https://www.fragouwines.gr": {
+  "status": "ok",
+  "ord": 87
+ },
+ "https://www.ktimakrani.gr/": {
+  "status": "ok",
+  "ord": 253
+ },
+ "https://www.katogiaveroff.gr/": {
+  "status": "ok",
+  "ord": 354
+ },
+ "https://ktimagouma.gr/": {
+  "status": "ok",
+  "ord": 575,
+  "provning": "wine tasting",
+  "utdrag": "premium wine wine orders buy & taste location wine tasting blog contact welcome about about us",
+  "provningssida": "https://ktimagouma.gr/en-wine-tasting",
+  "bokning": "by appointment",
+  "pris": "the wine tasting lasts for approximately 90 minutes. price: 40 € / person"
+ },
+ "https://www.acheonwinery.gr/": {
+  "status": "ok",
+  "ord": 375
+ },
+ "https://www.lyrarakis.com/": {
+  "status": "ok",
+  "ord": 85,
+  "provning": "tastings",
+  "utdrag": "contact production & offices tastings & events alagni heraklion crete 70100 gr",
+  "provningssida": "https://www.lyrarakis.com/en/home#"
+ },
+ "https://www.konstantarawines.com/": {
+  "status": "ok",
+  "ord": 327
+ },
+ "https://www.lafkiotis.gr": {
+  "status": "ok",
+  "ord": 58
+ },
+ "https://www.domaine-michaelidi.gr/": {
+  "status": "ok",
+  "ord": 203
+ },
+ "https://www.ktimagofa.gr": {
+  "status": "ok",
+  "ord": 74
+ },
+ "https://www.kechris.gr": {
+  "status": "ok",
+  "ord": 190
+ },
+ "https://www.moraitiswines.gr/": {
+  "status": "ok",
+  "ord": 206
+ },
+ "https://ktimazande.gr/": {
+  "status": "ok",
+  "ord": 1196
+ },
+ "https://vourvoukeli.gr/": {
+  "status": "ok",
+  "ord": 755
+ },
+ "https://www.limnosorganicwines.gr/": {
+  "status": "ok",
+  "ord": 788,
+  "provningssida": "https://www.limnosorganicwines.gr/el/wine-analysis-3/wine-tasting",
+  "provning": "γευσιγνωσια",
+  "utdrag": ", βιολογικο κρασι λημνου, κρασι βιολογικης γεωργιας λιμνος, γευσιγνωσια κρασιου λημνος, δοκιμη κρασιων λημνος, επισκεψιμα οινοποιει",
+  "bokning": "κρατησ"
+ },
+ "https://www.ktimavoyatzi.gr/": {
+  "status": "ok",
+  "ord": 154
+ },
+ "https://www.latourmelas.com/": {
+  "status": "ok",
+  "ord": 77
+ },
+ "https://www.musesestate.com/": {
+  "status": "ok",
+  "ord": 70
+ },
+ "https://www.monemvasiawinery.gr/": {
+  "status": "ok",
+  "ord": 511,
+  "provning": "γευσιγνωσια",
+  "utdrag": "ξεναγηση/γευσιγνωσια",
+  "provningssida": "https://www.monemvasiawinery.gr/tour-tasting/",
+  "bokning": "κρατησ"
+ },
+ "https://www.mikroktimatitos.com/": {
+  "status": "ok",
+  "ord": 319
+ },
+ "https://www.papaioannouwines.gr/index.php/en/": {
+  "status": "ok",
+  "ord": 51
+ },
+ "https://www.papantonis.gr/": {
+  "status": "ok",
+  "ord": 471
+ },
+ "https://www.parparoussis.com/": {
+  "status": "ok",
+  "ord": 495
+ },
+ "https://www.paterianakis.gr/": {
+  "status": "ok",
+  "ord": 659
+ },
+ "https://www.nikolaouestate.gr": {
+  "status": "ok",
+  "ord": 5
+ },
+ "https://ktimakontovraki.gr/": {
+  "status": "ok",
+  "ord": 119,
+  "provningssida": "https://ktimakontovraki.gr/wine-tasting/",
+  "provning": "γευσιγνωσιας",
+  "utdrag": "οινογευσια στην αιθουσα γευσιγνωσιας που βρισκεται μεσα στους αμπελωνες, οι επισκεπτες μας μπορο"
+ },
+ "https://www.rouvaliswinery.gr/en/": {
+  "status": "ok",
+  "ord": 154
+ },
+ "https://www.mykonosvioma.com/": {
+  "status": "ok",
+  "ord": 304,
+  "provning": "wine tasting",
+  "utdrag": "visiting our farm traditional meze & wine tasting guided bicycle tours"
+ },
+ "https://www.markouvineyards.gr": {
+  "status": "ok",
+  "ord": 816
+ },
+ "https://www.sabanis.gr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.samoswine.gr/": {
+  "status": "ok",
+  "ord": 1878
+ },
+ "https://www.nikolakopoulos.com.gr": {
+  "status": "ok",
+  "ord": 425
+ },
+ "https://www.anhydrouswinery.com/": {
+  "status": "ok",
+  "ord": 487,
+  "provning": "cellar door",
+  "utdrag": "must do & must see anhydrous cellar door ξεναγηση καλωσοριζουμε τους",
+  "provningssida": "https://www.anhydrouswinery.com/oinopoieio-avantis-cellar-door/",
+  "bokning": "book now"
+ },
+ "https://www.sigalas-wine.com/": {
+  "status": "ok",
+  "ord": 885,
+  "provning": "wine tasting",
+  "utdrag": "r of the vineyard. any visit requires advance booking. wine tasting experience book your visit",
+  "bokning": "booking"
+ },
+ "https://www.silvawines.gr/": {
+  "status": "ok",
+  "ord": 471,
+  "provningssida": "https://www.silvawines.gr/el/xenagiseis-geysignosia-amp-wine-tips",
+  "provning": "γευσιγνωσια",
+  "utdrag": "ογες των πακετων ειναι με συνοδεια τυριου και παξιμαδιου. η γευσιγνωσια αφορα 50ml κρασιου για καθε δοκιμη. αργιες θα ειμαστε κλεισ",
+  "bokning": "κρατησ"
+ },
+ "https://www.skouras.gr/": {
+  "status": "ok",
+  "ord": 377
+ },
+ "https://www.strofiliawines.gr/en": {
+  "status": "ok",
+  "ord": 687,
+  "provning": "tastings",
+  "utdrag": "m different terroirs in attica and in peloponnese. we offer tastings and guided tours every day upon reservation. anavyssos wine",
+  "bokning": "reservation"
+ },
+ "https://www.nemeionestate.gr": {
+  "status": "ok",
+  "ord": 3843
+ },
+ "https://www.santorwines.gr/": {
+  "status": "ok",
+  "ord": 233
+ },
+ "https://www.tetramythoswines.com/en/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.patistis-wines.gr/": {
+  "status": "ok",
+  "ord": 8
+ },
+ "https://www.oinopoieio-melidou.gr/": {
+  "status": "ok",
+  "ord": 508
+ },
+ "https://www.t-oinos.gr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.moraitis-winery.gr": {
+  "status": "ok",
+  "ord": 238
+ },
+ "https://www.roxanematsaestate.com": {
+  "status": "ok",
+  "ord": 415,
+  "provning": "wine tasting",
+  "utdrag": "wine tasting and activities",
+  "provningssida": "https://www.roxanematsaestate.com/products/wine-tasting-1",
+  "pris": "€45,00 eur re"
+ },
+ "https://www.haritatosvineyard.com/": {
+  "status": "ok",
+  "ord": 442
+ },
+ "https://www.thymiopoulosvineyards.gr/": {
+  "status": "ok",
+  "ord": 28
+ },
+ "https://www.mylonas-wines.gr": {
+  "status": "ok",
+  "ord": 350,
+  "provning": "tasting",
+  "utdrag": "distribution media center contact book a tasting english ii»i»i·i1⁄2i1ioi¬ vine",
+  "provningssida": "https://www.mylonas-wines.gr/en/contact/book-a-tasting/",
+  "bokning": "booking"
+ },
+ "https://www.vriniotiswinery.gr/": {
+  "status": "ok",
+  "ord": 357
+ },
+ "https://www.zacharias.com.gr/": {
+  "status": "ok",
+  "ord": 27
+ },
+ "https://www.semeliestate.gr": {
+  "status": "ok",
+  "ord": 67
+ },
+ "https://www.tselepos.gr": {
+  "status": "ok",
+  "ord": 481
+ },
+ "https://zoinos.gr/": {
+  "status": "ok",
+  "ord": 14
+ },
+ "https://zoumberakis.gr/de/": {
+  "status": "ok",
+  "ord": 89,
+  "provning": "wine tasting",
+  "utdrag": "rch dio exporte - ziele teilnahme an ausstellungen produkte wine tasting weine selected rezepte neuigkeiten kontakt",
+  "provningssida": "https://zoumberakis.gr/de/weinverkostung"
+ },
+ "https://www.montofoliwineestate.com/": {
+  "status": "ok",
+  "ord": 2346,
+  "provning": "wine tasting",
+  "utdrag": "the historic red villa pool villa amfithea villa belvedere wine tasting events estate the vineyard the cellar the gardens the surro",
+  "provningssida": "https://www.montofoliwineestate.com/wine-tasting/",
+  "pris": "perfect match to our desset wine! duration: 11⁄2 hours. 30€ per person. y"
+ },
+ "https://www.tzikaswinery.gr/": {
+  "status": "ok",
+  "ord": 251
+ },
+ "https://www.orealios.gr/": {
+  "status": "ok",
+  "ord": 544,
+  "provning": "γευσιγνωσια",
+  "utdrag": "μας. επισκεψεις & γευσιγνωσια εκδηλωσεις",
+  "provningssida": "https://www.orealios.gr/visit-us/"
+ },
+ "https://www.sellaswinery.gr": {
+  "status": "ok",
+  "ord": 9
+ },
+ "https://www.theotoky.gr/": {
+  "status": "ok",
+  "ord": 298,
+  "provning": "wine tasting",
+  "utdrag": "in can) 20,00€ the estate location accommodation events wine tasting gallery press / news press contact us"
+ },
+ "https://zinideos.gr/": {
+  "status": "ok",
+  "ord": 341,
+  "provning": "γευσιγνωσιας",
+  "utdrag": "νωνια en gr κρατηση γευσιγνωσιας κρατηση γευσιγνωσιας",
+  "provningssida": "https://zinideos.gr/book-a-tasting",
+  "bokning": "κρατησ"
+ },
+ "https://www.tirnavoswinery.gr/": {
+  "status": "ok",
+  "ord": 2726
+ },
+ "https://www.voiwines.gr/": {
+  "status": "ok",
+  "ord": 23
+ },
+ "https://www.tsantali.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.kostantakiswinery.com/": {
+  "status": "ok",
+  "ord": 444
+ },
+ "https://www.tsouriswinery.gr": {
+  "status": "ok",
+  "ord": 921
+ },
+ "https://www.taralasestate.com": {
+  "status": "ok",
+  "ord": 1912
+ },
+ "https://www.repanis.gr": {
+  "status": "ok",
+  "ord": 868
+ },
+ "https://zafeirakis.gr/": {
+  "status": "ok",
+  "ord": 37
+ },
+ "https://www.louridis.gr/": {
+  "status": "ok",
+  "ord": 415
+ }
+}

@@ -1,0 +1,731 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:12:02Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4058390509,
+  "lat": 41.9695086,
+  "lon": 26.0224263,
+  "tags": {
+    "name": "Кастра Рубра (Castra Rubra)",
+    "tourism": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4058398816,
+  "lat": 41.9670700,
+  "lon": 26.0234265,
+  "tags": {
+    "name": "Телиш (Telish)",
+    "tourism": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4058399915,
+  "lat": 41.9249732,
+  "lon": 25.9201044,
+  "tags": {
+    "name": "Братанови",
+    "name:en": "Bratanov",
+    "tourism": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4934047231,
+  "lat": 41.4462823,
+  "lon": 23.3603816,
+  "tags": {
+    "craft": "winery",
+    "description": "Quality wines",
+    "name": "Orbelus Organic winery",
+    "website": "https://www.orbelus.bg/en/"
+  }
+},
+{
+  "type": "node",
+  "id": 5439207085,
+  "lat": 41.3861874,
+  "lon": 23.3609732,
+  "tags": {
+    "addr:city": "Кулата",
+    "craft": "winery",
+    "name": "Винарна Манолев",
+    "phone": "+359 88 966 0303"
+  }
+},
+{
+  "type": "node",
+  "id": 5527338056,
+  "lat": 44.0911567,
+  "lon": 22.8491506,
+  "tags": {
+    "addr:city": "Неговановци",
+    "addr:housenumber": "82",
+    "addr:street": "четвърта",
+    "craft": "winery",
+    "description": "Избата е бутикова, изградена в съответствие със всички съвременни технологии на производството. Нашата цел е да произвеждаме висококачествени вина",
+    "name": "Dos Alamos Winery",
+    "phone": "+359 87 961 1155",
+    "website": "http://www.dosalamos.net/index.php"
+  }
+},
+{
+  "type": "node",
+  "id": 5561989788,
+  "lat": 42.6093500,
+  "lon": 26.2173518,
+  "tags": {
+    "addr:city": "Злати Войвода",
+    "addr:housenumber": "253",
+    "addr:street": "Япраклий",
+    "craft": "winery",
+    "description": "Chateau Windy Hills разполага с масив от 420 декара лозови насаждения от висококачествен френски посадъчен материал от сортовете “Мерло”, “Каберне Совиньон”, “Сира” и “Александрийски Мускат”.",
+    "name": "Chateau Windy Hills",
+    "phone": "+359 88 646 7444",
+    "website": "http://windyhills-bg.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6734843452,
+  "lat": 42.0121988,
+  "lon": 25.0055002,
+  "tags": {
+    "addr:city": "Златовръх",
+    "addr:housenumber": "9",
+    "addr:street": "Речна",
+    "craft": "winery",
+    "description": "Винарска изба Ничев е създадена през 2014 година и е разположена в сърцето на маврудовия регион - с. Златовръх на 10 км от Асеновград.",
+    "name": "Винарска Изба Ничев",
+    "phone": "+359 89 345 9796",
+    "website": "https://vinarna-nitchev.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 6959400947,
+  "lat": 42.6281589,
+  "lon": 23.3736390,
+  "tags": {
+    "addr:city": "София",
+    "addr:housenumber": "4",
+    "addr:postcode": "1766",
+    "addr:street": "Бизнес Парк София",
+    "craft": "winery",
+    "description": "‚Домейн Менада“ е част от френската международна група “Marie Brizard Wine & Spirits”. Компанията се занимава с производство и дистрибуция на вино и високоалкохолни напитки.",
+    "name": "Домейн Менада",
+    "name:en": "Domain Menada",
+    "phone": "+359 2 489 9450",
+    "website": "https://www.menada-winery.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6959423640,
+  "lat": 42.4150477,
+  "lon": 25.6268053,
+  "tags": {
+    "addr:city": "Стара Загора",
+    "addr:housenumber": "1",
+    "addr:postcode": "6000",
+    "addr:street": "Хаджи Димитър Асенов",
+    "craft": "winery",
+    "description": "‚Домейн Менада“ е част от френската международна група “Marie Brizard Wine & Spirits”. Компанията се занимава с производство и дистрибуция на вино и високоалкохолни напитки.",
+    "name": "Домейн Менада",
+    "name:en": "Domain Menada",
+    "phone": "+359 42 604 191",
+    "website": "https://www.menada-winery.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7007667128,
+  "lat": 42.5916268,
+  "lon": 26.6932181,
+  "tags": {
+    "addr:city": "Стралджа",
+    "addr:housenumber": "5",
+    "addr:street": "Св. Иван Рилски",
+    "contact:instagram": "https://www.instagram.com/marash_winery",
+    "craft": "winery",
+    "email": "office@marash.bg",
+    "name": "Винарска изба Домейн Мараш",
+    "phone": "+359 88 786 8757",
+    "start_date": "2009",
+    "website": "https://www.marash.bg/"
+  }
+},
+{
+  "type": "node",
+  "id": 7992286558,
+  "lat": 41.5280222,
+  "lon": 26.1290751,
+  "tags": {
+    "addr:city": "Ивайловград",
+    "addr:housenumber": "12",
+    "addr:postcode": "6570",
+    "addr:street": "Дунав",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Moraliev Winery",
+    "opening_hours": "24/7",
+    "operator": "Ivan Moraliev"
+  }
+},
+{
+  "type": "node",
+  "id": 9476265317,
+  "lat": 42.4968097,
+  "lon": 24.5585889,
+  "tags": {
+    "craft": "winery",
+    "name": "Старосел"
+  }
+},
+{
+  "type": "node",
+  "id": 9856542416,
+  "lat": 42.1445926,
+  "lon": 23.0852489,
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/bogdaya.estate",
+    "craft": "winery",
+    "email": "bogdayaestate@gmail.com",
+    "facebook": "https://www.facebook.com/bogdaya.estate",
+    "name": "Bogdaya Vineyard Estate",
+    "phone": "+359 88 865 4246",
+    "website": "https://www.bogdaya.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10212453508,
+  "lat": 42.6419270,
+  "lon": 23.3343892,
+  "tags": {
+    "craft": "winery",
+    "name": "Casavino"
+  }
+},
+{
+  "type": "node",
+  "id": 10249380838,
+  "lat": 42.6604378,
+  "lon": 23.3826611,
+  "tags": {
+    "check_date": "2026-02-08",
+    "craft": "winery",
+    "level": "-2",
+    "name": "Vinopoly"
+  }
+},
+{
+  "type": "node",
+  "id": 10747812590,
+  "lat": 41.4473278,
+  "lon": 23.4044455,
+  "tags": {
+    "craft": "winery",
+    "name": "Вила Враня",
+    "phone": "+359 89 967 6348",
+    "website": "https://villavranya.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10747866774,
+  "lat": 41.4558493,
+  "lon": 23.3359145,
+  "tags": {
+    "addr:city": "Ново Кономлади",
+    "addr:postcode": "2874",
+    "craft": "winery",
+    "name": "Konomladi Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 10786948450,
+  "lat": 41.6489543,
+  "lon": 23.2332925,
+  "tags": {
+    "addr:city": "Илинденци",
+    "craft": "winery",
+    "name": "Фамилна бутикова винарска изба \"Кьосев\"",
+    "name:en": "Wine Cеllear Kiossev",
+    "name:hu": "Kjoszev borászat",
+    "phone": "+359 89 966 3665",
+    "website": "https://www.kiossev-wine.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 10786969881,
+  "lat": 41.6493648,
+  "lon": 23.2354837,
+  "tags": {
+    "addr:city": "Илинденци",
+    "addr:housenumber": "11",
+    "addr:postcode": "2833",
+    "addr:street": "Света Марина",
+    "craft": "winery",
+    "name": "Михови Естейт - семейна винарска изба",
+    "phone": "+359 88 970 0148",
+    "website": "https://mihoviestate.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10815311403,
+  "lat": 41.6451706,
+  "lon": 23.2632646,
+  "tags": {
+    "addr:city": "Плоски",
+    "addr:housenumber": "6",
+    "addr:street": "Георги Бенковски",
+    "craft": "winery",
+    "name": "Georgievi Bros. Wine Makery Club",
+    "phone": "+359 88 277 7111",
+    "website": "https://www.winemakeryclub.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12871452729,
+  "lat": 42.6975543,
+  "lon": 23.2863974,
+  "tags": {
+    "craft": "winery",
+    "name": "Софра"
+  }
+},
+{
+  "type": "node",
+  "id": 14077258274,
+  "lat": 42.6565077,
+  "lon": 23.3182434,
+  "tags": {
+    "check_date": "2026-08-06",
+    "craft": "winery",
+    "name": "Amorvino"
+  }
+},
+{
+  "type": "way",
+  "id": 136660392,
+  "center": {
+    "lat": 43.2682450,
+    "lon": 27.6838756
+  },
+  "tags": {
+    "barrier": "wall",
+    "craft": "winery",
+    "name": "винарска изба с. Баново"
+  }
+},
+{
+  "type": "way",
+  "id": 252172529,
+  "center": {
+    "lat": 41.7473964,
+    "lon": 26.1392577
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 308120204,
+  "center": {
+    "lat": 42.5505596,
+    "lon": 24.8355707
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 352284186,
+  "center": {
+    "lat": 43.7105639,
+    "lon": 25.8153646
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 364661255,
+  "center": {
+    "lat": 41.5503964,
+    "lon": 23.2687005
+  },
+  "tags": {
+    "addr:city": "Сандански",
+    "building": "commercial",
+    "craft": "winery",
+    "name": "Sintica Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 443934564,
+  "center": {
+    "lat": 42.0822531,
+    "lon": 24.5718018
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "farmyard"
+  }
+},
+{
+  "type": "way",
+  "id": 465283836,
+  "center": {
+    "lat": 42.3253527,
+    "lon": 23.8667797
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 465283838,
+  "center": {
+    "lat": 42.3252296,
+    "lon": 23.8665667
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 490757770,
+  "center": {
+    "lat": 41.7365122,
+    "lon": 26.0895903
+  },
+  "tags": {
+    "craft": "winery",
+    "fence": "yes",
+    "fenced": "yes",
+    "name": "винарна Мезек",
+    "name:en": "Mezek"
+  }
+},
+{
+  "type": "way",
+  "id": 492721524,
+  "center": {
+    "lat": 42.1452764,
+    "lon": 23.0763574
+  },
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/medivalleywinery",
+    "contact:instagram": "https://www.instagram.com/medivalleywinery",
+    "craft": "winery",
+    "email": "office@medivalleywinery.com",
+    "name": "Medi Valley Winery",
+    "name:bg": "Винарна \"Меди Вали\"",
+    "phone": "+359 88 406 8660",
+    "website": "https://www.medivalleywinery.com/en/"
+  }
+},
+{
+  "type": "way",
+  "id": 565029831,
+  "center": {
+    "lat": 43.2460422,
+    "lon": 27.8585590
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 582289312,
+  "center": {
+    "lat": 43.3521348,
+    "lon": 28.0080208
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Винарска изба – Варна"
+  }
+},
+{
+  "type": "way",
+  "id": 671597181,
+  "center": {
+    "lat": 41.9903518,
+    "lon": 22.9399917
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 671597182,
+  "center": {
+    "lat": 41.9903551,
+    "lon": 22.9403737
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Винарна Логодаж",
+    "name:en": "Logodazh Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 744266866,
+  "center": {
+    "lat": 43.2222163,
+    "lon": 27.9942329
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 855385898,
+  "center": {
+    "lat": 41.3704688,
+    "lon": 23.1214034
+  },
+  "tags": {
+    "addr:city": "Коларово",
+    "building": "industrial",
+    "contact:facebook": "https://www.facebook.com/orbeliawinery.bg",
+    "contact:instagram": "https://www.instagram.com/orbeliawinery",
+    "craft": "winery",
+    "email": "wine@orbeliawinery.bg",
+    "name": "Orbelia Winery",
+    "operator": "Винарна Орбелия",
+    "phone": "+359 88 466 7793",
+    "website": "https://www.orbeliawinery.bg/"
+  }
+},
+{
+  "type": "way",
+  "id": 1054335151,
+  "center": {
+    "lat": 42.0567263,
+    "lon": 24.6520712
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1074619404,
+  "center": {
+    "lat": 42.1445986,
+    "lon": 23.0852369
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1112522364,
+  "center": {
+    "lat": 41.4741294,
+    "lon": 23.3891693
+  },
+  "tags": {
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/villamelnik",
+    "contact:instagram": "https://www.instagram.com/villamelnik",
+    "craft": "winery",
+    "description": "Family winery, special & table wine.",
+    "name": "Villa Melnik",
+    "phone": "+359 643321233",
+    "website": "https://villamelnik.com/?lang=en"
+  }
+},
+{
+  "type": "way",
+  "id": 1141717390,
+  "center": {
+    "lat": 44.0830373,
+    "lon": 23.0237873
+  },
+  "tags": {
+    "building": "industrial",
+    "building:levels": "1",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1187387230,
+  "center": {
+    "lat": 42.0803886,
+    "lon": 24.5911071
+  },
+  "tags": {
+    "building": "house",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1229879963,
+  "center": {
+    "lat": 41.7362885,
+    "lon": 26.0892689
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1229880372,
+  "center": {
+    "lat": 41.7366111,
+    "lon": 26.0893241
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1230425401,
+  "center": {
+    "lat": 44.1512003,
+    "lon": 22.8037640
+  },
+  "tags": {
+    "addr:city": "Ново село",
+    "addr:postcode": "3784",
+    "addr:street": "Арх. Илия Попов",
+    "building": "industrial",
+    "building:levels": "2",
+    "craft": "winery",
+    "name": "Винарска изба ''Ново село\"",
+    "operator": "Бен Хън Агро ООД"
+  }
+},
+{
+  "type": "way",
+  "id": 1231644792,
+  "center": {
+    "lat": 43.1323137,
+    "lon": 23.7237600
+  },
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/chateau.chatony",
+    "craft": "winery",
+    "email": "chatony@mail.bg",
+    "name": "Chateau ChaTony",
+    "phone": "+359 88 839 5015",
+    "website": "https://chatony.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1240378622,
+  "center": {
+    "lat": 43.0343078,
+    "lon": 25.7176778
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1326200312,
+  "center": {
+    "lat": 41.7594588,
+    "lon": 26.1522637
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "level": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1349269085,
+  "center": {
+    "lat": 43.7209589,
+    "lon": 23.9996322
+  },
+  "tags": {
+    "barrier": "fence",
+    "contact:facebook": "https://www.facebook.com/burgozone",
+    "contact:instagram": "https://www.instagram.com/burgozone",
+    "craft": "winery",
+    "name": "Шато Бургозоне",
+    "phone": "+359 2 856 8172",
+    "website": "https://www.burgozone.bg/"
+  }
+},
+{
+  "type": "way",
+  "id": 1429169408,
+  "center": {
+    "lat": 42.6360555,
+    "lon": 27.6154465
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "DiVes"
+  }
+},
+{
+  "type": "way",
+  "id": 1462592938,
+  "center": {
+    "lat": 42.7585410,
+    "lon": 26.7839839
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Винекс Славянци"
+  }
+}
+
+  ]
+}

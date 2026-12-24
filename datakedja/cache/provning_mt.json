@@ -1,0 +1,48 @@
+{
+ "http://meridiana.com.mt/": {
+  "status": "ok",
+  "ord": 501,
+  "provning": "winery tours",
+  "utdrag": "am to 5.00pm monday to friday (saturday upon request) daily winery tours & wine tasting (reservations are required) closed on sunday",
+  "bokning": "reservation"
+ },
+ "https://marsovinwinery.com/": {
+  "status": "ok",
+  "ord": 470
+ },
+ "https://mariarosawineestate.com/": {
+  "status": "ok",
+  "ord": 1286,
+  "provning": "wine tasting",
+  "utdrag": "hosting a wine tasting at home: tips from our team july 28, 2025",
+  "provningssida": "https://mariarosawineestate.com/hosting-a-wine-tasting-at-home-tips-from-our-team/"
+ },
+ "https://www.sanniklawestates.com/": {
+  "status": "ok",
+  "ord": 184
+ },
+ "https://www.markusdivinus.com/": {
+  "status": "ok",
+  "ord": 571,
+  "provning": "wine tasting",
+  "utdrag": "boutique winery & wine tasting in malta | markus divinus"
+ },
+ "https://tabetta.com/": {
+  "status": "ok",
+  "ord": 941,
+  "provning": "tasting room",
+  "utdrag": "ta' betta experience the tasting room at ta’ betta is a small and exclusive venue with limited ca"
+ },
+ "https://www.delicata.com/": {
+  "status": "ok",
+  "ord": 306,
+  "provning": "tastings",
+  "utdrag": "bout the fresh taste of malta our roots, our vision tastings contact or visit wines appellation system our",
+  "provningssida": "https://www.delicata.com/wine-tasting-in-english/",
+  "pris": "ns last about 60 to 90 minutes and are hosted in english. €28.00 per person, inclusi"
+ },
+ "https://tamena-gozo.com/": {
+  "status": "ok",
+  "ord": 15
+ }
+}

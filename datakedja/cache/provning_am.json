@@ -1,0 +1,81 @@
+{
+ "https://araratbrandy.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.facebook.com/MomikWines": {
+  "status": "andras"
+ },
+ "https://vanardi.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.alluria.wine/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://www.armchampagne.am/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.facebook.com/ArAreniRestaurant": {
+  "status": "andras"
+ },
+ "https://www.facebook.com/wineareni": {
+  "status": "andras"
+ },
+ "https://www.oldbridgewinery.com/": {
+  "status": "ok",
+  "ord": 96
+ },
+ "https://tushpawines.com/": {
+  "status": "ok",
+  "ord": 548,
+  "provning": "wine tasting",
+  "utdrag": "r guests: wine tasting grab a glass and have a sip with tushpa. you will experie",
+  "bokning": "by appointment"
+ },
+ "https://vedi-alco.am/": {
+  "status": "ok",
+  "ord": 62
+ },
+ "https://noawine.com/": {
+  "status": "ok",
+  "ord": 42
+ },
+ "https://karaswines.com/": {
+  "status": "sparrad"
+ },
+ "https://gevorkianwinery.com/": {
+  "status": "ok",
+  "ord": 1170
+ },
+ "https://armeniawine.am/": {
+  "status": "ok",
+  "ord": 4
+ },
+ "https://trinitycv.com/": {
+  "status": "ok",
+  "ord": 1568
+ },
+ "https://hinareniwine.am/": {
+  "status": "ok",
+  "ord": 678,
+  "provning": "tasting room",
+  "utdrag": "services tours tasting room wine bank news contact us services",
+  "provningssida": "https://hinareniwine.am/services/#TastingRoom",
+  "bokning": "book now"
+ },
+ "https://zorahwines.com/": {
+  "status": "ok",
+  "ord": 858
+ },
+ "https://www.ijevangroup.am/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://voskevaz.am/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ }
+}

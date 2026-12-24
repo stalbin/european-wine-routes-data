@@ -1,0 +1,716 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:35:19Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 347260626,
+  "lat": 38.6331595,
+  "lon": 34.9042345,
+  "tags": {
+    "craft": "winery",
+    "name": "Turasan Cappadocia Wine",
+    "name:tr": "Turasan Şarap Fabrikası",
+    "name:zh": "TURASAN葡萄酒",
+    "phone": "+90 384 341 49 61",
+    "shop": "wine",
+    "website": "https://www.turasan.com.tr/"
+  }
+},
+{
+  "type": "node",
+  "id": 3092219733,
+  "lat": 38.2768209,
+  "lon": 34.3707865,
+  "tags": {
+    "craft": "winery",
+    "name": "Taş Mahal",
+    "shop": "winery",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 3325494573,
+  "lat": 39.8057391,
+  "lon": 26.0766564,
+  "tags": {
+    "craft": "winery",
+    "name": "Corvus Vineyards",
+    "phone": "+90 286 697 8181",
+    "website": "http://www.corvus.com.tr"
+  }
+},
+{
+  "type": "node",
+  "id": 4491214727,
+  "lat": 36.7580257,
+  "lon": 27.6956624,
+  "tags": {
+    "craft": "winery",
+    "name": "Datça Winery",
+    "operator": "Datça Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4491219765,
+  "lat": 36.7531870,
+  "lon": 27.6602712,
+  "tags": {
+    "craft": "winery",
+    "name": "Knidos Winery",
+    "operator": "Knidos Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 8423457672,
+  "lat": 41.0228898,
+  "lon": 27.6655049,
+  "tags": {
+    "craft": "winery",
+    "name": "Barel Vineyards Bağ Evi"
+  }
+},
+{
+  "type": "node",
+  "id": 10309173746,
+  "lat": 36.3865911,
+  "lon": 30.3883658,
+  "tags": {
+    "craft": "winery",
+    "name": "Bacchus"
+  }
+},
+{
+  "type": "node",
+  "id": 10875869215,
+  "lat": 41.1711275,
+  "lon": 28.2952559,
+  "tags": {
+    "craft": "winery",
+    "name": "İris Bağcılık ve Salur Şarapçılık"
+  }
+},
+{
+  "type": "node",
+  "id": 11238739610,
+  "lat": 38.7775351,
+  "lon": 35.2605603,
+  "tags": {
+    "craft": "winery",
+    "email": "info@sunolus.com",
+    "name": "Vinolus Winery",
+    "operator": "Sunolus",
+    "phone": "+90 352 697 40 44",
+    "website": "https://www.vinolus.com.tr/"
+  }
+},
+{
+  "type": "node",
+  "id": 12309898201,
+  "lat": 38.0875272,
+  "lon": 29.3761364,
+  "tags": {
+    "craft": "winery",
+    "name": "Lermonos Şarap Tadım & Restaurant",
+    "website": "https://lermonos.com"
+  }
+},
+{
+  "type": "node",
+  "id": 12309913001,
+  "lat": 38.1244165,
+  "lon": 29.3696650,
+  "tags": {
+    "craft": "winery",
+    "name": "Kuzubağ",
+    "website": "https://www.kuzubag.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12309971401,
+  "lat": 38.1246345,
+  "lon": 29.3612418,
+  "tags": {
+    "craft": "winery",
+    "name": "Lermonos Bağları",
+    "website": "https://lermonos.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12309988701,
+  "lat": 38.1177139,
+  "lon": 29.3920525,
+  "tags": {
+    "craft": "winery",
+    "name": "Hanchalar"
+  }
+},
+{
+  "type": "node",
+  "id": 13158045458,
+  "lat": 40.9179362,
+  "lon": 27.4203266,
+  "tags": {
+    "craft": "winery",
+    "name": "Umurbey Şarapları",
+    "phone": "+90 282 229 20 05",
+    "website": "https://www.umurbeyvineyards.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13158286988,
+  "lat": 38.6300369,
+  "lon": 34.9093952,
+  "tags": {
+    "craft": "winery",
+    "name": "Mahzen Şarap"
+  }
+},
+{
+  "type": "node",
+  "id": 13180326289,
+  "lat": 38.1181044,
+  "lon": 29.3931128,
+  "tags": {
+    "craft": "winery",
+    "name": "Erdel Şarapçılık"
+  }
+},
+{
+  "type": "node",
+  "id": 14096313527,
+  "lat": 37.9421954,
+  "lon": 27.4327453,
+  "tags": {
+    "craft": "winery",
+    "name": "Köylüm Şarapevi"
+  }
+},
+{
+  "type": "node",
+  "id": 14377720375,
+  "lat": 38.1545423,
+  "lon": 29.0656900,
+  "tags": {
+    "craft": "winery",
+    "name": "Pamukkale Şarapçılık",
+    "website": "https://pamukkalewinery.com"
+  }
+},
+{
+  "type": "way",
+  "id": 168407995,
+  "center": {
+    "lat": 38.8681094,
+    "lon": 34.4597526
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 178449492,
+  "center": {
+    "lat": 41.0390766,
+    "lon": 27.8117495
+  },
+  "tags": {
+    "addr:city": "Tekirdağ",
+    "addr:district": "Marmaraereğlisi",
+    "addr:neighbourhood": "Çeşmeli Köyü",
+    "addr:postcode": "59740",
+    "building": "yes",
+    "building:levels": "3",
+    "craft": "winery",
+    "name": "Chateau Nuz's",
+    "operator": "Chateau Nuz's"
+  }
+},
+{
+  "type": "way",
+  "id": 280250181,
+  "center": {
+    "lat": 38.7235208,
+    "lon": 34.8409937
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "şarap fabrikası",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 287308590,
+  "center": {
+    "lat": 41.0320256,
+    "lon": 28.9782016
+  },
+  "tags": {
+    "addr:city": "İstanbul",
+    "addr:housenumber": "44",
+    "addr:postcode": "34433",
+    "addr:street": "Yeni Çarşı Caddesi",
+    "air_conditioning": "yes",
+    "amenity": "bar",
+    "bar": "yes",
+    "building": "yes",
+    "check_date": "2024-08-12",
+    "craft": "winery",
+    "cuisine": "bar",
+    "diet:vegetarian": "yes",
+    "indoor_seating": "yes",
+    "internet_access": "yes",
+    "name": "Solera Winery",
+    "opening_hours": "11:00-02:00",
+    "outdoor_seating": "yes",
+    "phone": "+90 212 252 27 19",
+    "smoking": "outside",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 293724337,
+  "center": {
+    "lat": 40.0952971,
+    "lon": 33.4543980
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinkara Şarap",
+    "phone": "+90 312 857 20 06",
+    "source": "bing",
+    "website": "https://www.vinkarawines.com/anasayfa/"
+  }
+},
+{
+  "type": "way",
+  "id": 371481541,
+  "center": {
+    "lat": 38.8105115,
+    "lon": 34.4756120
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kavaklıdere Şarap Fabrikası",
+    "source": "survey; maxar Premium"
+  }
+},
+{
+  "type": "way",
+  "id": 425338385,
+  "center": {
+    "lat": 40.0800256,
+    "lon": 33.0163121
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "source": "mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 425338404,
+  "center": {
+    "lat": 40.0795321,
+    "lon": 33.0166634
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "source": "mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 452307247,
+  "center": {
+    "lat": 36.7531695,
+    "lon": 27.6602628
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Knidos Winery",
+    "operator": "Knidos Winery",
+    "phone": "+90 535 989 76 16"
+  }
+},
+{
+  "type": "way",
+  "id": 550636485,
+  "center": {
+    "lat": 37.3165094,
+    "lon": 40.7277497
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 577802794,
+  "center": {
+    "lat": 38.3206043,
+    "lon": 26.7365102
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Urlice  Vineyards"
+  }
+},
+{
+  "type": "way",
+  "id": 591081621,
+  "center": {
+    "lat": 40.6194846,
+    "lon": 27.1298943
+  },
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 626384335,
+  "center": {
+    "lat": 40.9277862,
+    "lon": 27.4360169
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 713595544,
+  "center": {
+    "lat": 38.0306953,
+    "lon": 29.4231997
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Küp Şarapçılık",
+    "phone": "+90 258 791 20 19",
+    "website": "https://www.kupsarap.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 910747305,
+  "center": {
+    "lat": 38.2929567,
+    "lon": 26.5699382
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Perdix Şarapçılık"
+  }
+},
+{
+  "type": "way",
+  "id": 910747306,
+  "center": {
+    "lat": 38.2931062,
+    "lon": 26.5699418
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 910747307,
+  "center": {
+    "lat": 38.2930901,
+    "lon": 26.5697976
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 931541014,
+  "center": {
+    "lat": 38.2742719,
+    "lon": 26.7334886
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Hus Şarapçılık"
+  }
+},
+{
+  "type": "way",
+  "id": 996551560,
+  "center": {
+    "lat": 40.6644046,
+    "lon": 27.2379131
+  },
+  "tags": {
+    "addr:city": "Mürefte",
+    "addr:district": "Şarköy",
+    "addr:neighbourhood": "Mürefte Mahallesi",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Doluca",
+    "phone": "+90 282 758 17 02",
+    "website": "https://www.doluca.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1039882193,
+  "center": {
+    "lat": 40.4981869,
+    "lon": 27.5130540
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1039882194,
+  "center": {
+    "lat": 40.4982988,
+    "lon": 27.5128552
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Büyülübağ Şarap"
+  }
+},
+{
+  "type": "way",
+  "id": 1039882195,
+  "center": {
+    "lat": 40.4984306,
+    "lon": 27.5126373
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1074250444,
+  "center": {
+    "lat": 40.9180107,
+    "lon": 27.4201405
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1077596048,
+  "center": {
+    "lat": 41.4452984,
+    "lon": 27.5905079
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Prius Şarap",
+    "phone": "+90 288 606 04 78",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1431500649,
+  "center": {
+    "lat": 39.4979742,
+    "lon": 26.2877408
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Doseluna",
+    "phone": "+90 530 873 58 99",
+    "website": "https://doseluna.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1431510629,
+  "center": {
+    "lat": 40.6542395,
+    "lon": 27.0554252
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1431520481,
+  "center": {
+    "lat": 40.0784196,
+    "lon": 33.4434849
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Kalecik Şarap-Kalvi"
+  }
+},
+{
+  "type": "way",
+  "id": 1431525531,
+  "center": {
+    "lat": 40.7150067,
+    "lon": 27.3102831
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Şahin Winery",
+    "phone": "+90 538 688 72 23",
+    "website": "https://www.sahinwinery.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1431535572,
+  "center": {
+    "lat": 36.4277424,
+    "lon": 36.2654170
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Antioche Şarapçılık",
+    "phone": "+90 326 451 24 00",
+    "website": "https://www.antioche.com.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1431665339,
+  "center": {
+    "lat": 41.5364211,
+    "lon": 27.2745374
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Ellez Şarapçılık",
+    "website": "https://www.ellez.com.tr/index.php"
+  }
+},
+{
+  "type": "way",
+  "id": 1434023242,
+  "center": {
+    "lat": 38.0887173,
+    "lon": 29.2977802
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Efmeyra Şarap"
+  }
+},
+{
+  "type": "way",
+  "id": 1434024858,
+  "center": {
+    "lat": 38.2213962,
+    "lon": 29.4149313
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Biricik Şarapçılık"
+  }
+},
+{
+  "type": "way",
+  "id": 1434127740,
+  "center": {
+    "lat": 40.6297275,
+    "lon": 27.1584267
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Gülor Şarapçılık"
+  }
+},
+{
+  "type": "way",
+  "id": 1434132657,
+  "center": {
+    "lat": 40.0672828,
+    "lon": 33.4439996
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tomurcukbağ Şarap"
+  }
+},
+{
+  "type": "way",
+  "id": 1455546967,
+  "center": {
+    "lat": 38.0872942,
+    "lon": 29.3764118
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1455546968,
+  "center": {
+    "lat": 38.0870488,
+    "lon": 29.3764105
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+}
+
+  ]
+}

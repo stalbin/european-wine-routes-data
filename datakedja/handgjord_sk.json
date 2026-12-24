@@ -1,0 +1,5313 @@
+[
+ {
+  "namn": "Chateau Strekov",
+  "ort": "Strekov",
+  "region": "Južnoslovenská",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "http://www.pivnickasvatehopatrika.sk/",
+  "lat": 47.910467,
+  "lon": 18.429918,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/chateau-strekov/"
+  ],
+  "anmarkning": "obec z názvu vinárstva; web pivnickasvatehopatrika.sk"
+ },
+ {
+  "namn": "Château Rúbaň",
+  "ort": "Rúbaň",
+  "region": "Južnoslovenská",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://chateauruban.sk/",
+  "adress": "941 36 Rúbaň č. 1",
+  "lat": 47.93263,
+  "lon": 18.393305,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/chateau-ruban/",
+   "https://chateauruban.sk/kontakt"
+  ],
+  "anmarkning": "areál kaštieľa; svadby a eventy",
+  "osm": "w232632865"
+ },
+ {
+  "namn": "DOTwine",
+  "ort": "Kravany nad Dunajom",
+  "region": "Južnoslovenská",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://dotwine.sk/",
+  "lat": 47.763816,
+  "lon": 18.484462,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/dotwine/",
+   "https://dotwine.sk/"
+  ],
+  "anmarkning": "sídlo firmy: Vnútorná okružná 49, 945 01 Komárno"
+ },
+ {
+  "namn": "ÉÓS wine Dvory",
+  "ort": "Dvory nad Žitavou",
+  "region": "Južnoslovenská",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://eoswine.sk/",
+  "adress": "Branovská cesta 1926, 941 31 Dvory nad Žitavou",
+  "lat": 48.004548,
+  "lon": 18.297899,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/eos-wine-dvory/",
+   "https://eoswine.sk/"
+  ],
+  "anmarkning": "riadené ochutnávky v pivničných priestoroch s prehliadkou; ubytovanie v pivničnej budove",
+  "osm": "n14188555419"
+ },
+ {
+  "namn": "42 Winery",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.42winery.sk",
+  "adress": "Čierny chodník 42, 831 07 Bratislava - Vajnory",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/42-winery"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; časť obce: Bratislava - Vajnory",
+  "lat": 48.197052,
+  "lon": 17.206926,
+  "lage": "adress"
+ },
+ {
+  "namn": "Achberger Martin",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "1. mája 36, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/achberger-martin",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.252141,
+  "lon": 17.221053,
+  "lage": "adress"
+ },
+ {
+  "namn": "Augustinič Emil",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Jagned 15, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/augustinic-emil",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.29754,
+  "lon": 17.352879,
+  "lage": "adress"
+ },
+ {
+  "namn": "Augustinič Jaromír",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vinohradská 53, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/augustinic-jaromir",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.296636,
+  "lon": 17.345887,
+  "lage": "adress"
+ },
+ {
+  "namn": "Augustín Mrázik",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Viecha sv. Urbana, Muránska 30, Bratislava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); časť obce: Devín",
+  "lat": 48.143503,
+  "lon": 17.108287,
+  "lage": "ort"
+ },
+ {
+  "namn": "Bahna Braňo",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://branobahna.sk/",
+  "adress": "Prostredná 48, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/bahna-brano",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.25539,
+  "lon": 17.210955,
+  "lage": "adress"
+ },
+ {
+  "namn": "Barbora Pucherová",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Partizánska 17, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/barbora-pucherova",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.250552,
+  "lon": 17.215725,
+  "lage": "adress"
+ },
+ {
+  "namn": "Barokovo vinárstvo - Ing. Stanislav Barok",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/barokovovinarstvo/",
+  "adress": "Štúrova 17, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/barokovo-vinarstvo-ing-stanislav-barok",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.252409,
+  "lon": 17.219054,
+  "lage": "adress"
+ },
+ {
+  "namn": "Belkovo vinárstvo - Ing. Dušan Belko",
+  "ort": "Zeleneč",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.vino-belko.sk",
+  "adress": "Športová 17/4, 919 21 Zeleneč",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/belkovo-vinarstvo-ing-dusan-belko"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.329673,
+  "lon": 17.59808,
+  "lage": "adress"
+ },
+ {
+  "namn": "Blahovský Milan",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Kollárova 13, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/blahovsky-milan",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.248096,
+  "lon": 17.214268,
+  "lage": "adress"
+ },
+ {
+  "namn": "Boriš Pavol, Ing.",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Hviezdoslavova 1, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/boris-pavol-ing",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.286277,
+  "lon": 17.260449,
+  "lage": "adress"
+ },
+ {
+  "namn": "Bovinel s. r. o. – Viktor Bobek",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.bovinel.sk",
+  "adress": "Zapotok 1026/26, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/bovinel-s-r-o-viktor-bobek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n3317639513"
+ },
+ {
+  "namn": "Bočko Víno",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.bockovino.sk",
+  "adress": "Družstevná 49, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/bocko-vino",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.29827,
+  "lon": 17.349615,
+  "lage": "adress"
+ },
+ {
+  "namn": "Bratia Číčkovci",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.bratiacickovci.sk/",
+  "adress": "Horská 35/A, 831 02 Bratislava - Nové Mesto",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/bratia-cickovci"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Nové Mesto",
+  "lat": 48.175305,
+  "lon": 17.121441,
+  "lage": "adress"
+ },
+ {
+  "namn": "CARPATE DIEM",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.carpatediem.sk",
+  "adress": "Nádražná 55, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/carpate-diem",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n2208370925"
+ },
+ {
+  "namn": "Cenký Juraj a  Vlček  Štefan",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://vinocenky.sk/",
+  "adress": "Kremeľská 18, 841 10 Bratislava - Devín",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/cenky-juraj-a-vlcek-stefan",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Devín; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.172004,
+  "lon": 16.987356,
+  "lage": "adress"
+ },
+ {
+  "namn": "Cintavý & Pisarčík  Vinárstvo, s.r.o.",
+  "ort": "Viničné",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/https://www.facebook.com/Cintav%C3%BD-Pisar%C4%8D%C3%ADk-Vin%C3%A1rstvo-1002378293142700/",
+  "adress": "Hlavná 168/275, 900 23 Viničné",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/cintavy-pisarcik-vinarstvo-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.266342,
+  "lon": 17.309771,
+  "lage": "adress"
+ },
+ {
+  "namn": "DeGusto winery, s.r.o.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/DeGustoWinery/?fref=ts",
+  "adress": "Kalinčiakova 32, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/degusto-winery-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.336359,
+  "lon": 17.301308,
+  "lage": "adress"
+ },
+ {
+  "namn": "Dedova pivnica - Michal Bartoš",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Chorvátska 36, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/dedova-pivnica-michal-bartos",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.299417,
+  "lon": 17.34303,
+  "lage": "adress"
+ },
+ {
+  "namn": "Dzíbela Juraj",
+  "ort": "Cífer",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Nová 18, 919 43 Cífer",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/dzibela-juraj"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.315549,
+  "lon": 17.48784,
+  "lage": "adress"
+ },
+ {
+  "namn": "Elesko wine park",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.elesko.sk",
+  "adress": "Partizánska 2275, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/elesko-wine-park",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.35442,
+  "lon": 17.322532,
+  "lage": "adress"
+ },
+ {
+  "namn": "FEDOR MALÍK A SYN.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.fedormalik.sk",
+  "adress": "Kalinčiakova 21, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/fedor-malik-a-syn",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n11869962276"
+ },
+ {
+  "namn": "Farmár Družstvo - Cisár Gabriel",
+  "ort": "Horné Orešany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Horné Orešany 424, 919 04 Horné Orešany",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/farmar-druzstvo-cisar-gabriel",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.47863,
+  "lon": 17.413409,
+  "lage": "adress"
+ },
+ {
+  "namn": "Figura Ľubomír, Ing. - Eastern vineyards and winery",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/Easternvineyardsandwinery/",
+  "adress": "Trlinská 1/A, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/figura-lubomir-ing-eastern-vineyards-and-winery",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.299455,
+  "lon": 17.338199,
+  "lage": "adress"
+ },
+ {
+  "namn": "Forner Peter",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "SNP 4, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/forner-peter",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.286619,
+  "lon": 17.227358,
+  "lage": "adress"
+ },
+ {
+  "namn": "Gažo Juraj",
+  "ort": "Báhoň",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "1. mája 34, 900 84 Báhoň",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/gazo-juraj",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.308002,
+  "lon": 17.447988,
+  "lage": "adress"
+ },
+ {
+  "namn": "HUTTERA a spol. - Gertrúda Hutterová, Mgr.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pod vinicami 15, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/huttera-a-spol-gertruda-hutterova-mgr",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.355235,
+  "lon": 17.320314,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hacaj Samuel - Bobulles",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/bobulles/",
+  "adress": "Chorvátska 81, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/hacaj-samuel-bobulles",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.296325,
+  "lon": 17.350833,
+  "lage": "adress"
+ },
+ {
+  "namn": "Heizer Jozef",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Trnavská 39, 900 01 Modra - Kráľová",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/heizer-jozef"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová",
+  "lat": 48.347128,
+  "lon": 17.321223,
+  "lage": "adress"
+ },
+ {
+  "namn": "Hermanský Štefan",
+  "ort": "Zeleneč",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Janka Kráľa 601, 919 21 Zeleneč",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/hermansky-stefan"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.327102,
+  "lon": 17.592708,
+  "lage": "adress"
+ },
+ {
+  "namn": "Historická Pivnica Rodiny Kakalíkovej",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Chorvátska 91, Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.297576,
+  "lon": 17.347794,
+  "lage": "adress"
+ },
+ {
+  "namn": "JM Vinárstvo Doľany",
+  "ort": "Doľany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.jmvinar.sk",
+  "adress": "Doľany 445, 900 88 Doľany",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/jm-vinarstvo-dolany"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.418426,
+  "lon": 17.382589,
+  "lage": "adress"
+ },
+ {
+  "namn": "Joslik – Winery",
+  "ort": "Dubová",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.joslik.sk",
+  "adress": "Družstevná 2, 900 90 Dubová",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/joslik-winery"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.363991,
+  "lon": 17.33764,
+  "lage": "adress"
+ },
+ {
+  "namn": "Juraj Pridala",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Štúrova 44, Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta)",
+  "lat": 48.334825,
+  "lon": 17.310925,
+  "lage": "adress"
+ },
+ {
+  "namn": "Juran z Modry",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.juranzmodry.sk/",
+  "adress": "Štefánikova 82, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/juran-z-modry",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.328047,
+  "lon": 17.304324,
+  "lage": "adress"
+ },
+ {
+  "namn": "Jurský Hrozen - Víno Kosorín",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "SNP 11, Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.251957,
+  "lon": 17.217682,
+  "lage": "adress"
+ },
+ {
+  "namn": "KOLLÁR winery",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.kollarwinery.sk",
+  "adress": "Puškinova 30, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kollar-winery",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.354076,
+  "lon": 17.319007,
+  "lage": "adress"
+ },
+ {
+  "namn": "KOZARA s.r.o",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.kozara.sk",
+  "adress": "Kozare 46, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kozara-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n8938634018"
+ },
+ {
+  "namn": "Kakalík Marek",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Chorvátska 91, 900 81 Šenkvice",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kakalik-marek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.297576,
+  "lon": 17.347794,
+  "lage": "adress"
+ },
+ {
+  "namn": "Karpatská Perla s.r.o.",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.karpatskaperla.sk",
+  "adress": "Nádražná 57, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/karpatska-perla-sro",
+   "https://vinari.sk/vinari/karpatska-perla/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.302294,
+  "lon": 17.354042,
+  "osm": "n2208363406"
+ },
+ {
+  "namn": "Kautz / Krupa",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Dr. Kautza 1, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kautz-krupa",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.253954,
+  "lon": 17.210492,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kirinovič Jozef",
+  "ort": "Štefanová",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Hlavná cesta 86, 900 86 Štefanová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kirinovic-jozef",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.384064,
+  "lon": 17.397821,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kocanda Jozef, Ing. CSc.",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Domovina 10, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kocanda-jozef-ing-csc",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.302809,
+  "lon": 17.34086,
+  "lage": "adress"
+ },
+ {
+  "namn": "Kocanda Jozef, Ing. ml.",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Drobišova 4, 902 01 Pezinok",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/kocanda-jozef-ing-ml"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.285454,
+  "lon": 17.270194,
+  "lage": "ort"
+ },
+ {
+  "namn": "Krajčovič Albín",
+  "ort": "Budmerice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Červenej armády 573, 900 86 Budmerice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/krajcovic-albin",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.352742,
+  "lon": 17.406914,
+  "lage": "adress"
+ },
+ {
+  "namn": "Krajčovič Ján",
+  "ort": "Veľký Biel",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Mierová 14, 900 24 Veľký Biel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/krajcovic-jan",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.211044,
+  "lon": 17.359375,
+  "lage": "adress"
+ },
+ {
+  "namn": "Krajčovič Peter",
+  "ort": "Cífer",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Pác 94, 919 43 Cífer",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/krajcovic-peter"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.304114,
+  "lon": 17.519763,
+  "lage": "adress"
+ },
+ {
+  "namn": "Krajčírovič František",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Oblačná 5, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/krajcirovic-frantisek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.207801,
+  "lon": 17.151581,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lacko Vincent",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Poľná 60, 900 86 Šenkvice",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/lacko-vincent"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.301418,
+  "lon": 17.349396,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lalinwine - Volek Michal",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.lalinwine.sk/",
+  "adress": "Národná 42, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/lalinwine-volek-michal",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.351789,
+  "lon": 17.324822,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lefthanders",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://vinofrno.sk/",
+  "adress": "Pušikova 39, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/lefthanders"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.354257,
+  "lon": 17.296528,
+  "lage": "ort"
+ },
+ {
+  "namn": "Limbacher",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vinohradnícka 56, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/limbacher",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.288827,
+  "lon": 17.223273,
+  "lage": "adress"
+ },
+ {
+  "namn": "Limbašská pivnica  BENO",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vinohradnícka 58, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/limbasska-pivnica-beno",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.288758,
+  "lon": 17.223374,
+  "lage": "adress"
+ },
+ {
+  "namn": "Lisinovič Peter",
+  "ort": "Báhoň",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Mlynská 24, 900 84 Báhoň",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/lisinovic-peter",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.313083,
+  "lon": 17.439761,
+  "lage": "adress"
+ },
+ {
+  "namn": "Loczi Vinárstvo z Limbachu",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.loczi.sk",
+  "adress": "Vinohradnícka 51, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/loczi-vinarstvo-z-limbachu",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.288984,
+  "lon": 17.222448,
+  "lage": "adress"
+ },
+ {
+  "namn": "MARAVILLA s.r.o.",
+  "ort": "Dubová",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vino-maravilla.sk",
+  "adress": "Hlavná 7, 900 90 Dubová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/maravilla-sro"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.367885,
+  "lon": 17.344309,
+  "lage": "adress"
+ },
+ {
+  "namn": "MAVIN - Pomfy Martin",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.mavinvino.sk",
+  "adress": "Pezinská 7, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/mavin-pomfy-martin"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.306164,
+  "lon": 17.287815,
+  "lage": "adress"
+ },
+ {
+  "namn": "MM-VINO, Moravčík Milan, Ing.",
+  "ort": "Budmerice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "J. Rášu 793, 900 86 Budmerice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/mm-vino-moravcik-milan-ing",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.355997,
+  "lon": 17.409783,
+  "lage": "ort"
+ },
+ {
+  "namn": "MODRAN KLIMKO WINE - Tomáš Klimko",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/ModranKlimkoWine/",
+  "adress": "Podhorská 5, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/modran-klimko-wine-tomas-klimko",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.333484,
+  "lon": 17.302969,
+  "lage": "adress"
+ },
+ {
+  "namn": "MS WINE - vinárstvo Strezenický",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/MSvinoStrezenicky/",
+  "adress": "Modranská 134, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/ms-wine-vinarstvo-strezenicky",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.312282,
+  "lon": 17.291804,
+  "lage": "adress"
+ },
+ {
+  "namn": "Macko Miroslav",
+  "ort": "Viničné",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Hlavná 51, 900 23 Viničné",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/macko-miroslav",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.273467,
+  "lon": 17.300675,
+  "lage": "adress"
+ },
+ {
+  "namn": "Maduc – Matúš Dudo & Company",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/1511581009096928",
+  "adress": "Partizánska 53, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/maduc-matus-dudo-company",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.351004,
+  "lon": 17.321083,
+  "lage": "adress"
+ },
+ {
+  "namn": "Malé divy, s.r.o.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://maledivy.wine/",
+  "adress": "Sokolská 15, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/male-divy-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.337429,
+  "lon": 17.304417,
+  "lage": "adress"
+ },
+ {
+  "namn": "Michal Sadloň - Vinárstvo",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinarstvosadlon.sk",
+  "adress": "Vinohradnícka 53, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/michal-sadlon-vinarstvo",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.289023,
+  "lon": 17.222868,
+  "lage": "adress"
+ },
+ {
+  "namn": "Miklenčič Robert",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Záhradná 54, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/miklencic-robert",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.287962,
+  "lon": 17.215862,
+  "lage": "adress"
+ },
+ {
+  "namn": "Miko Miroslav",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Trlinská 41/A, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/miko-miroslav",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.299214,
+  "lon": 17.333555,
+  "lage": "adress"
+ },
+ {
+  "namn": "Mikovin -  Miko Štefan",
+  "ort": "Častá",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.mikovin.sk",
+  "adress": "Štefanovská 711, 900 89 Častá",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/mikovin-miko-stefan",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.400167,
+  "lon": 17.366203,
+  "lage": "adress"
+ },
+ {
+  "namn": "Milovín - Cielontko Marek",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.milovin.sk",
+  "adress": "Pezinská 49, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/milovin-cielontko-marek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.256557,
+  "lon": 17.210227,
+  "lage": "adress"
+ },
+ {
+  "namn": "Motyka Karol, Ing.",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Kozare 8, 900 81 Šenkvice",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/motyka-karol-ing"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.292811,
+  "lon": 17.352411,
+  "lage": "adress"
+ },
+ {
+  "namn": "Myslík Winery",
+  "ort": "Častá",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/Mysl%C3%ADk-Winery-1020955271448075/",
+  "adress": "Sokolská 657, 900 89 Častá",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/myslik-winery",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.397696,
+  "lon": 17.361794,
+  "lage": "adress"
+ },
+ {
+  "namn": "Mysterium fructus vitis - Ing. Matúš Dobšovič, PhD.",
+  "ort": "Dolné Orešany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.elisongmattheus.sk",
+  "adress": "Solírovská 519, 919 02 Dolné Orešany",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/mysterium-fructus-vitis-ing-matus-dobsovic-phd"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.437898,
+  "lon": 17.42785,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nagy Ladislav",
+  "ort": "Budmerice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "J. Rášu 455, 900 86 Budmerice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/nagy-ladislav",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 47.853768,
+  "lon": 17.769434,
+  "lage": "namn"
+ },
+ {
+  "namn": "Navara Vinárstvo",
+  "ort": "Veľký Biel",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.navin.sk",
+  "adress": "Mierová 19, 900 24 Veľký Biel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/navara-vinarstvo",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.211253,
+  "lon": 17.358915,
+  "lage": "adress"
+ },
+ {
+  "namn": "Neco Estate Winery",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.winery.sk",
+  "adress": "Štúrova 29-33, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/neco-estate-winery",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.33415,
+  "lon": 17.31155,
+  "lage": "adress"
+ },
+ {
+  "namn": "Novák Ľubomír - Vínna pivnica L&S",
+  "ort": "Horné Orešany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Horné Orešany 163, 919 03 Horné Orešany",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/novak-lubomir-vinna-pivnica-ls"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.472471,
+  "lon": 17.42867,
+  "lage": "adress"
+ },
+ {
+  "namn": "Nápravník Jozef",
+  "ort": "Vištuk",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vištuk 212, 900 85 Vištuk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/napravnik-jozef"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.33492,
+  "lon": 17.392585,
+  "lage": "adress"
+ },
+ {
+  "namn": "Otcovia a dcéry, s. r. o.",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.otcoviaadcery.sk",
+  "adress": "Kozičova 24, 841 10 Bratislava - Devín",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/otcovia-a-dcery-s-r-o",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Devín; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.173383,
+  "lon": 16.982807,
+  "lage": "adress"
+ },
+ {
+  "namn": "PD Bratislava - Vinohrady",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.pdvinohrady.sk",
+  "adress": "Račianska 151, 831 53 Bratislava - Rača",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/pd-bratislava-vinohrady"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača",
+  "lat": 48.190656,
+  "lon": 17.133354,
+  "lage": "adress"
+ },
+ {
+  "namn": "PEREG, s.r.o.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.pereg.sk",
+  "adress": "Štúrova 119, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/pereg-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022",
+   "https://vinari.sk/vinari/pereg/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.338987,
+  "lon": 17.311125
+ },
+ {
+  "namn": "PURUS - Ing. Rastislav Čistý",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinopurus.sk/",
+  "adress": "Národná 68, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/purus-ing-rastislav-cisty",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.351251,
+  "lon": 17.326062,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pajer František",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Mikovíniho 16, 900 21 Svätý Jur",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/pajer-frantisek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.254835,
+  "lon": 17.214404,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pavol Maluniak",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Šenkvice",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/pavol-maluniak"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.300048,
+  "lon": 17.347537,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pegas – Peter Gáži a syn",
+  "ort": "Častá",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinopegas.sk",
+  "adress": "Hlavná 164/57, 900 89 Častá",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/pegas-peter-gazi-a-syn",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.393231,
+  "lon": 17.352509,
+  "lage": "adress"
+ },
+ {
+  "namn": "Pivnica Ivana Šarmíra - Monika Jančariková",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vinohradská 68, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/pivnica-ivana-sarmira-monika-jancarikova",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.296379,
+  "lon": 17.345653,
+  "lage": "adress"
+ },
+ {
+  "namn": "Plesník Katarína a Pavel",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Lomnická 2, 841 10 Bratislava - Devín",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/plesnik-katarina-a-pavel",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; časť obce: Bratislava - Devín; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.173043,
+  "lon": 16.987095,
+  "lage": "adress"
+ },
+ {
+  "namn": "Podkolibský vinohrad - Alexander Rozin, Ing. CSc.",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.incheba.sk",
+  "adress": "Pod strážami 4, 831 01 Bratislava - Nové Mesto",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/podkolibsky-vinohrad-alexander-rozin-ing-csc"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Nové Mesto",
+  "lat": 48.160662,
+  "lon": 17.111715,
+  "lage": "adress"
+ },
+ {
+  "namn": "Poruban Martin",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Puškinová 27, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/poruban-martin",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.354602,
+  "lon": 17.31867,
+  "lage": "adress"
+ },
+ {
+  "namn": "Poľnohospodárske družstvo Chorvátsky Grob - Bernolákovo",
+  "ort": "Chorvátsky Grob",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.pdchogrob.sk/",
+  "adress": "Hlboká cesta 45/3681, 900 25 Chorvátsky Grob",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/polnohospodarske-druzstvo-chorvatsky-grob-bernolakovo"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.227585,
+  "lon": 17.290017,
+  "lage": "ort"
+ },
+ {
+  "namn": "Poľnohospodárske družstvo Vajnory",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.pdvajnory.sk",
+  "adress": "Hospodárska 9, 831 07 Bratislava - Vajnory",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/polnohospodarske-druzstvo-vajnory",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Vajnory; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.205759,
+  "lon": 17.215332,
+  "lage": "adress"
+ },
+ {
+  "namn": "R.K.VIN",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.rkvinmodra.sk",
+  "adress": "Štúrova 35, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/rkvin",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.334505,
+  "lon": 17.311825,
+  "lage": "adress"
+ },
+ {
+  "namn": "Reingraber Miroslav",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Družstevná 13, 900 21 Svätý Jur",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/reingraber-miroslav"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.254654,
+  "lon": 17.208431,
+  "lage": "adress"
+ },
+ {
+  "namn": "Revin - Robert Juran",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com//vinarstvo.revin?fref=ts",
+  "adress": "Moyzesova 19, 900 01 Modra",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/revin-robert-juran"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.336649,
+  "lon": 17.309272,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rodinná produkcia Juraj Uhlár",
+  "ort": "Vištuk",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.uhlarvino.sk",
+  "adress": "Hlavná 31, 900 85 Vištuk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rodinna-produkcia-juraj-uhlar"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.341525,
+  "lon": 17.376132,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rodinné malovinárstvo a vinárstvo Ivan Holík",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Zvončeková 15, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rodinne-malovinarstvo-a-vinarstvo-ivan-holik",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.218379,
+  "lon": 17.14856,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rodinné vinárstvo Hulanský",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinohulansky.sk/",
+  "adress": "Vtáčikova cesta 25, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rodinne-vinarstvo-hulansky",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n6762120320"
+ },
+ {
+  "namn": "Rodinné vinárstvo Magula",
+  "ort": "Suchá nad Parnou",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.vinomagula.sk",
+  "adress": "Suchá nad Parnou 586, 919 01 Suchá nad Parnou",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rodinne-vinarstvo-magula"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "osm": "n6974241916"
+ },
+ {
+  "namn": "Rodinné vinárstvo Mlýnek",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Slnečná 45, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rodinne-vinarstvo-mlynek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.289443,
+  "lon": 17.229478,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rodinné vinárstvo Čapucha",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.winex.sk",
+  "adress": "SNP 14/10, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rodinne-vinarstvo-capucha",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.287342,
+  "lon": 17.224182,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ruman Tibor, Ing.",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Trlinská 6, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/ruman-tibor-ing",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.299753,
+  "lon": 17.337248,
+  "lage": "adress"
+ },
+ {
+  "namn": "Rusňák Víno",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.irzvino.sk",
+  "adress": "Bernolákova 24, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/rusnak-vino",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.246897,
+  "lon": 17.213019,
+  "lage": "adress"
+ },
+ {
+  "namn": "SHR Tomáš Aulitis",
+  "ort": "Budmerice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "J. Rášu 529, 900 86 Budmerice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/shr-tomas-aulitis",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.355997,
+  "lon": 17.409783,
+  "lage": "ort"
+ },
+ {
+  "namn": "STUBE - Ščepán Jozef",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Školská 37, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/stube-scepan-jozef"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.311259,
+  "lon": 17.287879,
+  "lage": "adress"
+ },
+ {
+  "namn": "SYKORA FINE WINES",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.sykorafinewines.sk/sk/",
+  "adress": "Vinohradnícka 56, 902 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sykora-fine-wines",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023",
+  "osm": "n11341493785"
+ },
+ {
+  "namn": "Saint George Winery - Marián a Walter Pajerovci",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Partizánska 4, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/saint-george-winery-marian-a-walter-pajerovci",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.249092,
+  "lon": 17.214062,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sako Jaroslav",
+  "ort": "Veľký Biel",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Železničná 56, 900 24 Veľký Biel",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sako-jaroslav"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.211632,
+  "lon": 17.360334,
+  "lage": "adress"
+ },
+ {
+  "namn": "Shebo Winery,a.s.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.chateaumodra.sk",
+  "adress": "Dolná 120, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/shebo-wineryas",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022",
+   "https://vinari.sk/vinari/shebo-winery/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.318557,
+  "lon": 17.326888
+ },
+ {
+  "namn": "Sidereo, s.r.o.",
+  "ort": "Jablonec",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.sidereo.sk",
+  "adress": "Jablonec 381, 900 86 Jablonec",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sidereo-sro"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.333333,
+  "lon": 17.45,
+  "lage": "ort"
+ },
+ {
+  "namn": "Sivák Drahomír",
+  "ort": "Jablonec",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Jablonec 39, 900 86 Jablonec",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sivak-drahomir"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.33672,
+  "lon": 17.443258,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sodoma Miloslav  SHR – Hospodárov výber",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.hospodarovvyber.sk",
+  "adress": "Partizánska 68, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sodoma-miloslav-shr-hospodarov-vyber",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.352147,
+  "lon": 17.321439,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sodoma Vladimír , Ing. - IVS Sodoma",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Horná 1, 900 01 Modra",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sodoma-vladimir-ing-ivs-sodoma"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.339208,
+  "lon": 17.310157,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sodoma Víno - VaPD Modra",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.sodomavino.sk",
+  "adress": "Horná 4, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/sodoma-vino-vapd-modra"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.339434,
+  "lon": 17.311007,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sommini Winery",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/somminiwine/",
+  "adress": "Kozara 22, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sommini-winery",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.300048,
+  "lon": 17.347537,
+  "lage": "ort"
+ },
+ {
+  "namn": "Spolok vinohradníkov a vinárov",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.senkvickevino.sk",
+  "adress": "Chorvátska 105, 900 81 Šenkvice",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/spolok-vinohradnikov-a-vinarov"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.297299,
+  "lon": 17.348667,
+  "lage": "adress"
+ },
+ {
+  "namn": "Stredná odborná škola vinársko – ovocinárska",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.svosmo.sk",
+  "adress": "Horná 22, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/stredna-odborna-skola-vinarsko-ovocinarska",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.34183,
+  "lon": 17.314628,
+  "lage": "adress"
+ },
+ {
+  "namn": "Stríž Daniel",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Zámocká 10, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/striz-daniel",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.2926,
+  "lon": 17.264574,
+  "lage": "adress"
+ },
+ {
+  "namn": "Sunny Winery",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/sunny.winery/",
+  "adress": "Chorvátska 69, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sunny-winery",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.298193,
+  "lon": 17.345963,
+  "lage": "adress"
+ },
+ {
+  "namn": "THEBENER s.r.o. - Devínsky ríbezlák",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.thebener.com",
+  "adress": "Brigádnická 27, 841 10 Bratislava - Devín",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/thebener-sro-devinsky-ribezlak",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Devín; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.176599,
+  "lon": 16.980942,
+  "lage": "adress"
+ },
+ {
+  "namn": "Tomáš Bratek",
+  "ort": "Báhoň",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "A. Hlinku 1, 900 84 Báhoň",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/tomas-bratek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.304458,
+  "lon": 17.447989,
+  "lage": "adress"
+ },
+ {
+  "namn": "Uher Pereg",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.uherpereg.eu/",
+  "adress": "Brižitská 27, 841 01 Bratislava - Dúbravka",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/uher-pereg",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Dúbravka; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.189805,
+  "lon": 17.024444,
+  "lage": "adress"
+ },
+ {
+  "namn": "Uhlár Víno",
+  "ort": "Hrad Červený Kameň",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Červený Kameň - Bašta, Hrad Červený Kameň",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://vinari.sk/vinari/uhlar-vino/"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta)",
+  "lat": 48.335358,
+  "lon": 17.386633
+ },
+ {
+  "namn": "Ulrichvino - Martin Ulrich",
+  "ort": "Viničné",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.ulrichvino.sk",
+  "adress": "Brezová 366/46, 900 23 Viničné",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/ulrichvino-martin-ulrich",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.276555,
+  "lon": 17.301274,
+  "lage": "adress"
+ },
+ {
+  "namn": "VINAS",
+  "ort": "Dolné Orešany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.vinas.sk",
+  "adress": "Dolné Orešany 316, 919 02 Dolné Orešany",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinas"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.437898,
+  "lon": 17.42785,
+  "lage": "ort"
+ },
+ {
+  "namn": "VMD – Vinárstvo Miroslav Dudo",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinodudo.sk",
+  "adress": "Potočná 1, 900 01 Modra - Harmónia",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vmd-vinarstvo-miroslav-dudo",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Harmónia; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.353113,
+  "lon": 17.313514,
+  "lage": "adress"
+ },
+ {
+  "namn": "VPS – Vinohradníctvo Pavelka a syn, s.r.o.",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.pavelkavino.sk",
+  "adress": "Šenkvická 14/L, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vps-vinohradnictvo-pavelka-a-syn-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "w419905555"
+ },
+ {
+  "namn": "VaV Krasňanský s.r.o",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/VinarstvoKrasnansky/?fref=ts",
+  "adress": "Štúrova 64, 902 03 Pezinok - Grinava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vav-krasnansky-sro"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Pezinok - Grinava",
+  "lat": 48.276302,
+  "lon": 17.24694,
+  "lage": "adress"
+ },
+ {
+  "namn": "Veselka Jozef, Ing.",
+  "ort": "Vištuk",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vištuk 22, 900 85 Vištuk",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/veselka-jozef-ing"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.33492,
+  "lon": 17.392585,
+  "lage": "adress"
+ },
+ {
+  "namn": "ViPeF spol. s r. o.",
+  "ort": "Veľký Biel",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://vipef.sk",
+  "adress": "Bratislavská 56, 900 24 Veľký Biel",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vipef-spol-s-r-o"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.206649,
+  "lon": 17.359348,
+  "lage": "adress"
+ },
+ {
+  "namn": "Via Jur",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Prostredná 49/13, Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta)",
+  "lat": 48.253042,
+  "lon": 17.214999,
+  "lage": "adress"
+ },
+ {
+  "namn": "ViaJur – Pálffyovský kaštieľ",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.kastielpalffy.sk/",
+  "adress": "Prostredná 49/13, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/viajur-palffyovsky-kastiel",
+   "https://vinari.sk/vinari/viajur/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.255671,
+  "lon": 17.208755
+ },
+ {
+  "namn": "Villa Vino Rača, a.s.",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.villavinoraca.sk",
+  "adress": "Pri vinohradoch 2, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/villa-vino-raca-as",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022",
+   "https://vinari.sk/vinari/villa-vino-raca/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.213951,
+  "lon": 17.152173,
+  "osm": "w636668352"
+ },
+ {
+  "namn": "VinHor – Vinárstvo Horváth",
+  "ort": "Doľany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinhor.sk",
+  "adress": "Doľany 273, 900 88 Doľany",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinhor-vinarstvo-horvath",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.412925,
+  "lon": 17.381195,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinkor - Ing. Ján Vršek",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinkor.sk",
+  "adress": "Modranská 150, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinkor-ing-jan-vrsek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.31181,
+  "lon": 17.291656,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinkovič – vinohradníctvo, vinárstvo",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinkovic.sk",
+  "adress": "Pezinská 8, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinkovic-vinohradnictvo-vinarstvo",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.306064,
+  "lon": 17.287741,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Bona - Bóna  Tomáš",
+  "ort": "Veľký Biel",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinobona.sk",
+  "adress": "Mierová 10, 900 24 Veľký Biel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-bona-bona-tomas",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.210612,
+  "lon": 17.35957,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Frno",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Štúrova 59, Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.335431,
+  "lon": 17.31164,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino J & R Ruzek",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com//V%C3%ADno-JR-Ru%C5%BEek-744481115626346/?fref=ts",
+  "adress": "Potočná 12, 900 01 Modra - Harmónia",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-j-r-ruzek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Harmónia; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.354344,
+  "lon": 17.3144,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vino Jano - Ján Janušík",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinojano.sk",
+  "adress": "Vinohradnícka 62, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-jano-jan-janusik",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.288747,
+  "lon": 17.223928,
+  "lage": "adress"
+ },
+ {
+  "namn": "VinoSiTy - Ing. Jerguš Juran",
+  "ort": "Viničné",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinosity.sk",
+  "adress": "Nová 74, 900 23 Viničné",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinosity-ing-jergus-juran",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.268943,
+  "lon": 17.306382,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinohradnícko vinárske družstvo podielnikov KARPATY, družstvo",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vvdpkarpaty.sk",
+  "adress": "Limbašská 2, 902 03 Pezinok - Grinava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinohradnicko-vinarske-druzstvo-podielnikov-karpaty-druzstvo"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Pezinok - Grinava",
+  "lat": 48.275166,
+  "lon": 17.252605,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinohradníctvo a vinárstvo Miloš Máťuš",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinomatus.sk",
+  "adress": "Detvianska 33, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinohradnictvo-a-vinarstvo-milos-matus",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.211171,
+  "lon": 17.155891,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinohradníctvo a vinárstvo Slezák",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "1. mája 28, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinohradnictvo-a-vinarstvo-slezak",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.287175,
+  "lon": 17.226995,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinohrady Kováč",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Partizánska 66, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinohrady-kovac",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.352045,
+  "lon": 17.321387,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinop – František Packa",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinopacka.sk",
+  "adress": "Pezinská 63, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinop-frantisek-packa",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.307579,
+  "lon": 17.28945,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinovin - Peter Ščepán",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinovin.sk",
+  "adress": "Pezinská 148, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinovin-peter-scepan",
+   "https://vinari.sk/vinari/peter-scepan-vinovin/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.283867,
+  "lon": 17.268693
+ },
+ {
+  "namn": "Vinox B&J Šaštinský",
+  "ort": "Dlhá",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Dlhá 71, 919 01 Dlhá",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinox-bj-sastinsky",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 49.390614,
+  "lon": 18.639435,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vins Winery – Richard Tóth",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinswinery.sk",
+  "adress": "Školská 53, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vins-winery-richard-toth"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.310372,
+  "lon": 17.292507,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Blaho",
+  "ort": "Zeleneč",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.blaho.sk",
+  "adress": "Hlavná 40, 919 21 Zeleneč",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-blaho",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023",
+  "osm": "n8871641287"
+ },
+ {
+  "namn": "Vinárstvo Bognár",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinobognar.sk",
+  "adress": "Prostredná 42, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-bognar",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.255161,
+  "lon": 17.211376,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Brigant",
+  "ort": "Čataj",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Čataj 92, 900 83 Čataj",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-brigant",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.270321,
+  "lon": 17.477168,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinárstvo Chládek",
+  "ort": "Doľany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Doľany",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-chladek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 49.012169,
+  "lon": 20.65493,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Dobrý pocit",
+  "ort": "Ružindol",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.dobrypocit.sk",
+  "adress": "Ružindol 44, 919 61 Ružindol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-dobry-pocit",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022",
+   "https://vinari.sk/vinari/vinarstvo-dobry-pocit/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.373838,
+  "lon": 17.487925
+ },
+ {
+  "namn": "Vinárstvo Dubovský & Grančič",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.dubovskygrancic.sk",
+  "adress": "Zuby 293, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-dubovsky-grancic",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n10278056656"
+ },
+ {
+  "namn": "Vinárstvo Foriš - Ivan a Lukáš Foriš",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pri kockách 4, 900 01 Limbach",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-foris-ivan-a-lukas-foris",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.285929,
+  "lon": 17.228589,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Hanúsek",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.vinarstvohanusek.sk/",
+  "adress": "Pezinská 64, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-hanusek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.308199,
+  "lon": 17.28981,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Havel - Jana a Miro Havlovci",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinohavel.sk",
+  "adress": "Pezinská 20, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-havel-jana-a-miro-havlovci",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.255116,
+  "lon": 17.216228,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Hergotič",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/vinarstvohergotic",
+  "adress": "Prostredná 32, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-hergotic",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.254502,
+  "lon": 17.213015,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Ján & René Pretzelmayer",
+  "ort": "Dubová",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.pretzelmayer.sk",
+  "adress": "Podhorská 19, 900 90 Dubová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-jan-rene-pretzelmayer",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n4859322078"
+ },
+ {
+  "namn": "Vinárstvo Kamenica",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://vinarstvokamenica.eu/",
+  "adress": "Hrnčiarska 2D, 902 01 Pezinok",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-kamenica"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.284357,
+  "lon": 17.269203,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Korbaš s.r.o.",
+  "ort": "Bernolákovo",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinarstvokorbas.sk",
+  "adress": "Obilná 42, 900 27 Bernolákovo",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-korbas-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.19484,
+  "lon": 17.292576,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Križanovič & Prievozník",
+  "ort": "Blatné",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/Vinárstvo-Križanovič-Prievozník-1480935488602125/",
+  "adress": "Hradská 66/51, 900 82 Blatné",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-krizanovic-prievoznik",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.268802,
+  "lon": 17.420649,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Kukumberg Peter",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinokukumberg.sk",
+  "adress": "Modranská 22, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-kukumberg-peter",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.306553,
+  "lon": 17.337105,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Limbavin",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.limbavin.sk",
+  "adress": "Podlesná 1, 900 91 Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-limbavin",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.290678,
+  "lon": 17.216081,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Markovics -  Vojtech Markovics",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pezinská1/E, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-markovics-vojtech-markovics",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.310552,
+  "lon": 17.29264,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinárstvo Michal Bažalík",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinobazalik.sk",
+  "adress": "Horné predmestie 12, 900 21 Svätý Jur",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-michal-bazalik"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.25689,
+  "lon": 17.207929,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Noskovič",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-noskovic"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.310552,
+  "lon": 17.29264,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Novák - Miroslav Novák",
+  "ort": "Horné Orešany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.pivnicesantos.sk",
+  "adress": "Horné Orešany 590, 919 03 Horné Orešany",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-novak-miroslav-novak"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.472471,
+  "lon": 17.42867,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Pavel Kúkel",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Kremeľská 79, 841 10 Bratislava - Devín",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-pavel-kukel",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; časť obce: Bratislava - Devín; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.176395,
+  "lon": 16.983176,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Rariga",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.vinarstvorariga.sk/",
+  "adress": "Moyzesova 57, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-rariga",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.339689,
+  "lon": 17.309058,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Ratuzky",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinoradnica.sk",
+  "adress": "Pezinská 47, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-ratuzky"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.306453,
+  "lon": 17.286285,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Rosenthal",
+  "ort": "Ružindol",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.rosenthal.sk",
+  "adress": "Ružindol 5, 919 61 Ružindol",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-rosenthal"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.370011,
+  "lon": 17.494381,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinárstvo Rychel",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Dolná 136A, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-rychel",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.322985,
+  "lon": 17.314426,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo STEVINO",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.stevino.sk",
+  "adress": "Bernolákova 12, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-stevino",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.247498,
+  "lon": 17.212278,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Sivko",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.sivko.sk",
+  "adress": "Národná 52, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-sivko",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.351574,
+  "lon": 17.325353,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Turčina",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "1. mája 11, 900 01 Modra",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-turcina"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.328708,
+  "lon": 17.30562,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Uherek",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Štúrova 20, 902 03 Pezinok - Grinava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-uherek",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Pezinok - Grinava; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.272202,
+  "lon": 17.247514,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Vinkova®",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinkova.sk",
+  "adress": "Tehelná 13, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-vinkova",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.283494,
+  "lon": 17.277975,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Vinum Aureum",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://vinumaureum.sk/",
+  "adress": "Pezinská 66, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-vinum-aureum"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.308657,
+  "lon": 17.289101,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Vlašič = Vinár Marián + vinohradníčka Evla",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Bratislava - Vajnory",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-vlasic-vinar-marian-vinohradnicka-evla"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Vajnory",
+  "lat": 48.194755,
+  "lon": 17.206828,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Zdenko Bartoš",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinarstvobartos.sk",
+  "adress": "Pezinská 109, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-zdenko-bartos",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.31053,
+  "lon": 17.283572,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo mladý Pajer",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Martina Kukučína 6, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-mlady-pajer",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.246458,
+  "lon": 17.212469,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo rodiny Lukačovičovej",
+  "ort": "Budmerice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "J. Rášu 422, 900 86 Budmerice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-rodiny-lukacovicovej",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.355997,
+  "lon": 17.409783,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vinárstvo Štefaňák",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinostefanak.sk",
+  "adress": "Puškinova 24, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-stefanak",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.353958,
+  "lon": 17.319585,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Štibrány – Jozef Štibrány",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pri vinohradoch 168, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-stibrany-jozef-stibrany",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.215435,
+  "lon": 17.15633,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo Štyri kopce - Lukáš Achberger",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Rulandská 1865/12, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-styri-kopce-lukas-achberger",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.254663,
+  "lon": 17.22318,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vinárstvo – Vincent Jakubec",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Sládkovičova 44, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinarstvo-vincent-jakubec",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.339894,
+  "lon": 17.305131,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vipef - Vinárstvo Peter Fülöp",
+  "ort": "Veľký Biel",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Bratislavská 56, Veľký Biel",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.206649,
+  "lon": 17.359348,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vitis Pezinok",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vitis.sk/uvodna-stranka/",
+  "adress": "Holubyho 91, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vitis-pezinok",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.28884,
+  "lon": 17.266147,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vladár a syn - Juraj Vladár",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinohrady-vladar.sk",
+  "adress": "Vínna 6, 831 02 Bratislava - Nové Mesto",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vladar-a-syn-juraj-vladar"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Nové Mesto",
+  "osm": "n11639283202"
+ },
+ {
+  "namn": "VÍNO PEZINOK a.s.",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinopezinok.sk/",
+  "adress": "Za dráhou 21, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-pezinok-as",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.278795,
+  "lon": 17.265325,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vína z mlyna - Rodina Demovičová a Soósová",
+  "ort": "Doľany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinazmlyna.sk",
+  "adress": "Doľany 64, 900 88 Doľany",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vina-z-mlyna-rodina-demovicova-a-soosova",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.420938,
+  "lon": 17.371426,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vínko Hupka - Hupka Vincent",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinkohupka.sk",
+  "adress": "Prostredná 5, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinko-hupka-hupka-vincent",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.255517,
+  "lon": 17.210599,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vínko Klimko Modra - Ing. Juraj Klimko",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinkoklimko.sk",
+  "adress": "Pod vinicami 6, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinko-klimko-modra-ing-juraj-klimko",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.354826,
+  "lon": 17.320691,
+  "lage": "adress"
+ },
+ {
+  "namn": "Vínne pivnice Svätý Jur, s.r.o.",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinnepivnice.sk",
+  "adress": "Krajinská cesta 57, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vinne-pivnice-svaty-jur-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.252409,
+  "lon": 17.215768,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Achberger",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/vinojozefachberger/",
+  "adress": "Mierová 25, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-achberger",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.250731,
+  "lon": 17.217565,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Borik - Magdaléna Boriková",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.borikvino.sk",
+  "adress": "Jilemnického 2/a, 902 01 Pezinok",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-borik-magdalena-borikova"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.293079,
+  "lon": 17.270827,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Dious",
+  "ort": "Horné Orešany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.vinodious.sk",
+  "adress": "Horné Orešany 239, 919 03 Horné Orešany",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-dious"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.466668,
+  "lon": 17.439493,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Fiala",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinofiala.sk",
+  "adress": "Vajanského 3, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-fiala",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.333177,
+  "lon": 17.306204,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Hamšík - František Hamšík",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Šancova 26, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-hamsik-frantisek-hamsik",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.289771,
+  "lon": 17.271061,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Holka",
+  "ort": "Trnava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "http://www.vinoholka.sk",
+  "adress": "Kollárova 4, 917 01 Trnava",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-holka"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.371319,
+  "lon": 17.584074,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Horváth, Svätý Jur",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Dr. Kautza 2, 900 21 Svätý Jur",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-horvath-svaty-jur"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.253998,
+  "lon": 17.210977,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Hubinský, s.r.o.",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinohubinsky.com",
+  "adress": "Školská 54, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-hubinsky-sro"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.31036,
+  "lon": 17.292621,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Hugo",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Mýtna 22, Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.288786,
+  "lon": 17.273424,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Hugo - Ignác Černay",
+  "ort": "Chorvátsky Grob",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/515943378485123",
+  "adress": "Hoštáky 48, 900 25 Chorvátsky Grob",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-hugo-ignac-cernay"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.229169,
+  "lon": 17.297116,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Jurášek - FAJ s.r.o.",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinojurasek.sk",
+  "adress": "Cerovská 5, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-jurasek-faj-sro",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.295186,
+  "lon": 17.355091,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Jurčovič",
+  "ort": "Viničné",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinojurcovic.sk",
+  "adress": "Brezová 357, 900 23 Viničné",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-jurcovic",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.275489,
+  "lon": 17.301392,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Kanich",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinokanich.sk",
+  "adress": "Pezinská 42, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-kanich",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.305477,
+  "lon": 17.285295,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Kmeťo",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinokmeto.sk",
+  "adress": "Vinárska 12, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-kmeto",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.338157,
+  "lon": 17.305916,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Kralovan",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Puškinova 37, 900 01 Modra - Kráľová",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-kralovan",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Kráľová; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.354934,
+  "lon": 17.317741,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Král K&P",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Národná 14, 900 01 Modra",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-kral-kp"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.352364,
+  "lon": 17.323065,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Kukumberg",
+  "ort": "Vištuk",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.kukumberg.sk",
+  "adress": "Hlavná 351, 900 85 Vištuk",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-kukumberg"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.341525,
+  "lon": 17.376132,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Lednár",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://vinolednar-sk.webnode.sk/",
+  "adress": "Kafendova 20, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-lednar",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.210301,
+  "lon": 17.151778,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Ludvik",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinoludvik.sk",
+  "adress": "Tehelná 11, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-ludvik",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.283757,
+  "lon": 17.277461,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Macháček",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Letohradská 6, 900 21 Svätý Jur",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-machacek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.25417,
+  "lon": 17.210076,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Matula s.r.o. - Ondrej Matula",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.vinomatula.sk/",
+  "adress": "Sasinkova 3, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-matula-sro-ondrej-matula",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.251289,
+  "lon": 17.213918,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Matyšák",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinomatysak.sk",
+  "adress": "Glejovka 10/A, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-matysak"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "osm": "n9864830456"
+ },
+ {
+  "namn": "Víno Mrva & Stanko, a. s.",
+  "ort": "Trnava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "https://www.mrvastanko.sk/",
+  "adress": "Orešianska 7/A, 917 01 Trnava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-mrva-stanko-a-s"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "osm": "w486236938"
+ },
+ {
+  "namn": "Víno Poláček",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Horná 20, Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta); vystavuje v: Kaštieľ Modra; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.341035,
+  "lon": 17.311137,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Poláček - Poláček Vladimír a František",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pezinská 9, 902 01 Vinosady",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-polacek-polacek-vladimir-a-frantisek"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.305993,
+  "lon": 17.287472,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno PÚTEC",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pezinská 75, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-putec",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Ubytovanie, Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.309073,
+  "lon": 17.288167,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Rajníc",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinorajnic.sk",
+  "adress": "Hrnčiarska 8, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-rajnic",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.285454,
+  "lon": 17.270194,
+  "lage": "ort"
+ },
+ {
+  "namn": "Víno Rakyta - Rudolf Rakyta",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinorakyta.sk",
+  "adress": "Alstrova 11A, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-rakyta-rudolf-rakyta",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.208111,
+  "lon": 17.143726,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Romanov - Denis Romanov",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinoromanov.sk",
+  "adress": "Podhradie 78, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-romanov-denis-romanov",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.260716,
+  "lon": 17.202739,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Satko - Historická pivnica",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Rázusova 28, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-satko-historicka-pivnica",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.293212,
+  "lon": 17.269316,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Uher - Jaroslav Uher",
+  "ort": "Veľký Grob",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Veľký Grob 117, 925 27 Veľký Grob",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-uher-jaroslav-uher",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.251368,
+  "lon": 17.494189,
+  "lage": "ort"
+ },
+ {
+  "namn": "Víno Valenta - Vladimír Valenta",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinovalenta.sk",
+  "adress": "Príjazdná 11, 831 07 Bratislava - Vajnory",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-valenta-vladimir-valenta"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; časť obce: Bratislava - Vajnory",
+  "lat": 48.195574,
+  "lon": 17.204209,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Vavrinský Brehler",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vavrinskybrehler.sk",
+  "adress": "Slnečná 47, 900 91 Limbach",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-vavrinsky-brehler"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.289727,
+  "lon": 17.229643,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Zeliska - Michal Zeliska",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Bratislavská 41, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-zeliska-michal-zeliska",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.252278,
+  "lon": 17.211205,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno z Kamenného dvora - Miro Miklovič",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "https://www.facebook.com/513823098683624",
+  "adress": "Prostredná 17, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-z-kamenneho-dvora-miro-miklovic",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.255,
+  "lon": 17.210326,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Šimonovič",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.simonovic.sk",
+  "adress": "Štúrova 61, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-simonovic",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.335713,
+  "lon": 17.311773,
+  "lage": "adress"
+ },
+ {
+  "namn": "Víno Šmelko",
+  "ort": "Svätý Jur",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinosmelko.sk",
+  "adress": "Bratislavská 38/77, 900 21 Svätý Jur",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-smelko",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "osm": "n11021462042"
+ },
+ {
+  "namn": "Víno Žitný - Dušan Žitný",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pri vinohradoch 164, 831 06 Bratislava - Rača",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/vino-zitny-dusan-zitny",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.215429,
+  "lon": 17.156223,
+  "lage": "adress"
+ },
+ {
+  "namn": "WINE – L, Ladislav Tóth",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Markušova 19, 902 01 Pezinok",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/wine-l-ladislav-toth"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár",
+  "lat": 48.297286,
+  "lon": 17.275214,
+  "lage": "adress"
+ },
+ {
+  "namn": "Wein-schloss Malatschek",
+  "ort": "Limbach",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Cintorínska 20, Limbach",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "účasť na Dni otvorených pivníc 2023 (Malokarpatská vínna cesta)",
+  "lat": 48.291651,
+  "lon": 17.215675,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zdenko Noskovič - Grobik",
+  "ort": "Slovenský Grob",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinonoskovic.sk",
+  "adress": "Chorvátska 37, 900 26 Slovenský Grob",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/zdenko-noskovic-grobik",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.254403,
+  "lon": 17.283225,
+  "lage": "adress"
+ },
+ {
+  "namn": "ZetWine  Vinárstvo - Ivan Zubaj",
+  "ort": "Doľany",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.zetwine.sk/",
+  "adress": "Doľany 276, 900 88 Doľany",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/zetwine-vinarstvo-ivan-zubaj",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.412263,
+  "lon": 17.381084,
+  "lage": "adress"
+ },
+ {
+  "namn": "Zámocké vinárstvo",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.zamockevinarstvo.sk",
+  "adress": "Mladoboleslavská 5,, 902 01 Pezinok",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/zamocke-vinarstvo",
+   "https://vinari.sk/vinari/zamocke-vinarstvo/"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.29077,
+  "lon": 17.267706,
+  "osm": "n10203606435"
+ },
+ {
+  "namn": "Zápražný Juraj",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pezinská 12, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/zaprazny-juraj",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.305799,
+  "lon": 17.287077,
+  "lage": "adress"
+ },
+ {
+  "namn": "ČAVOJSKÝ rodinné vinohradníctvo a vinárstvo",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.vinarstvocavojsky.sk",
+  "adress": "Cajlanská 74, 902 01 Pezinok",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/cavojsky-rodinne-vinohradnictvo-a-vinarstvo"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.298393,
+  "lon": 17.269729,
+  "lage": "adress"
+ },
+ {
+  "namn": "Čambál Štefan",
+  "ort": "Budmerice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Červenej armády 747, 900 86 Budmerice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/cambal-stefan",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.352742,
+  "lon": 17.406914,
+  "lage": "adress"
+ },
+ {
+  "namn": "Čapičík Ivan",
+  "ort": "Zeleneč",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "adress": "Hlavná 94/92, 919 21 Zeleneč",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/capicik-ivan"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.327866,
+  "lon": 17.599026,
+  "lage": "adress"
+ },
+ {
+  "namn": "Čičko Radovan, Mgr.",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "1. mája 20, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/cicko-radovan-mgr",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.328564,
+  "lon": 17.306061,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ďurčovič Imrich",
+  "ort": "Šenkvice",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Modranská 53, 900 81 Šenkvice",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/durcovic-imrich",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.305607,
+  "lon": 17.339539,
+  "lage": "adress"
+ },
+ {
+  "namn": "Šarmír Jozef",
+  "ort": "Kaplná",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Kaplná 202, 900 84 Kaplná",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sarmir-jozef",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.299371,
+  "lon": 17.464366,
+  "lage": "adress"
+ },
+ {
+  "namn": "Šindler Jozef",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Myslenická 20, 902 01 Pezinok - Grinava",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/sindler-jozef",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Pezinok - Grinava; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.273321,
+  "lon": 17.252055,
+  "lage": "adress"
+ },
+ {
+  "namn": "Šmahel Daniel, Ing.",
+  "ort": "Veľký Grob",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Veľký Grob 32, 925 27 Veľký Grob",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/smahel-daniel-ing"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.251368,
+  "lon": 17.494189,
+  "lage": "ort"
+ },
+ {
+  "namn": "Štiglic Juraj  – VZM",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.stiglic.sk",
+  "adress": "Partizánska 11, 900 01 Modra",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/stiglic-juraj-vzm",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.348754,
+  "lon": 17.319833,
+  "lage": "adress"
+ },
+ {
+  "namn": "Štyri ruky",
+  "ort": "Modra",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "webb": "http://www.styriruky.sk/",
+  "adress": "Harmónia 3034, 900 01 Modra - Harmónia",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/styri-ruky",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-otvorenych-pivniciach-na-sv-urbana-2022"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Modra - Harmónia; účasť na Dni otvorených pivníc 2023; účasť na Otvorených pivniciach na sv. Urbana 2022",
+  "lat": 48.354257,
+  "lon": 17.296528,
+  "lage": "ort"
+ },
+ {
+  "namn": "Švec Karol - Vínna pivnica",
+  "ort": "Bratislava",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pri vinohradoch 188, 831 06 Bratislava - Rača",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/svec-karol-vinna-pivnica"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; časť obce: Bratislava - Rača",
+  "lat": 48.215595,
+  "lon": 17.156808,
+  "lage": "adress"
+ },
+ {
+  "namn": "Švestka Walter",
+  "ort": "Pezinok",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pod Lipou 1429/18, 902 01 Pezinok",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/svestka-walter"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník",
+  "lat": 48.289011,
+  "lon": 17.274566,
+  "lage": "adress"
+ },
+ {
+  "namn": "Ščepán Štefan - Vinárstvo",
+  "ort": "Vinosady",
+  "region": "Malokarpatská",
+  "land": "SK",
+  "kraj": "Bratislavský",
+  "adress": "Pezinská 91, 902 01 Vinosady",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.mvc.sk/clen/scepan-stefan-vinarstvo",
+   "https://www.mvc.sk/precitajte-si/zoznam-vinarov-na-den-otvorenych-pivnic-2023"
+  ],
+  "anmarkning": "člen Malokarpatskej vínnej cesty; kategórie: Vinár, Vinohradník; účasť na Dni otvorených pivníc 2023",
+  "lat": 48.309701,
+  "lon": 17.286612,
+  "lage": "adress"
+ },
+ {
+  "namn": "Frtus Winery",
+  "ort": "",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://www.frtuswinery.sk/",
+  "lat": 48.29696,
+  "lon": 18.57472,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/frtus-winery/"
+  ],
+  "anmarkning": "riadené degustácie, foodpairing; obec nie je uvedená v zdroji (súradnice zo zdroja)",
+  "osm": "w1357846784"
+ },
+ {
+  "namn": "PD Mojmírovce",
+  "ort": "Mojmírovce",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://pdmoj.sk/",
+  "adress": "Ivánska ulica č. 1226, 951 15 Mojmírovce",
+  "lat": 48.21342,
+  "lon": 18.073412,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/pd-mojmirovce/",
+   "https://pdmoj.sk/"
+  ],
+  "anmarkning": "degustačná miestnosť pre 20 osôb v sídle spoločnosti"
+ },
+ {
+  "namn": "Pivnica Radošina",
+  "ort": "Radošina",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://pivnicaradosina.sk/",
+  "adress": "Piešťanská 14, 956 05 Radošina",
+  "lat": 48.554432,
+  "lon": 17.929261,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/pivnica-radosina/",
+   "https://pivnicaradosina.sk/"
+  ],
+  "anmarkning": "web má stránku Degustácie (pivnicaradosina.sk/degustacie/)"
+ },
+ {
+  "namn": "Terra Demandice",
+  "ort": "Demandice",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://www.vinodemandice.sk/",
+  "lat": 48.123392,
+  "lon": 18.784908,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/terra-demandice/"
+  ]
+ },
+ {
+  "namn": "VELKEER",
+  "ort": "",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://velkeer.sk/",
+  "lat": 48.167652,
+  "lon": 18.148125,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/velkeer/"
+  ],
+  "anmarkning": "pivnica na hone Perešek, nová vinotéka vo vinárstve; obec nie je uvedená v zdroji"
+ },
+ {
+  "namn": "Vinum Nobile Winery",
+  "ort": "Malé Ripňany",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://www.vinumnobile.sk/",
+  "adress": "Malé Ripňany 1006, 956 07 Malé Ripňany",
+  "lat": 48.477171,
+  "lon": 18.003467,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/vinum-nobile/",
+   "https://www.vinumnobile.sk/"
+  ],
+  "anmarkning": "degustácie so sommelierom"
+ },
+ {
+  "namn": "Vinárstvo BITA (PD Ivanka pri Nitre)",
+  "ort": "Ivanka pri Nitre",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "http://www.pdivanka.sk/",
+  "adress": "Gergelova 1021, 951 12 Ivanka pri Nitre",
+  "lat": 48.230393,
+  "lon": 18.132867,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/vinarstvo-bita/",
+   "http://www.pdivanka.sk/kontakt"
+  ],
+  "anmarkning": "odborné degustácie, družstevná predajňa"
+ },
+ {
+  "namn": "Vinárstvo Trnovec",
+  "ort": "Nitra",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://www.vinarstvotrnovec.sk/",
+  "adress": "Novozámocká 184, 949 05 Nitra",
+  "lat": 48.27165,
+  "lon": 18.099408,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/vinarstvo-trnovec/",
+   "https://www.vinarstvotrnovec.sk/kontakt"
+  ]
+ },
+ {
+  "namn": "Vinárstvo Valkovič",
+  "ort": "Tekovské Nemce",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Banskobystrický",
+  "webb": "https://vinarstvovalkovic.sk/",
+  "adress": "Hradská 224, 966 54 Tekovské Nemce",
+  "lat": 48.351343,
+  "lon": 18.531744,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/vinarstvo-valkovic/",
+   "https://vinarstvovalkovic.sk/kontakt"
+  ],
+  "anmarkning": "súradnice v zdroji (vinica Kliča) sa môžu líšiť od adresy"
+ },
+ {
+  "namn": "VÍNO CHUDÝ",
+  "ort": "Vinohrady nad Váhom",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Trnavský",
+  "webb": "https://www.vinochudy.sk/",
+  "adress": "925 55 Vinohrady nad Váhom 56",
+  "lat": 48.302642,
+  "lon": 17.767413,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/vino-chudy/",
+   "https://www.vinochudy.sk/"
+  ]
+ },
+ {
+  "namn": "VÍNO NICHTA",
+  "ort": "Čajkov",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://vinonichta.sk/",
+  "adress": "Čajkov 552, 935 24 Čajkov",
+  "lat": 48.292787,
+  "lon": 18.597879,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/vino-nichta/",
+   "https://vinonichta.sk/kontakt"
+  ],
+  "anmarkning": "vinotéka Po–Pi od 7:00 (podľa zdroja); degustačná miestnosť 8–30 osôb, rezervácia telefonicky"
+ },
+ {
+  "namn": "Víno Levice",
+  "ort": "Levice",
+  "region": "Nitrianska",
+  "land": "SK",
+  "kraj": "Nitriansky",
+  "webb": "https://vinolevice.sk/",
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/vino-levice/"
+  ],
+  "anmarkning": "historická pivnica pod bývalými vinárskymi závodmi; sídlo firmy Opavská 26, 831 01 Bratislava; súradnice v zdroji ukazujú mimo Levíc – vynechané",
+  "osm": "n10974833935"
+ },
+ {
+  "namn": "MOVINO",
+  "ort": "Veľký Krtíš",
+  "region": "Stredoslovenská",
+  "land": "SK",
+  "kraj": "Banskobystrický",
+  "webb": "http://www.movino.sk/",
+  "adress": "Osloboditeľov 66, 990 01 Veľký Krtíš",
+  "lat": 48.200794,
+  "lon": 19.34967,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/movino/",
+   "http://www.movino.sk/kontakty"
+  ],
+  "osm": "n3681319829"
+ },
+ {
+  "namn": "NATURAL Domin & Kušický",
+  "ort": "Veľký Krtíš",
+  "region": "Stredoslovenská",
+  "land": "SK",
+  "kraj": "Banskobystrický",
+  "webb": "https://dominkusicky.sk/",
+  "adress": "Poľná 5, 990 01 Veľký Krtíš",
+  "lat": 48.214837,
+  "lon": 19.346666,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/natural-domin-kusicky/",
+   "https://dominkusicky.sk/"
+  ]
+ },
+ {
+  "namn": "Pivnica Čebovce",
+  "ort": "Čebovce",
+  "region": "Stredoslovenská",
+  "land": "SK",
+  "kraj": "Banskobystrický",
+  "webb": "https://www.pivnicacebovce.sk/",
+  "lat": 48.185834,
+  "lon": 19.222763,
+  "provning": "okand",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/pivnica-cebovce/"
+  ]
+ },
+ {
+  "namn": "Vinárstvo Zsigmond",
+  "ort": "Vinica",
+  "region": "Stredoslovenská",
+  "land": "SK",
+  "kraj": "Banskobystrický",
+  "webb": "http://www.zsigmond.sk/",
+  "adress": "Hontianska 100/48, 991 28 Vinica",
+  "lat": 48.133215,
+  "lon": 19.117584,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/vinarstvo-zsigmond/",
+   "http://www.zsigmond.sk/kontakty"
+  ],
+  "anmarkning": "degustácie podľa dohody vo vinárskej pivnici, možnosť večere a ubytovania",
+  "osm": "w834622407"
+ },
+ {
+  "namn": "17th Chamber",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 17; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Chateau Grand Bari",
+  "ort": "Veľká Bara",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://grandbari.sk/",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "tufové pivnice, degustačné miestnosti, reštaurácia, ubytovanie",
+  "osm": "w835495254"
+ },
+ {
+  "namn": "J & J Ostrožovič",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://www.ostrozovic.sk/",
+  "lat": 48.465893,
+  "lon": 21.676025,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/ostrozovic/",
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "degustačná miestnosť (50 osôb) v Tokajskom dome, riadené ochutnávky v tufovej pivnici",
+  "osm": "n6313094239"
+ },
+ {
+  "namn": "Kapraľ Winery",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 19; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mantič Winery",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 17; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mea Grati",
+  "ort": "Ladmovce",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://www.meagrati.sk/",
+  "adress": "Ladmovce 186, 076 34 Ladmovce",
+  "lat": 48.422666,
+  "lon": 21.758179,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/mea-grati/",
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf",
+   "https://www.meagrati.sk/kontakt"
+  ],
+  "anmarkning": "degustačné priestory (80 miest), prehliadky viníc a výroby, riadené degustácie so sommelierom; brožúra ho uvádza v sekcii Borša",
+  "osm": "n11182755790"
+ },
+ {
+  "namn": "Ondo & Son",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 30; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Pivnica u Jarina",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 26; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "TOKAJGOLD",
+  "ort": "Malá Bara",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "degustácie vlastných vín s prehliadkou výroby a tufovej pivnice; degustačná miestnosť 40 miest",
+  "osm": "n12714320538"
+ },
+ {
+  "namn": "Tassony Wine",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 26; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Tokaj & CO",
+  "ort": "Malá Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://www.tokaj.sk/",
+  "lat": 48.455805,
+  "lon": 21.679244,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/tokaj-co/",
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "historická pivnica z 15. stor. (2,5 km); degustácie podľa výberu s hlavným enológom (brožúra Košický kraj)",
+  "osm": "w149567176"
+ },
+ {
+  "namn": "Tokaj Macik Winery",
+  "ort": "Malá Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://www.tokajmacik.sk/",
+  "adress": "Medzipivničná 174, 076 82 Malá Tŕňa",
+  "lat": 48.456758,
+  "lon": 21.678901,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://vinari.sk/vinari/tokaj-macik-winery/",
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf",
+   "https://www.tokajmacik.sk/kontakt"
+  ],
+  "anmarkning": "degustácie v stredovekej pivnici (20 a 60 miest), prehliadka so sommelierom; reštaurácia a penzión",
+  "osm": "n849853686"
+ },
+ {
+  "namn": "Tokajské u gazdu Laca",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 32; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "U koňa Winery",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 19; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.465128,
+  "lon": 21.653262,
+  "lage": "namn"
+ },
+ {
+  "namn": "Varanai Vinum",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 29; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Vdovjak Wine",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://vinovdovjak.sk/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "malé tokajské vinárstvo; prechádzky vinicami, ubytovanie",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Zlatnický Family Winery",
+  "ort": "Veľká Tŕňa",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "Gazdovské pivnice Veľká Tŕňa, portál č. 26; degustácie v pivniciach (OZ Tokajské pivnice, tokajskepivnice.sk)",
+  "lat": 48.466667,
+  "lon": 21.683333,
+  "lage": "ort"
+ },
+ {
+  "namn": "Zlatý Strapec",
+  "ort": "Viničky",
+  "region": "Tokajská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://zlatystrapec.com/",
+  "provning": "troligen",
+  "vinstuga": true,
+  "kallor": [
+   "https://www.kosiceregion.com/wp-content/uploads/2026/02/Brozura_JedinecnyTokaj26_EN_dvojstrany_scrn.pdf"
+  ],
+  "anmarkning": "rodinné vinárstvo s historickou pivnicou v areáli Zlatá Putňa (reštaurácia, ubytovanie)",
+  "lat": 48.400701,
+  "lon": 21.746621,
+  "lage": "namn"
+ },
+ {
+  "namn": "Pivnica Orechová",
+  "ort": "Orechová",
+  "region": "Východoslovenská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "https://pivnicaorechova.sk/",
+  "adress": "Orechová 89, 072 51 Orechová",
+  "lat": 48.702178,
+  "lon": 22.230663,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/pivnica-orechova/",
+   "https://pivnicaorechova.sk/kontakt"
+  ],
+  "anmarkning": "web má stránku Degustácie (pivnicaorechova.sk/degustacie/)"
+ },
+ {
+  "namn": "Pivnica Tibava",
+  "ort": "Sobrance",
+  "region": "Východoslovenská",
+  "land": "SK",
+  "kraj": "Košický",
+  "webb": "http://www.tibava.sk/",
+  "adress": "Michalovská 115, Sobrance",
+  "lat": 48.74122,
+  "lon": 22.209291,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://vinari.sk/vinari/pivnica-tibava/"
+  ],
+  "anmarkning": "firemné predajne: Michalovská 115 Sobrance; Linzbothova 2, Bratislava (sídlo)"
+ }
+]

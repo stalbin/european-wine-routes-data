@@ -1,0 +1,215 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:12:02Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1923295701,
+  "lat": 42.7158941,
+  "lon": 18.3434894,
+  "tags": {
+    "addr:city": "Trebinje",
+    "addr:country": "BA",
+    "addr:housenumber": "28",
+    "addr:postcode": "89101",
+    "addr:street": "Mirna",
+    "contact:email": "podrumvukoje@gmail.com",
+    "contact:fax": "+387 59 270371",
+    "contact:phone": "+387 59 270370",
+    "contact:website": "http://podrumivukoje1982.com",
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Podrumi Vukoje 1982",
+    "name:sr": "Подруми Вукоје 1982",
+    "name:sr-Latn": "Podrumi Vukoje 1982",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 7572299595,
+  "lat": 43.2081592,
+  "lon": 17.5353317,
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "retail",
+    "name": "Vinarija Škegro",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 11528897439,
+  "lat": 43.2202566,
+  "lon": 17.6733615,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/Vinarija-Marijanovic-Winery-Marijanovic-100063454570199/",
+    "contact:instagram": "https://www.instagram.com/vinarijamarijanovic/",
+    "craft": "winery",
+    "name": "Vinarija Marijanović",
+    "phone": "+387 63 313 953; +387 63 177 198",
+    "website": "https://marijanovic.ba"
+  }
+},
+{
+  "type": "node",
+  "id": 12119019547,
+  "lat": 42.7076541,
+  "lon": 18.3941368,
+  "tags": {
+    "craft": "winery",
+    "name": "Vinski podrum Petijević",
+    "phone": "+387 66 999 266",
+    "website": "https://www.facebook.com/profile.php?id=100023152166477"
+  }
+},
+{
+  "type": "node",
+  "id": 12277198706,
+  "lat": 44.7337973,
+  "lon": 17.3469077,
+  "tags": {
+    "addr:city": "Čelinac",
+    "addr:housenumber": "35",
+    "addr:place": "Марковац",
+    "addr:postcode": "78250",
+    "craft": "winery",
+    "email": "vinarijajungic@hotmail.com",
+    "fax": "+387 51 491 111",
+    "name": "Vinarija Jungić",
+    "name:sr": "Винарија Јунгић",
+    "phone": "+387 51 490 725",
+    "website": "https://www.vinarijajungic.com/sr"
+  }
+},
+{
+  "type": "node",
+  "id": 12785479612,
+  "lat": 42.7049441,
+  "lon": 18.3293103,
+  "tags": {
+    "craft": "winery",
+    "name": "Destilerija Aperitivo Bar & Shop Vukoje",
+    "opening_hours": "Mo-Su 11:59-23:00",
+    "phone": "059222085",
+    "website": "https://www.podrumivukoje1982.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13251224901,
+  "lat": 43.7181610,
+  "lon": 17.2369351,
+  "tags": {
+    "craft": "winery",
+    "name": "Knebu Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 394711480,
+  "center": {
+    "lat": 43.3091080,
+    "lon": 17.8299551
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "HEPOK / vinarija",
+    "name:hr": "HEPOK / vinarija"
+  }
+},
+{
+  "type": "way",
+  "id": 427613373,
+  "center": {
+    "lat": 43.2242892,
+    "lon": 17.6933652
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Vinarija \"Čitluk\"",
+    "name:pl": "Winiarnia \"Čitluk\"",
+    "phone": "+387 36 642 232",
+    "website": "https://www.vinarija-citluk.ba/"
+  }
+},
+{
+  "type": "way",
+  "id": 612383132,
+  "center": {
+    "lat": 44.9330490,
+    "lon": 17.2814312
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "man_made": "works",
+    "name": "Vinarija Banjolučke biskupije"
+  }
+},
+{
+  "type": "way",
+  "id": 836721986,
+  "center": {
+    "lat": 44.8932288,
+    "lon": 17.5658583
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinarija \"Fazan\""
+  }
+},
+{
+  "type": "way",
+  "id": 1173944219,
+  "center": {
+    "lat": 44.8235518,
+    "lon": 18.6535947
+  },
+  "tags": {
+    "addr:city": "Gornji Bukvik",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinarija Pajić",
+    "name:sr": "Винарија Пајић",
+    "website": "https://vinarijapajic.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1449377349,
+  "center": {
+    "lat": 44.9013827,
+    "lon": 17.9335717
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinarija Djuricic"
+  }
+},
+{
+  "type": "way",
+  "id": 1461691980,
+  "center": {
+    "lat": 44.5894364,
+    "lon": 17.7938384
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinarija Gotovac"
+  }
+}
+
+  ]
+}

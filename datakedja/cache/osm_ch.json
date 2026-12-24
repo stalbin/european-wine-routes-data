@@ -1,0 +1,4837 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:35:19Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 419259248,
+  "lat": 46.2748576,
+  "lon": 7.8891192,
+  "tags": {
+    "addr:city": "Visperterminen",
+    "addr:postcode": "3932",
+    "addr:street": "Unterstalden",
+    "craft": "winery",
+    "name": "St. Jodern Kellerei",
+    "website": "https://www.jodernkellerei.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 853575923,
+  "lat": 46.3110511,
+  "lon": 7.5617878,
+  "tags": {
+    "craft": "winery",
+    "name": "Cina"
+  }
+},
+{
+  "type": "node",
+  "id": 936247230,
+  "lat": 47.2149414,
+  "lon": 8.2743607,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Heidegg"
+  }
+},
+{
+  "type": "node",
+  "id": 2163323729,
+  "lat": 46.1351580,
+  "lon": 7.1047910,
+  "tags": {
+    "craft": "winery",
+    "name": "André Roduit & Fils - Vins"
+  }
+},
+{
+  "type": "node",
+  "id": 2618272370,
+  "lat": 47.4677516,
+  "lon": 9.5655327,
+  "tags": {
+    "addr:city": "Thal",
+    "addr:housenumber": "17",
+    "addr:postcode": "9425",
+    "addr:street": "Dorfstrasse",
+    "craft": "winery",
+    "name": "Rutishauser - Weingut am Steinig Tisch",
+    "operator": "Roman Rutishauser",
+    "website": "https://rutishauser-weingut.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3346518649,
+  "lat": 45.8670331,
+  "lon": 8.9770957,
+  "tags": {
+    "addr:city": "Mendrisio",
+    "addr:country": "CH",
+    "addr:housenumber": "22",
+    "addr:postcode": "6850",
+    "addr:street": "Via Giorgio Bernasconi",
+    "check_date": "2026-05-30",
+    "craft": "winery",
+    "name": "Cantina Sociale Mendrisio",
+    "source": "website and survey",
+    "website": "https://www.cantinamendrisio.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3347391135,
+  "lat": 46.3203146,
+  "lon": 6.9981697,
+  "tags": {
+    "addr:city": "Aigle",
+    "addr:postcode": "1860",
+    "addr:street": "Route des Ormonts",
+    "craft": "winery",
+    "name": "Caveau Olivier Christinat",
+    "phone": "+41 79 445 97 36",
+    "website": "http://www.christinat-vin.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3351503551,
+  "lat": 45.8436511,
+  "lon": 9.0290937,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "delivery": "no",
+    "name": "Ristorante Concabella",
+    "outdoor_seating": "no",
+    "smoking": "outside",
+    "source": "website and survey",
+    "tourism": "wine_cellar",
+    "website": "https://www.concabella.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3351506958,
+  "lat": 45.8498966,
+  "lon": 9.0246156,
+  "tags": {
+    "addr:city": "Morbio Inferiore",
+    "addr:country": "CH",
+    "addr:housenumber": "51a",
+    "addr:postcode": "6834",
+    "addr:street": "Via Maestri Comacini",
+    "check_date": "2024-06-13",
+    "craft": "winery",
+    "name": "Cormano Vini",
+    "source": "website and survey",
+    "website": "https://www.cormanovini.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3556757066,
+  "lat": 47.0007504,
+  "lon": 9.5525758,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Alter Torkel",
+    "opening_hours": "Mo,Tu,Fr 11:30-14:00, Mo,Tu,Fr 18:00-22:00, Sa 11:30-22:00, Su 11:30-16:00",
+    "tourism": "wine_cellar",
+    "website": "https://www.alter-torkel.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3618341275,
+  "lat": 46.1759185,
+  "lon": 8.9323316,
+  "tags": {
+    "craft": "winery",
+    "name": "Cantina La Segrisola",
+    "operator": "Haldemann Stefano"
+  }
+},
+{
+  "type": "node",
+  "id": 3618343219,
+  "lat": 46.1755090,
+  "lon": 8.9333979,
+  "tags": {
+    "craft": "winery",
+    "name": "Azienda Viticola Colli di Gudo",
+    "operator": "Flavio e Aureliana Ramelli"
+  }
+},
+{
+  "type": "node",
+  "id": 3620900433,
+  "lat": 46.5332789,
+  "lon": 6.5030490,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "Chemin du Crêt-Blanc",
+    "craft": "winery",
+    "fax": "+41 21 803 36 42",
+    "name": "Cave du Bon",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:30-18:00; Sa 08:00-12:00 || \"by appointment\"",
+    "phone": "+41 21 801 19 09",
+    "shop": "wine",
+    "website": "https://www.cavedubon.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3637178316,
+  "lat": 46.5223343,
+  "lon": 6.4901717,
+  "tags": {
+    "check_date": "2024-04-12",
+    "craft": "winery",
+    "fax": "+41 21 801 27 40",
+    "name": "Cave du Signal",
+    "phone": "+41 21 801 17 40"
+  }
+},
+{
+  "type": "node",
+  "id": 3660542283,
+  "lat": 47.0100933,
+  "lon": 9.5299544,
+  "tags": {
+    "check_date": "2026-08-16",
+    "craft": "winery",
+    "name": "Möhr-Niggli"
+  }
+},
+{
+  "type": "node",
+  "id": 3660576995,
+  "lat": 47.0076302,
+  "lon": 9.5346640,
+  "tags": {
+    "craft": "winery",
+    "name": "Enderli"
+  }
+},
+{
+  "type": "node",
+  "id": 3660819818,
+  "lat": 47.0099887,
+  "lon": 9.5336685,
+  "tags": {
+    "craft": "winery",
+    "name": "Lampert",
+    "website": "https://www.lampert-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3660829536,
+  "lat": 47.0138740,
+  "lon": 9.5356504,
+  "tags": {
+    "craft": "winery",
+    "name": "Herrmann"
+  }
+},
+{
+  "type": "node",
+  "id": 3708159032,
+  "lat": 47.3275477,
+  "lon": 8.2069281,
+  "tags": {
+    "addr:city": "Seengen",
+    "addr:housenumber": "17",
+    "addr:postcode": "5707",
+    "addr:street": "Oberdorfstrasse",
+    "craft": "winery",
+    "name": "Weingut Lindenmann",
+    "phone": "+41 62 777 14 26",
+    "website": "https://www.weingut-lindenmann.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3774753557,
+  "lat": 46.9496363,
+  "lon": 7.0721387,
+  "tags": {
+    "addr:city": "Lugnorre",
+    "addr:housenumber": "8",
+    "addr:postcode": "1789",
+    "addr:street": "Route du Quart-Dessus",
+    "craft": "winery",
+    "name": "Javet & Javet",
+    "network": "Vully AOC",
+    "phone": "+41 26 673 10 67",
+    "website": "https://www.javet.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 3784740839,
+  "lat": 47.5442711,
+  "lon": 8.5733104,
+  "tags": {
+    "addr:city": "Teufen ZH",
+    "addr:place": "Schloss Teufen",
+    "addr:postcode": "8428",
+    "craft": "winery",
+    "name": "Weingut Schloss Teufen",
+    "website": "https://www.weingutschloss-zh.ch/de",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4035628336,
+  "lat": 47.0714820,
+  "lon": 7.1082615,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave du domaine de la ville de Berne"
+  }
+},
+{
+  "type": "node",
+  "id": 4035628343,
+  "lat": 47.0737659,
+  "lon": 7.1093883,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave de Poudeille",
+    "operator": "Rolf Clénin"
+  }
+},
+{
+  "type": "node",
+  "id": 4079697027,
+  "lat": 45.8644131,
+  "lon": 8.9919627,
+  "tags": {
+    "addr:city": "Corteglia",
+    "addr:country": "CH",
+    "addr:housenumber": "11",
+    "addr:postcode": "6873",
+    "addr:street": "Via alla Selva",
+    "craft": "winery",
+    "name": "Azienda Agricola Cadenazzi",
+    "website": "https://www.cadenazzi.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4081019712,
+  "lat": 45.8615194,
+  "lon": 8.9928743,
+  "tags": {
+    "addr:city": "Corteglia",
+    "addr:country": "CH",
+    "addr:housenumber": "55",
+    "addr:postcode": "6873",
+    "addr:street": "Via alle Corti",
+    "craft": "winery",
+    "name": "Parravicini Viticoltori",
+    "website": "https://www.parravicini.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4081019713,
+  "lat": 45.8632975,
+  "lon": 8.9936358,
+  "tags": {
+    "addr:city": "Corteglia",
+    "addr:country": "CH",
+    "addr:postcode": "6873",
+    "addr:street": "Alla Selva",
+    "craft": "winery",
+    "name": "Ortelli Mauro",
+    "website": "http://ortellimauro.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4083124886,
+  "lat": 45.8662444,
+  "lon": 8.9970331,
+  "tags": {
+    "addr:city": "Castel San Pietro",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "6874",
+    "addr:street": "Strada Per Avra",
+    "craft": "winery",
+    "name": "Colle d'Avrà",
+    "website": "http://www.colledavra.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4161962685,
+  "lat": 45.8525203,
+  "lon": 8.9882767,
+  "tags": {
+    "addr:city": "Coldrerio",
+    "addr:country": "CH",
+    "addr:housenumber": "34",
+    "addr:postcode": "6877",
+    "addr:street": "Via Pier Francesco Mola",
+    "check_date": "2024-05-21",
+    "craft": "winery",
+    "name": "Tenuta vitivinicola Trapletti"
+  }
+},
+{
+  "type": "node",
+  "id": 4283898913,
+  "lat": 46.9453355,
+  "lon": 7.0740077,
+  "tags": {
+    "addr:city": "Môtier (Vully)",
+    "addr:housenumber": "200",
+    "addr:postcode": "1787",
+    "addr:street": "Route du Lac",
+    "alt_name": "Cave de l'Hôpital",
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Cru de l'Hôpital",
+    "network": "Vully AOC",
+    "operator": "Domaine de la Bourgeoisie de Morat - Christian Vessaz",
+    "shop": "wine",
+    "website": "https://www.cru-hopital.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4386248757,
+  "lat": 46.9635925,
+  "lon": 6.8585835,
+  "tags": {
+    "addr:city": "Colombier NE",
+    "addr:housenumber": "1",
+    "addr:postcode": "2013",
+    "addr:street": "Chemin des Mûriers",
+    "craft": "winery",
+    "email": "lionelgasservins@gmail.com",
+    "name": "Lionel Gasser",
+    "operator": "Burgat",
+    "phone": "+41 78 715 62 35",
+    "shop": "wine",
+    "website": "https://gasservins.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4422089796,
+  "lat": 46.5171835,
+  "lon": 6.4738981,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaines de Luze",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 4422089797,
+  "lat": 46.5188826,
+  "lon": 6.4526719,
+  "tags": {
+    "addr:city": "Denens",
+    "addr:housenumber": "12b",
+    "addr:postcode": "1135",
+    "addr:street": "Route des Cigognes",
+    "craft": "winery",
+    "name": "Cave du Brantard",
+    "shop": "wine",
+    "website": "https://www.sauty.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4422117990,
+  "lat": 46.4880692,
+  "lon": 6.4231069,
+  "tags": {
+    "check_date": "2023-05-28",
+    "craft": "winery",
+    "name": "Domaine des Chentres"
+  }
+},
+{
+  "type": "node",
+  "id": 4422145390,
+  "lat": 46.5320089,
+  "lon": 6.5325024,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine des Abbesses",
+    "shop": "wine",
+    "website": "https://www.vins-perey.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4422155989,
+  "lat": 46.5553883,
+  "lon": 6.4714064,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine du Château"
+  }
+},
+{
+  "type": "node",
+  "id": 4422263290,
+  "lat": 46.5017796,
+  "lon": 6.4036608,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave du Village",
+    "website": "http://www.rossier-vins.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4422263291,
+  "lat": 46.5106035,
+  "lon": 6.4642399,
+  "tags": {
+    "check_date": "2024-05-09",
+    "craft": "winery",
+    "name": "Domaine du Sécheron"
+  }
+},
+{
+  "type": "node",
+  "id": 4422265690,
+  "lat": 46.4902574,
+  "lon": 6.4214203,
+  "tags": {
+    "addr:city": "Etoy",
+    "addr:housenumber": "28",
+    "addr:street": "La Romanèche",
+    "craft": "winery",
+    "name": "Domaine de Joli Clos"
+  }
+},
+{
+  "type": "node",
+  "id": 4422265691,
+  "lat": 46.4893081,
+  "lon": 6.4204761,
+  "tags": {
+    "addr:housenumber": "12",
+    "craft": "winery",
+    "name": "La Châtaigneraie",
+    "website": "http://www.lachataigneraie.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4422274789,
+  "lat": 46.5014285,
+  "lon": 6.4091389,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave des Remans",
+    "shop": "wine",
+    "website": "http://www.jdrossier-vins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4422274889,
+  "lat": 46.5240372,
+  "lon": 6.5135509,
+  "tags": {
+    "addr:city": "Lonay",
+    "addr:housenumber": "12",
+    "addr:street": "Chemin des Vignes",
+    "craft": "winery",
+    "name": "Cave de la Pinaudaz",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 4422274989,
+  "lat": 46.5076075,
+  "lon": 6.4618972,
+  "tags": {
+    "addr:housenumber": "2",
+    "craft": "winery",
+    "name": "Girardet",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 4422275289,
+  "lat": 46.5104592,
+  "lon": 6.4657796,
+  "tags": {
+    "check_date": "2024-05-09",
+    "craft": "winery",
+    "name": "Domaine de la Maison Blanche"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505611,
+  "lat": 46.9484186,
+  "lon": 7.0834586,
+  "tags": {
+    "addr:city": "Môtier (Vully)",
+    "addr:housenumber": "134",
+    "addr:postcode": "1787",
+    "addr:street": "Route du Lac",
+    "alt_name": "Cave chez Simonet;Cave famille Simonet;Simmonet;Simonnet",
+    "craft": "winery",
+    "name": "Le Petit Château",
+    "network": "Vully AOC",
+    "operator": "Simonet Père & Fils",
+    "phone": "+41 26 673 14 93",
+    "website": "https://www.lepetitchateau.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505612,
+  "lat": 46.9490791,
+  "lon": 7.0855454,
+  "tags": {
+    "addr:city": "Môtier",
+    "addr:housenumber": "1",
+    "addr:postcode": "1787",
+    "addr:street": "ruelle des Vignerons",
+    "craft": "winery",
+    "name": "Domaine du Vieux Moulin",
+    "network": "Vully AOC",
+    "operator": "A. Derron & fils SA",
+    "phone": "+41 26 673 14 61",
+    "website": "http://www.derronvins.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505613,
+  "lat": 46.9492274,
+  "lon": 7.0866833,
+  "tags": {
+    "addr:city": "Môtier (Vully)",
+    "addr:housenumber": "90",
+    "addr:postcode": "1787",
+    "addr:street": "Route du Lac",
+    "craft": "winery",
+    "name": "Cave de La Tour",
+    "network": "Vully AOC",
+    "operator": "Jean-François, Jocelyne & Lionel Biolley",
+    "phone": "+41 26 673 21 49",
+    "website": "http://www.biolley-vins.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505615,
+  "lat": 46.9536543,
+  "lon": 7.0968673,
+  "tags": {
+    "addr:city": "Praz (Vully)",
+    "addr:housenumber": "1",
+    "addr:postcode": "1788",
+    "addr:street": "Amont-le-Ru",
+    "craft": "winery",
+    "name": "Cave Guillod SA",
+    "network": "Vully AOC",
+    "operator": "Cédric Guillod",
+    "phone": "+41 79 237 70 33",
+    "website": "https://www.caveguillod.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505616,
+  "lat": 46.9535584,
+  "lon": 7.0964514,
+  "tags": {
+    "addr:city": "Praz (Vully)",
+    "addr:housenumber": "3",
+    "addr:postcode": "1788",
+    "addr:street": "Chemin du Ruisseau",
+    "check_date": "2023-06-10",
+    "craft": "winery",
+    "name": "Cave aux Hirondelles",
+    "network": "Vully AOC",
+    "operator": "Michel & Carole Pellet",
+    "phone": "+41 26 673 16 47",
+    "website": "https://caveauxhirondelles.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505617,
+  "lat": 46.9532679,
+  "lon": 7.0981443,
+  "tags": {
+    "addr:city": "Praz (Vully)",
+    "addr:housenumber": "6",
+    "addr:postcode": "1788",
+    "addr:street": "Ruelle des Gerles",
+    "craft": "winery",
+    "name": "Domaine Chervet",
+    "network": "Vully AOC",
+    "operator": "Jean-Daniel Chervet",
+    "phone": "+41 26 673 17 41",
+    "website": "https://www.domainechervet.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505618,
+  "lat": 46.9530640,
+  "lon": 7.0980840,
+  "tags": {
+    "addr:city": "Praz (Vully)",
+    "addr:housenumber": "1",
+    "addr:postcode": "1788",
+    "addr:street": "Ruelle des Gerles",
+    "craft": "winery",
+    "name": "Schmutz Vins SA",
+    "network": "Vully AOC",
+    "operator": "Christine & Sébastien Schmutz",
+    "phone": "+41 26 673 24 60",
+    "website": "https://www.schmutzvin.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505619,
+  "lat": 46.9526273,
+  "lon": 7.0971395,
+  "tags": {
+    "addr:city": "Praz (Vully)",
+    "addr:housenumber": "1",
+    "addr:postcode": "1788",
+    "addr:street": "Rue du Château",
+    "check_date": "2023-06-10",
+    "craft": "winery",
+    "name": "Château de Praz",
+    "network": "Vully AOC",
+    "operator": "Marylène & Louis Bovard-Chervet",
+    "phone": "+41 26 673 18 18",
+    "website": "https://www.chateaudepraz.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505620,
+  "lat": 46.9584131,
+  "lon": 7.1100791,
+  "tags": {
+    "addr:city": "Nant",
+    "addr:housenumber": "39",
+    "addr:postcode": "1786",
+    "addr:street": "Route Principale",
+    "craft": "winery",
+    "name": "Domaine Burnier",
+    "network": "Vully AOC",
+    "operator": "Renaud Burnier",
+    "phone": "+41 26 673 30 10"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505621,
+  "lat": 46.9439521,
+  "lon": 7.0626141,
+  "tags": {
+    "contact:addr": "Rue du Château 8, 1787 Mur (Vully) FR",
+    "contact:phone": "+41 26 3052265",
+    "craft": "winery",
+    "name": "Cave du Château de Mur",
+    "network": "Vully AOC",
+    "operator": "Etat de Fribourg",
+    "website": "https://www.domainesduvully.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505622,
+  "lat": 46.9446514,
+  "lon": 7.0595542,
+  "tags": {
+    "addr:city": "Mur (Vully) VD",
+    "addr:housenumber": "6",
+    "addr:postcode": "1787",
+    "addr:street": "Chemin de l'Aubel",
+    "craft": "winery",
+    "name": "Domaine de Villarose",
+    "network": "Vully AOC",
+    "operator": "Alain & Patricia Besse",
+    "phone": "+41 26 673 12 40",
+    "website": "https://www.domaine-de-villarose.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4461505623,
+  "lat": 46.9322413,
+  "lon": 7.0396919,
+  "tags": {
+    "addr:city": "Vallamand-Dessus",
+    "addr:housenumber": "1",
+    "addr:postcode": "1586",
+    "addr:street": "Route du Grand Pré",
+    "amenity": "restaurant",
+    "craft": "winery",
+    "name": "Cave du Tonnelier",
+    "network": "Vully AOC",
+    "opening_hours": "We 14:00-17:30; Fr 09:00-12:00,14:00-17:30; Sa 09:00-12:00",
+    "operator": "Pascal Matthey",
+    "phone": "+41 26 677 12 68",
+    "website": "https://www.cavedutonnelier.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461625023,
+  "lat": 46.9245235,
+  "lon": 7.0240353,
+  "tags": {
+    "addr:city": "Bellerive VD",
+    "addr:housenumber": "14",
+    "addr:postcode": "1585",
+    "addr:street": "Bellerive",
+    "craft": "winery",
+    "name": "Cave Parisod",
+    "network": "Vully AOC",
+    "operator": "Sylvain & Murielle Parisod",
+    "phone": "+41 26 677 17 18",
+    "website": "http://www.parisod.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4461625024,
+  "lat": 46.9255150,
+  "lon": 7.0198047,
+  "tags": {
+    "addr:city": "Bellerive VD",
+    "addr:housenumber": "7",
+    "addr:postcode": "1585",
+    "addr:street": "Champs Montet",
+    "craft": "winery",
+    "name": "Les 2 Belles Rives",
+    "network": "Vully AOC",
+    "operator": "Annelise Ogi-Hurni",
+    "phone": "+41 26 677 17 19",
+    "website": "https://www.les2bellesrives.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461625027,
+  "lat": 46.9185569,
+  "lon": 7.0118185,
+  "tags": {
+    "addr:city": "Constantine",
+    "addr:housenumber": "14",
+    "addr:postcode": "1585",
+    "addr:street": "Route du",
+    "craft": "winery",
+    "name": "Cave des Marnes",
+    "network": "Vully AOC",
+    "operator": "Pierre Gentizon",
+    "phone": "+41 26 677 13 64",
+    "website": "https://www.gentizonvins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4461625028,
+  "lat": 46.9258251,
+  "lon": 7.0096710,
+  "tags": {
+    "addr:city": "Montmagny",
+    "addr:housenumber": "5",
+    "addr:postcode": "1587",
+    "addr:street": "Route de la Poste",
+    "check_date": "2026-04-16",
+    "craft": "winery",
+    "name": "Caves du Château SA",
+    "network": "Vully AOC",
+    "operator": "Familles Loup & Matthey",
+    "phone": "+41 26 677 13 30",
+    "website": "http://www.caves-du-chateau-sa.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4461625029,
+  "lat": 46.9262806,
+  "lon": 6.9808879,
+  "tags": {
+    "addr:city": "Chabrey",
+    "addr:housenumber": "5",
+    "addr:postcode": "1589",
+    "addr:street": "Route de la Croix",
+    "craft": "winery",
+    "name": "Cave de La Côte aux Moines",
+    "network": "Vully AOC",
+    "operator": "Mary-Christine Christinat",
+    "phone": "+41 79 665 18 90"
+  }
+},
+{
+  "type": "node",
+  "id": 4472519654,
+  "lat": 46.9478278,
+  "lon": 7.0816332,
+  "tags": {
+    "addr:city": "Môtier",
+    "addr:housenumber": "150",
+    "addr:postcode": "1787",
+    "addr:street": "Route du Lac",
+    "craft": "winery",
+    "name": "Domaine de Chambaz",
+    "network": "Vully AOC",
+    "operator": "Francis Chautems",
+    "phone": "+41 26 673 12 09",
+    "website": "http://www.chautems-cave.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 4520754366,
+  "lat": 46.9549710,
+  "lon": 7.1007006,
+  "tags": {
+    "addr:city": "Praz (Vully)",
+    "addr:housenumber": "102",
+    "addr:postcode": "1788",
+    "addr:street": "Route Principale",
+    "craft": "winery",
+    "name": "Cave du Vieux-Praz",
+    "network": "Vully AOC",
+    "operator": "Famille Dupasquier",
+    "phone": "+41 26 673 19 75"
+  }
+},
+{
+  "type": "node",
+  "id": 4560878793,
+  "lat": 47.5139485,
+  "lon": 8.1885345,
+  "tags": {
+    "addr:city": "Remigen",
+    "addr:housenumber": "8",
+    "addr:postcode": "5236",
+    "addr:street": "Rinikerstrasse",
+    "craft": "winery",
+    "email": "info@weinbau-hartmann.ch",
+    "name": "Weinbau Hartmann",
+    "note": "Weisswein, Rotwein, Schiller, Dessertwein. Degustationen.",
+    "opening_hours": "Fr 14:00-19:00; Sa 09:00-17:00",
+    "operator": "Bruno und Ruth Hartmann-Saladin",
+    "organic": "no",
+    "phone": "+41 56 284 27 43",
+    "shop": "wine",
+    "source": "https://hofsuche.vomhof.ch/de/farm/weingut-hartmann-765",
+    "website": "https://www.weinbau-hartmann.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4690794090,
+  "lat": 46.2109477,
+  "lon": 6.0213301,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "54",
+    "addr:postcode": "1242",
+    "addr:street": "Route de Peissy",
+    "craft": "winery",
+    "name": "Domaine Les Perrières",
+    "phone": "+41 22 753 90 00",
+    "website": "https://www.lesperrieres.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4690794093,
+  "lat": 46.2113642,
+  "lon": 6.0216619,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "48",
+    "addr:postcode": "1242",
+    "addr:street": "Route de Peissy",
+    "craft": "winery",
+    "name": "Domaine Grand'Cour",
+    "phone": "+41 22 753 15 00"
+  }
+},
+{
+  "type": "node",
+  "id": 4690807517,
+  "lat": 46.2120507,
+  "lon": 6.0229124,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "41",
+    "addr:postcode": "1242",
+    "addr:street": "Route de Peissy",
+    "craft": "winery",
+    "name": "Domaine des Trois Étoiles",
+    "phone": "+41 22 753 11 08",
+    "website": "https://trois-etoiles.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4690809457,
+  "lat": 46.2135504,
+  "lon": 6.0229492,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "11",
+    "addr:postcode": "1242",
+    "addr:street": "Route de Crédery",
+    "craft": "winery",
+    "name": "Domaine des Charmes",
+    "phone": "+41 22 753 22 16",
+    "website": "https://domainedescharmes.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4691823063,
+  "lat": 46.2224174,
+  "lon": 6.0270320,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "3",
+    "addr:postcode": "1242",
+    "addr:street": "Route du Moulin-Fabry",
+    "craft": "winery",
+    "name": "Domaine des Abeilles d'Or",
+    "phone": "+41 22 753 16 37",
+    "website": "https://www.abeillesdor.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4691826610,
+  "lat": 46.2230100,
+  "lon": 6.0285937,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "18",
+    "addr:street": "Route du Crêt-de-Choully",
+    "craft": "winery",
+    "name": "Domaine la Clé de Sol",
+    "website": "http://www.cledesol.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4691834512,
+  "lat": 46.2236650,
+  "lon": 6.0379833,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "6",
+    "addr:postcode": "1242",
+    "addr:street": "Route de Champvigny",
+    "craft": "winery",
+    "name": "Domaine des Vignolles",
+    "website": "https://www.vignolles.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4692066102,
+  "lat": 46.2234808,
+  "lon": 6.0401034,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "36",
+    "addr:postcode": "1242",
+    "addr:street": "Chemin de la Vieille-Servette",
+    "craft": "winery",
+    "name": "Domaine des Alouettes",
+    "phone": "+41 22 753 03 00",
+    "website": "https://domaine-des-alouettes.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4793368230,
+  "lat": 46.4691426,
+  "lon": 6.3325888,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:postcode": "1185",
+    "addr:street": "Chemin de la Maison Blanche",
+    "craft": "winery",
+    "internet_access": "wlan",
+    "name": "Domaine de Maison Blanche",
+    "name:de": "Domaine de Maison Blanche",
+    "name:en": "Domaine de Maison Blanche",
+    "name:fr": "Domaine de Maison Blanche",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+41 79 204 18 72",
+    "website": "https://www.domainemaisonblanche.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4804604178,
+  "lat": 47.0275530,
+  "lon": 9.5142502,
+  "tags": {
+    "check_date": "2024-07-26",
+    "craft": "winery",
+    "name": "Weingut Hanspeter Kunz",
+    "phone": "+41 81 302 61 69",
+    "website": "https://www.weinbau-kunz.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4804604179,
+  "lat": 47.0271800,
+  "lon": 9.5136119,
+  "tags": {
+    "addr:city": "Fläsch",
+    "addr:housenumber": "2",
+    "addr:postcode": "7306",
+    "addr:street": "Hintergass",
+    "check_date": "2024-07-26",
+    "craft": "winery",
+    "email": "info@wein-marugg.ch",
+    "name": "Weingut Jann Marugg",
+    "operator": "Weingut Jann Marugg",
+    "website": "https://wein-marugg.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 4804604180,
+  "lat": 47.0259751,
+  "lon": 9.5131961,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Thomas Marugg"
+  }
+},
+{
+  "type": "node",
+  "id": 4804604181,
+  "lat": 47.0258160,
+  "lon": 9.5147920,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Markus Adank"
+  }
+},
+{
+  "type": "node",
+  "id": 4804675066,
+  "lat": 47.0277287,
+  "lon": 9.5147693,
+  "tags": {
+    "addr:housenumber": "47",
+    "addr:street": "Hinterdorf",
+    "check_date": "2024-07-26",
+    "craft": "winery",
+    "name": "Weingut Herrmann"
+  }
+},
+{
+  "type": "node",
+  "id": 4804679714,
+  "lat": 47.0163005,
+  "lon": 9.5149195,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Davaz"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286199,
+  "lat": 47.0265408,
+  "lon": 9.5139953,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Familie Hansruedi Adank"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286200,
+  "lat": 47.0259173,
+  "lon": 9.5123377,
+  "tags": {
+    "craft": "winery",
+    "name": "zum Alten Torkel"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286201,
+  "lat": 47.0274714,
+  "lon": 9.5119086,
+  "tags": {
+    "check_date": "2026-11-14",
+    "craft": "winery",
+    "name": "Christian Hermann Weinbau"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286202,
+  "lat": 47.0263031,
+  "lon": 9.5143333,
+  "tags": {
+    "craft": "winery",
+    "name": "Weinbau St. Luzi"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286203,
+  "lat": 47.0273782,
+  "lon": 9.5139256,
+  "tags": {
+    "check_date": "2024-07-26",
+    "craft": "winery",
+    "name": "Weingut Lampert Hansjörg"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286204,
+  "lat": 47.0282381,
+  "lon": 9.5111660,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Bovel"
+  }
+},
+{
+  "type": "node",
+  "id": 4818286205,
+  "lat": 47.0266328,
+  "lon": 9.5165863,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut im Polnisch"
+  }
+},
+{
+  "type": "node",
+  "id": 5063958732,
+  "lat": 46.4772750,
+  "lon": 6.8323562,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "2",
+    "addr:postcode": "1803",
+    "addr:street": "Promenade du Château",
+    "check_date": "2025-06-15",
+    "craft": "winery",
+    "description": "Visite, dégustation et vente de vins de Lavaux AOC, Chardonne et St Saphorin Grand Crus",
+    "name": "Maurice Neyroud",
+    "operator": "Maurice Neyroud",
+    "phone": "+41 21 921 75 81",
+    "website": "http://www.neyroud-vins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 5368360229,
+  "lat": 46.1870877,
+  "lon": 8.9911187,
+  "tags": {
+    "craft": "winery",
+    "name": "Cantina Pizzorin",
+    "website": "https://www.pizzorin.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 5645363287,
+  "lat": 46.2261542,
+  "lon": 6.2161537,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine de Miolan"
+  }
+},
+{
+  "type": "node",
+  "id": 5645367512,
+  "lat": 46.2344710,
+  "lon": 6.2237193,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine La Tour"
+  }
+},
+{
+  "type": "node",
+  "id": 5645391302,
+  "lat": 46.2294344,
+  "lon": 6.2575945,
+  "tags": {
+    "craft": "winery",
+    "name": "Ferme de Lullier"
+  }
+},
+{
+  "type": "node",
+  "id": 5923934871,
+  "lat": 47.4699478,
+  "lon": 8.1281250,
+  "tags": {
+    "addr:city": "Bözberg",
+    "addr:housenumber": "11",
+    "addr:place": "Linn",
+    "craft": "winery",
+    "name": "Weingut zur Linde",
+    "operator": "Michael Jaussi",
+    "website": "https://www.weingutlinde.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 6001349686,
+  "lat": 46.2257057,
+  "lon": 7.2792600,
+  "tags": {
+    "craft": "winery",
+    "name": "Vins Hubert Germanier",
+    "name:en": "Hubert Germanier Wines.",
+    "opening_hours": "Sa 09:00-12:00; Mo-Fr 08:30-12:00, 13:30-18:00",
+    "shop": "wine",
+    "website": "http://cave-hubert-germanier.ch/espace-degustation/"
+  }
+},
+{
+  "type": "node",
+  "id": 6016338331,
+  "lat": 46.2757549,
+  "lon": 6.2253873,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine Villard et Fils",
+    "website": "https://www.vinsvillard.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 6016343651,
+  "lat": 46.2673921,
+  "lon": 6.2372266,
+  "tags": {
+    "craft": "winery",
+    "name": "Les Parcelles"
+  }
+},
+{
+  "type": "node",
+  "id": 6016345490,
+  "lat": 46.2758536,
+  "lon": 6.2260813,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine de La Côte d'Or Gavillet & fils"
+  }
+},
+{
+  "type": "node",
+  "id": 6016347118,
+  "lat": 46.2755792,
+  "lon": 6.2246544,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine des Ménades"
+  }
+},
+{
+  "type": "node",
+  "id": 6016355597,
+  "lat": 46.2855151,
+  "lon": 6.2416580,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine des Champs Lingots"
+  }
+},
+{
+  "type": "node",
+  "id": 6017528563,
+  "lat": 46.9117332,
+  "lon": 6.6121449,
+  "tags": {
+    "craft": "winery",
+    "name": "Mauler"
+  }
+},
+{
+  "type": "node",
+  "id": 6267570825,
+  "lat": 47.1247056,
+  "lon": 9.3122519,
+  "tags": {
+    "addr:city": "Walenstadt",
+    "addr:country": "CH",
+    "addr:housenumber": "43",
+    "addr:postcode": "8880",
+    "addr:street": "Seestrasse",
+    "craft": "winery",
+    "email": "kontakt@casanova-weinpur.ch",
+    "name": "Casanova Wein Pur AG",
+    "operator": "Marco Casanova und Eleni Casanova-Meyer",
+    "phone": "+41 79 218 91 38",
+    "website": "https://www.casanova-weinpur.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 6267575794,
+  "lat": 46.9992821,
+  "lon": 9.5593619,
+  "tags": {
+    "addr:city": "Jenins",
+    "addr:housenumber": "2",
+    "addr:postcode": "7307",
+    "addr:street": "Malanserstrasse",
+    "check_date:opening_hours": "2026-12-17",
+    "craft": "winery",
+    "email": "info@obrecht.ch",
+    "name": "Weingut Obrecht",
+    "opening_hours": "Mo-Fr 08:00-12:00",
+    "operator": "Francisca & Christian Obrecht",
+    "phone": "+41 81 302 21 45"
+  }
+},
+{
+  "type": "node",
+  "id": 6267622760,
+  "lat": 47.0440104,
+  "lon": 8.3575230,
+  "tags": {
+    "addr:city": "Meggen",
+    "addr:housenumber": "6",
+    "addr:postcode": "6045",
+    "addr:street": "Sitenstrasse",
+    "check_date": "2026-01-21",
+    "craft": "winery",
+    "email": "info@sitenrain.ch",
+    "name": "Bioweingut Sitenrain",
+    "opening_hours": "Sa 10:00-13:00",
+    "phone": "+41 41 377 37 70"
+  }
+},
+{
+  "type": "node",
+  "id": 6320423624,
+  "lat": 47.0068798,
+  "lon": 7.0960732,
+  "tags": {
+    "addr:city": "Ins",
+    "addr:housenumber": "35",
+    "addr:postcode": "3232",
+    "addr:street": "Gampelengasse",
+    "craft": "winery",
+    "name": "Weingut Hämmerli",
+    "network": "Vully AOC",
+    "operator": "Lorenz Hämmerli",
+    "phone": "+41 32 313 41 08",
+    "website": "https://weingut-haemmerli.swiss/"
+  }
+},
+{
+  "type": "node",
+  "id": 6448652102,
+  "lat": 47.5275869,
+  "lon": 8.2126471,
+  "tags": {
+    "addr:city": "Villigen",
+    "addr:country": "CH",
+    "addr:housenumber": "15",
+    "addr:postcode": "5234",
+    "addr:street": "Winkel",
+    "craft": "winery",
+    "name": "Besserstein Wein und mehr",
+    "operator": "Besserstein Wein AG"
+  }
+},
+{
+  "type": "node",
+  "id": 6484239186,
+  "lat": 46.2518627,
+  "lon": 6.2548070,
+  "tags": {
+    "addr:city": "Gy",
+    "addr:housenumber": "7",
+    "addr:postcode": "1251",
+    "addr:street": "Chemin de Garmaise",
+    "craft": "winery",
+    "name": "Domaine du Chambet",
+    "name:fr": "Domaine du Chambet",
+    "operator": "Gérald Fonjallaz & fils",
+    "phone": "+41 22 759 10 61",
+    "website": "https://www.chambet.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 6499471985,
+  "lat": 46.2526695,
+  "lon": 6.2607244,
+  "tags": {
+    "addr:city": "Gy",
+    "addr:housenumber": "177",
+    "addr:postcode": "1251",
+    "addr:street": "Route de Gy",
+    "craft": "winery",
+    "name": "Clos de la Zone",
+    "operator": "Robin Vidonne",
+    "phone": "+41 79 626 85 14"
+  }
+},
+{
+  "type": "node",
+  "id": 6916065076,
+  "lat": 46.2293909,
+  "lon": 7.3635728,
+  "tags": {
+    "craft": "winery",
+    "name": "Les Fils de Charles Favre",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "node",
+  "id": 7067914150,
+  "lat": 47.2274181,
+  "lon": 8.8181389,
+  "tags": {
+    "addr:city": "Rapperswil SG",
+    "addr:housenumber": "42",
+    "addr:postcode": "8640",
+    "addr:street": "Schmiedgasse",
+    "contact:facebook": "https://www.facebook.com/piposwinebar/",
+    "craft": "winery",
+    "description": "Pipo’s WineBar ist die Weinbar und Weinhandlung von Philippe Keller, die vorher Gourmet Ibérico hiess.",
+    "fixme": "Gibt's das Geschäft noch?",
+    "name": "Gourmet-Ibérico",
+    "opening_hours": "Tu-Fr 16:00-20:00; Sa 13:00-19:00; Su 15:00-18:00",
+    "website": "https://www.facebook.com/piposwinebar/"
+  }
+},
+{
+  "type": "node",
+  "id": 7080347038,
+  "lat": 46.4734239,
+  "lon": 6.7958352,
+  "tags": {
+    "addr:city": "St-Saphorin (Lavaux)",
+    "addr:street": "Place du Peuplier",
+    "craft": "winery",
+    "description": "La vigne, le vin, St Saphorin.. \nTrois passions, un métier: vigneron-encaveur",
+    "name": "Cave Bernard Chevalley",
+    "phone": "+41794515574",
+    "website": "http://www.lesfosses.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 7126251554,
+  "lat": 47.0263625,
+  "lon": 9.5164986,
+  "tags": {
+    "craft": "winery",
+    "name": "Weinbau Jan Adank",
+    "website": "https://www.adank-weinbau.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 7312102749,
+  "lat": 47.5688518,
+  "lon": 9.1311634,
+  "tags": {
+    "addr:city": "Weinfelden",
+    "addr:housenumber": "15",
+    "addr:postcode": "8570",
+    "addr:street": "Bründlerbergstrasse",
+    "craft": "winery",
+    "name": "Weingut Wolfer",
+    "website": "http://www.wolferwein.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 7312123747,
+  "lat": 47.6252730,
+  "lon": 8.8247231,
+  "tags": {
+    "addr:city": "Nussbaumen TG",
+    "addr:housenumber": "9",
+    "addr:postcode": "8537",
+    "addr:street": "Stammheimerstrasse",
+    "craft": "winery",
+    "name": "Weingut Saxer",
+    "website": "https://www.saxer-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 7325738759,
+  "lat": 47.5768915,
+  "lon": 9.1032823,
+  "tags": {
+    "addr:city": "Weinfelden",
+    "addr:housenumber": "7",
+    "addr:postcode": "8570",
+    "addr:street": "Hagholzstrasse",
+    "craft": "winery",
+    "name": "Weingut Burkhart",
+    "phone": "+41 71 622 47 79",
+    "shop": "wine",
+    "website": "https://weingut-burkhart.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 7328042797,
+  "lat": 47.5824636,
+  "lon": 9.0882338,
+  "tags": {
+    "addr:city": "Ottoberg",
+    "addr:housenumber": "1",
+    "addr:postcode": "8561",
+    "addr:street": "Schnellberg",
+    "craft": "winery",
+    "name": "Michael Broger Weinbau",
+    "website": "https://www.broger-weinbau.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 7531974370,
+  "lat": 47.1238053,
+  "lon": 9.0499923,
+  "tags": {
+    "addr:city": "Niederurnen",
+    "addr:country": "CH",
+    "addr:housenumber": "21",
+    "addr:postcode": "8867",
+    "addr:street": "Feldstrasse",
+    "craft": "winery",
+    "drink:wine": "bottled",
+    "name": "Violetti Weine",
+    "operator": "Valentin Violetti",
+    "shop": "alcohol",
+    "website": "https://violetti-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 7707400207,
+  "lat": 46.9658800,
+  "lon": 6.8633932,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave",
+    "opening_hours": "Sa 17:00-19:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7761803115,
+  "lat": 46.3799867,
+  "lon": 7.6289647,
+  "tags": {
+    "check_date": "2025-01-03",
+    "craft": "winery",
+    "name": "Leyscher",
+    "phone": "+41 27 243 28 02"
+  }
+},
+{
+  "type": "node",
+  "id": 8112292604,
+  "lat": 47.6620798,
+  "lon": 8.7683143,
+  "tags": {
+    "check_date": "2024-02-25",
+    "craft": "winery",
+    "name": "Schmidweine"
+  }
+},
+{
+  "type": "node",
+  "id": 8112292605,
+  "lat": 47.6614642,
+  "lon": 8.7683776,
+  "tags": {
+    "check_date": "2024-02-25",
+    "craft": "winery",
+    "name": "Schmidweine"
+  }
+},
+{
+  "type": "node",
+  "id": 8112292610,
+  "lat": 47.6930123,
+  "lon": 8.4688572,
+  "tags": {
+    "craft": "winery",
+    "name": "Rimuss & Strada Wein AG"
+  }
+},
+{
+  "type": "node",
+  "id": 8112292611,
+  "lat": 47.6972499,
+  "lon": 8.4647003,
+  "tags": {
+    "craft": "winery",
+    "name": "Bringolf Weinbau"
+  }
+},
+{
+  "type": "node",
+  "id": 8112292612,
+  "lat": 47.7038583,
+  "lon": 8.4771892,
+  "tags": {
+    "check_date": "2023-08-03",
+    "craft": "winery",
+    "name": "Baumann Weingut"
+  }
+},
+{
+  "type": "node",
+  "id": 8112292613,
+  "lat": 47.6992348,
+  "lon": 8.4608276,
+  "tags": {
+    "craft": "winery",
+    "name": "Gianini Weinbau"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296018,
+  "lat": 47.6972794,
+  "lon": 8.4635678,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Gasser GmbH"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296020,
+  "lat": 47.6628764,
+  "lon": 8.4885184,
+  "tags": {
+    "craft": "winery",
+    "name": "Richli Rebgut und Weinkellerei zum Hirschen"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296021,
+  "lat": 47.6617908,
+  "lon": 8.4829339,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Lindenhof AG"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296022,
+  "lat": 47.6621602,
+  "lon": 8.4851891,
+  "tags": {
+    "addr:housenumber": "28",
+    "addr:street": "Dorfstrasse",
+    "check_date": "2025-08-24",
+    "craft": "winery",
+    "name": "Weingut Stoll",
+    "opening_hours": "Mo-Sa 11:00-18:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+41 52 681 11 21",
+    "website": "https://www.weingut-stoll.ch/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296025,
+  "lat": 47.6677660,
+  "lon": 8.4646858,
+  "tags": {
+    "craft": "winery",
+    "name": "Gysel 175",
+    "opening_hours": "Sa 09:00-13:00"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296026,
+  "lat": 47.6676525,
+  "lon": 8.4667656,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut und Kellerei Hedinger"
+  }
+},
+{
+  "type": "node",
+  "id": 8112296027,
+  "lat": 47.6676994,
+  "lon": 8.4674884,
+  "tags": {
+    "craft": "winery",
+    "name": "Rötiberg-Kellerei"
+  }
+},
+{
+  "type": "node",
+  "id": 8124772680,
+  "lat": 46.2358089,
+  "lon": 7.3585422,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 8142032636,
+  "lat": 46.2267245,
+  "lon": 7.3624332,
+  "tags": {
+    "craft": "winery",
+    "name": "Espace Provins",
+    "opening_hours": "Mo-Th 09:00-18:30; Fr 09:00-20:00; Sa 09:00-17:00",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 8330742349,
+  "lat": 46.9804454,
+  "lon": 6.8701800,
+  "tags": {
+    "addr:city": "Cormondrèche",
+    "addr:housenumber": "25",
+    "addr:postcode": "2036",
+    "addr:street": "Grand-Rue",
+    "check_date": "2024-12-28",
+    "craft": "winery",
+    "level": "0",
+    "name": "Caves du Prieuré",
+    "opening_hours": "Mo-Fr 08:00-12:00,Mo-Fr 14:00-18:00,Sa09:00-12:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "phone": "+41 32 731 53 63",
+    "shop": "wine",
+    "website": "https://www.prieure.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 8836971858,
+  "lat": 46.8021045,
+  "lon": 6.7892643,
+  "tags": {
+    "addr:city": "Cheyres",
+    "addr:housenumber": "50",
+    "addr:postcode": "1468",
+    "addr:street": "Route des Granges",
+    "craft": "winery",
+    "name": "Domaine Morax",
+    "operator": "Sébastien Morax",
+    "website": "http://www.domainemorax.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 8836971865,
+  "lat": 46.8182179,
+  "lon": 6.7907752,
+  "tags": {
+    "addr:city": "Cheyres",
+    "addr:housenumber": "2",
+    "addr:postcode": "1468",
+    "addr:street": "Route du Ferrajo",
+    "craft": "winery",
+    "name": "Association des vignerons broyards",
+    "opening_hours": "Th 17:00-19:00; Sa 10:00-12:00",
+    "phone": "+41 26 663 80 23",
+    "short_name": "AVB",
+    "website": "https://advb.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 8887079948,
+  "lat": 46.8489938,
+  "lon": 6.7079015,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine de Gourmandaz",
+    "shop": "wine",
+    "website": "https://www.gourmandaz.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 8919355218,
+  "lat": 46.8022970,
+  "lon": 8.6702584,
+  "tags": {
+    "addr:city": "Silenen",
+    "addr:housenumber": "50",
+    "addr:postcode": "6473",
+    "addr:street": "Buchholz",
+    "craft": "winery",
+    "name": "Rebberg Buchholz",
+    "website": "https://www.rebberg-buchholz.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 8919612331,
+  "lat": 45.8696421,
+  "lon": 8.9741976,
+  "tags": {
+    "addr:city": "Mendrisio",
+    "addr:country": "CH",
+    "addr:housenumber": "20",
+    "addr:postcode": "6850",
+    "addr:street": "Via Francesco Borromini",
+    "craft": "winery",
+    "name": "Fawino Sagl"
+  }
+},
+{
+  "type": "node",
+  "id": 8927000646,
+  "lat": 46.1735832,
+  "lon": 8.9136043,
+  "tags": {
+    "addr:city": "Cugnasco",
+    "addr:country": "CH",
+    "addr:housenumber": "13",
+    "addr:postcode": "6516",
+    "addr:street": "Via Monte Ceneri",
+    "craft": "winery",
+    "name": "Cantina böscioro",
+    "website": "https://www.agriturismo.ch/en/my-product/cantina-boscioro-2/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8927025412,
+  "lat": 46.1513496,
+  "lon": 8.9186058,
+  "tags": {
+    "check_date": "2025-07-08",
+    "craft": "winery",
+    "name": "Cantina il cavaliere"
+  }
+},
+{
+  "type": "node",
+  "id": 9023444062,
+  "lat": 46.2734500,
+  "lon": 7.4607102,
+  "tags": {
+    "addr:city": "Flanthey",
+    "addr:housenumber": "11",
+    "addr:postcode": "3978",
+    "addr:street": "Route de Valençon",
+    "craft": "winery",
+    "name": "Cave de Valençon"
+  }
+},
+{
+  "type": "node",
+  "id": 9033762766,
+  "lat": 46.2259916,
+  "lon": 7.3123144,
+  "tags": {
+    "addr:city": "Conthey",
+    "addr:housenumber": "13",
+    "addr:postcode": "1964",
+    "addr:street": "Route de la Morge",
+    "craft": "winery",
+    "name": "Cave des Promesses"
+  }
+},
+{
+  "type": "node",
+  "id": 9038454825,
+  "lat": 46.2245383,
+  "lon": 7.3151202,
+  "tags": {
+    "craft": "winery",
+    "name": "Thierry Constantin"
+  }
+},
+{
+  "type": "node",
+  "id": 9038456545,
+  "lat": 46.2252750,
+  "lon": 7.3136800,
+  "tags": {
+    "addr:city": "Pont-de-la-Morge (Sion)",
+    "addr:housenumber": "4",
+    "addr:postcode": "1962",
+    "addr:street": "Route de la Temporie",
+    "craft": "winery",
+    "name": "Frutonic SA",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "operator": "Jean-Yves Clavien",
+    "phone": "+41 79 342 37 61",
+    "website": "https://frutonic.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9041144971,
+  "lat": 46.2490087,
+  "lon": 7.3971954,
+  "tags": {
+    "craft": "winery",
+    "name": "L'Orpailleur"
+  }
+},
+{
+  "type": "node",
+  "id": 9041148762,
+  "lat": 46.2503186,
+  "lon": 7.4024927,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave d'Uvrier"
+  }
+},
+{
+  "type": "node",
+  "id": 9048242791,
+  "lat": 46.0213201,
+  "lon": 8.9316170,
+  "tags": {
+    "addr:city": "Vezia",
+    "addr:housenumber": "1",
+    "addr:postcode": "6943",
+    "addr:street": "Via Ernesto Otto Bally",
+    "contact:fax": "+41 91 967 53 71",
+    "contact:phone": "+41 91 966 28 08",
+    "craft": "winery",
+    "name": "Tenuta Bally & von Teufenstein",
+    "opening_hours": "Mo-Fr 09:00-11:30,13:30-17:00+, Sa-Su closed",
+    "website": "https://www.tenutabally.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9054610325,
+  "lat": 46.2254469,
+  "lon": 7.2953162,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave La Tine Fontannaz",
+    "opening_hours": "Mo 13:30-18:00; Tu-Fr 08:00-12:00, 13:30-18:00; Sa 09:00-12:00",
+    "phone": "+41 27 346 47 47",
+    "shop": "wine",
+    "website": "https://cavelatine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9095178203,
+  "lat": 46.2256291,
+  "lon": 7.2763149,
+  "tags": {
+    "addr:housenumber": "118",
+    "addr:street": "Route cantonale",
+    "craft": "winery",
+    "name": "Cave La Madeleine",
+    "opening_hours": "Mo-Th 08:30-12:00, 13:30-17:30; Fr 08:30-12:00, 13:30-18:00; Sa 10:00-12:00",
+    "phone": "+4127 346 46 54",
+    "website": "https://www.fontannaz.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9101833943,
+  "lat": 46.2065634,
+  "lon": 7.2513762,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave de Bovanche"
+  }
+},
+{
+  "type": "node",
+  "id": 9122483743,
+  "lat": 46.2256327,
+  "lon": 7.2865266,
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:street": "Route Cantonale",
+    "craft": "winery",
+    "name": "Caveau Fontanaz",
+    "phone": "+41 27 346 7207",
+    "website": "https://www.celliersdevetroz.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9122489744,
+  "lat": 46.2264937,
+  "lon": 7.2901266,
+  "tags": {
+    "craft": "winery",
+    "description": "Raphaël Vergère",
+    "name": "Cave Chantevigne"
+  }
+},
+{
+  "type": "node",
+  "id": 9122492594,
+  "lat": 46.2251160,
+  "lon": 7.3022696,
+  "tags": {
+    "addr:housenumber": "38",
+    "addr:street": "Rue des Grands Prés",
+    "craft": "winery",
+    "description": "Emmanuel Chassot",
+    "name": "Cave La Vignole",
+    "opening_hours": "Mo-Sa 09:00-12:00; We 14:00-17:00",
+    "phone": "+4179 414 97 67",
+    "website": "https://cavelavignolle.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 9126295606,
+  "lat": 46.2253807,
+  "lon": 7.3099596,
+  "tags": {
+    "addr:housenumber": "86",
+    "addr:street": "Rue des Grands Prés",
+    "craft": "winery",
+    "name": "Cave Lamarive",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "phone": "+41 79 217 25 52"
+  }
+},
+{
+  "type": "node",
+  "id": 9126307009,
+  "lat": 46.2305373,
+  "lon": 7.3138154,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave Fin Bec",
+    "website": "https://www.finbec.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9171754415,
+  "lat": 47.0033433,
+  "lon": 9.5247901,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 9215171222,
+  "lat": 46.1903700,
+  "lon": 7.2371804,
+  "tags": {
+    "check_date": "2026-08-28",
+    "craft": "winery",
+    "name": "Cave Daniel Magliocco et Fils"
+  }
+},
+{
+  "type": "node",
+  "id": 9215171225,
+  "lat": 46.1916180,
+  "lon": 7.2376061,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave du Vidomne"
+  }
+},
+{
+  "type": "node",
+  "id": 9215171318,
+  "lat": 46.2033777,
+  "lon": 7.2268338,
+  "tags": {
+    "addr:city": "Chamoson",
+    "addr:housenumber": "6",
+    "addr:postcode": "1955",
+    "addr:street": "Rue de Pommey",
+    "craft": "winery",
+    "name": "Cave du Vieux Pressoir, Ghislaine Crittin",
+    "phone": "+41 78 865 53 14"
+  }
+},
+{
+  "type": "node",
+  "id": 9272941767,
+  "lat": 46.2426755,
+  "lon": 7.3421498,
+  "tags": {
+    "addr:city": "Savièse",
+    "addr:housenumber": "17",
+    "addr:postcode": "1965",
+    "addr:street": "Route de Savièse",
+    "craft": "winery",
+    "name": "Domaine Cornulus",
+    "operator": "Familles Reynard & Varone",
+    "phone": "+41 27 395 25 45",
+    "website": "https://cornulus.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9378918378,
+  "lat": 47.2047081,
+  "lon": 7.5357330,
+  "tags": {
+    "addr:city": "Solothurn",
+    "addr:housenumber": "5",
+    "addr:postcode": "4500",
+    "addr:street": "Oberer Winkel",
+    "craft": "winery",
+    "name": "Weinkeller der Bürgergemeinde Solothurn",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 9381678029,
+  "lat": 46.9833906,
+  "lon": 9.5748928,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "11",
+    "addr:postcode": "7208",
+    "addr:street": "Oberdorfgasse",
+    "craft": "winery",
+    "name": "Weingut Georg Fromm",
+    "website": "https://www.weingut-fromm.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 9404210784,
+  "lat": 46.2272645,
+  "lon": 7.2825235,
+  "tags": {
+    "addr:housenumber": "88",
+    "addr:street": "Rue des Vignerons",
+    "craft": "winery",
+    "name": "Caves Les Ruinettes, Serge Roh SA",
+    "opening_hours": "Mo-Fr 08:00-12:00, 13:30-17:30",
+    "phone": "+41 27 346 25 88",
+    "website": "https://sergeroh.ch/fr/la-cave"
+  }
+},
+{
+  "type": "node",
+  "id": 9404245579,
+  "lat": 46.2268759,
+  "lon": 7.2831202,
+  "tags": {
+    "addr:housenumber": "43",
+    "addr:street": "Rue des Vignerons",
+    "craft": "winery",
+    "description": "Romain Papilloud",
+    "name": "Cave du Vieux Moulin",
+    "phone": "+41 27 346 43 22"
+  }
+},
+{
+  "type": "node",
+  "id": 9404722778,
+  "lat": 46.2622956,
+  "lon": 7.3746673,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave Emery SA"
+  }
+},
+{
+  "type": "node",
+  "id": 9431555411,
+  "lat": 46.2216383,
+  "lon": 7.4215635,
+  "tags": {
+    "addr:housenumber": "9",
+    "addr:street": "La Villette",
+    "craft": "winery",
+    "name": "Cave du Paradou"
+  }
+},
+{
+  "type": "node",
+  "id": 9538472945,
+  "lat": 46.2350728,
+  "lon": 7.4095466,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Route de la Croix de Corban",
+    "craft": "winery",
+    "name": "Cave Christophe Jacquod",
+    "phone": "+41 27 203 92 27",
+    "website": "https://jacquod-vins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9540142466,
+  "lat": 46.3002516,
+  "lon": 7.5587715,
+  "tags": {
+    "addr:housenumber": "135",
+    "addr:street": "Route de la Gemmi",
+    "craft": "winery",
+    "name": "Caves du Paradis\nOlivier Roten SA",
+    "opening_hours": "Mo-Fr 08:30-11:45, 13:30-17:00",
+    "phone": "+41 27 455 19 03",
+    "website": "https://www.cavesduparadis.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9540149944,
+  "lat": 46.2896631,
+  "lon": 7.5507413,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "Rue du Manège",
+    "craft": "winery",
+    "name": "Domaine des Muses",
+    "opening_hours": "Mo-Fr 09:00-12:00, 14:00-17:30",
+    "phone": "+41 27 455 73 09",
+    "website": "https://www.domainedesmuses.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9559954500,
+  "lat": 46.1252863,
+  "lon": 7.0871812,
+  "tags": {
+    "addr:city": "Fully",
+    "addr:housenumber": "135",
+    "addr:postcode": "1926",
+    "addr:street": "Chemin du Rhône",
+    "craft": "winery",
+    "description": "Pavillon du Terroir",
+    "name": "Fol'terres",
+    "phone": "+41 27 746 13 13",
+    "website": "https://www.folterres.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9770694583,
+  "lat": 47.1514586,
+  "lon": 7.2651768,
+  "tags": {
+    "craft": "winery",
+    "email": "biel@moevenpick-wein.ch",
+    "name": "Mövenpick",
+    "opening_hours": "Tu-Fr 09:00-19:00; Sa 09:00-17:00",
+    "phone": "+41 32 342 09 14",
+    "website": "https://www.moevenpick-wein.com/de/moevenpick-wein-biel"
+  }
+},
+{
+  "type": "node",
+  "id": 9783901700,
+  "lat": 46.3185525,
+  "lon": 7.6331075,
+  "tags": {
+    "craft": "winery",
+    "email": "info@vindoeuvre.ch",
+    "name": "Vin d'oeuvre",
+    "phone": "+41 27 473 38 38",
+    "website": "https://www.vindoeuvre.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 9856537972,
+  "lat": 46.3127224,
+  "lon": 7.8237871,
+  "tags": {
+    "craft": "winery",
+    "name": "Germanus",
+    "website": "https://www.germanus.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 9856537977,
+  "lat": 46.3128336,
+  "lon": 7.8235678,
+  "tags": {
+    "craft": "winery",
+    "name": "Salzgeber",
+    "website": "https://www.salzgeber-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 9947258016,
+  "lat": 46.2131067,
+  "lon": 7.2596312,
+  "tags": {
+    "addr:city": "Ardon",
+    "addr:housenumber": "5",
+    "addr:postcode": "1957",
+    "addr:street": "Rue de la Fonderie",
+    "craft": "winery",
+    "name": "Delaloye Gaby et Fils SA",
+    "phone": "+41 27 306 13 15"
+  }
+},
+{
+  "type": "node",
+  "id": 9957351292,
+  "lat": 46.2927665,
+  "lon": 7.5455619,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave du Séminaire"
+  }
+},
+{
+  "type": "node",
+  "id": 10020177902,
+  "lat": 46.1929216,
+  "lon": 7.2349391,
+  "tags": {
+    "addr:city": "St-Pierre-de-Clages",
+    "addr:housenumber": "3",
+    "addr:postcode": "1955",
+    "addr:street": "Rue de Collombey",
+    "craft": "winery",
+    "name": "Simon Maye & Fils",
+    "opening_hours": "Tu-Fr 09:00-11:30,13:30-17:30; Apr-Nov Sa 09:00-12:00",
+    "phone": "+41 27 306 41 81",
+    "website": "https://www.simonmaye.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 10103038046,
+  "lat": 46.8202686,
+  "lon": 6.9373378,
+  "tags": {
+    "check_date": "2022-10-15",
+    "craft": "winery",
+    "name": "Cave La Reine Berthe"
+  }
+},
+{
+  "type": "node",
+  "id": 10103076684,
+  "lat": 46.8201116,
+  "lon": 6.9375062,
+  "tags": {
+    "check_date": "2022-10-15",
+    "craft": "winery",
+    "name": "Cave L'Abbatiale"
+  }
+},
+{
+  "type": "node",
+  "id": 10104503588,
+  "lat": 47.0841004,
+  "lon": 7.1349310,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:postcode": "2514",
+    "addr:street": "Dorfgasse",
+    "craft": "winery",
+    "name": "Hirt Weine",
+    "website": "https://hirt-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 10130332161,
+  "lat": 46.1726145,
+  "lon": 7.2184159,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave St-Laurent"
+  }
+},
+{
+  "type": "node",
+  "id": 10130332449,
+  "lat": 46.1734350,
+  "lon": 7.2198395,
+  "tags": {
+    "craft": "winery",
+    "name": "Maye Vins"
+  }
+},
+{
+  "type": "node",
+  "id": 10162222277,
+  "lat": 46.2306681,
+  "lon": 7.3042957,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave les Amourettes"
+  }
+},
+{
+  "type": "node",
+  "id": 10218657632,
+  "lat": 47.3102460,
+  "lon": 8.5931158,
+  "tags": {
+    "addr:city": "Küsnacht",
+    "addr:housenumber": "90",
+    "addr:postcode": "8700",
+    "addr:street": "Obere Heslibachstrasse",
+    "craft": "winery",
+    "name": "Weingut Diederik",
+    "opening_hours": "Sa 11:00-17:00",
+    "website": "https://www.diederik.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 10796720051,
+  "lat": 46.4677432,
+  "lon": 6.3343866,
+  "tags": {
+    "addr:city": "Mont-sur-Rolle",
+    "addr:housenumber": "2a",
+    "addr:postcode": "1185",
+    "addr:street": "Chemin de Jérusalem",
+    "craft": "winery",
+    "email": "info@montbenay.ch",
+    "name": "Domaine de Montbenay",
+    "operator": "Maurice et Paul de Watteville",
+    "phone": "+41 79 272 79 42",
+    "website": "https://www.montbenay.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11041850504,
+  "lat": 47.5651939,
+  "lon": 7.5914808,
+  "tags": {
+    "addr:housenumber": "50",
+    "addr:street": "Klybeckstrasse",
+    "craft": "winery",
+    "name": "Enotéka Wildwines",
+    "website": "https://www.wildwines.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11160285811,
+  "lat": 46.0125229,
+  "lon": 8.8167336,
+  "tags": {
+    "craft": "winery",
+    "email": "benvenuti@cantinablass.ch",
+    "name": "Cantina Blass",
+    "phone": "+41 775224499",
+    "website": "https://cantinablass.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11247572504,
+  "lat": 47.2935278,
+  "lon": 8.5990693,
+  "tags": {
+    "check_date": "2026-04-09",
+    "craft": "winery",
+    "description": "Verkauf ab Keller, Clevner, Rosé, Riesling, Sylvaner",
+    "name": "Schipf"
+  }
+},
+{
+  "type": "node",
+  "id": 11253506465,
+  "lat": 47.4853082,
+  "lon": 8.0474254,
+  "tags": {
+    "addr:city": "Herznach-Ueken",
+    "addr:country": "CH",
+    "addr:housenumber": "7",
+    "addr:postcode": "5028",
+    "addr:street": "Hauptstrasse",
+    "addr:suburb": "Ueken",
+    "craft": "winery",
+    "email": "info@fehr-engeli.ch",
+    "fax": "+41 62 871 56 05",
+    "name": "Fehr & Engeli Weinbau",
+    "phone": "+41 62 871 33 73",
+    "website": "https://fehr-engeli.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11281906957,
+  "lat": 45.8456064,
+  "lon": 8.9549329,
+  "tags": {
+    "addr:city": "Genestrerio",
+    "addr:country": "CH",
+    "addr:housenumber": "14",
+    "addr:postcode": "6852",
+    "addr:street": "Via Prella",
+    "craft": "winery",
+    "name": "Agriloro SA",
+    "phone": "+41 91 640 54 54",
+    "website": "https://www.agriloro.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11293459107,
+  "lat": 47.4441405,
+  "lon": 7.5497859,
+  "tags": {
+    "craft": "winery",
+    "name": "CAVA-TEC GmbH",
+    "website": "https://www.cava-tec.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11341361355,
+  "lat": 46.3968112,
+  "lon": 6.9250165,
+  "tags": {
+    "check_date": "2023-11-11",
+    "craft": "winery",
+    "name": "Cave Du Bertholet"
+  }
+},
+{
+  "type": "node",
+  "id": 11503312567,
+  "lat": 47.0512404,
+  "lon": 7.0345335,
+  "tags": {
+    "addr:city": "Cressier NE",
+    "addr:housenumber": "2",
+    "addr:postcode": "2088",
+    "addr:street": "Rue Molondin",
+    "craft": "winery",
+    "name": "Grillette Domaine de Cressier",
+    "opening_hours": "Tu 14:00-17:30; Fr 09:00-12:00,14:00-17:30; Sa 09:00-12:00",
+    "phone": "+41 32 758 85 29",
+    "website": "https://grillette.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11527415853,
+  "lat": 47.7033351,
+  "lon": 8.5537717,
+  "tags": {
+    "check_date": "2026-12-05",
+    "craft": "winery",
+    "name": "W&W Weinbau"
+  }
+},
+{
+  "type": "node",
+  "id": 11528060634,
+  "lat": 46.0053175,
+  "lon": 8.9537236,
+  "tags": {
+    "check_date": "2026-06-05",
+    "check_date:currency:XBT": "2024-01-18",
+    "craft": "winery",
+    "currency:XBT": "yes",
+    "name": "Wine Bar Lugano",
+    "payment:lightning": "yes",
+    "payment:onchain": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11649972906,
+  "lat": 46.4888465,
+  "lon": 6.7297295,
+  "tags": {
+    "addr:city": "Cully",
+    "addr:housenumber": "2",
+    "addr:postcode": "1096",
+    "addr:street": "Place du Temple",
+    "craft": "winery",
+    "name": "Caveau Mélanie Weber",
+    "phone": "+41 79 379 88 34",
+    "website": "https://www.mw-vins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11650005862,
+  "lat": 46.4885448,
+  "lon": 6.7310358,
+  "tags": {
+    "addr:city": "Cully",
+    "addr:housenumber": "7",
+    "addr:postcode": "1096",
+    "addr:street": "Route de Vevey",
+    "craft": "winery",
+    "name": "Le 135",
+    "operator": "Ponnaz & Fils",
+    "website": "https://www.ponnaz.ch/contact"
+  }
+},
+{
+  "type": "node",
+  "id": 11703797756,
+  "lat": 45.8753823,
+  "lon": 8.9917961,
+  "tags": {
+    "addr:city": "Salorino",
+    "addr:country": "CH",
+    "addr:housenumber": "12",
+    "addr:postcode": "6872",
+    "addr:street": "Via Lunga",
+    "craft": "winery",
+    "name": "Cantina Tagliabue",
+    "operator": "Nirvana e Giorgio Tagliabue",
+    "phone": "+41 79 2070145",
+    "website": "https://www.cantinatagliabue.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11780342939,
+  "lat": 46.1648154,
+  "lon": 7.1830809,
+  "tags": {
+    "craft": "winery",
+    "name": "Cave des Remparts",
+    "shop": "wine",
+    "website": "https://www.cavedesremparts.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11835285695,
+  "lat": 46.1549683,
+  "lon": 6.0079996,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine des Graves",
+    "opening_hours": "Tu-Fr 16:00-19:00; Sa 10:00-17:00",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 11846990396,
+  "lat": 46.1515097,
+  "lon": 5.9894528,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine de Champlong",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 11883497590,
+  "lat": 46.1424985,
+  "lon": 6.0444000,
+  "tags": {
+    "addr:city": "Soral",
+    "addr:housenumber": "8",
+    "addr:postcode": "1286",
+    "addr:street": "Chemin de Placet",
+    "craft": "winery",
+    "name": "Cave des Chevalières",
+    "phone": "+41 79 417 71 69",
+    "website": "https://cave-des-chevalieres.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 11961067253,
+  "lat": 46.9758603,
+  "lon": 6.8788540,
+  "tags": {
+    "addr:city": "Auvernier",
+    "addr:housenumber": "2",
+    "addr:postcode": "2012",
+    "addr:street": "Rue des Fontenettes",
+    "craft": "winery",
+    "name": "Domaine Bouvet-Jabloir",
+    "opening_hours": "Fr 17:00-19:30; Sa 10:00-12:00",
+    "phone": "+41 32 731 22 39",
+    "website": "https://bouvet-jabloir.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12064606471,
+  "lat": 46.2023058,
+  "lon": 6.0270688,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "275",
+    "addr:postcode": "1242",
+    "addr:street": "Route du Mandement",
+    "craft": "winery",
+    "name": "Domaine du Paradis",
+    "phone": "+41 22 753 18 55",
+    "website": "https://www.domaine-du-paradis.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12064606472,
+  "lat": 46.2098339,
+  "lon": 6.0180728,
+  "tags": {
+    "addr:city": "Satigny",
+    "addr:housenumber": "27",
+    "addr:postcode": "1242",
+    "addr:street": "Route de Maison-Rouge",
+    "craft": "winery",
+    "name": "Domaine des Bossons",
+    "phone": "+41 22 753 11 60",
+    "website": "https://domaine-des-bossons.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12123157329,
+  "lat": 46.2151842,
+  "lon": 6.0515121,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Chemin de la Combe-d'Ornex",
+    "craft": "winery",
+    "name": "Château des Bois",
+    "website": "https://www.chateaudesbois.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12160071802,
+  "lat": 47.4767491,
+  "lon": 8.0819527,
+  "tags": {
+    "addr:city": "Zeihen",
+    "addr:housenumber": "1",
+    "addr:postcode": "5079",
+    "addr:street": "Herznacherstrasse",
+    "check_date": "2024-09-06",
+    "craft": "winery",
+    "currency:XBT": "yes",
+    "email": "info@hossliwein.ch",
+    "name": "Hossli Wein",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+41799435963",
+    "website": "https://hossliwein.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12255068259,
+  "lat": 46.1529169,
+  "lon": 6.0342225,
+  "tags": {
+    "addr:city": "Laconnex",
+    "addr:housenumber": "11",
+    "addr:postcode": "1287",
+    "addr:street": "Route de la Parraille",
+    "craft": "winery",
+    "name": "Château de Laconnex",
+    "operator": "Famille Dethurens",
+    "phone": "+41 22 756 25 43",
+    "website": "https://chateaudelaconnex.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12299382425,
+  "lat": 47.5786232,
+  "lon": 9.1007624,
+  "tags": {
+    "addr:city": "Weinfelden",
+    "addr:housenumber": "10",
+    "addr:postcode": "8570",
+    "addr:street": "Thurbergstrasse",
+    "craft": "winery",
+    "name": "Rebgut Sunnehalde",
+    "phone": "+41 71 622 04 48"
+  }
+},
+{
+  "type": "node",
+  "id": 12304115628,
+  "lat": 47.5802296,
+  "lon": 9.0832691,
+  "tags": {
+    "addr:city": "Ottoberg",
+    "addr:housenumber": "5",
+    "addr:place": "Boltshausen",
+    "addr:postcode": "8561",
+    "craft": "winery",
+    "name": "Neuweiler Weine",
+    "phone": "+41 71 620 16 21",
+    "website": "https://www.neuweiler-weine.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12304167314,
+  "lat": 47.5805441,
+  "lon": 9.0986938,
+  "tags": {
+    "addr:city": "Weinfelden",
+    "addr:housenumber": "20",
+    "addr:postcode": "8570",
+    "addr:street": "Thurbergstrasse",
+    "craft": "winery",
+    "name": "Forster Weinbau",
+    "phone": "+41 71 622 80 10",
+    "website": "https://www.forster-weinbau.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12304219233,
+  "lat": 47.5818727,
+  "lon": 9.0839016,
+  "tags": {
+    "addr:city": "Ottoberg",
+    "addr:housenumber": "9",
+    "addr:place": "Boltshausen",
+    "addr:postcode": "8561",
+    "craft": "winery",
+    "name": "Weinbau Markus Held",
+    "phone": "+41 71 620 01 45",
+    "website": "https://www.markus-held-weinbau.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12304314752,
+  "lat": 47.6066571,
+  "lon": 8.8743659,
+  "tags": {
+    "addr:city": "Hüttwilen",
+    "addr:housenumber": "7",
+    "addr:postcode": "8536",
+    "addr:street": "Oberes Steimürli",
+    "craft": "winery",
+    "name": "Weinbau Salathé",
+    "phone": "+41 52 747 14 42",
+    "website": "https://www.salathe-weinbau.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12311496987,
+  "lat": 47.5811323,
+  "lon": 9.0845831,
+  "tags": {
+    "addr:city": "Ottoberg",
+    "addr:housenumber": "12",
+    "addr:place": "Boltshausen",
+    "addr:postcode": "8561",
+    "craft": "winery",
+    "name": "Büchi Hofgut",
+    "website": "https://www.buechihofgut.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12314010810,
+  "lat": 47.6893717,
+  "lon": 8.7518674,
+  "tags": {
+    "addr:city": "Diessenhofen",
+    "addr:housenumber": "47",
+    "addr:postcode": "8253",
+    "addr:street": "Hauptstrasse",
+    "craft": "winery",
+    "name": "Horber Weine",
+    "phone": "+41 52 657 21 31",
+    "website": "https://www.horber-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12423040614,
+  "lat": 45.8852367,
+  "lon": 8.9821429,
+  "tags": {
+    "addr:city": "Mendrisio",
+    "addr:country": "CH",
+    "addr:housenumber": "3",
+    "addr:postcode": "6850",
+    "addr:street": "Via Vignóo",
+    "craft": "winery",
+    "name": "Gialdi Vini",
+    "phone": "+41 91 640 30 30",
+    "website": "https://www.gialdi.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12458705515,
+  "lat": 47.5773537,
+  "lon": 8.5219808,
+  "tags": {
+    "addr:housenumber": "18",
+    "addr:street": "Rebbergstrasse",
+    "craft": "winery",
+    "name": "Bechtel Weine",
+    "opening_hours": "Sa 10:00-14:00",
+    "phone": "+41 43 810 70 25",
+    "website": "https://www.bechtel-weine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12468645673,
+  "lat": 46.1881858,
+  "lon": 7.2105629,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/Cave-Gilbert-Devayes-970794116382047/",
+    "contact:instagram": "domaine_devayes",
+    "craft": "winery",
+    "name": "Cave Gilbert Devayes",
+    "opening_hours": "Mo-Fr 09:00-12:00, 13:30-17:00; Sa 09:00-12:00",
+    "phone": "+41 27 306 25 96",
+    "website": "https://www.gilbertdevayes.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12496230148,
+  "lat": 45.8707058,
+  "lon": 8.9965717,
+  "tags": {
+    "craft": "winery",
+    "name": "Cantina Tagliabue",
+    "phone": "+41 91 646 72 62",
+    "website": "https://cantinatagliabue.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12496230163,
+  "lat": 45.8709066,
+  "lon": 8.9965045,
+  "tags": {
+    "addr:city": "Salorino",
+    "addr:country": "CH",
+    "addr:housenumber": "34",
+    "addr:postcode": "6872",
+    "addr:street": "Via Cantine di Salorino",
+    "craft": "winery",
+    "email": "domingo@rubio.ch",
+    "name": "Cantina Rubio",
+    "phone": "+41 91 646 83 52",
+    "website": "https://www.rubio.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12533667185,
+  "lat": 46.9813405,
+  "lon": 6.8685044,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine des Lerins",
+    "website": "https://www.leslerins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12609244161,
+  "lat": 47.4879084,
+  "lon": 7.9792527,
+  "tags": {
+    "craft": "winery",
+    "name": "Buchmann Weine",
+    "website": "https://www.buchmann-weine.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12630162517,
+  "lat": 46.4919157,
+  "lon": 6.7532794,
+  "tags": {
+    "addr:housenumber": "11",
+    "addr:street": "Chemin du Mont",
+    "craft": "winery",
+    "name": "Gaillard et Fils SA",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+41 21 946 19 65",
+    "website": "https://gaillard-vins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12704407291,
+  "lat": 46.9816392,
+  "lon": 9.5769619,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "6",
+    "addr:postcode": "7208",
+    "addr:street": "Sternengasse",
+    "check_date": "2025-07-20",
+    "craft": "winery",
+    "name": "Domain Donatsch SA"
+  }
+},
+{
+  "type": "node",
+  "id": 12704414851,
+  "lat": 46.9836437,
+  "lon": 9.5746035,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "17",
+    "addr:postcode": "7208",
+    "addr:street": "Oberdorfgasse",
+    "craft": "winery",
+    "name": "Clavadetscher Malans"
+  }
+},
+{
+  "type": "node",
+  "id": 12704416582,
+  "lat": 46.9939987,
+  "lon": 9.5690078,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "1",
+    "addr:postcode": "7208",
+    "addr:street": "Wyneggweg",
+    "craft": "winery",
+    "name": "hofwynegg"
+  }
+},
+{
+  "type": "node",
+  "id": 12704416583,
+  "lat": 46.9851686,
+  "lon": 9.5689033,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "8",
+    "addr:postcode": "7208",
+    "addr:street": "Bongertrechtiweg",
+    "craft": "winery",
+    "name": "Liesch Bioweine GmbH"
+  }
+},
+{
+  "type": "node",
+  "id": 12704420374,
+  "lat": 46.9843895,
+  "lon": 9.5752291,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "5",
+    "addr:postcode": "7208",
+    "addr:street": "Bothmarweg",
+    "craft": "winery",
+    "name": "Weingut Anjan Boner"
+  }
+},
+{
+  "type": "node",
+  "id": 12704428626,
+  "lat": 46.9814931,
+  "lon": 9.5749936,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "1",
+    "addr:postcode": "7208",
+    "addr:street": "Kirchgasse",
+    "craft": "winery",
+    "name": "Studach Thomas"
+  }
+},
+{
+  "type": "node",
+  "id": 12704429590,
+  "lat": 46.9758327,
+  "lon": 9.5782267,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "24",
+    "addr:postcode": "7208",
+    "addr:street": "Heuteilerweg",
+    "craft": "winery",
+    "name": "Cumme Wein"
+  }
+},
+{
+  "type": "node",
+  "id": 12704430031,
+  "lat": 46.9820130,
+  "lon": 9.5753962,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "7",
+    "addr:postcode": "7208",
+    "addr:street": "Heerengasse",
+    "craft": "winery",
+    "name": "Boner und Rasi"
+  }
+},
+{
+  "type": "node",
+  "id": 12704434520,
+  "lat": 46.9819738,
+  "lon": 9.5766169,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "3",
+    "addr:postcode": "7208",
+    "addr:street": "Sternengasse",
+    "check_date": "2025-07-20",
+    "craft": "winery",
+    "name": "Schifferli Wein",
+    "phone": "+41 79 776 36 38",
+    "website": "https://schifferliwein.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12704437122,
+  "lat": 46.9815626,
+  "lon": 9.5738641,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "9",
+    "addr:postcode": "7208",
+    "addr:street": "Kirchgasse",
+    "craft": "winery",
+    "name": "Giani Boner Weinkellerei"
+  }
+},
+{
+  "type": "node",
+  "id": 12704444463,
+  "lat": 46.9767640,
+  "lon": 9.5746916,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "10",
+    "addr:postcode": "7208",
+    "addr:street": "Daliebastrasse",
+    "craft": "winery",
+    "name": "Hartmann Jürg Weinbau"
+  }
+},
+{
+  "type": "node",
+  "id": 12704449254,
+  "lat": 46.9830527,
+  "lon": 9.5770241,
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "4",
+    "addr:postcode": "7208",
+    "addr:street": "Schermengasse",
+    "craft": "winery",
+    "name": "IL VIN"
+  }
+},
+{
+  "type": "node",
+  "id": 12761984866,
+  "lat": 46.9803072,
+  "lon": 9.5777993,
+  "tags": {
+    "craft": "winery",
+    "name": "Lauber Andrea Weinbau und Edelobst",
+    "operator": "Lauber Andrea"
+  }
+},
+{
+  "type": "node",
+  "id": 12761989016,
+  "lat": 46.9886516,
+  "lon": 9.5592890,
+  "tags": {
+    "craft": "winery",
+    "name": "Liesch Ueli und Jürg Weinbau",
+    "operator": "Liesch Ueli und Jürg"
+  }
+},
+{
+  "type": "node",
+  "id": 12762005704,
+  "lat": 46.9843045,
+  "lon": 9.5756370,
+  "tags": {
+    "craft": "winery",
+    "name": "Weingut Wegelin"
+  }
+},
+{
+  "type": "node",
+  "id": 12805695102,
+  "lat": 46.2078680,
+  "lon": 6.1429757,
+  "tags": {
+    "craft": "winery",
+    "name": "Epicurieux Genève"
+  }
+},
+{
+  "type": "node",
+  "id": 12917731747,
+  "lat": 46.4763941,
+  "lon": 6.8256281,
+  "tags": {
+    "craft": "winery",
+    "name": "Fabrice Ducret"
+  }
+},
+{
+  "type": "node",
+  "id": 12917756182,
+  "lat": 46.4767490,
+  "lon": 6.8278964,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "25",
+    "addr:postcode": "1803",
+    "addr:street": "Rue du Village",
+    "check_date": "2025-06-15",
+    "craft": "winery",
+    "name": "Toveyre",
+    "operator": "Jérôme Neyroud",
+    "website": "https://toveyre-vins.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12917759583,
+  "lat": 46.4767901,
+  "lon": 6.8273777,
+  "tags": {
+    "craft": "winery",
+    "name": "Delphine Morel"
+  }
+},
+{
+  "type": "node",
+  "id": 12917770503,
+  "lat": 46.4763053,
+  "lon": 6.8231826,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "44b",
+    "addr:postcode": "1803",
+    "addr:street": "Rue du Village",
+    "craft": "winery",
+    "name": "Le fils du soleil",
+    "operator": "Julien Neyroud",
+    "website": "https://neyroud-soleil.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12917896535,
+  "lat": 46.4770560,
+  "lon": 6.8327980,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "14",
+    "addr:postcode": "1803",
+    "addr:street": "Route de Bellevue",
+    "craft": "winery",
+    "name": "La Bacchanale",
+    "operator": "Fabrice Neyroud",
+    "phone": "+41 79 285 71 03",
+    "website": "https://www.labacchanale.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12919769871,
+  "lat": 46.4775510,
+  "lon": 6.8413735,
+  "tags": {
+    "addr:city": "Jongny",
+    "addr:housenumber": "8",
+    "addr:postcode": "1805",
+    "addr:street": "Rue des Bourgeois",
+    "craft": "winery",
+    "name": "Domaine des Allours",
+    "operator": "Marc Taverney",
+    "website": "https://les-allours.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12919771367,
+  "lat": 46.4762953,
+  "lon": 6.8135200,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "28",
+    "addr:postcode": "1803",
+    "addr:street": "Route du Vignoble",
+    "craft": "winery",
+    "name": "Gianni Bernasconi",
+    "operator": "Gianni Bernasconi",
+    "phone": "+41 79 679 55 91",
+    "website": "https://vins-bernasconi.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12919788790,
+  "lat": 46.4776640,
+  "lon": 6.8160848,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "12",
+    "addr:postcode": "1803",
+    "addr:street": "Chemin des Essertoux",
+    "craft": "winery",
+    "email": "montimbert@bluewin.ch",
+    "name": "Domaine Montimbert",
+    "operator": "Christin Rütsche",
+    "phone": "+41 79 854 35 20",
+    "website": "https://www.montimbert.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12919920775,
+  "lat": 46.4778663,
+  "lon": 6.7995818,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "8",
+    "addr:postcode": "1803",
+    "addr:street": "Chemin des Rueyres",
+    "craft": "winery",
+    "name": "Domaine des Rueyres",
+    "operator": "Laurent Cossy",
+    "phone": "+41 21 946 10 78",
+    "website": "https://www.domainedesrueyres.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12919948860,
+  "lat": 46.4962921,
+  "lon": 6.8106320,
+  "tags": {
+    "addr:city": "Le Mont-Pèlerin",
+    "addr:housenumber": "2",
+    "addr:postcode": "1801",
+    "addr:street": "Chemin du Sommet",
+    "craft": "winery",
+    "name": "Le Parrain",
+    "operator": "Jean Luc Ducret",
+    "website": "https://www.leparrain.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12919955719,
+  "lat": 46.4760139,
+  "lon": 6.8280951,
+  "tags": {
+    "addr:city": "Chardonne",
+    "addr:housenumber": "13",
+    "addr:postcode": "1803",
+    "addr:street": "Route du Vignoble",
+    "craft": "winery",
+    "name": "Domaine Neyroud-Fonjallaz",
+    "phone": "+41 21 921 71 73",
+    "website": "https://neyroud.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12919970233,
+  "lat": 46.4763860,
+  "lon": 6.8265014,
+  "tags": {
+    "craft": "winery",
+    "name": "Caveau de la Pierraz",
+    "operator": "Jean-Paul Forestier",
+    "website": "https://vins-forestier.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 12951046219,
+  "lat": 46.4913949,
+  "lon": 6.7477555,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/duboissalomon",
+    "craft": "winery",
+    "drink:wine": "served",
+    "email": "office@dubois.ch",
+    "name": "Dubois Vignerons",
+    "opening_hours": "Sa 10:00-15:00",
+    "phone": "+41 21 799 33 00",
+    "website": "https://dubois.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 12951051492,
+  "lat": 46.3007204,
+  "lon": 6.9855913,
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/lesvinsderenedubois/",
+    "contact:youtube": "https://www.youtube.com/@lesvinsderenedubois7935",
+    "craft": "winery",
+    "email": "contact@familledubois.ch",
+    "name": "Domaine Famille Dubois",
+    "phone": "+41799455092",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 13041203087,
+  "lat": 47.6325000,
+  "lon": 8.7224129,
+  "tags": {
+    "addr:housenumber": "67",
+    "addr:place": "Im Bächi",
+    "check_date": "2026-10-14",
+    "craft": "winery",
+    "name": "Weingut Familie Zahner",
+    "operator": "Familie Zahner",
+    "phone": "+41 52 317 19 49",
+    "website": "https://www.zahner.biz/"
+  }
+},
+{
+  "type": "node",
+  "id": 13142949844,
+  "lat": 46.3132564,
+  "lon": 7.5766206,
+  "tags": {
+    "craft": "winery",
+    "name": "Caldelari",
+    "website": "https://salgesch.ch/keller/cave-caldelari/"
+  }
+},
+{
+  "type": "node",
+  "id": 13183452801,
+  "lat": 46.3341288,
+  "lon": 6.1936772,
+  "tags": {
+    "addr:housenumber": "20",
+    "addr:street": "Grand'Rue",
+    "craft": "winery",
+    "name": "Les freres Dutruy"
+  }
+},
+{
+  "type": "node",
+  "id": 13183457401,
+  "lat": 46.4764980,
+  "lon": 6.7784933,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine Christopher Chappuis"
+  }
+},
+{
+  "type": "node",
+  "id": 13183457902,
+  "lat": 46.4911416,
+  "lon": 6.7475033,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Sentier de Creyvavers",
+    "craft": "winery",
+    "name": "Blaise Duboux"
+  }
+},
+{
+  "type": "node",
+  "id": 13183462902,
+  "lat": 46.4946860,
+  "lon": 6.7287371,
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "Chemin de Bahyse",
+    "craft": "winery",
+    "name": "Domaine Badoux-Parisod"
+  }
+},
+{
+  "type": "node",
+  "id": 13195466405,
+  "lat": 45.8483065,
+  "lon": 8.9894880,
+  "tags": {
+    "craft": "winery",
+    "name": "La Costa Azienda viti - vinicola",
+    "website": "https://lacosta.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13240786831,
+  "lat": 47.0952286,
+  "lon": 7.1588117,
+  "tags": {
+    "check_date": "2025-10-18",
+    "craft": "winery",
+    "name": "Domaine Bonnet du Fou"
+  }
+},
+{
+  "type": "node",
+  "id": 13240786834,
+  "lat": 47.0927600,
+  "lon": 7.1523193,
+  "tags": {
+    "check_date": "2025-10-18",
+    "craft": "winery",
+    "name": "Weingut zum Twannbach",
+    "operator": "Adrian Klötzli"
+  }
+},
+{
+  "type": "node",
+  "id": 13250157801,
+  "lat": 46.4722961,
+  "lon": 6.8323613,
+  "tags": {
+    "addr:housenumber": "20a",
+    "addr:street": "Rue du Village",
+    "craft": "winery",
+    "name": "Espace corsalin",
+    "opening_hours": "Mo-Fr 08:00-12:00, 13:30-18:00; Sa 09:00-12:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13390469031,
+  "lat": 46.1445261,
+  "lon": 7.1145894,
+  "tags": {
+    "check_date": "2025-12-20",
+    "craft": "winery",
+    "name": "Cave Gérard Dorsaz"
+  }
+},
+{
+  "type": "node",
+  "id": 13477539048,
+  "lat": 47.4226156,
+  "lon": 9.3781917,
+  "tags": {
+    "addr:city": "St.Gallen",
+    "addr:housenumber": "25",
+    "addr:postcode": "9000",
+    "addr:street": "Moosbruggstrasse",
+    "craft": "winery",
+    "name": "Weinbau Grob",
+    "website": "https://www.chlapf.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13477752590,
+  "lat": 46.2110233,
+  "lon": 8.8464311,
+  "tags": {
+    "addr:city": "Mergoscia",
+    "addr:housenumber": "12",
+    "addr:postcode": "6647",
+    "addr:street": "Via Cantonitt",
+    "craft": "winery",
+    "name": "Ca di Ciser",
+    "website": "https://www.cadiciser.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13543172502,
+  "lat": 46.2268226,
+  "lon": 6.2253522,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine de Cherres",
+    "website": "https://domainedecherre.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 13543175701,
+  "lat": 46.2185310,
+  "lon": 6.2225144,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Route de Chevrier",
+    "craft": "winery",
+    "name": "Cave Les Coudrays",
+    "website": "https://lescoudrays.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13576159892,
+  "lat": 46.1753149,
+  "lon": 5.9986550,
+  "tags": {
+    "craft": "winery",
+    "name": "Domaine de la Printaniere",
+    "website": "http://laprintaniere.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13647362563,
+  "lat": 46.2534062,
+  "lon": 7.3615296,
+  "tags": {
+    "addr:housenumber": "54",
+    "addr:street": "Rue du Stade",
+    "craft": "winery",
+    "name": "Cave au Soleil Levant",
+    "phone": "+41 27 395 24 90"
+  }
+},
+{
+  "type": "node",
+  "id": 13725821497,
+  "lat": 46.4961963,
+  "lon": 6.7222552,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "Chenaux-Strasse",
+    "craft": "winery",
+    "name": "Domaine Croix Duplex",
+    "website": "https://croix-duplex.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13794120737,
+  "lat": 47.4192198,
+  "lon": 8.0432157,
+  "tags": {
+    "addr:city": "Küttigen",
+    "addr:housenumber": "8",
+    "addr:postcode": "5024",
+    "addr:street": "Oberdorfstrasse",
+    "craft": "winery",
+    "email": "info@wehrli-weinbau.ch",
+    "name": "Wehrli Weinbau AG",
+    "opening_hours": "Mo,Fr 08:00-12:00,16:00-19:00; Sa 08:00-12:00",
+    "phone": "+41628272275",
+    "website": "https://www.wehrli-weinbau.ch"
+  }
+},
+{
+  "type": "node",
+  "id": 13799468597,
+  "lat": 46.1905646,
+  "lon": 8.9921671,
+  "tags": {
+    "addr:city": "Sementina",
+    "addr:housenumber": "3",
+    "addr:postcode": "6514",
+    "addr:street": "via Al Mondò",
+    "craft": "winery",
+    "name": "Azienda Mondò",
+    "operator": "Azienda Mondò",
+    "phone": "+41 91 857 45 58",
+    "website": "https://www.aziendamondo.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13811462917,
+  "lat": 46.9774748,
+  "lon": 6.8768016,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:street": "Grand'Rue",
+    "craft": "winery",
+    "fax": "+41 32 731 76 32",
+    "mobile": "+41 79 864 36 59",
+    "name": "Domaine Henrioud",
+    "phone": "+41 32 731 76 32",
+    "shop": "wine"
+  }
+},
+{
+  "type": "node",
+  "id": 14280940078,
+  "lat": 46.4646639,
+  "lon": 6.3358465,
+  "tags": {
+    "addr:city": "Rolle",
+    "addr:housenumber": "7",
+    "addr:postcode": "1180",
+    "addr:street": "Chemin du Grand Cru",
+    "craft": "winery",
+    "name": "Schenk",
+    "operator": "Schenk Suisse S.A.",
+    "operator:ref:CH:UID": "CHE-102.308.975",
+    "website": "https://www.schenk-wine.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 14296148107,
+  "lat": 46.1514788,
+  "lon": 7.1424338,
+  "tags": {
+    "addr:city": "Fully",
+    "addr:housenumber": "46",
+    "addr:postcode": "1926",
+    "addr:street": "Chemin des Mûres",
+    "craft": "winery",
+    "name": "Cave des Amis",
+    "phone": "+41 78 709 98 93",
+    "website": "https://cavedesamis.ch/caveau/"
+  }
+},
+{
+  "type": "node",
+  "id": 14335004913,
+  "lat": 47.4470667,
+  "lon": 8.1425855,
+  "tags": {
+    "addr:city": "Schinznach Dorf",
+    "addr:housenumber": "1b",
+    "addr:postcode": "5107",
+    "addr:street": "Trottenstrasse",
+    "contact:facebook": "https://www.facebook.com/Weinbaugenossenschaft",
+    "contact:instagram": "https://www.instagram.com/wgs_schinznach/",
+    "craft": "winery",
+    "email": "info@weinbaugenossenschaft.ch",
+    "name": "Weinbaugenossenschaft Schinznach-Dorf",
+    "phone": "+41 56 463 60 20",
+    "website": "https://weinbaugenossenschaft.ch/infos/kontakt-buero-und-kellerei/"
+  }
+},
+{
+  "type": "node",
+  "id": 14409185142,
+  "lat": 46.9775484,
+  "lon": 6.8820430,
+  "tags": {
+    "craft": "winery",
+    "name": "Encavage de l'Etat",
+    "website": "https://www.ne.ch/themes/economie-et-emploi/agriculture-et-viticulture/encavage-de-letat"
+  }
+},
+{
+  "type": "way",
+  "id": 34206074,
+  "center": {
+    "lat": 47.4810590,
+    "lon": 8.3165296
+  },
+  "tags": {
+    "addr:city": "Ennetbaden",
+    "addr:country": "CH",
+    "addr:housenumber": "42",
+    "addr:postcode": "5408",
+    "addr:street": "Hertensteinstrasse",
+    "building": "industrial",
+    "check_date": "2024-11-15",
+    "craft": "winery",
+    "name": "Spitaltrotte",
+    "source": "Bing",
+    "website": "https://www.badenerstadtwein.ch/spitaltrotte/",
+    "wikidata": "Q29575974"
+  }
+},
+{
+  "type": "way",
+  "id": 39604668,
+  "center": {
+    "lat": 46.9604503,
+    "lon": 6.8589561
+  },
+  "tags": {
+    "addr:city": "Colombier NE",
+    "addr:housenumber": "30a",
+    "addr:postcode": "2013",
+    "addr:street": "Route de Notre-Dame",
+    "building": "yes",
+    "craft": "winery",
+    "source": "Orthophotos2006sitn50cm"
+  }
+},
+{
+  "type": "way",
+  "id": 85711728,
+  "center": {
+    "lat": 47.0161510,
+    "lon": 6.9850225
+  },
+  "tags": {
+    "addr:city": "Saint-Blaise",
+    "addr:country": "CH",
+    "addr:postcode": "2072",
+    "addr:street": "Rue Daniel-Dardel",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine Saint-Sébaste",
+    "source": "Orthophoto St-Blaise 2015 / R-Pod @ HEIG-VD"
+  }
+},
+{
+  "type": "way",
+  "id": 87031923,
+  "center": {
+    "lat": 47.6437398,
+    "lon": 8.6070020
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "2",
+    "craft": "winery",
+    "name": "Staatskellerei Zürich",
+    "operator": "Mövenpick",
+    "ref:gwrid": "12506",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 89139165,
+  "center": {
+    "lat": 47.2398210,
+    "lon": 8.8046187
+  },
+  "tags": {
+    "addr:city": "Jona",
+    "addr:housenumber": "275",
+    "addr:postcode": "8645",
+    "addr:street": "Zürcherstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@hoecklistein.ch",
+    "name": "Höcklistein WEIN & SEIN",
+    "opening_hours": "May-Sep: Th-Fr 11:00-21:00; May-Sep: Sa 11:00-17:00; Oct-Apr: Th-Fr 11:00-19:00; Oct-Apr: Sa 11:00-17:00",
+    "phone": "+41 55 222 87 90",
+    "source": "bing",
+    "website": "https://hoecklistein.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 92866969,
+  "center": {
+    "lat": 46.4939971,
+    "lon": 6.7142457
+  },
+  "tags": {
+    "addr:city": "Grandvaux",
+    "addr:country": "CH",
+    "addr:housenumber": "9",
+    "addr:postcode": "1091",
+    "addr:street": "Chemin de la Creuse",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine de la Crausaz",
+    "phone": "+41 21 357 90 18",
+    "source": "Bing 2007",
+    "website": "https://www.lacrausaz.ch"
+  }
+},
+{
+  "type": "way",
+  "id": 100497052,
+  "center": {
+    "lat": 47.5707699,
+    "lon": 8.2596677
+  },
+  "tags": {
+    "addr:city": "Döttingen",
+    "addr:country": "CH",
+    "addr:housenumber": "11",
+    "addr:postcode": "5312",
+    "addr:street": "Chilbert",
+    "building": "yes",
+    "building:roof": "tile",
+    "contact:facebook": "https://www.facebook.com/WeinbaugenossenschaftDoettingen/",
+    "contact:instagram": "https://www.instagram.com/doettinger_weine/?__coig_restricted=1",
+    "contact:phone": "+41 56 245 27 40",
+    "contact:website": "https://www.doettingerweine.ch/",
+    "contact:whatsapp": "+41 795298813",
+    "craft": "winery",
+    "name": "Weinbaugenossenschaft Döttingen",
+    "opening_hours": "Fr 17:00-19:00; Sa 09:30-11:00"
+  }
+},
+{
+  "type": "way",
+  "id": 187663097,
+  "center": {
+    "lat": 46.7276820,
+    "lon": 7.6770961
+  },
+  "tags": {
+    "addr:city": "Oberhofen am Thunersee",
+    "addr:country": "CH",
+    "addr:housenumber": "1a",
+    "addr:postcode": "3653",
+    "addr:street": "Alter Oberländerweg",
+    "building": "yes",
+    "name": "Rebbaugenossenschaft Oberhofen",
+    "opening_hours": "Th 17:00-18:30",
+    "phone": "+41 33 243 15 65",
+    "tourism": "wine_cellar",
+    "website": "https://www.oberhofner.ch"
+  }
+},
+{
+  "type": "way",
+  "id": 195791530,
+  "center": {
+    "lat": 47.4604591,
+    "lon": 9.1657651
+  },
+  "tags": {
+    "addr:city": "Oberbüren",
+    "addr:housenumber": "325",
+    "addr:place": "Billwil",
+    "addr:postcode": "9245",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Rebhaus Billwil"
+  }
+},
+{
+  "type": "way",
+  "id": 219956748,
+  "center": {
+    "lat": 47.5824959,
+    "lon": 9.0932361
+  },
+  "tags": {
+    "addr:city": "Weinfelden",
+    "addr:housenumber": "14",
+    "addr:postcode": "8570",
+    "addr:street": "Waidliweg",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Wolfer",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 232220928,
+  "center": {
+    "lat": 46.9842809,
+    "lon": 9.5756486
+  },
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "1",
+    "addr:postcode": "7208",
+    "addr:street": "Scadenaweg",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Scadenagut"
+  }
+},
+{
+  "type": "way",
+  "id": 232221543,
+  "center": {
+    "lat": 46.9804597,
+    "lon": 9.5774794
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Andrea und Anita Lauber Weingut Plandaditsch"
+  }
+},
+{
+  "type": "way",
+  "id": 234342654,
+  "center": {
+    "lat": 46.4733957,
+    "lon": 6.8454611
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine de la Cure d'Attalens"
+  }
+},
+{
+  "type": "way",
+  "id": 248350502,
+  "center": {
+    "lat": 47.5387471,
+    "lon": 9.2247312
+  },
+  "tags": {
+    "addr:city": "Buchackern",
+    "addr:housenumber": "5",
+    "addr:postcode": "8586",
+    "addr:street": "Thalackerstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Götighofer Türmliwy",
+    "opening_hours": "Fr 17:00-20:00, Sa 10:00-11:00,13:30-16:00",
+    "operator": "Familie Löpfe",
+    "website": "https://www.tuermliwy.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 274811572,
+  "center": {
+    "lat": 47.7024863,
+    "lon": 8.4555125
+  },
+  "tags": {
+    "addr:city": "Hallau",
+    "addr:housenumber": "47",
+    "addr:postcode": "8215",
+    "addr:street": "Oberwiesenstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "name": "aagne weingut"
+  }
+},
+{
+  "type": "way",
+  "id": 281234312,
+  "center": {
+    "lat": 47.5679363,
+    "lon": 8.8271018
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "height": "10.12",
+    "name": "Weinkellerei Paul Gasser"
+  }
+},
+{
+  "type": "way",
+  "id": 297870011,
+  "center": {
+    "lat": 46.3049593,
+    "lon": 7.7295826
+  },
+  "tags": {
+    "addr:city": "Turtmann",
+    "addr:housenumber": "81",
+    "addr:postcode": "3946",
+    "addr:street": "Kantonsstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@diroso.ch",
+    "name": "Diroso",
+    "phone": "+41 27 932 33 03",
+    "website": "https://www.diroso.ch"
+  }
+},
+{
+  "type": "way",
+  "id": 313459893,
+  "center": {
+    "lat": 45.8557323,
+    "lon": 8.9293660
+  },
+  "tags": {
+    "addr:city": "S. Pietro",
+    "addr:country": "CH",
+    "addr:housenumber": "36",
+    "addr:postcode": "6854",
+    "addr:street": "Via Montalbano",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Tenuta Montalbano",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 321500522,
+  "center": {
+    "lat": 46.9748693,
+    "lon": 6.8765110
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Château d’Auvernier",
+    "wikidata": "Q4827245"
+  }
+},
+{
+  "type": "way",
+  "id": 323264121,
+  "center": {
+    "lat": 46.2856505,
+    "lon": 7.5452755
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "fax": "+41 27 452 22 44",
+    "name": "Domaines Rouvinez",
+    "operator": "Domaines Rouvinez",
+    "phone": "+41 27 452 22 52",
+    "website": "https://rouvinez.com"
+  }
+},
+{
+  "type": "way",
+  "id": 334481060,
+  "center": {
+    "lat": 46.1720690,
+    "lon": 7.1918940
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Cave Mandolé",
+    "shop": "wine",
+    "website": "https://mandole.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 337051240,
+  "center": {
+    "lat": 47.4745892,
+    "lon": 9.0405970
+  },
+  "tags": {
+    "addr:city": "Bronschhofen",
+    "addr:housenumber": "25",
+    "addr:postcode": "9552",
+    "addr:street": "Höhenweg",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 342664694,
+  "center": {
+    "lat": 47.0522677,
+    "lon": 7.0378414
+  },
+  "tags": {
+    "addr:city": "Cressier (NE)",
+    "addr:housenumber": "6",
+    "addr:postcode": "2088",
+    "addr:street": "Rue du Château",
+    "building": "yes",
+    "check_date": "2024-09-24",
+    "craft": "winery",
+    "internet_access": "no",
+    "name": "La Cave des Lauriers - Jungo & Fellman",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+41 32 757 11 62",
+    "website": "https://www.75cl.ch/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 346479531,
+  "center": {
+    "lat": 46.2709226,
+    "lon": 7.4581022
+  },
+  "tags": {
+    "addr:city": "Flanthey",
+    "addr:housenumber": "42",
+    "addr:postcode": "3978",
+    "addr:street": "Route de Granges",
+    "building": "retail",
+    "check_date": "2025-09-08",
+    "craft": "winery",
+    "name": "Cave des Oasis"
+  }
+},
+{
+  "type": "way",
+  "id": 346479532,
+  "center": {
+    "lat": 46.2684658,
+    "lon": 7.4553718
+  },
+  "tags": {
+    "addr:city": "Flanthey",
+    "addr:housenumber": "91",
+    "addr:postcode": "3978",
+    "addr:street": "Route de Granges",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vins Bruchez"
+  }
+},
+{
+  "type": "way",
+  "id": 346479535,
+  "center": {
+    "lat": 46.2675349,
+    "lon": 7.4564736
+  },
+  "tags": {
+    "addr:city": "Flanthey",
+    "addr:housenumber": "124",
+    "addr:postcode": "3978",
+    "addr:street": "Route de Granges",
+    "building": "retail",
+    "craft": "winery",
+    "name": "Cave la Romaine"
+  }
+},
+{
+  "type": "way",
+  "id": 371607428,
+  "center": {
+    "lat": 45.9219329,
+    "lon": 8.9313969
+  },
+  "tags": {
+    "addr:city": "Brusino Arsizio",
+    "addr:country": "CH",
+    "addr:housenumber": "45",
+    "addr:postcode": "6827",
+    "addr:street": "Via San Giorgio",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 401106206,
+  "center": {
+    "lat": 47.0715843,
+    "lon": 7.1080480
+  },
+  "tags": {
+    "addr:city": "La Neuveville",
+    "addr:country": "CH",
+    "addr:housenumber": "2a",
+    "addr:postcode": "2520",
+    "addr:street": "Chemin de Poudeille",
+    "building": "yes",
+    "craft": "winery",
+    "ele": "468",
+    "name": "Cave du domaine de la ville de Berne"
+  }
+},
+{
+  "type": "way",
+  "id": 401106207,
+  "center": {
+    "lat": 47.0738013,
+    "lon": 7.1094114
+  },
+  "tags": {
+    "addr:city": "La Neuveville",
+    "addr:country": "CH",
+    "addr:housenumber": "35",
+    "addr:postcode": "2520",
+    "addr:street": "Route du Vignoble",
+    "building": "yes",
+    "craft": "winery",
+    "ele": "466"
+  }
+},
+{
+  "type": "way",
+  "id": 409114948,
+  "center": {
+    "lat": 47.0107566,
+    "lon": 9.5310753
+  },
+  "tags": {
+    "addr:city": "Maienfeld",
+    "addr:housenumber": "4",
+    "addr:postcode": "7304",
+    "addr:street": "Heidelberggässli",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lampert's Weingut Heidelberg",
+    "website": "https://www.weingut-heidelberg.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 413446294,
+  "center": {
+    "lat": 46.1834911,
+    "lon": 7.2281675
+  },
+  "tags": {
+    "addr:city": "St-Pierre-de-Clages",
+    "addr:housenumber": "1",
+    "addr:postcode": "1955",
+    "addr:street": "Route de Ravaney",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/CaveStPierre/",
+    "contact:instagram": "https://www.instagram.com/cave_st_pierre/",
+    "craft": "winery",
+    "email": "info@saintpierre.ch",
+    "name": "Cave St-Pierre",
+    "opening_hours": "Th,Fr 09:00-12:00,13:00-18:00; Sa 09:00-13:00",
+    "operator": "Cave St-Pierre SA",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:twint": "yes",
+    "phone": "+41 27 306 53 53",
+    "product": "wine",
+    "website": "https://www.saintpierre.ch/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 429753745,
+  "center": {
+    "lat": 47.5097396,
+    "lon": 8.6735783
+  },
+  "tags": {
+    "addr:city": "Winterthur",
+    "addr:housenumber": "32",
+    "addr:postcode": "8401",
+    "addr:street": "In der Euelwies",
+    "building": "industrial",
+    "craft": "winery",
+    "email": "info@divino.ch",
+    "fax": "+41 584 337 109",
+    "name": "Rutishauser-DiVino SA",
+    "phone": "+41 584 337 100",
+    "website": "https://rutishauser-divino.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 430446193,
+  "center": {
+    "lat": 47.0382531,
+    "lon": 7.0962284
+  },
+  "tags": {
+    "addr:city": "Erlach",
+    "addr:country": "CH",
+    "addr:housenumber": "29a",
+    "addr:postcode": "3235",
+    "addr:street": "Insstrasse",
+    "building": "barn",
+    "craft": "winery",
+    "ele": "435",
+    "name": "Marolf Weinbau",
+    "operator": "Marolf Weinbau"
+  }
+},
+{
+  "type": "way",
+  "id": 430446202,
+  "center": {
+    "lat": 47.0383769,
+    "lon": 7.0960837
+  },
+  "tags": {
+    "addr:city": "Erlach",
+    "addr:country": "CH",
+    "addr:housenumber": "29",
+    "addr:postcode": "3235",
+    "addr:street": "Insstrasse",
+    "building": "farm",
+    "craft": "winery",
+    "ele": "435",
+    "name": "Marolf Weinbau",
+    "operator": "Marolf Weinbau"
+  }
+},
+{
+  "type": "way",
+  "id": 442098485,
+  "center": {
+    "lat": 47.5083514,
+    "lon": 9.4197543
+  },
+  "tags": {
+    "addr:city": "Arbon",
+    "addr:country": "CH",
+    "addr:postcode": "9320",
+    "addr:street": "Stauffacherstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Pergola"
+  }
+},
+{
+  "type": "way",
+  "id": 449177144,
+  "center": {
+    "lat": 46.3105078,
+    "lon": 7.5757744
+  },
+  "tags": {
+    "addr:city": "Salgesch",
+    "addr:housenumber": "27",
+    "addr:postcode": "3970",
+    "addr:street": "Bahnhofstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Weingut Fernand Cina S.A.",
+    "website": "https://www.fernand-cina.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 488114545,
+  "center": {
+    "lat": 47.0229281,
+    "lon": 9.5126361
+  },
+  "tags": {
+    "addr:city": "Fläsch",
+    "addr:housenumber": "6",
+    "addr:postcode": "7306",
+    "addr:street": "Rüfibündtli",
+    "architect": "Bearth & Deplazes",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Weingut Gantenbein",
+    "wikidata": "Q2556012"
+  }
+},
+{
+  "type": "way",
+  "id": 495644030,
+  "center": {
+    "lat": 46.3102058,
+    "lon": 7.5467411
+  },
+  "tags": {
+    "addr:city": "Miège",
+    "addr:housenumber": "17",
+    "addr:postcode": "3972",
+    "addr:street": "Ancienne Route de Sierre",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Biocave"
+  }
+},
+{
+  "type": "way",
+  "id": 587244715,
+  "center": {
+    "lat": 46.1461444,
+    "lon": 8.9623289
+  },
+  "tags": {
+    "addr:city": "Cadenazzo",
+    "addr:country": "CH",
+    "addr:housenumber": "12",
+    "addr:postcode": "6593",
+    "addr:street": "Ala Revöira",
+    "amenity": "restaurant",
+    "building": "yes",
+    "craft": "winery",
+    "name": "La Vigna",
+    "opening_hours": "Tu-Su 11:00-24:00"
+  }
+},
+{
+  "type": "way",
+  "id": 602239847,
+  "center": {
+    "lat": 47.0820160,
+    "lon": 7.1296476
+  },
+  "tags": {
+    "addr:city": "Ligerz",
+    "addr:country": "CH",
+    "addr:housenumber": "155",
+    "addr:postcode": "2514",
+    "addr:street": "Route de Bienne",
+    "building": "yes",
+    "craft": "winery",
+    "ele": "438",
+    "name": "Weingut Schlössli",
+    "opening_hours": "Sa 09:00-14:00",
+    "operator": "Fabian Teutsch-Marugg",
+    "phone": "+41323152170",
+    "website": "https://weingutschloessli.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 609943508,
+  "center": {
+    "lat": 47.7448444,
+    "lon": 8.7082451
+  },
+  "tags": {
+    "addr:city": "Thayngen",
+    "addr:housenumber": "4",
+    "addr:postcode": "8240",
+    "addr:street": "Tonwerkstrasse",
+    "alt_name": "Oenothek zum Samson AG",
+    "building": "yes",
+    "craft": "winery",
+    "name": "WeinSTAMM",
+    "opening_hours": "Tu-We 16:00-19:00; Th-Fr 10:00-12:00, 16:00-19:00; Sa 10:00-14:00",
+    "shop": "wine",
+    "website": "https://weinstamm.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 692782064,
+  "center": {
+    "lat": 46.2702893,
+    "lon": 7.4608533
+  },
+  "tags": {
+    "addr:city": "Flanthey",
+    "addr:housenumber": "3",
+    "addr:postcode": "3978",
+    "addr:street": "Chemin de Saint-Clément",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Cave Feuille-Morte",
+    "opening_hours": "\"by appointment\"",
+    "operator": "Pascal Bonvin",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "website": "https://www.feuillemorte.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 713801871,
+  "center": {
+    "lat": 46.9886402,
+    "lon": 9.5593290
+  },
+  "tags": {
+    "addr:city": "Malans GR",
+    "addr:housenumber": "1",
+    "addr:postcode": "7208",
+    "addr:street": "Weingut Treib",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Weingut Treib, Ueli & Jürg Liesch"
+  }
+},
+{
+  "type": "way",
+  "id": 805226143,
+  "center": {
+    "lat": 47.2210058,
+    "lon": 8.2701291
+  },
+  "tags": {
+    "addr:city": "Hitzkirch",
+    "addr:housenumber": "2",
+    "addr:place": "Kaiserspan",
+    "addr:postcode": "6285",
+    "building": "farm",
+    "craft": "winery",
+    "name": "Kaiserspan Weinbau",
+    "website": "https://www.kaiserspan.ch/"
+  }
+},
+{
+  "type": "way",
+  "id": 923124544,
+  "center": {
+    "lat": 46.2689663,
+    "lon": 7.4474899
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Cave Gaston & Eric Bonvin"
+  }
+},
+{
+  "type": "way",
+  "id": 975040955,
+  "center": {
+    "lat": 46.2685609,
+    "lon": 7.4539204
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 975040956,
+  "center": {
+    "lat": 46.2689525,
+    "lon": 7.4544236
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 975055359,
+  "center": {
+    "lat": 46.2697667,
+    "lon": 7.4596459
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Cave Nouveau St-Clément"
+  }
+},
+{
+  "type": "way",
+  "id": 977590087,
+  "center": {
+    "lat": 47.5454973,
+    "lon": 8.8981555
+  },
+  "tags": {
+    "addr:city": "Frauenfeld",
+    "addr:housenumber": "54",
+    "addr:postcode": "8500",
+    "addr:street": "Rüegerholzstrasse",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@bb-wein.ch",
+    "name": "BB-Wein",
+    "phone": "+41 52 720 90 41"
+  }
+},
+{
+  "type": "way",
+  "id": 1009059197,
+  "center": {
+    "lat": 46.3102909,
+    "lon": 7.5765329
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Fernand Cina",
+    "opening_hours": "Mo-Fr 09:00-12:00, 13:30-17:00; Sa 09:00-14:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1147609839,
+  "center": {
+    "lat": 46.1156649,
+    "lon": 8.9207862
+  },
+  "tags": {
+    "addr:city": "Rivera",
+    "addr:housenumber": "99",
+    "addr:postcode": "6802",
+    "addr:street": "Via Capidogno",
+    "building": "commercial",
+    "building:levels": "2",
+    "craft": "winery",
+    "email": "wstucky@cantinestuckyhuegin.ch",
+    "operator": "Cantine Stucky-Hügin",
+    "phone": "+41 76 365 70 94",
+    "website": "https://cantinestuckyhuegin.ch"
+  }
+},
+{
+  "type": "way",
+  "id": 1423905987,
+  "center": {
+    "lat": 47.0381687,
+    "lon": 7.0960737
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+}
+
+  ]
+}

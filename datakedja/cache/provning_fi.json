@@ -1,0 +1,104 @@
+{
+ "https://mustilaviini.fi/": {
+  "status": "ok",
+  "ord": 492
+ },
+ "https://viini-pihamaa.fi/": {
+  "status": "ok",
+  "ord": 474
+ },
+ "https://mattilanmarjatila.fi/viinitila/": {
+  "status": "ok",
+  "ord": 565
+ },
+ "https://www.ronnvik.com/palvelut-ja-tuotteet/viinipuoti-ja-kahvila/": {
+  "status": "ok",
+  "ord": 208
+ },
+ "https://hermannin.fi/": {
+  "status": "ok",
+  "ord": 202,
+  "provning": "tasting",
+  "utdrag": "tower – you can sample hermanni products by the glass or a tasting tray, after which you can visit the winery and wine shop to"
+ },
+ "https://tammiluoto.fi/": {
+  "status": "ok",
+  "ord": 215
+ },
+ "https://ainoawinery.com/": {
+  "status": "ok",
+  "ord": 320
+ },
+ "https://www.ronnvik.com/": {
+  "status": "ok",
+  "ord": 207
+ },
+ "https://www.ciderberg.fi/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://viiniherman.valamo.fi/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://alahovi.com/": {
+  "status": "ok",
+  "ord": 139
+ },
+ "https://lepoladrinks.fi/": {
+  "status": "ok",
+  "ord": 27
+ },
+ "https://viinitilameggala.fi/": {
+  "status": "ok",
+  "ord": 194
+ },
+ "https://www.ollinmaenviinitila.fi/ollinmaenviinitila/": {
+  "status": "ok",
+  "ord": 0
+ },
+ "https://hami.fi/viinitila/": {
+  "status": "ok",
+  "ord": 793
+ },
+ "https://www.patapirtti.fi/viinitila-uusi-yijala-patapirtti-keski-suomi/": {
+  "status": "ok",
+  "ord": 951
+ },
+ "https://www.anolakeskus.fi/": {
+  "status": "ok",
+  "ord": 180
+ },
+ "https://www.heilan.fi/i/viinitila-ja-panimo/21/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.punaisentuvanviinitila.fi/": {
+  "status": "ok",
+  "ord": 377
+ },
+ "https://www.noitawinery.fi/": {
+  "status": "ok",
+  "ord": 171
+ },
+ "https://www.teiskonviini.fi/": {
+  "status": "ok",
+  "ord": 245
+ },
+ "https://www.tyrynviini.fi/": {
+  "status": "ok",
+  "ord": 215
+ },
+ "https://kajabaca.fi/": {
+  "status": "ok",
+  "ord": 349
+ },
+ "https://www.vuokatinviini.fi/": {
+  "status": "ok",
+  "ord": 140
+ },
+ "https://tarkiainenwinery.com/": {
+  "status": "ok",
+  "ord": 886
+ }
+}

@@ -1,0 +1,506 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:23:08Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4140953216,
+  "lat": 46.8394602,
+  "lon": 29.0266898,
+  "tags": {
+    "addr:city": "Puhoi",
+    "addr:housenumber": "2/1",
+    "addr:postcode": "MD-6824",
+    "addr:street": "Strada Ștefan cel Mare și Sfînt",
+    "craft": "winery",
+    "name": "Asconi Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 4934282021,
+  "lat": 46.4535938,
+  "lon": 29.9232498,
+  "tags": {
+    "addr:city": "Crocmaz",
+    "craft": "winery",
+    "internet_access": "wlan",
+    "name": "Vinăria Et Cetera",
+    "name:en": "Et Cetera Winery/Винодельня",
+    "name:fr": "Vignoble Et Cetera",
+    "name:ro": "Vinăria Et Cetera",
+    "phone": "+373 790 50 587",
+    "website": "https://etcetera.md/en/"
+  }
+},
+{
+  "type": "node",
+  "id": 5209894736,
+  "lat": 47.0076111,
+  "lon": 28.8750614,
+  "tags": {
+    "addr:city": "Chișinău",
+    "addr:country": "MD",
+    "addr:district": "Municipiul Chișinău",
+    "craft": "winery",
+    "name": "Minis Terrios"
+  }
+},
+{
+  "type": "node",
+  "id": 5769214579,
+  "lat": 46.9611448,
+  "lon": 28.8879483,
+  "tags": {
+    "addr:city": "Băcioi",
+    "addr:country": "MD",
+    "addr:housenumber": "58/C",
+    "addr:postcode": "MD-2062",
+    "addr:street": "Bulevardul Dacia",
+    "craft": "winery",
+    "email": "contact@atu.wine",
+    "facebook": "https://www.facebook.com/atuwinery/",
+    "name": "Vinăria ATU Winery",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+373 69 22 22 37",
+    "website": "https://atu.wine/"
+  }
+},
+{
+  "type": "node",
+  "id": 10209048975,
+  "lat": 46.5294968,
+  "lon": 29.8719190,
+  "tags": {
+    "craft": "winery",
+    "name": "Chateau Purcari",
+    "shop": "alcohol",
+    "website": "https://purcari.wine"
+  }
+},
+{
+  "type": "node",
+  "id": 12294077571,
+  "lat": 47.3599814,
+  "lon": 27.6049812,
+  "tags": {
+    "addr:city": "Gherman",
+    "addr:country": "MD",
+    "addr:housenumber": "103",
+    "addr:street": "Strada Calea Ieșilor",
+    "craft": "winery",
+    "name": "Vinăria „Domaine la Prut”"
+  }
+},
+{
+  "type": "node",
+  "id": 12304327906,
+  "lat": 46.9797284,
+  "lon": 28.6855349,
+  "tags": {
+    "addr:city": "Suruceni",
+    "addr:country": "MD",
+    "addr:district": "Raionul Ialoveni",
+    "addr:housenumber": "59",
+    "addr:postcode": "MD-6827",
+    "addr:street": "Strada Olimpicilor",
+    "craft": "winery",
+    "name": "Cramele Suruceni"
+  }
+},
+{
+  "type": "node",
+  "id": 12314374294,
+  "lat": 47.1924290,
+  "lon": 28.3511254,
+  "tags": {
+    "addr:city": "Sadova",
+    "craft": "winery",
+    "name": "Crama Tudor",
+    "phone": "+37369763771"
+  }
+},
+{
+  "type": "node",
+  "id": 12620267427,
+  "lat": 47.1396773,
+  "lon": 28.8685577,
+  "tags": {
+    "addr:city": "Cricova",
+    "addr:country": "MD",
+    "addr:housenumber": "84/3",
+    "addr:street": "Strada Chișinău",
+    "craft": "winery",
+    "name": "Fabrica de vin „EtnoVin",
+    "phone": "+37369116605",
+    "website": "https://etnovin.md/"
+  }
+},
+{
+  "type": "node",
+  "id": 12620587977,
+  "lat": 47.1385333,
+  "lon": 28.8541361,
+  "tags": {
+    "addr:city": "Cricova",
+    "addr:country": "MD",
+    "addr:housenumber": "3",
+    "addr:street": "Strada Petru Ungureanu",
+    "craft": "winery",
+    "name": "Fabrica de vinuri „Rădăcini”",
+    "website": "https://radacini.md/"
+  }
+},
+{
+  "type": "node",
+  "id": 12954531562,
+  "lat": 47.1299992,
+  "lon": 28.8598320,
+  "tags": {
+    "addr:city": "Cricova",
+    "addr:country": "MD",
+    "addr:district": "Municipiul Chișinău",
+    "addr:full": "Municipiul Chișinău, Orașul Cricova, Strada Buna Vestire 17",
+    "addr:housenumber": "17",
+    "addr:postcode": "MD-2084",
+    "addr:street": "Strada Buna Vestire",
+    "craft": "winery",
+    "description": "Family winery producing Carpe Diem wines. Winery visits and tastings by prior reservation only.",
+    "email": "ion.luca@carpediem.md",
+    "name": "Casa Vinicolă Luca",
+    "name:en": "Casa Vinicola Luca",
+    "opening_hours": "Mo-Su 09:00-18:00 \"By prior reservation only\"",
+    "operator": "SRL Vinfoteca & Co",
+    "phone": "+373 79 578 818",
+    "reservation": "required",
+    "website": "https://www.carpediem.md/tourism"
+  }
+},
+{
+  "type": "node",
+  "id": 13322674828,
+  "lat": 45.9210681,
+  "lon": 28.7019392,
+  "tags": {
+    "addr:city": "Taraclia",
+    "addr:housenumber": "220",
+    "addr:postcode": "7402",
+    "addr:street": "Pervomaiscaia",
+    "craft": "winery",
+    "name": "CaramalacAgro",
+    "opening_hours": "24/7",
+    "operator": "SRL \"CaramalacAgro\"",
+    "phone": "+37360174746",
+    "product": "виноград",
+    "website": "ha"
+  }
+},
+{
+  "type": "node",
+  "id": 14100539126,
+  "lat": 47.0758491,
+  "lon": 28.7403385,
+  "tags": {
+    "addr:city": "Vatra",
+    "addr:district": "Municipiul Chișinău",
+    "addr:housenumber": "6",
+    "addr:postcode": "MD-2055",
+    "addr:street": "Strada Ivan Miciurin",
+    "craft": "winery",
+    "name": "Bojo-Vin"
+  }
+},
+{
+  "type": "node",
+  "id": 14106919546,
+  "lat": 47.0032395,
+  "lon": 28.7289283,
+  "tags": {
+    "addr:city": "Durlești",
+    "addr:district": "Municipiul Chișinău",
+    "addr:postcode": "MD-2003",
+    "addr:street": "Centura Chișinăului, sectorul 1",
+    "craft": "winery",
+    "name": "Amprenta Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14240477460,
+  "lat": 47.0275160,
+  "lon": 28.8334839,
+  "tags": {
+    "craft": "winery",
+    "name": "Barza Alba",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 115257647,
+  "center": {
+    "lat": 46.8923118,
+    "lon": 29.2922475
+  },
+  "tags": {
+    "addr:city": "Anenii Noi;Bulboaca",
+    "addr:country": "MD",
+    "addr:housenumber": "1",
+    "addr:postcode": "MD-6512",
+    "addr:street": "Dacia;Strada Dacia",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "contact:email": "office@castelmimi.md",
+    "contact:facebook": "CastelMimi.md",
+    "contact:phone": "+373 682 21 140",
+    "craft": "winery",
+    "historic": "castle",
+    "name": "Castelul Mimi",
+    "name:ru": "Замок Мими",
+    "phone": "+373 682 21 140",
+    "tourism": "attraction",
+    "website": "http://mimi.md",
+    "wikidata": "Q105969627",
+    "wikipedia": "ro:Fabrica de vin a familiei Mimi"
+  }
+},
+{
+  "type": "way",
+  "id": 287750000,
+  "center": {
+    "lat": 46.3017095,
+    "lon": 28.6749735
+  },
+  "tags": {
+    "addr:city": "Comrat",
+    "addr:country": "MD",
+    "addr:housenumber": "1",
+    "addr:street": "Strada Vinzavodscaia",
+    "craft": "winery",
+    "facebook": "https://www.facebook.com/pg/comratwine/",
+    "landuse": "industrial",
+    "name": "Vinuri de Comrat",
+    "name:en": "Comrat Wines",
+    "name:ro": "Vinuri de Comrat",
+    "name:ru": "Вина Комрата",
+    "name:uk": "Вина Комрата",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "operator": "SA „Vinuri de Comrat“",
+    "tourism": "attraction",
+    "website": "https://vinuridecomrat.md/"
+  }
+},
+{
+  "type": "way",
+  "id": 430635544,
+  "center": {
+    "lat": 46.8594369,
+    "lon": 29.6913828
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 671392315,
+  "center": {
+    "lat": 45.7435766,
+    "lon": 28.3934401
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "„Vinia Traian“ SA",
+    "website": "https://www.viniatraian.md/"
+  }
+},
+{
+  "type": "way",
+  "id": 736997863,
+  "center": {
+    "lat": 46.3587947,
+    "lon": 28.8946962
+  },
+  "tags": {
+    "barrier": "fence",
+    "craft": "winery",
+    "industrial": "winery",
+    "landuse": "industrial",
+    "name": "Basavin Winery",
+    "name:ro": "Vinăria Basavin",
+    "name:ru": "Винзавод Basavin",
+    "website": "https://basavin.md/"
+  }
+},
+{
+  "type": "way",
+  "id": 866226320,
+  "center": {
+    "lat": 46.8347431,
+    "lon": 28.5996937
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Vinăria Hîncești",
+    "name:ru": "Винодельня Хынчешть",
+    "name:uk": "Виноробня Хинчешть",
+    "phone": "+373 269 81 600",
+    "website": "https://vinariahincesti.md/"
+  }
+},
+{
+  "type": "way",
+  "id": 887623954,
+  "center": {
+    "lat": 47.1429976,
+    "lon": 27.9708493
+  },
+  "tags": {
+    "addr:city": "Brătuleni",
+    "addr:country": "MD",
+    "addr:housenumber": "36",
+    "addr:postcode": "MD-6417",
+    "addr:street": "Strada Ștefan cel Mare și Sfânt",
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Fabrica de Vin „Univers-Vin”"
+  }
+},
+{
+  "type": "way",
+  "id": 911139574,
+  "center": {
+    "lat": 47.0554642,
+    "lon": 28.5127121
+  },
+  "tags": {
+    "addr:city": "Ulmu",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinăria Poiana",
+    "name:en": "Poiana Winery",
+    "phone": "+373 767 11 111",
+    "website": "https://poiana.wine/"
+  }
+},
+{
+  "type": "way",
+  "id": 1029246861,
+  "center": {
+    "lat": 46.7588992,
+    "lon": 28.9226344
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1029246863,
+  "center": {
+    "lat": 46.7583526,
+    "lon": 28.9225109
+  },
+  "tags": {
+    "addr:country": "MD",
+    "addr:street": "Strada Nicolae Iorga",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1183408878,
+  "center": {
+    "lat": 47.9072226,
+    "lon": 28.8338643
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1183408879,
+  "center": {
+    "lat": 47.9073387,
+    "lon": 28.8341801
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1183408880,
+  "center": {
+    "lat": 47.9076424,
+    "lon": 28.8341402
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1192617953,
+  "center": {
+    "lat": 47.3386005,
+    "lon": 28.0976390
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1484701910,
+  "center": {
+    "lat": 46.3488945,
+    "lon": 28.8192169
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Чок-Майдан Вин"
+  }
+},
+{
+  "type": "relation",
+  "id": 16789061,
+  "center": {
+    "lat": 47.5870556,
+    "lon": 27.7142701
+  },
+  "tags": {
+    "addr:city": "Fălești",
+    "addr:country": "MD",
+    "addr:housenumber": "1",
+    "addr:postcode": "MD-5901",
+    "addr:street": "Strada Ștefan cel Mare și Sfânt",
+    "craft": "winery",
+    "industrial": "factory",
+    "landuse": "industrial",
+    "name": "Fabrica de Vinuri „Mold-Nord“",
+    "name:ru": "Винный завод «Молд-Норд»",
+    "type": "multipolygon",
+    "website": "https://www.mold-nord.md/"
+  }
+}
+
+  ]
+}

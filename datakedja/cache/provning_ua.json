@@ -1,0 +1,50 @@
+{
+ "http://keltic-yard.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://beykush.com/": {
+  "status": "ok",
+  "ord": 424
+ },
+ "https://chizay.com/": {
+  "status": "ok",
+  "ord": 367
+ },
+ "https://stakhovskywines.com/": {
+  "status": "ok",
+  "ord": 215
+ },
+ "https://wine-kovach.com/": {
+  "status": "ok",
+  "ord": 1223
+ },
+ "https://www.koblevo.ua/": {
+  "status": "ok",
+  "ord": 178
+ },
+ "https://frumushika.com/": {
+  "status": "ok",
+  "ord": 822
+ },
+ "https://beregovo-wine.com/ua": {
+  "status": "ok",
+  "ord": 500
+ },
+ "https://villatinta.com.ua/": {
+  "status": "ok",
+  "ord": 483
+ },
+ "https://shabo.ua/": {
+  "status": "ok",
+  "ord": 1118
+ },
+ "http://terroir.in.ua/": {
+  "status": "ok",
+  "ord": 268
+ },
+ "https://zhayvoronok.net/wine-cellar/": {
+  "status": "ok",
+  "ord": 1223
+ }
+}

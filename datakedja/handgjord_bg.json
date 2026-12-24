@@ -1,0 +1,2153 @@
+[
+ {
+  "namn": "Agrovin",
+  "ort": "Silistra",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 44.11768,
+  "lon": 27.265899,
+  "lage": "namn"
+ },
+ {
+  "namn": "Château Boshnakoff",
+  "ort": "Ezerovo",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.017027,
+  "lon": 25.296138,
+  "lage": "ort"
+ },
+ {
+  "namn": "Château Polihronoff",
+  "ort": "Byala, Varna",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.87663,
+  "lon": 27.884535,
+  "lage": "ort"
+ },
+ {
+  "namn": "DeVina Vineyards",
+  "ort": "Devnya",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.218421,
+  "lon": 27.556495,
+  "lage": "ort"
+ },
+ {
+  "namn": "Euxinograd Winery",
+  "ort": "Varna",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.223175,
+  "lon": 27.993438,
+  "lage": "namn"
+ },
+ {
+  "namn": "Jarava Winery",
+  "ort": "Mlada Gvardiya",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)"
+ },
+ {
+  "namn": "Kaliakra Wine Cellar",
+  "ort": "Kavarna",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.433284,
+  "lon": 28.339007,
+  "lage": "ort"
+ },
+ {
+  "namn": "Lozeto Estate",
+  "ort": "Sava",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.032149,
+  "lon": 27.380774,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mladen's Winery",
+  "ort": "Tutrakan",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 44.04596,
+  "lon": 26.616277,
+  "lage": "ort"
+ },
+ {
+  "namn": "Pobiti Kamani Winery",
+  "ort": "Ignatievo",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.249555,
+  "lon": 27.774731,
+  "lage": "ort"
+ },
+ {
+  "namn": "Prisoe Winery",
+  "ort": "Slanchevo",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.221642,
+  "lon": 27.715733,
+  "lage": "namn"
+ },
+ {
+  "namn": "Royal Wine Cellar",
+  "ort": "Balchik",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.40353,
+  "lon": 28.146889,
+  "lage": "namn"
+ },
+ {
+  "namn": "Salla Estate Winery Cellar",
+  "ort": "Blaskovo",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.12234,
+  "lon": 27.329301,
+  "lage": "ort"
+ },
+ {
+  "namn": "Staro Oryahovo Winery",
+  "ort": "Staro Oryahovo",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.990624,
+  "lon": 27.795461,
+  "lage": "ort"
+ },
+ {
+  "namn": "Varna Winery",
+  "ort": "General Kantardzhievo",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.352127,
+  "lon": 28.008001,
+  "lage": "namn"
+ },
+ {
+  "namn": "Wine Cellar Todor Opreff",
+  "ort": "Dobrotitsa",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.18496,
+  "lon": 26.22052,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wine Odessos",
+  "ort": "Varna",
+  "region": "Black Sea coast (north)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.205574,
+  "lon": 27.915842,
+  "lage": "namn"
+ },
+ {
+  "namn": "Black Sea Gold",
+  "ort": "Pomorie",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.581396,
+  "lon": 27.603087,
+  "lage": "namn"
+ },
+ {
+  "namn": "Boiar Pomorie Wine Cellar",
+  "ort": "Pomorie",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.568413,
+  "lon": 27.616775,
+  "lage": "ort"
+ },
+ {
+  "namn": "DiVes Estate Winery",
+  "ort": "Aheloy",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.636273,
+  "lon": 27.615383,
+  "lage": "namn"
+ },
+ {
+  "namn": "Legend Estate",
+  "ort": "Pomorie",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.568413,
+  "lon": 27.616775,
+  "lage": "ort"
+ },
+ {
+  "namn": "Stratsin Winery",
+  "ort": "Stratsin",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.772349,
+  "lon": 27.471861,
+  "lage": "ort"
+ },
+ {
+  "namn": "Tohun Wine Cellar",
+  "ort": "Pomorie",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.568413,
+  "lon": 27.616775,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wine Estate Santa Sarah",
+  "ort": "Goritsa",
+  "region": "Black Sea coast (south)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.791151,
+  "lon": 27.567117,
+  "lage": "namn"
+ },
+ {
+  "namn": "Chukara Winery",
+  "ort": "Tryavna",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.867413,
+  "lon": 25.492499,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dragoshinov Winery",
+  "ort": "Natsovtsi",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.96686,
+  "lon": 25.62113,
+  "lage": "ort"
+ },
+ {
+  "namn": "Hotul Bunar Winery",
+  "ort": "Gorsko Novo Selo",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.088086,
+  "lon": 25.939286,
+  "lage": "ort"
+ },
+ {
+  "namn": "Maryan Winery",
+  "ort": "Maryan",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.931054,
+  "lon": 25.969552,
+  "lage": "ort"
+ },
+ {
+  "namn": "Old school Wines",
+  "ort": "Yalovo",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.971699,
+  "lon": 25.57473,
+  "lage": "ort"
+ },
+ {
+  "namn": "Ruevit Estate Wine Cellar",
+  "ort": "Byala Cherkva",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.205271,
+  "lon": 25.311033,
+  "lage": "ort"
+ },
+ {
+  "namn": "Stivi Estate",
+  "ort": "Momin Sbor",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "webb": "https://stiviestate.com/",
+  "adress": "с. Момин сбор, обл. Велико Търново",
+  "lat": 43.099535,
+  "lon": 25.487357,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Vinkarta 2025: mån–fre 10–17, lör–sön 10–15; vinturer och provningar med hemlagade delikatesser, förbokning"
+ },
+ {
+  "namn": "Tsarev Brod Winery",
+  "ort": "Tsarev Brod",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.33014,
+  "lon": 27.01416,
+  "lage": "ort"
+ },
+ {
+  "namn": "Villa Ovcharovo",
+  "ort": "Ovcharovo",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.014232,
+  "lon": 26.000988,
+  "lage": "namn"
+ },
+ {
+  "namn": "Vinex Preslav",
+  "ort": "Veliki Preslav",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.16084,
+  "lon": 26.81207,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wine Cellar Osmar",
+  "ort": "Osmar",
+  "region": "Danube Plain (Old capitals)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.221173,
+  "lon": 26.850478,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dve Mogili Winery",
+  "ort": "Dve Mogili",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.59094,
+  "lon": 25.86909,
+  "lage": "ort"
+ },
+ {
+  "namn": "Gorun Winery",
+  "ort": "Iskar",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "adress": "ул. „Трифон Ангелов” 31, 5868 гр. Искър",
+  "lat": 43.45159,
+  "lon": 24.26082,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Med i Vinkarta Väst-/Centrala Donauslätten 2025"
+ },
+ {
+  "namn": "Haralambievi Family Winery",
+  "ort": "Gorni Dabnik",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "webb": "https://www.haralambievi.com/",
+  "adress": "E83 km 112, 5880 Горни Дъбник",
+  "lat": 43.37893,
+  "lon": 24.36492,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: provningar och turer med förbokning"
+ },
+ {
+  "namn": "Institute of Viticulture and Enology Pleven",
+  "ort": "Pleven",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "webb": "https://ive.bg/",
+  "adress": "ул. „Кала тепе” 1, Плевен",
+  "lat": 43.40742,
+  "lon": 24.61465,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Med i Vinkarta 2025. Kyrilliskt: Институт по лозарство и винарство"
+ },
+ {
+  "namn": "Levent Wine House",
+  "ort": "Ruse",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.848041,
+  "lon": 25.954206,
+  "lage": "ort"
+ },
+ {
+  "namn": "Lovico Suhindol Winery",
+  "ort": "Suhindol",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.186332,
+  "lon": 25.166392,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nissovo Wine Cellar",
+  "ort": "Nisovo",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.65111,
+  "lon": 26.06882,
+  "lage": "ort"
+ },
+ {
+  "namn": "Seven Generations Winery",
+  "ort": "Mechka, Ruse",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.70642,
+  "lon": 25.83171,
+  "lage": "ort"
+ },
+ {
+  "namn": "Svishtov Winery",
+  "ort": "Svishtov",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "webb": "https://www.svishtov-winery.com/",
+  "adress": "ул. „33-ти Свищовски полк” 110, 5250 Свищов",
+  "lat": 43.61341,
+  "lon": 25.369,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: mån–fre 9:30–12:30 och 14:30–19:00, lör 10:00–12:30"
+ },
+ {
+  "namn": "Varbovka Winery",
+  "ort": "Varbovka",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.238127,
+  "lon": 25.197213,
+  "lage": "ort"
+ },
+ {
+  "namn": "Villa Grivitsa",
+  "ort": "Grivitsa",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "webb": "https://www.villagrivitsa.bg/",
+  "lat": 43.40642,
+  "lon": 24.76264,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: mån–fre 08–17"
+ },
+ {
+  "namn": "Wine Cellar Gabrovski",
+  "ort": "Svishtov",
+  "region": "Danube Plain (Ruse/Pleven)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.615882,
+  "lon": 25.350954,
+  "lage": "ort"
+ },
+ {
+  "namn": "Agrofitnes",
+  "ort": "Borovtsi",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.agrofitnes.com/",
+  "adress": "ул. „Васил Левски” 10, с. Боровци, общ. Берковица",
+  "lat": 43.32558,
+  "lon": 23.17629,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta Väst-/Centrala Donauslätten 2025: dagligen 08:30–17:00; provning helst med bokning; gästhus"
+ },
+ {
+  "namn": "Ahinora Winery",
+  "ort": "Selanovtsi",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.ahinorawines.com/",
+  "adress": "3301 с. Селановци",
+  "lat": 43.68444,
+  "lon": 23.97627,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: mån–sön 09–17, söndag efter överenskommelse; provning och turer med förbokning"
+ },
+ {
+  "namn": "Bononia Estate Winery",
+  "ort": "Koshava",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.bononiaestate.com/",
+  "adress": "с. Кошава 3771",
+  "lat": 44.08318,
+  "lon": 23.02383,
+  "provning": "ja",
+  "vinstuga": true,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Vinkarta 2025: hotell dygnet runt; turer och provningar med förbokning"
+ },
+ {
+  "namn": "Borovitza Winery",
+  "ort": "Borovitsa",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.borovitzawinery.com/",
+  "adress": "3955 с. Боровица, общ. Белоградчик",
+  "lat": 43.58759,
+  "lon": 22.75813,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: grupp- och privatprovningar med bokning"
+ },
+ {
+  "namn": "Château Burgozone Winery",
+  "ort": "Oryahovo",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.burgozone.bg/",
+  "adress": "3300 гр. Оряхово",
+  "lat": 43.72152,
+  "lon": 24.00823,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Vinkarta 2025: mån–fre 10–17, lör–sön 10–15; turer, provning och tapas med förbokning",
+  "osm": "w1349269085"
+ },
+ {
+  "namn": "Château ChaTony",
+  "ort": "Darmantsi",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://chatony.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://chatony.com/degustatsii/"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Egen webbplats nämner дегустации",
+  "osm": "w1231644792"
+ },
+ {
+  "namn": "Daniel's Plain",
+  "ort": "Bezdenitsa",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://daniels-plain.com/",
+  "lat": 43.55858,
+  "lon": 23.167,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Vinkarta 2025: besök och provningar med bokning"
+ },
+ {
+  "namn": "Dos Alamos Winery",
+  "ort": "Negovanovtsi",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.dosalamos.eu/",
+  "adress": "ул. „Четвърта” 82, 3774 с. Неговановци",
+  "lat": 44.09257,
+  "lon": 22.85016,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: mån–fre 10–17, lör–sön 10–15 (besökare mån–fre 10–16, helg endast efter överenskommelse); provning med bokning",
+  "osm": "n5527338056"
+ },
+ {
+  "namn": "Lilyache Winery",
+  "ort": "Lilyache",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "adress": "3051 с. Лиляче, общ. Враца",
+  "lat": 43.31944,
+  "lon": 23.52532,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: dagligen 10–17; turer och provning efter förbokning"
+ },
+ {
+  "namn": "Lopushna Winery",
+  "ort": "Georgi Damyanovo",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.384776,
+  "lon": 23.029892,
+  "lage": "ort"
+ },
+ {
+  "namn": "Magura Winery",
+  "ort": "Rabisha",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.magurawinery.bg/",
+  "adress": "3938 с. Рабиша, обл. Видин",
+  "lat": 43.7276,
+  "lon": 22.58417,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); Vinkarta 2025: provning endast med förhandsbokning per telefon"
+ },
+ {
+  "namn": "Novo Selo Wine Cellar",
+  "ort": "Novo Selo",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://vinarnanovoselo.bg/",
+  "adress": "3784 с. Ново село, обл. Видин",
+  "lat": 44.15097,
+  "lon": 22.8036,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Vinkarta 2025: arbetstid 08:00–17:30; turer och provningar 10–17 med förbokning"
+ },
+ {
+  "namn": "Ponte Dio Wine Project",
+  "ort": "Mizia",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.ponte-dio.bg/",
+  "adress": "ул. Преспа 9, 3330 Мизия",
+  "lat": 43.68594,
+  "lon": 23.84413,
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Med i Vinkarta Väst-/Centrala Donauslätten 2025"
+ },
+ {
+  "namn": "The Jolly Vintners",
+  "ort": "Lyuti brod",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.thejollyvintners.com/",
+  "adress": "Люти брод 3159",
+  "lat": 43.10755,
+  "lon": 23.6249,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Vinkarta 2025: provningar och turer med förbokning. Kyrilliskt: Веселите винари"
+ },
+ {
+  "namn": "Tipchenitza Winery",
+  "ort": "Tipchenitsa",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.tipchenitza.bg/",
+  "adress": "ул. „Иван Йончев” 32-34, 3164 с. Типченица, общ. Мездра",
+  "lat": 43.06328,
+  "lon": 23.71863,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Vinkarta 2025: mån–fre 10–17, lör 11–16; provningar helst med bokning"
+ },
+ {
+  "namn": "Vidinska Gamza Estate",
+  "ort": "Novo Selo",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://www.gamza.bg/",
+  "adress": "ул. арх. Илия Попов 1, 3784 Ново село",
+  "lat": 44.15149,
+  "lon": 22.8009,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Vinkarta 2025: provning med bokning; vinbutik mån–fre 09–18, lör 09–13 (butik vid 43.99444, 22.87664). Kyrilliskt: Видинска Гъмза Естейт"
+ },
+ {
+  "namn": "Vrachanska temenuga",
+  "ort": "Vratsa",
+  "region": "Danube Plain (northwest)",
+  "land": "BG",
+  "webb": "https://vrachanskatemenuga.bg/",
+  "adress": "местност Дери вол, гр. Враца",
+  "lat": 43.26007,
+  "lon": 23.59615,
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://borovitzawinery.com/wp-content/uploads/2025/06/Map-SW_2025_11.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Vinkarta 2025: provningsrum och butik i vinkällaren; provning i källaren eller bland vinstockarna, turer"
+ },
+ {
+  "namn": "Light Castle Winery",
+  "ort": "Ivaylovgrad",
+  "region": "Eastern Rhodopes",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.525813,
+  "lon": 26.12349,
+  "lage": "ort"
+ },
+ {
+  "namn": "Moraliev Winery",
+  "ort": "Ivaylovgrad",
+  "region": "Eastern Rhodopes",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "osm": "n7992286558"
+ },
+ {
+  "namn": "Stambolovo Winery",
+  "ort": "Stambolovo",
+  "region": "Eastern Rhodopes",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.777984,
+  "lon": 25.644123,
+  "lage": "ort"
+ },
+ {
+  "namn": "Topolovo Winery",
+  "ort": "Topolovo",
+  "region": "Eastern Rhodopes",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.901013,
+  "lon": 25.00556,
+  "lage": "ort"
+ },
+ {
+  "namn": "Trakia Winery",
+  "ort": "Popovets",
+  "region": "Eastern Rhodopes",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.70661,
+  "lon": 25.64035,
+  "lage": "ort"
+ },
+ {
+  "namn": "Yamantiev's Wine Cellar",
+  "ort": "Ivaylovgrad",
+  "region": "Eastern Rhodopes",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.525813,
+  "lon": 26.12349,
+  "lage": "ort"
+ },
+ {
+  "namn": "AYA Estate Vineyards",
+  "ort": "Harsovo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.462159,
+  "lon": 23.384386,
+  "lage": "ort"
+ },
+ {
+  "namn": "Damianitza Winery",
+  "ort": "Damyanitsa",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.5083,
+  "lon": 23.26662,
+  "lage": "ort"
+ },
+ {
+  "namn": "Kapatovo Family Estate",
+  "ort": "Kapatovo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.46487,
+  "lon": 23.35859,
+  "lage": "ort"
+ },
+ {
+  "namn": "Logodaj Winery",
+  "ort": "Logodazh",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.990354,
+  "lon": 22.940375,
+  "lage": "namn"
+ },
+ {
+  "namn": "Medi Valley",
+  "ort": "Smochevo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "webb": "https://www.medivalleywinery.com/en/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://www.medivalleywinery.com/en/wine-tourism/#degustationen"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Egen webbplats nämner wine tasting",
+  "osm": "w492721524"
+ },
+ {
+  "namn": "Mihovi Estate",
+  "ort": "Ilindentsi",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "webb": "https://mihoviestate.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://mihoviestate.com/winetasting/"
+  ],
+  "anmarkning": "Familjevineri; egen webbplats har sida för дегустации. Kyrilliskt: Михови Естейт",
+  "osm": "n10786969881"
+ },
+ {
+  "namn": "Orbelia Winery",
+  "ort": "Kolarovo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "webb": "https://www.orbeliawinery.bg/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "osm": "w855385898"
+ },
+ {
+  "namn": "Orbelus Organic Winery",
+  "ort": "Kromidovo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "webb": "https://www.orbelus.bg/en/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "osm": "n4934047231"
+ },
+ {
+  "namn": "Rupel Winery",
+  "ort": "Dolno Spanchevo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.422174,
+  "lon": 23.378991,
+  "lage": "namn"
+ },
+ {
+  "namn": "Wine Cellar Kiossev",
+  "ort": "Ilindentsi",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "webb": "https://www.kiossev-wine.eu/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "osm": "n10786948450"
+ },
+ {
+  "namn": "Wine Cellar Villa Melnik",
+  "ort": "Harsovo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "webb": "https://villamelnik.com/?lang=en",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf",
+   "https://villamelnik.com/tyrove-i-degystacii/"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan; Egen webbplats nämner tasting",
+  "osm": "w1112522364"
+ },
+ {
+  "namn": "Wine Villa Sintica Cellar",
+  "ort": "Sandanski",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.565416,
+  "lon": 23.278643,
+  "lage": "ort"
+ },
+ {
+  "namn": "Zlaten Rozhen Wine Cellar",
+  "ort": "Kapatovo",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.46487,
+  "lon": 23.35859,
+  "lage": "ort"
+ },
+ {
+  "namn": "Zornitza Family Estate",
+  "ort": "Zornitsa, Blagoevgrad",
+  "region": "Melnik/Struma Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.48843,
+  "lon": 23.36661,
+  "lage": "ort"
+ },
+ {
+  "namn": "Uva Nestum",
+  "ort": "Gotse Delchev",
+  "region": "Mesta Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.578535,
+  "lon": 23.761626,
+  "lage": "namn"
+ },
+ {
+  "namn": "Château Copsa",
+  "ort": "Moskovets",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.647929,
+  "lon": 24.705766,
+  "lage": "namn"
+ },
+ {
+  "namn": "Darobas Winery",
+  "ort": "Pesnopoy",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.695318,
+  "lon": 25.125788,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domain Trifonoff Winery",
+  "ort": "Pesnopoy",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.695318,
+  "lon": 25.125788,
+  "lage": "ort"
+ },
+ {
+  "namn": "Karnaka Winery",
+  "ort": "Zhitnitsa",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 43.734818,
+  "lon": 27.638611,
+  "lage": "ort"
+ },
+ {
+  "namn": "Rumelia Wine Cellar",
+  "ort": "Panagyurishte",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.504306,
+  "lon": 24.188841,
+  "lage": "ort"
+ },
+ {
+  "namn": "Sopot Winery",
+  "ort": "Sopot",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.64291,
+  "lon": 24.753523,
+  "lage": "namn"
+ },
+ {
+  "namn": "Starosel Wine Cellar",
+  "ort": "Starosel",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.485447,
+  "lon": 24.570211,
+  "lage": "ort"
+ },
+ {
+  "namn": "Wine Cellar Tcherganovo",
+  "ort": "Cherganovo",
+  "region": "Rose Valley",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.58466,
+  "lon": 25.47045,
+  "lage": "ort"
+ },
+ {
+  "namn": "Bisante Winery",
+  "ort": "Harmanli",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.930264,
+  "lon": 25.901521,
+  "lage": "ort"
+ },
+ {
+  "namn": "Bratanov Winery",
+  "ort": "Harmanli",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.930264,
+  "lon": 25.901521,
+  "lage": "ort"
+ },
+ {
+  "namn": "Castra Rubra Winery",
+  "ort": "Kolarovo",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.36406,
+  "lon": 23.10886,
+  "lage": "ort"
+ },
+ {
+  "namn": "Château Kolarovo Ltd. Winery",
+  "ort": "Kolarovo",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.36406,
+  "lon": 23.10886,
+  "lage": "ort"
+ },
+ {
+  "namn": "Katarzyna Estate",
+  "ort": "Mezek",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.746836,
+  "lon": 26.138755,
+  "lage": "namn"
+ },
+ {
+  "namn": "Malkata Zvezda Winery",
+  "ort": "Kolarovo",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 41.36406,
+  "lon": 23.10886,
+  "lage": "ort"
+ },
+ {
+  "namn": "Mezek Winery",
+  "ort": "Mezek",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.736485,
+  "lon": 26.089595,
+  "lage": "namn"
+ },
+ {
+  "namn": "Rosalea Ltd.",
+  "ort": "Harmanli",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.930264,
+  "lon": 25.901521,
+  "lage": "ort"
+ },
+ {
+  "namn": "T-Wines Wine Cellar",
+  "ort": "Kolarovo",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.36406,
+  "lon": 23.10886,
+  "lage": "ort"
+ },
+ {
+  "namn": "Terra Tangra Winery",
+  "ort": "Harmanli",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.930264,
+  "lon": 25.901521,
+  "lage": "ort"
+ },
+ {
+  "namn": "Via Antika",
+  "ort": "Belitsa",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.951045,
+  "lon": 23.558423,
+  "lage": "ort"
+ },
+ {
+  "namn": "Villa Bassarea Winery",
+  "ort": "Harmanli",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 41.930264,
+  "lon": 25.901521,
+  "lage": "ort"
+ },
+ {
+  "namn": "Zaara Estate Winery",
+  "ort": "Glavan",
+  "region": "Sakar",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.99224,
+  "lon": 27.40842,
+  "lage": "ort"
+ },
+ {
+  "namn": "Bendida Winery",
+  "ort": "Brestovitsa",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.076544,
+  "lon": 24.596126,
+  "lage": "ort"
+ },
+ {
+  "namn": "Boutique Wine Cellar Villa Yustina",
+  "ort": "Ustina",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.041569,
+  "lon": 24.522279,
+  "lage": "ort"
+ },
+ {
+  "namn": "Brestovitsa Winery",
+  "ort": "Brestovitsa",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.076544,
+  "lon": 24.596126,
+  "lage": "ort"
+ },
+ {
+  "namn": "Domain Bessa Valley",
+  "ort": "Ognyanovo",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.147609,
+  "lon": 24.413833,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dragomir Winery Estate",
+  "ort": "Plovdiv",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.141854,
+  "lon": 24.74993,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dvor#1 Winery",
+  "ort": "Perushtitsa",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.055641,
+  "lon": 24.54518,
+  "lage": "ort"
+ },
+ {
+  "namn": "Dzhinvira",
+  "ort": "Brestovitsa",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.076544,
+  "lon": 24.596126,
+  "lage": "ort"
+ },
+ {
+  "namn": "Manastira Winery",
+  "ort": "Lesichovo",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.355566,
+  "lon": 24.110158,
+  "lage": "ort"
+ },
+ {
+  "namn": "Neragora Winery",
+  "ort": "Chernogorovo",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.03039,
+  "lon": 25.651924,
+  "lage": "ort"
+ },
+ {
+  "namn": "New Bloom Winery",
+  "ort": "Saedinenie",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.269236,
+  "lon": 24.542613,
+  "lage": "ort"
+ },
+ {
+  "namn": "Nitchev Winery",
+  "ort": "Zlatovrah",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "webb": "https://vinarna-nitchev.business.site/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "osm": "n6734843452"
+ },
+ {
+  "namn": "Via Vinera Karabunar Estate",
+  "ort": "Karabunar",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.26584,
+  "lon": 24.17509,
+  "lage": "ort"
+ },
+ {
+  "namn": "Villa Velis",
+  "ort": "Karabunar",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.26584,
+  "lon": 24.17509,
+  "lage": "ort"
+ },
+ {
+  "namn": "Villa Vinifera Winery",
+  "ort": "Brestovitsa",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.076544,
+  "lon": 24.596126,
+  "lage": "ort"
+ },
+ {
+  "namn": "Zagreus Winery",
+  "ort": "Parvomay",
+  "region": "Thracian Valley (Plovdiv/Pazardzhik)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.09946,
+  "lon": 25.224717,
+  "lage": "ort"
+ },
+ {
+  "namn": "Afuzov Wine Cellar",
+  "ort": "Kaloyanovo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.65967,
+  "lon": 26.46253,
+  "lage": "ort"
+ },
+ {
+  "namn": "Alexandra Estate",
+  "ort": "Stara Zagora",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.424811,
+  "lon": 25.625748,
+  "lage": "ort"
+ },
+ {
+  "namn": "Angel's Estate",
+  "ort": "Banya, Sliven",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.60792,
+  "lon": 25.98998,
+  "lage": "ort"
+ },
+ {
+  "namn": "Balar Wines Estate",
+  "ort": "Skalitsa",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.267581,
+  "lon": 26.253291,
+  "lage": "ort"
+ },
+ {
+  "namn": "Better Half Garage Wines",
+  "ort": "Zmeyovo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.497071,
+  "lon": 25.616952,
+  "lage": "ort"
+ },
+ {
+  "namn": "Château Avli",
+  "ort": "Glushnik",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.65927,
+  "lon": 26.504393,
+  "lage": "ort"
+ },
+ {
+  "namn": "Château Botevo",
+  "ort": "Botevo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.362159,
+  "lon": 26.349679,
+  "lage": "namn"
+ },
+ {
+  "namn": "Château Trendafiloff",
+  "ort": "Chirpan",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.199981,
+  "lon": 25.325697,
+  "lage": "ort"
+ },
+ {
+  "namn": "Château Windy Hills",
+  "ort": "Sliven mineral baths",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "webb": "http://windyhills-bg.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "osm": "n5561989788"
+ },
+ {
+  "namn": "Domain Marash",
+  "ort": "Straldzha",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "webb": "https://www.marash.bg/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "osm": "n7007667128"
+ },
+ {
+  "namn": "Domain Menada",
+  "ort": "Stara Zagora",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "webb": "https://www.menada-winery.com/",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "osm": "n6959423640"
+ },
+ {
+  "namn": "Domaine Boyar",
+  "ort": "Sliven",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.64169,
+  "lon": 26.263428,
+  "lage": "ort"
+ },
+ {
+  "namn": "Edoardo Miroglio Wine Cellar",
+  "ort": "Elenovo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 43.41061,
+  "lon": 26.39828,
+  "lage": "ort"
+ },
+ {
+  "namn": "Four Friends Winery",
+  "ort": "Gorno Botevo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.41171,
+  "lon": 25.80356,
+  "lage": "ort"
+ },
+ {
+  "namn": "Korten Winery",
+  "ort": "Korten",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.544925,
+  "lon": 25.994544,
+  "lage": "ort"
+ },
+ {
+  "namn": "Midalidare Estate",
+  "ort": "Mogilovo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.340688,
+  "lon": 25.397186,
+  "lage": "ort"
+ },
+ {
+  "namn": "Minkov Brothers Wine Cellar",
+  "ort": "Venets",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024); presenterad med bild/nummer på rutkartan",
+  "lat": 42.64079,
+  "lon": 26.80357,
+  "lage": "ort"
+ },
+ {
+  "namn": "Oriachovitza Winery",
+  "ort": "Oryahovitsa",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.485391,
+  "lon": 25.810143,
+  "lage": "ort"
+ },
+ {
+  "namn": "Roxs Winery",
+  "ort": "Vinarovo",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.300037,
+  "lon": 25.411348,
+  "lage": "ort"
+ },
+ {
+  "namn": "Villa Yambol",
+  "ort": "Yambol",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.496259,
+  "lon": 26.475032,
+  "lage": "namn"
+ },
+ {
+  "namn": "Zelanos Winery",
+  "ort": "Slavyantsi",
+  "region": "Thracian Valley (Stara Zagora/Sliven/Yambol)",
+  "land": "BG",
+  "provning": "troligen",
+  "vinstuga": false,
+  "kallor": [
+   "https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf"
+  ],
+  "anmarkning": "Listad som besöksmål i \"Wine Tours in Bulgaria\" (Turistministeriet/Trud 2024)",
+  "lat": 42.76469,
+  "lon": 26.73049,
+  "lage": "ort"
+ }
+]

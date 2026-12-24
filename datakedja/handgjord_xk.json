@@ -1,0 +1,49 @@
+[
+ {
+  "namn": "Bodrumi i Vjetër",
+  "ort": "Rahovec",
+  "region": "Rahovec",
+  "land": "XK",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://kosovolocalguide.com/wine-tasting-tour-one-day/"
+  ],
+  "anmarkning": "Familjen Hoxhijaha; besöks på guidade provningsturer",
+  "lat": 42.396509,
+  "lon": 20.653948,
+  "lage": "namn"
+ },
+ {
+  "namn": "Kosova Wine",
+  "ort": "Rahovec",
+  "region": "Rahovec",
+  "land": "XK",
+  "webb": "https://kosova.wine",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://kosova.wine"
+  ],
+  "anmarkning": "Egen webbplats nämner \"wine tasting\" och vingårdsbesök",
+  "osm": "n7541703685"
+ },
+ {
+  "namn": "Stone Castle Vineyards & Winery",
+  "ort": "Rahovec",
+  "region": "Rahovec",
+  "land": "XK",
+  "webb": "http://stonecastlewine.com/",
+  "provning": "ja",
+  "vinstuga": false,
+  "kallor": [
+   "https://prizren.net/rahovec-wine-day-trip-from-prizren/",
+   "https://kosovolocalguide.com/wine-tasting-tour-one-day/",
+   "https://en.wikipedia.org/wiki/Stone_Castle_(Kosovan_winery)"
+  ],
+  "anmarkning": "Provning ca 8–20 EUR, 1,5–2 h enligt prizren.net (en källa); boka i förväg. Serbiska: Orahovac",
+  "lat": 42.399874,
+  "lon": 20.652739,
+  "lage": "ort"
+ }
+]

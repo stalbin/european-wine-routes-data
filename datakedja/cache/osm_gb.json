@@ -1,0 +1,1655 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T06:36:20Z",
+    "timestamp_areas_base": "2026-12-23T04:27:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 289424461,
+  "lat": 51.4915040,
+  "lon": -0.0910590,
+  "tags": {
+    "addr:city": "London",
+    "addr:housename": "SE17 1BG",
+    "addr:housenumber": "96",
+    "addr:postcode": "SE17 1BG",
+    "addr:street": "Rodney Road",
+    "craft": "winery",
+    "fhrs:id": "1150015",
+    "name": "Diogenes the Dog",
+    "phone": "+44 20 7703 5570",
+    "source:addr": "FHRS Open Data",
+    "website": "https://www.diogenesthedog.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 379829431,
+  "lat": 56.4141338,
+  "lon": -3.2174817,
+  "tags": {
+    "addr:housename": "Cairn O'Mohr Winery",
+    "craft": "winery",
+    "name": "Cairn O'Mohr Winery",
+    "tourism": "attraction",
+    "website": "http://cairnomohr.homestead.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 384728537,
+  "lat": 51.2251742,
+  "lon": -0.6488746,
+  "tags": {
+    "addr:city": "Guildford",
+    "addr:postcode": "GU3 1AG",
+    "addr:street": "The Hogs Back",
+    "craft": "winery",
+    "email": "info@greyfriarsvineyard.co.uk",
+    "name": "Greyfriars Vineyard",
+    "phone": "+44 1483 813 712",
+    "postal_code": "GU3 1AG",
+    "source": "visual_estimate",
+    "website": "https://www.greyfriarsvineyard.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 1036113042,
+  "lat": 50.5559229,
+  "lon": -3.5353198,
+  "tags": {
+    "craft": "winery",
+    "name": "Old Walls Vineyard",
+    "tourism": "attraction",
+    "website": "https://oldwallsvineyard.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 1262686274,
+  "lat": 51.1520979,
+  "lon": -3.0983963,
+  "tags": {
+    "craft": "winery",
+    "is_in": "Somerset, England, UK",
+    "name": "Oatley Vinyard",
+    "place": "isolated_dwelling",
+    "website": "https://www.oatleyvineyard.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 2406768739,
+  "lat": 51.7566732,
+  "lon": -4.8472589,
+  "tags": {
+    "craft": "winery",
+    "fixme": "ownership changing",
+    "name": "Capel Deri Vineyard",
+    "website": "https://www.cwm-deri.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 2642857048,
+  "lat": 51.5137334,
+  "lon": -0.0866402,
+  "tags": {
+    "check_date": "2026-11-16",
+    "craft": "winery",
+    "name": "Cru’78",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su off"
+  }
+},
+{
+  "type": "node",
+  "id": 2661782389,
+  "lat": 51.5871050,
+  "lon": 0.6072011,
+  "tags": {
+    "craft": "winery",
+    "name": "The Cork Dork"
+  }
+},
+{
+  "type": "node",
+  "id": 4187315194,
+  "lat": 54.6009486,
+  "lon": -3.1363836,
+  "tags": {
+    "addr:city": "Keswick",
+    "addr:housenumber": "6",
+    "addr:postcode": "CA12 5JB",
+    "addr:street": "Packhorse Court",
+    "check_date": "2025-06-17",
+    "craft": "winery",
+    "indoor_seating": "yes",
+    "name": "Lake District Wine",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4802075200,
+  "lat": 51.8349034,
+  "lon": -3.0404900,
+  "tags": {
+    "addr:city": "Abergavenny",
+    "addr:housename": "Dummar Farm",
+    "addr:postcode": "NP7 7LA",
+    "addr:street": "Pentre Lane",
+    "craft": "winery",
+    "name": "Sugarloaf Mountain Vineyard",
+    "phone": "+441873853066",
+    "website": "https://sugarloafvineyards.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 4918748872,
+  "lat": 51.0008958,
+  "lon": 0.6609459,
+  "tags": {
+    "addr:city": "Beckley, Rye",
+    "addr:postcode": "TN31 6TU",
+    "addr:street": "Hobbs Lane",
+    "craft": "winery",
+    "email": "wine@oxneyestate.com",
+    "name": "Oxney Organic Estate",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+44 1797260137",
+    "website": "https://www.oxneyestate.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5105706735,
+  "lat": 50.9360078,
+  "lon": 0.2539750,
+  "tags": {
+    "addr:city": "Horam",
+    "addr:housename": "Hidden Spring Vineyard",
+    "addr:postcode": "TN21 0HG",
+    "addr:street": "Vines Cross Road",
+    "craft": "winery",
+    "description": "Vineyard in East Sussex making English wines",
+    "email": "info@hiddenspring.co.uk",
+    "name": "Hidden Spring Vineyard",
+    "opening_hours": "Fr 17:00-20:00, Sa-Su 12:00-19:00",
+    "operator": "Hidden Spring Vineyard",
+    "phone": "+44 1435 813078",
+    "website": "https://www.hiddenspring.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 5619798126,
+  "lat": 51.0485369,
+  "lon": -0.6872979,
+  "tags": {
+    "name": "Blackdown Ridge Estate",
+    "tourism": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 5834086432,
+  "lat": 50.7972701,
+  "lon": 0.1327986,
+  "tags": {
+    "addr:city": "Alfriston",
+    "addr:housename": "Rathfinny",
+    "addr:postcode": "BN26 5TU",
+    "amenity": "restaurant",
+    "capacity": "24",
+    "craft": "winery",
+    "cuisine": "british",
+    "drink:wine": "yes",
+    "email": "tastingroom@rathifnnyestate.com",
+    "name": "Rathfinny Wine Estate",
+    "opening_hours": "We,Th,Su 11:00-18:00; Fr,Sa 11:00-22:30; Mo,Tu off",
+    "outdoor_seating": "yes",
+    "payment:american_express": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+44 1323 870022",
+    "shop": "alcohol",
+    "smoking": "no",
+    "source": "local knowledge",
+    "takeaway": "no",
+    "website": "https://www.rathfinnyestate.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7063162513,
+  "lat": 53.9050718,
+  "lon": -1.6929255,
+  "tags": {
+    "addr:city": "Otley",
+    "addr:housename": "Orchard Gate",
+    "addr:postcode": "LS21 3NX",
+    "addr:street": "Market Street",
+    "addr:unit": "13",
+    "craft": "winery",
+    "fhrs:id": "1495999",
+    "name": "Fare",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "node",
+  "id": 7125946896,
+  "lat": 51.5270552,
+  "lon": -0.0563584,
+  "tags": {
+    "addr:city": "London",
+    "addr:housename": "Arch 12",
+    "addr:postcode": "E2 0EJ",
+    "addr:street": "Gales Garden Mews",
+    "amenity": "bar",
+    "craft": "winery",
+    "fhrs:id": "1128638",
+    "name": "Renegade Urban Winery and Bar",
+    "opening_hours": "Tu-Fr 17:00-23:00; Sa 14:00-23:00; Su 14:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7374276004,
+  "lat": 51.1487339,
+  "lon": 0.5117715,
+  "tags": {
+    "craft": "winery",
+    "name": "Hush Heath",
+    "operator": "Hush Heath Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 7732359905,
+  "lat": 51.7087428,
+  "lon": -2.2287326,
+  "tags": {
+    "addr:city": "Stroud",
+    "addr:postcode": "GL5 5EY",
+    "addr:street": "Bath Road",
+    "addr:substreet": "Inchbrook Trading Estate",
+    "addr:unit": "Unit S2A",
+    "addr:village": "Woodchester",
+    "craft": "winery",
+    "email": "info@woodchestervalleyvineyard.co.uk",
+    "fhrs:id": "1045842",
+    "name": "Woodchester Valley Vineyard Cellar Door",
+    "opening_hours": "Mo,Su off; Tu-Sa 10:00-18:00",
+    "phone": "+44 7523 967219",
+    "website": "https://www.woodchestervalleyvineyard.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 8243861214,
+  "lat": 51.0676048,
+  "lon": -1.1858443,
+  "tags": {
+    "addr:city": "Alresford",
+    "addr:place": "Tichborne",
+    "addr:postcode": "SO24 0NE",
+    "addr:street": "Grange Farm",
+    "craft": "winery",
+    "name": "Raimes English Sparkling",
+    "website": "https://raimes.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9082032468,
+  "lat": 52.5296363,
+  "lon": -2.2516768,
+  "tags": {
+    "craft": "winery",
+    "description": "vineyard with artisan shops and restaurants",
+    "name": "Halfpenny Green Vineyard",
+    "website": "https://www.halfpennygreen.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 9169954472,
+  "lat": 51.2563087,
+  "lon": 0.9504930,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 9721607544,
+  "lat": 50.8461287,
+  "lon": -0.9348596,
+  "tags": {
+    "addr:city": "Emsworth",
+    "addr:housenumber": "6",
+    "addr:postcode": "PO10 7BL",
+    "addr:street": "Queen Street",
+    "craft": "winery",
+    "name": "Vin Wine Merchants",
+    "note": "Free wine tastings every weekend!",
+    "source": "the local Postcode Publications newspaper advert of this wine shop.",
+    "website": "https://www.vinwinemerchants.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10178355861,
+  "lat": 56.3395653,
+  "lon": -2.7987210,
+  "tags": {
+    "addr:city": "St Andrews",
+    "addr:housenumber": "16",
+    "addr:postcode": "KY16 9UX",
+    "addr:street": "Bell Street",
+    "craft": "winery",
+    "fhrs:id": "492200",
+    "name": "St Andrews Wine Company",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "node",
+  "id": 10855741576,
+  "lat": 52.7322602,
+  "lon": -2.7569949,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 11070750760,
+  "lat": 51.5483355,
+  "lon": -0.9159180,
+  "tags": {
+    "craft": "winery",
+    "name": "Fairmile Vineyard",
+    "phone": "+44 1491 598588",
+    "website": "https://www.fairmilevineyard.co.uk/"
+  }
+},
+{
+  "type": "node",
+  "id": 11262626233,
+  "lat": 55.6306840,
+  "lon": -6.1806520,
+  "tags": {
+    "craft": "winery",
+    "name": "Islay Wines"
+  }
+},
+{
+  "type": "node",
+  "id": 12154172518,
+  "lat": 51.5333271,
+  "lon": -0.2187918,
+  "tags": {
+    "addr:city": "London",
+    "addr:housenumber": "30",
+    "addr:postcode": "NW10 5RP",
+    "addr:street": "Station Terrace",
+    "check_date": "2024-09-02",
+    "craft": "winery",
+    "fhrs:id": "738104",
+    "fhrs:local_authority_id": "22763",
+    "fixme": "Is this really a winery, or just an off licence specialising in wine? #surveyme",
+    "level": "0",
+    "name": "Rise and Vine",
+    "old_name": "Borough Wines & Beers",
+    "shop": "alcohol",
+    "source:addr:postcode": "FHRS Open Data",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12167201506,
+  "lat": 51.5950145,
+  "lon": -0.8920525,
+  "tags": {
+    "addr:city": "Henley-On-Thames",
+    "addr:hamlet": "Southend",
+    "addr:housename": "Chiltern Valley Wine Brewery",
+    "addr:postcode": "RG9 6JW",
+    "craft": "winery",
+    "fhrs:id": "1995321",
+    "fixme:addr:1": "Luxters Vineyard",
+    "name": "Chiltern Valley Winery & Brewery",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "node",
+  "id": 12403570640,
+  "lat": 51.8552821,
+  "lon": -2.9023819,
+  "tags": {
+    "addr:city": "Abergavenny",
+    "addr:hamlet": "Llanvetherine",
+    "addr:housename": "Croft Farm",
+    "addr:postcode": "NP7 8RA",
+    "addr:street": "Old Ross Road",
+    "addr:suburb": "Llanvetherine",
+    "craft": "winery",
+    "email": "info@whitecastlevineyard.com",
+    "fhrs:id": "913612",
+    "grape_variety": "pinot_noir;regent;rondo;seyval_blanc;phoenix;siegerrebe",
+    "name": "White Castle Vineyard",
+    "opening_hours": "Jan-Mar Sa 10:00-17:00; Apr-Sep Fr-Su 10:00-17:00; Oct-Dec Sa 10:00-17:00",
+    "phone": "+44 1873 821 443",
+    "source:addr": "FHRS Open Data",
+    "start_date": "1993",
+    "website": "https://whitecastlevineyard.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12406768099,
+  "lat": 51.5796496,
+  "lon": -1.7427166,
+  "tags": {
+    "addr:city": "Swindon",
+    "addr:housenumber": "214",
+    "addr:postcode": "SN3 4LW",
+    "addr:street": "Ermin Street",
+    "addr:suburb": "Stratton St Margaret",
+    "craft": "winery",
+    "fhrs:id": "1905864",
+    "name": "Ermin Food & Wine",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "node",
+  "id": 12736615186,
+  "lat": 51.5001133,
+  "lon": -0.0816808,
+  "tags": {
+    "craft": "winery",
+    "name": "Vine"
+  }
+},
+{
+  "type": "node",
+  "id": 12804941601,
+  "lat": 51.1491627,
+  "lon": 0.5121322,
+  "tags": {
+    "craft": "winery",
+    "name": "Balfour Winery"
+  }
+},
+{
+  "type": "node",
+  "id": 13070888028,
+  "lat": 51.6465957,
+  "lon": -2.1437752,
+  "tags": {
+    "craft": "winery",
+    "name": "Larkhill Vineyard"
+  }
+},
+{
+  "type": "node",
+  "id": 13261860714,
+  "lat": 50.9586691,
+  "lon": 0.6784701,
+  "tags": {
+    "craft": "winery",
+    "name": "Tillingham Winery",
+    "website": "https://tillingham.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13598030981,
+  "lat": 50.6754621,
+  "lon": -1.1579984,
+  "tags": {
+    "addr:city": "Sandown",
+    "addr:country": "GB",
+    "addr:postcode": "PO36 0ES",
+    "addr:street": "Upper Road",
+    "addr:suburb": "Adgestone",
+    "check_date": "2026-02-25",
+    "check_date:opening_hours": "2026-02-25",
+    "contact:facebook": "https://www.facebook.com/adgestone/",
+    "contact:twitter": "https://x.com/adgestonevines",
+    "craft": "winery",
+    "name": "Adgestone Vineyard",
+    "opening_hours": "Mo,Tu off; We-Sa 10:00-16:30; Su 11:00-16:30",
+    "phone": "+44 1983 402882",
+    "website": "https://www.adgestonevineyard.co.uk/home"
+  }
+},
+{
+  "type": "node",
+  "id": 13634285846,
+  "lat": 52.6345276,
+  "lon": -1.1353158,
+  "tags": {
+    "addr:city": "Leicester",
+    "addr:housenumber": "7-9",
+    "addr:postcode": "LE1 5DE",
+    "addr:street": "St Martins",
+    "craft": "winery",
+    "fhrs:id": "1862424",
+    "name": "Veeno",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "node",
+  "id": 13972492605,
+  "lat": 51.4961408,
+  "lon": -0.0493789,
+  "tags": {
+    "check_date": "2026-06-28",
+    "craft": "winery",
+    "name": "Vagabond",
+    "outdoor_seating": "yes",
+    "product": "wine",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14080381591,
+  "lat": 51.5519764,
+  "lon": -0.1919799,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "node",
+  "id": 14174142714,
+  "lat": 51.8210296,
+  "lon": -3.0168245,
+  "tags": {
+    "craft": "winery",
+    "name": "Chesters wine merchants"
+  }
+},
+{
+  "type": "node",
+  "id": 14338192001,
+  "lat": 51.1909859,
+  "lon": -0.7815199,
+  "tags": {
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 38095152,
+  "center": {
+    "lat": 50.6363556,
+    "lon": -3.4941826
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Kenton Vineyard",
+    "website": "http://www.kentonvineyard.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 55602791,
+  "center": {
+    "lat": 50.6817802,
+    "lon": -3.5577793
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Manstree Vineyard",
+    "website": "https://www.boyces-manstree.co.uk/vineyard/"
+  }
+},
+{
+  "type": "way",
+  "id": 99002668,
+  "center": {
+    "lat": 50.9189704,
+    "lon": -1.2235769
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Wickham Vineyard",
+    "source": "bing",
+    "website": "http://www.wickhamvineyard.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 104975531,
+  "center": {
+    "lat": 50.9165789,
+    "lon": 0.6989558
+  },
+  "tags": {
+    "addr:city": "Winchelsea",
+    "addr:country": "GB",
+    "addr:housename": "Wickham Manor",
+    "addr:postcode": "TN36 4AG",
+    "addr:street": "Wickham Rock Lane",
+    "craft": "winery",
+    "landuse": "farmyard",
+    "name": "Charles Palmer Winery",
+    "opening_hours": "We-Sa 11:00-17:00; Su 12:00-16:00",
+    "phone": "+44 1797 226216",
+    "product": "wine",
+    "website": "https://www.charlespalmer-vineyards.co.uk"
+  }
+},
+{
+  "type": "way",
+  "id": 105259483,
+  "center": {
+    "lat": 50.4762947,
+    "lon": -4.7830229
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Camel Valley Vineyard",
+    "website": "https://www.camelvalley.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 121429633,
+  "center": {
+    "lat": 51.8588051,
+    "lon": 0.4936163
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Felstar Vineyard",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 129510371,
+  "center": {
+    "lat": 51.9550054,
+    "lon": 0.8962598
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Dedham Vale Vineyard",
+    "old_name": "Carter's Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 136712465,
+  "center": {
+    "lat": 50.9943399,
+    "lon": -0.2102878
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Booker's Vineyard",
+    "source": "Bing",
+    "website": "http://www.bookersvineyard.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 137932860,
+  "center": {
+    "lat": 51.7824993,
+    "lon": 0.9538504
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Mersea Island Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 137952636,
+  "center": {
+    "lat": 51.4721865,
+    "lon": -0.8484029
+  },
+  "tags": {
+    "addr:postcode": "RG10 0BN",
+    "craft": "winery",
+    "fixme": "Extent approximated",
+    "name": "Stanlake Park",
+    "source": "Bing",
+    "website": "https://www.stanlakepark.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 137964670,
+  "center": {
+    "lat": 51.1870752,
+    "lon": -2.1892120
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Wylye Valley Vineyard",
+    "website": "http://www.ukvines.co.uk/vineyards/wylye.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 138035514,
+  "center": {
+    "lat": 51.1544722,
+    "lon": -2.5407041
+  },
+  "tags": {
+    "building": "industrial",
+    "craft": "winery",
+    "name": "Bagborough Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 138098948,
+  "center": {
+    "lat": 50.9872460,
+    "lon": -2.1794048
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "vineyard",
+    "name": "Melbury Vale Winery",
+    "website": "https://mvwinery.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 138102753,
+  "center": {
+    "lat": 51.0819870,
+    "lon": -2.0140576
+  },
+  "tags": {
+    "building": "barn",
+    "craft": "winery",
+    "name": "The Winery",
+    "website": "http://www.fonthillglebewines.co.uk/pages/contact.html"
+  }
+},
+{
+  "type": "way",
+  "id": 178296186,
+  "center": {
+    "lat": 51.4178914,
+    "lon": -0.0743221
+  },
+  "tags": {
+    "addr:city": "London",
+    "addr:country": "GB",
+    "addr:housenumber": "44",
+    "addr:postcode": "SE19 2AE",
+    "addr:street": "Anerley Hill",
+    "addr:suburb": "Anerley",
+    "building": "retail",
+    "check_date": "2025-11-30",
+    "craft": "winery",
+    "fhrs:id": "1562024",
+    "name": "Crystal Palace Wine Club",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "way",
+  "id": 181059821,
+  "center": {
+    "lat": 51.4158389,
+    "lon": -0.0719097
+  },
+  "tags": {
+    "addr:city": "London",
+    "addr:housenumber": "69",
+    "addr:postcode": "SE19 2AS",
+    "addr:street": "Anerley Road",
+    "building": "retail",
+    "building:levels": "3",
+    "check_date": "2025-12-16",
+    "craft": "winery",
+    "cuisine": "ice_cream",
+    "name": "Mozart Wine Bar",
+    "roof:levels": "1",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 189209058,
+  "center": {
+    "lat": 51.4192403,
+    "lon": -0.0826514
+  },
+  "tags": {
+    "addr:city": "London",
+    "addr:housenumber": "1",
+    "addr:postcode": "SE19 3RY",
+    "addr:street": "Westow Street",
+    "addr:suburb": "Upper Norwood",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:id": "1923632",
+    "name": "Champagne and Fromage",
+    "source": "Bing;photograph;tags copied from replaced node",
+    "source:addr": "FHRS Open Data"
+  }
+},
+{
+  "type": "way",
+  "id": 288368089,
+  "center": {
+    "lat": 51.0951675,
+    "lon": 0.6405707
+  },
+  "tags": {
+    "addr:city": "Biddenden",
+    "addr:postcode": "TN27 8DF",
+    "addr:street": "Gribble Bridge Lane",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Biddenden Vineyard",
+    "phone": "+441580291726",
+    "website": "https://biddendenvineyards.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 327408147,
+  "center": {
+    "lat": 51.2629356,
+    "lon": -0.0610496
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Godstone Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 340196532,
+  "center": {
+    "lat": 52.7728792,
+    "lon": 1.1661268
+  },
+  "tags": {
+    "addr:country": "GB",
+    "addr:housename": "The New Winery",
+    "addr:street": "Chapel Street",
+    "addr:village": "Cawston",
+    "building": "yes",
+    "craft": "winery",
+    "description": "Quality wines and innovative drinks",
+    "email": "sales@broadlanddrinks.com",
+    "name": "Broadland Drinks",
+    "phone": "+44 1603 872474",
+    "website": "https://www.broadlanddrinks.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 421024756,
+  "center": {
+    "lat": 51.0428205,
+    "lon": -0.6795608
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Lurgashall Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 469810378,
+  "center": {
+    "lat": 51.7788213,
+    "lon": -0.5266054
+  },
+  "tags": {
+    "addr:city": "Hemel Hempstead",
+    "addr:postcode": "HP1 3DD",
+    "addr:street": "Frithsden Lane",
+    "addr:village": "Frithsden",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:id": "202388",
+    "name": "Frithsden Vineyard",
+    "ref:GB:uprn": "10002012134"
+  }
+},
+{
+  "type": "way",
+  "id": 511492685,
+  "center": {
+    "lat": 51.9808998,
+    "lon": -1.0205643
+  },
+  "tags": {
+    "addr:city": "Gawcott",
+    "addr:postcode": "MK18 4HT",
+    "addr:street": "Preston Bissett Road",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:id": "852167",
+    "name": "Chafor Wine Estate",
+    "operator": "Charfor Wine Estate",
+    "website": "https://chafor.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 666060031,
+  "center": {
+    "lat": 50.9575162,
+    "lon": -0.0750927
+  },
+  "tags": {
+    "addr:city": "Haywards Heath",
+    "addr:postcode": "RH17 7QS",
+    "addr:street": "South Road",
+    "addr:village": "Wivelsfield Green",
+    "building": "barn",
+    "building:levels": "1",
+    "craft": "winery",
+    "email": "info@sugruesouthdowns.com",
+    "height": "8",
+    "name": "Sugrue South Downs",
+    "opening_hours": "\"by appointment\"",
+    "ref:GB:uprn": "10033259826",
+    "website": "https://www.sugruesouthdowns.com"
+  }
+},
+{
+  "type": "way",
+  "id": 669714301,
+  "center": {
+    "lat": 51.0412496,
+    "lon": 0.6979604
+  },
+  "tags": {
+    "addr:postcode": "TN30 7NG",
+    "craft": "winery",
+    "landuse": "commercial",
+    "name": "Chapel Down Winery",
+    "website": "https://www.chapeldown.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 745791481,
+  "center": {
+    "lat": 50.9553495,
+    "lon": 0.5269096
+  },
+  "tags": {
+    "addr:city": "Cripps Corner",
+    "addr:postcode": "TN32 5SA",
+    "addr:street": "Hawkhurst Road",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Sedlescombe Organic Vineyard",
+    "ref:GB:uprn": "10002666401",
+    "shop": "wine",
+    "website": "https://www.sedlescombeorganic.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 791541892,
+  "center": {
+    "lat": 51.0476977,
+    "lon": 0.7979727
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Gusbourne Estate Winery",
+    "operator": "Gusbourne Estate"
+  }
+},
+{
+  "type": "way",
+  "id": 816659005,
+  "center": {
+    "lat": 51.1487403,
+    "lon": 0.5121430
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Hush Heath"
+  }
+},
+{
+  "type": "way",
+  "id": 835675505,
+  "center": {
+    "lat": 53.2325450,
+    "lon": 0.0552142
+  },
+  "tags": {
+    "addr:city": "Louth",
+    "addr:country": "GB",
+    "addr:hamlet": "Harrington",
+    "addr:housename": "Ovens Farm",
+    "addr:postcode": "LN11 8RD",
+    "addr:street": "Brinkhill Road",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:authority": "East Lindsey",
+    "fhrs:id": "1004860",
+    "fhrs:local_authority_id": "EHFDI/07796/17",
+    "name": "Ovens Farm Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 869068368,
+  "center": {
+    "lat": 50.4947972,
+    "lon": -4.9378104
+  },
+  "tags": {
+    "addr:city": "Nr Padstow, Couchs Mill",
+    "addr:housename": "Trevibban Mill",
+    "addr:postcode": "PL27 7SE",
+    "addr:street": "Dark Lane",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Trevibban Mill",
+    "phone": "+44 1841 541413",
+    "website": "https://trevibbanmill.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 870572632,
+  "center": {
+    "lat": 52.0555413,
+    "lon": 0.5070313
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Baythorne Wines"
+  }
+},
+{
+  "type": "way",
+  "id": 883601219,
+  "center": {
+    "lat": 51.0817967,
+    "lon": 0.7580647
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 893987804,
+  "center": {
+    "lat": 52.7053917,
+    "lon": -1.1519705
+  },
+  "tags": {
+    "addr:housename": "Kingfishers Pool",
+    "addr:housenumber": "43",
+    "addr:street": "Westfield Lane",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Rothley Wine"
+  }
+},
+{
+  "type": "way",
+  "id": 902630584,
+  "center": {
+    "lat": 50.9434990,
+    "lon": -0.1100610
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Ridgeview Wine Estate"
+  }
+},
+{
+  "type": "way",
+  "id": 944232079,
+  "center": {
+    "lat": 51.2050069,
+    "lon": 1.1605418
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 944232080,
+  "center": {
+    "lat": 51.2048480,
+    "lon": 1.1605710
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 944232081,
+  "center": {
+    "lat": 51.2052042,
+    "lon": 1.1606418
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 961277503,
+  "center": {
+    "lat": 51.6767335,
+    "lon": -0.8717567
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Daws Hill Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 975310959,
+  "center": {
+    "lat": 50.8643476,
+    "lon": -0.8491623
+  },
+  "tags": {
+    "addr:city": "Chicester",
+    "addr:postcode": "PO18 9DJ",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Ashling Park Estate",
+    "operator": "Ashling Park Estate Ltd",
+    "phone": "+44 1243 967700",
+    "restaurant": "yes",
+    "website": "https://www.ashlingpark.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 984857358,
+  "center": {
+    "lat": 51.5882278,
+    "lon": -0.7619472
+  },
+  "tags": {
+    "addr:city": "Marlow",
+    "addr:housename": "Marlow Winery",
+    "addr:postcode": "SL7 3RD",
+    "addr:street": "Pump Lane North",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:id": "804661",
+    "name": "Harrow & Hope Ltd",
+    "ref:GB:uprn": "10033207837",
+    "website": "https://harrowandhope.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 985129925,
+  "center": {
+    "lat": 51.6035636,
+    "lon": -0.9580316
+  },
+  "tags": {
+    "addr:city": "Oxfordshire",
+    "addr:housename": "Hundred Hills Winery",
+    "addr:postcode": "RG9 6HS",
+    "addr:street": "The Old Road",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:id": "1290124",
+    "name": "Hundred Hills",
+    "operator": "Hundred Hills",
+    "website": "https://hundredhills.wine/"
+  }
+},
+{
+  "type": "way",
+  "id": 991564508,
+  "center": {
+    "lat": 51.0632007,
+    "lon": -1.4671022
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1028386404,
+  "center": {
+    "lat": 51.5425290,
+    "lon": -0.1558564
+  },
+  "tags": {
+    "addr:city": "London",
+    "addr:housenumber": "113",
+    "addr:postcode": "NW1 8UR",
+    "addr:street": "Regent's Park Road",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:authority": "Camden",
+    "fhrs:id": "425279",
+    "fhrs:local_authority_id": "5320",
+    "name": "Bibendum",
+    "website": "https://www.bibendum-wine.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1055163213,
+  "center": {
+    "lat": 51.0061607,
+    "lon": -0.1709122
+  },
+  "tags": {
+    "addr:city": "Haywards Heath",
+    "addr:postcode": "RH17 5JB",
+    "addr:street": "Deaks Lane",
+    "addr:suburb": "Cuckfield",
+    "building": "yes",
+    "craft": "winery",
+    "email": "info@highwealdwine.com",
+    "name": "Highweald Wine Estate",
+    "phone": "+44 1444 417206",
+    "website": "https://www.highwealdwine.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1106638356,
+  "center": {
+    "lat": 51.6957582,
+    "lon": -2.2156375
+  },
+  "tags": {
+    "addr:city": "Stroud",
+    "addr:postcode": "GL6 0BS",
+    "addr:town": "Nailsworth",
+    "addr:unit": "5a",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Vinotopia"
+  }
+},
+{
+  "type": "way",
+  "id": 1127974166,
+  "center": {
+    "lat": 50.8611078,
+    "lon": -3.5122675
+  },
+  "tags": {
+    "addr:city": "Tiverton",
+    "addr:postcode": "EX16 8RL",
+    "addr:suburb": "Bickleigh",
+    "craft": "winery",
+    "name": "Yearlstone Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 1147759309,
+  "center": {
+    "lat": 50.9580205,
+    "lon": -0.4283737
+  },
+  "tags": {
+    "addr:city": "Horsham",
+    "addr:housename": "Kinsbrook Farmhouse",
+    "addr:postcode": "RH20 2RZ",
+    "addr:street": "West Chiltington Road",
+    "building": "yes",
+    "contact:facebook": "kinsbrookvineyard",
+    "contact:instagram": "kinsbrookvineyard",
+    "craft": "winery",
+    "fhrs:id": "1558210",
+    "name": "Kinsbrook Vineyard",
+    "operator": "Kinsbrook Vineyards Limited",
+    "website": "https://www.kinsbrookvineyard.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1151495608,
+  "center": {
+    "lat": 50.9602032,
+    "lon": -0.4419225
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nyetimber"
+  }
+},
+{
+  "type": "way",
+  "id": 1153743343,
+  "center": {
+    "lat": 50.9481837,
+    "lon": -0.4458036
+  },
+  "tags": {
+    "addr:city": "Pulborough",
+    "addr:postcode": "RH20 2JU",
+    "addr:street": "Southlands Lane",
+    "addr:village": "West Chiltington",
+    "building": "yes",
+    "craft": "winery",
+    "fhrs:id": "1798765",
+    "name": "Southland Valley Vineyards",
+    "ref:GB:uprn": "10096226852"
+  }
+},
+{
+  "type": "way",
+  "id": 1185524199,
+  "center": {
+    "lat": 50.9655289,
+    "lon": 0.1597707
+  },
+  "tags": {
+    "addr:city": "Uckfield",
+    "addr:housename": "Blackboys Vineyard",
+    "addr:postcode": "TN22 5LT",
+    "addr:street": "Tickerage Lane",
+    "building": "yes",
+    "contact:facebook": "tickeragewine",
+    "contact:instagram": "tickeragewine",
+    "contact:twitter": "tickeragewine",
+    "craft": "winery",
+    "name": "Tickerage",
+    "operator": "Anthony Budd Vineyards Limited Liability Partnership",
+    "website": "https://www.tickeragewine.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1195358750,
+  "center": {
+    "lat": 50.9646832,
+    "lon": -0.4581922
+  },
+  "tags": {
+    "addr:city": "Pulborough",
+    "addr:parentstreet": "Gay Street",
+    "addr:postcode": "RH20 2HH",
+    "addr:street": "Nyetimber Vineyard",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nyetimber Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 1198819502,
+  "center": {
+    "lat": 50.9593934,
+    "lon": -0.4657979
+  },
+  "tags": {
+    "addr:city": "Pulborough",
+    "addr:postcode": "RH20 2HH",
+    "addr:street": "Gay Street",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Nutbourne Vineyard"
+  }
+},
+{
+  "type": "way",
+  "id": 1208365670,
+  "center": {
+    "lat": 52.5312986,
+    "lon": -3.1108364
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "cafe": "yes",
+    "craft": "winery",
+    "name": "Kerry Vale Vineyard",
+    "roof:shape": "round",
+    "website": "https://www.kerryvalevineyard.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1229915487,
+  "center": {
+    "lat": 51.2030883,
+    "lon": 0.8117557
+  },
+  "tags": {
+    "addr:postcode": "TN27 0BW",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Westwell Wines",
+    "ref:GB:uprn": "10012861428",
+    "source:addr:postcode": "ONSUD;OS Open UPRN"
+  }
+},
+{
+  "type": "way",
+  "id": 1299963491,
+  "center": {
+    "lat": 51.2642472,
+    "lon": 1.2679976
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "ref:GB:uprn": "100062298311"
+  }
+},
+{
+  "type": "way",
+  "id": 1347537324,
+  "center": {
+    "lat": 51.1081154,
+    "lon": 1.1593787
+  },
+  "tags": {
+    "addr:housename": "Terlingham Winery",
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1413239781,
+  "center": {
+    "lat": 51.1338767,
+    "lon": -0.1705237
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Winery (Nyetimber Vineyard Ltd)"
+  }
+},
+{
+  "type": "way",
+  "id": 1437015694,
+  "center": {
+    "lat": 51.0940915,
+    "lon": -1.2144111
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "The Grange"
+  }
+},
+{
+  "type": "way",
+  "id": 1442699391,
+  "center": {
+    "lat": 51.8875041,
+    "lon": 0.1398266
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "fixme": "Needs tracing properly once imagery comes available.",
+    "operator": "Bailey Hills Estates"
+  }
+},
+{
+  "type": "way",
+  "id": 1480955204,
+  "center": {
+    "lat": 51.2554649,
+    "lon": 0.9526634
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Domaine Evremond"
+  }
+},
+{
+  "type": "way",
+  "id": 1491813916,
+  "center": {
+    "lat": 50.9977424,
+    "lon": 0.5267422
+  },
+  "tags": {
+    "addr:city": "Bodiam",
+    "addr:housename": "Park Farm Oast",
+    "addr:postcode": "TN32 5XA",
+    "addr:street": "Junction Road",
+    "building": "yes",
+    "craft": "winery",
+    "name": "Oastbrook Estate Vineyard",
+    "website": "https://oastbrook.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1537448336,
+  "center": {
+    "lat": 51.2569968,
+    "lon": 0.3797178
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1547532668,
+  "center": {
+    "lat": 51.4860069,
+    "lon": -0.1969619
+  },
+  "tags": {
+    "addr:city": "London",
+    "addr:housenumber": "21-27",
+    "addr:postcode": "SW6 1RP",
+    "addr:street": "Seagrave Road",
+    "building": "yes",
+    "building:levels": "2",
+    "check_date": "2026-08-05",
+    "craft": "winery",
+    "name": "London Cru",
+    "phone": "+44 20 7381 7885",
+    "website": "https://londoncru.co.uk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1563788880,
+  "center": {
+    "lat": 51.1655386,
+    "lon": 0.1682624
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1566637701,
+  "center": {
+    "lat": 50.9850198,
+    "lon": -1.1464055
+  },
+  "tags": {
+    "building": "yes",
+    "craft": "winery",
+    "name": "Exton Park Winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1570131616,
+  "center": {
+    "lat": 51.9817485,
+    "lon": 1.1029094
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Vale Wine",
+    "operator": "Vale Farm & Vineyard",
+    "website": "http://www.valewine.co.uk"
+  }
+}
+
+  ]
+}

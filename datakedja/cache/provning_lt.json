@@ -1,0 +1,60 @@
+{
+ "https://www.facebook.com/VINVINO-407924629279775/": {
+  "status": "andras"
+ },
+ "https://www.vynouoga.com/": {
+  "status": "ok",
+  "ord": 636,
+  "provningssida": "https://www.vynouoga.com/renginiai-vyno-degustacija-italiskas-aperityvas-romantiska-vakariene.html",
+  "provning": "degustacija",
+  "utdrag": "renginiai | vyno degustacija. aperityvas"
+ },
+ "http://www.ceslovovynas.lt/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://shop.gerimetai.lt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.memeliovynas.lt": {
+  "status": "ok",
+  "ord": 10
+ },
+ "https://www.roksala.lt": {
+  "status": "ok",
+  "ord": 233
+ },
+ "https://www.gintarosino.eu": {
+  "status": "ok",
+  "ord": 589
+ },
+ "https://www.vynokerai.lt": {
+  "status": "ok",
+  "ord": 398
+ },
+ "https://www.miellavynine.lt": {
+  "status": "ok",
+  "ord": 868,
+  "provningssida": "https://miellavynine.lt/content/4-vyno-degustacija-dzukijoje-kurios-nepamirsi",
+  "provning": "degustacija",
+  "utdrag": "fera - galimybe isigyti vyno vietoje rezervuok savo degustacija siandien telefonu: +370 683 28102 arba el.pastu info@mi",
+  "bokning": "rezerv",
+  "pris": "02 arba el.pastu info@miellavynine.lt . kaina asmeniui 20 eur. (jei grupe mazesne"
+ },
+ "https://www.ilzenbergas.lt": {
+  "status": "ok",
+  "ord": 2537
+ },
+ "https://www.susvesmidus.lt": {
+  "status": "ok",
+  "ord": 540,
+  "provningssida": "https://susvesmidus.lt/midaus-degustacija/",
+  "provning": "degustacija",
+  "utdrag": "midaus degustacija degustacine – pazintine programa „midaus"
+ },
+ "https://www.saulesmidus.lt": {
+  "status": "ok",
+  "ord": 413
+ }
+}
