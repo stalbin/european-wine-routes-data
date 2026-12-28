@@ -89,13 +89,17 @@
   "status": "ok",
   "ord": 886
  },
- "https://www.ciderberg.fi/": {
-  "status": "fel",
-  "fel": "SSLError"
+ "https://www.anolanranta.fi": {
+  "status": "ok",
+  "ord": 180
  },
  "https://viiniherman.valamo.fi/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "https://www.ciderberg.fi/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://valamo.fi/myymalat/viinitila": {
   "status": "fel",
@@ -104,9 +108,5 @@
  "https://www.heilan.fi/i/viinitila-ja-panimo/21/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "https://www.anolanranta.fi": {
-  "status": "ok",
-  "ord": 180
  }
 }

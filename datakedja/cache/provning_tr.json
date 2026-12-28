@@ -128,14 +128,14 @@
   "fel": "HTTP 403"
  },
  "http://urlice.com/": {
-  "status": "fel",
-  "fel": "SSLError"
+  "status": "ok",
+  "ord": 180
  },
- "https://lermonos.com/": {
+ "https://lermonos.com": {
   "status": "fel",
   "fel": "HTTP 500"
  },
- "https://lermonos.com": {
+ "https://lermonos.com/": {
   "status": "fel",
   "fel": "HTTP 500"
  },

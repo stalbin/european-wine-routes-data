@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:00:54Z",
-    "timestamp_areas_base": "2026-12-24T06:28:28Z",
+    "timestamp_osm_base": "2026-12-28T09:49:04Z",
+    "timestamp_areas_base": "2026-12-28T06:09:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -67,6 +67,20 @@
     "phone": "+37493800240,+37493219756",
     "shop": "wine",
     "website": "https://www.oldbridgewinery.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6110366886,
+  "lat": 39.7318274,
+  "lon": 45.2044977,
+  "tags": {
+    "contact:facebook": "ArpaParnasLLC",
+    "drink:wine": "yes",
+    "email": "arpaparnasllc@gmail.com",
+    "name:en": "ArpaParnas Wine & Rest Valley",
+    "phone": "+37477767867",
+    "tourism": "wine_cellar"
   }
 },
 {
@@ -413,6 +427,19 @@
     "craft": "winery",
     "name": "ACOL Armenian Ethnic Manor",
     "start_date": "2018"
+  }
+},
+{
+  "type": "way",
+  "id": 1597820110,
+  "center": {
+    "lat": 39.9943856,
+    "lon": 44.5490566
+  },
+  "tags": {
+    "craft": "winery",
+    "name": "Proshyan Brandy Factory",
+    "website": "https://www.proshyan.am"
   }
 }
 

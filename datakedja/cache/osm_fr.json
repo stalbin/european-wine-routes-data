@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:16:06Z",
-    "timestamp_areas_base": "2026-12-24T06:34:49Z",
+    "timestamp_osm_base": "2026-12-28T09:55:14Z",
+    "timestamp_areas_base": "2026-12-28T06:09:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -12984,7 +12984,10 @@
   "lat": 47.5123429,
   "lon": -2.2865875,
   "tags": {
-    "craft": "winery"
+    "craft": "winery",
+    "name": "Cavavin Herbignac",
+    "phone": "+33299908438",
+    "website": "http://www.cavavin.fr/"
   }
 },
 {
@@ -14260,10 +14263,10 @@
     "contact:phone": "+33 5 65 38 70 30",
     "contact:postcode": "46500",
     "contact:street": "Place de la République",
-    "contact:website": "https://gramat.cavavin.co/?ved=2ahUKEwjhzO-D8MiQAxU3VqQEHSN9MKYQgU96BAgbEAQ",
+    "contact:website": "https://gramat.cavavin.co",
     "craft": "winery",
     "name": "Cavavin (Marchand de vin)",
-    "opening_hours": "Mo 10:00-12:30,14:30-18:00; Tu-Sa 10:00-19:00; 2026 Dec 24,2026 Dec 31 10:00-18:00; 2026 Dec 25 off; 2027 Jan 01 off",
+    "opening_hours": "Mo 10:00-12:30,14:30-18:00; Tu-Sa 10:00-19:00; 2026 Dec 31 10:00-18:00; 2027 Jan 01 off",
     "payment:contactless": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
@@ -24113,11 +24116,12 @@
     "contact:postcode": "50100",
     "contact:street": "Rue Grande Rue",
     "craft": "winery",
+    "email": "cherbourg@cavavin.fr",
     "name": "Cavavin",
     "opening_hours": "Mo 14:30-19:30; Tu-Fr 09:30-13:00, 14:30-19:30; Sa 09:30-19:30",
     "phone": "+33 9 82 23 64 60",
     "ref:FR:SIRET": "90292538700018",
-    "website": "https://cherbourg.cavavin.co/"
+    "website": "https://cherbourg.cavavin.co"
   }
 },
 {
@@ -33844,6 +33848,22 @@
   }
 },
 {
+  "type": "node",
+  "id": 14522705726,
+  "lat": 43.1247501,
+  "lon": 3.1049912,
+  "tags": {
+    "email": "contact@chateaulebouis.com",
+    "name": "Oenotourisme",
+    "opening_hours": "Oct-Apr Mo-Su 10:00-13:00,16:00-20:00; May-Sep Mo-Su 10:00-13:00,15:00-20:00",
+    "phone": "+33 4 68 75 25 25",
+    "shop": "wine",
+    "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2013",
+    "tourism": "winery",
+    "website": "https://www.chateau-lebouis.com/"
+  }
+},
+{
   "type": "way",
   "id": 33205029,
   "center": {
@@ -39768,9 +39788,11 @@
     "lon": 2.8621564
   },
   "tags": {
+    "addr:place": "La Roueyre",
     "building": "yes",
     "craft": "winery",
     "name": "Le Clos des Suds",
+    "ref:FR:SIRET": "48389420000011",
     "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2013",
     "website": "https://leclosdessuds.com/presentation.html"
   }
@@ -40815,7 +40837,7 @@
     "craft": "winery",
     "delivery": "yes",
     "name": "Château de Saint Martin",
-    "opening_hours": "Mo-Fr 10:00-13:00,14:00-17:00; Sa 10:00-13:00,14:00-18:00; 2026 Dec 24,2026 Dec 31 10:00-13:00,14:00-16:00; 2026 Dec 25-26 off; 2027 Jan 01-02 off",
+    "opening_hours": "Mo-Fr 10:00-13:00,14:00-17:00; Sa 10:00-13:00,14:00-18:00; 2026 Dec 31 10:00-13:00,14:00-16:00; 2027 Jan 01-02 off",
     "payment:american_express": "yes",
     "payment:cheque": "yes",
     "payment:contactless": "yes",

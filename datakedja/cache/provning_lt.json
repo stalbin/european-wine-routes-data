@@ -49,11 +49,11 @@
   "status": "ok",
   "ord": 413
  },
- "https://shop.gerimetai.lt": {
+ "http://www.ceslovovynas.lt/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.ceslovovynas.lt/": {
+ "https://shop.gerimetai.lt": {
   "status": "fel",
   "fel": "ConnectionError"
  }

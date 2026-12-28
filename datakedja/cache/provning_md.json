@@ -213,11 +213,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://cramamircesti.md/": {
+ "https://basvinex.md/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://basvinex.md/": {
+ "http://vinariaialoveni.md/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -225,7 +225,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://vinariaialoveni.md/": {
+ "http://cramamircesti.md/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -241,11 +241,11 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "http://leuntea-vin.md/": {
+ "https://vinariahincesti.md/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://vinariahincesti.md/": {
+ "http://leuntea-vin.md/": {
   "status": "fel",
   "fel": "ConnectionError"
  }

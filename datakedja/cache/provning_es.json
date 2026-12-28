@@ -10816,260 +10816,12 @@
   "utdrag": "e enoturismo. ven a degustar nuestros vinos ¿quieres par",
   "provningssida": "https://www.vinosjeromin.com/enoturismo/"
  },
- "http://Ramón Bigotes": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "http://Minius": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://clementegarcia.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www. Lagardebendana.com": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "http://aldealbar.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://bodegasnajerilla.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://bodegasviloria.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://ladeirasdoribeiro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://los-barrancos.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://poetaennuevayork.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.abadiadetortoreos.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://bodegaslleiroso.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.adegatrasdovento.es": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.adegasgandara.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.beldui.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.adegaadral.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegacamporedondo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://7navasgarnacha.es/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.bodegafrontio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegapazodevaldeconde.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegapincelo.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.adegasgalegas.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://lasluceras.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://irving.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegasarlanza.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://aldeavino.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.bodegairi.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.bodegablecua.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegascanasgomez.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegaschaves.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.bodegasaquitania.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.bodegascincoleguas.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.adegadodemo.wine": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.bodegasdunviro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegascesardelrio.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.bodegaselhoyo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://bodegasladivisa.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.bodegasabinasa.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.bodegaselcidacos.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegashmartin.com/vinia-la-constancia/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.bodegasjosemolina.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://terete.es/bodega/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.agejasbodega.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegasimperiales.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.adegapombal.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.bodegaslicinia.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegasmanero.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bodegasfrontaura.com": {
   "status": "ok",
   "ord": 1133,
   "provningssida": "https://www.bodegasfrontaura.com/enoturismo/",
   "provning": "enoturismo",
   "utdrag": "scroll bodega frontaura enoturismo no se encontro nada parece que no podem"
- },
- "http://www.bodegasmontepio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegasmuntra.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegaslabastida.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://devinssi.com/ca/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.bodegasomalo.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegasmurcal.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegasoutelo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegaspenos.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegasnaia.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.bodegascasas.com": {
-  "status": "fel",
-  "fel": "HTTP 401"
- },
- "http://www.bodegaslaserres.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.bodegatabu.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegazacatin.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bogegamontesacro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.byva.mteralv.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.bodegasfelixsanz.es": {
   "status": "ok",
@@ -11078,37 +10830,9 @@
   "utdrag": "0 bodega vinedo vinos premios enoturismo tienda contacto multimedia multimedia galeria",
   "provningssida": "https://www.bodegasfelixsanz.es/enoturismo/"
  },
- "http://www.artadi.com/seque-alicante": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegaslatente.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cialu.es / www.vitilia.es": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "http://www.cividades.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.bornosbodegas.com": {
   "status": "ok",
   "ord": 94
- },
- "http://www.bodegaspinoso.com/es/inicio/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.dominiodeloscerezos.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.dvt.biz/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.catavinum.net": {
   "status": "ok",
@@ -11123,65 +10847,9 @@
   "pris": "iene wifi. precios, duracion y horarios 2 personas: 50 € (25 € por visitante",
   "bokning": "reserva"
  },
- "http://www.fazendapradio.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.espadaojeda.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.costeira.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.bodegasmedranoirazu.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.codorniu.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.heredadmartinezcastillo.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.jfernandofamilywines.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.bodegasjuliocrespo.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.liberalia.es": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.luismarin.eu": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.bodegastorreduero.com": {
   "status": "ok",
   "ord": 237
- },
- "http://www.cellerlagranada.com/cellercooperatiu_agrobotiga.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.gabardawines.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.lusco.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.marcoslojo.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.grupopesquera.com": {
   "status": "ok",
@@ -11195,261 +10863,13 @@
   "provning": "visita bodegas",
   "utdrag": "visita bodegas en la rioja - turismo de vino | bodegas concejo de ollauri"
  },
- "http://www.benetakoa.com/es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.nondum.es": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.morlanda.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.operello.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.pagocasabran.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.minusculawines.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.parentegarcia.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.pazosdelrey.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.elhatoyelgarabato.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.palaciodebornos.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.cazapitas.com": {
   "status": "ok",
   "ord": 754
  },
- "http://www.teardosdodi.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.tierradefrontos.com": {
-  "status": "fel",
-  "fel": "HTTP 409"
- },
- "http://www.bodegas-osborne.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.suertesdelmarques.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.matarredonda.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.txakolielkano.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.remelluri.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.vinalaguardia.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.viaarxenta.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinos-menchero.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.valdaya.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.vega-sicilia.com": {
-  "status": "fel",
-  "fel": "HTTP 520"
- },
- "http://www.viñaargomaniz.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://wwwbodegasluismarin.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.senoriodeurarte.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://adegasdorexurdir.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://altolandon.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://adega-o-cotarelo.negocio.site": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.vinaromana.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.marquesdelaconcordia.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://bernardoharapa.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://bodegaelfabulista.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://bizkaikotxakolina.eus/bodegas/bodega-abio/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://bodegabinibona.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://bodegamatarromera.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://bodegasalanterra.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://bodegasduraton.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://bodegacooperativacigales.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://bodegasmarcos.com/nuestra-bodega": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://bodegasvaloria.wpengine.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://bodegassierra.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://bodegasbentayga.com/wp/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://bohedal.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://almacenesorense.es/": {
   "status": "ok",
   "ord": 765
- },
- "https://cavapererius.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://canleandro.com/es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://cellermasdesantiscle.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://cohombrillo424.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://cooperativadesotes.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://fernandezdearcaya.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://galeriadeljerez.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://https:wwwelmasferrer.com/": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "https://isla.wine": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://jumilla.fm.wine/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://laalcublana.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.bodegasayagar.es": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://presasocampo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://rincondelguiniguada.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://stratvs.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.bodegasinsularestenerife.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://terravinyada.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://umesufantres.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.lagardecandes.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://cavabertha.com/": {
   "status": "ok",
@@ -11459,313 +10879,13 @@
   "utdrag": "enoturisme – cava bertha",
   "bokning": "reserva"
  },
- "https://canfeixes.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://vinosbelmontedetajo.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bodegasrivero.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://vilacorona.cat": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://web.melendres.net": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.alvarodomecq.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://vinosdelapoveda.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.atavuspriorat.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.ametller.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.baronia-m.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bjn1963.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://vinicolatomelloso.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.ojuelwine.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegamambrilla.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.bodegamil300.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegaelangosto.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegabernal.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegaobalo.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.jorge-ordonez.es": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.bodegaribas.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasalconde.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasbreton.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://pagosdequintana.com/": {
   "status": "ok",
   "ord": 244
  },
- "http://www.fontalbacapote.es/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.bodegascrisve.com/base.html": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.bodegasgalmesiferrer.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegaselgato.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasfrontaura.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.bodegasjuanpinero.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegashydria.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasmiguelguerra.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegaignacioromero.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasolcaviana.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasnodus.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasportalesperez.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.bodegasmedina.net/": {
   "status": "ok",
   "ord": 4792
- },
- "https://www.bodegasonmayol.es": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.bodegaspeique.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasprotos.com/es/vino_category/cigales/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.bodegasprotos.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.bodegasprimitivocollantes.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegassantiagoapostol.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasrasohuete.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasvaldequiruoga.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasramonbilbao.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasrikoxalo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.callluisot.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.bodegasvalbusenda.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasvegamenacho.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.quintalasvelas.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.castellmiquel.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.adegalecrin.com/": {
-  "status": "fel",
-  "fel": "HTTP 502"
- },
- "https://www.bonjorne.es": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.cavasimodepalau.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.capandritxol.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cavavarias.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cellerbalaguercabre.blogspot.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cellerarchepages.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.cellerescodapalleja.blogspot.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.canfumat.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bodegasanmartin.com/es/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.cellersunio.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.txakolitxabarri.com": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.cellerespolla.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.cooperativagarriguella.com www.cellergerisena.com": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "https://www.cellerpardas.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.cellercastellet.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.vinosdelbierzo.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.cellercecilio.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.debrujasyvino.blogspot.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.destiladoresybodegueros.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.closbarenys.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.dominiodeatauta.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.escuadrabodega.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.estevezbodegas.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.dominiodelaguila.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.covijerez.es": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.conatvs.com/": {
   "status": "ok",
@@ -11775,38 +10895,6 @@
   "provningssida": "https://www.conatvs.com/catas-bodega-conatvs-fuerteventura",
   "bokning": "reserva"
  },
- "https://www.espluga.altanet.org/turisme/celler.php": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.giolporrera.cat/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.genesi.cat": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.grupoestevez.es/instalaciones.cfm": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://bodegastrus.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.fincaconstancia.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.heredad-pallares.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.heredad-larreina.com/es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.bodegasantacatarina.com": {
   "status": "ok",
   "ord": 442,
@@ -11815,14 +10903,6 @@
   "provningssida": "https://www.bodegasantacatarina.com/enoturismo/",
   "bokning": "reserva"
  },
- "https://www.grupoadolfo.com/cigarral/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.karretania.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.ladrondelunas.es/bodega.php": {
   "status": "ok",
   "ord": 2754,
@@ -11830,30 +10910,6 @@
   "utdrag": "menu catalogo bodega vinedos enoturismo tienda blog contacto catalogo bodega",
   "provningssida": "https://ladrondelunas.es/enoturismo.php",
   "bokning": "reserva"
- },
- "https://www.lanzarote-natural.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.latevacooperativa.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.hidalgo.com/instalaciones.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.larioja.org/agricultura/es/vinedo-vino-rioja/bodega-grajera": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.luculo.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.manchonmieres.es/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.masanglada.es": {
   "status": "ok",
@@ -11867,33 +10923,9 @@
   "status": "ok",
   "ord": 895
  },
- "https://www.fincavalldosera.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://cellersanmarti.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.merumpriorati.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.gruposaltoalcielo.com": {
   "status": "ok",
   "ord": 301
- },
- "https://www.miqueloliver.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.molidenblanc.com": {
-  "status": "fel",
-  "fel": "HTTP 401"
- },
- "https://www.mont-reaga.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.masrodo.com": {
   "status": "ok",
@@ -11912,14 +10944,6 @@
   "provningssida": "https://www.mgwinesgroup.com/enoturismo/",
   "bokning": "reserva"
  },
- "https://www.oliverconti.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.olivardots.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.masblanchijove.com": {
   "status": "ok",
   "ord": 1018,
@@ -11937,22 +10961,6 @@
   "status": "ok",
   "ord": 647
  },
- "https://www.orotbodega.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.navarrolopez.com/compania.php": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.qubel.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.pagosdefamilia.es/html_es/home.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.pagodelarrea.com/": {
   "status": "ok",
   "ord": 564,
@@ -11962,28 +10970,12 @@
   "bokning": "reserva",
   "pris": "e la region. · duracion: 1 hora aprox. p.v.p. por persona: 18€ nota: las activ"
  },
- "https://www.raventos-rosell.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.señoriodemonterruiz.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://valserrano.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.ontalba.es/": {
   "status": "ok",
   "ord": 723,
   "provning": "cata",
   "utdrag": "coste minimo de 10,00€ por persona. dependiendo del tipo de cata que se reserve puede oscilar el precio. para visita en fi",
   "pris": ": 16.00 a 18.00h minimo de 10 personas. coste minimo de 10,00€ por persona. depend"
- },
- "https://vegaspinola.delanzarote.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
  },
  "https://www.monteabellon.com/": {
   "status": "ok",
@@ -11993,48 +10985,12 @@
   "provningssida": "https://www.monteabellon.com/enoturismo/",
   "bokning": "reserva"
  },
- "https://www.shaya.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.tagonius.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.tiendabodegasdiaz.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.sonramon.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.tierradecubas.es/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.masllunes.es": {
   "status": "ok",
   "ord": 852,
   "provning": "visita guiada",
   "utdrag": "musica i projeccions audiovisuals. l’activitat tambe inclou visita guiada al celler i tast d’olis. reservar tast sensoria",
   "bokning": "reserva"
- },
- "https://www.tomelloso.es/negocios/www.osborne.es": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.turismepriorat.org/ca/que-fer/ruta-dels-cellers/celler-cubells-i-cubells": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.torello.es": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.vidauba.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.talaiberri.com/": {
   "status": "ok",
@@ -12045,25 +11001,9 @@
   "bokning": "reserva",
   "pris": "estivos. con reserva. precio 20 €/persona. visitas pr"
  },
- "https://www.urium.es/en/index.cfm": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.taoviticultores.com/": {
   "status": "ok",
   "ord": 278
- },
- "https://www.vinanora.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.vinos-saac.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.ventalavega.com": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.tobelos.com/bodega/": {
   "status": "ok",
@@ -12086,9 +11026,1097 @@
   "provningssida": "https://pazodealmuina.es/enoturismo/",
   "pris": "toria de la viticultura do condado de tea. 24.00 €/persona"
  },
- "https://www.vinosiberian.com/es/": {
+ "https://www.vinasmurillo.es": {
+  "status": "ok",
+  "ord": 181
+ },
+ "https://www.vinyesdelsaspres.cat": {
+  "status": "ok",
+  "ord": 189,
+  "provning": "enoturisme",
+  "utdrag": "la manera de fer reportatges enoturisme visiteu-nos!!! bo",
+  "provningssida": "https://www.vinyesdelsaspres.cat/ca/visiteunos.html"
+ },
+ "https://www.songrau.com": {
+  "status": "ok",
+  "ord": 49
+ },
+ "https://www.vinostomillar.com": {
+  "status": "ok",
+  "ord": 1196,
+  "provning": "enoturismo",
+  "utdrag": "lmazara nuestros aceites la almazara olivares enoturismo cultura certamen cultural bases del concurso prem",
+  "provningssida": "https://vinostomillar.es/enoturismo-2/"
+ },
+ "https://www.vinyajanine.com": {
+  "status": "ok",
+  "ord": 452,
+  "provning": "enoturisme",
+  "utdrag": "navigation home qui som els vins enoturisme agrobotiga noticies contacte ca es en",
+  "provningssida": "https://www.vinyajanine.com/enoturisme/"
+ },
+ "http://Ramón Bigotes": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://Minius": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www. Lagardebendana.com": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://poetaennuevayork.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.abadiadetortoreos.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://aldealbar.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ladeirasdoribeiro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegasnajerilla.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://clementegarcia.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://los-barrancos.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegasviloria.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.adegatrasdovento.es": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.adegasgandara.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.beldui.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://bodegaslleiroso.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegacamporedondo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegafrontio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://irving.es": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://7navasgarnacha.es/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegapazodevaldeconde.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegapincelo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.adegaadral.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegairi.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.bodegasarlanza.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://lasluceras.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.adegasgalegas.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://aldeavino.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegascanasgomez.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegaschaves.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegascesardelrio.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegascincoleguas.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegablecua.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasdunviro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaselhoyo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.adegadodemo.wine": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.bodegasaquitania.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegasjosemolina.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegashmartin.com/vinia-la-constancia/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasimperiales.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://bodegasladivisa.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegaselcidacos.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasabinasa.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegasmanero.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaslicinia.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegascasas.com": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "http://www.bodegasmontepio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasmuntra.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://terete.es/bodega/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.adegapombal.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasomalo.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasoutelo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaspenos.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://devinssi.com/ca/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasnaia.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegatabu.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegazacatin.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bogegamontesacro.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasmurcal.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.cialu.es / www.vitilia.es": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://www.cividades.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.byva.mteralv.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaslabastida.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.agejasbodega.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dominiodeloscerezos.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.dvt.biz/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.elhatoyelgarabato.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.fazendapradio.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegaslaserres.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.espadaojeda.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heredadmartinezcastillo.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.jfernandofamilywines.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.costeira.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.codorniu.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegaspinoso.com/es/inicio/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.liberalia.es": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.bodegaslatente.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.artadi.com/seque-alicante": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.benetakoa.com/es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasmedranoirazu.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.luismarin.eu": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.marquesdelaconcordia.com": {
+  "status": "ok",
+  "ord": 108
+ },
+ "http://www.marcoslojo.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.cellerlagranada.com/cellercooperatiu_agrobotiga.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bodegasjuliocrespo.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.operello.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.minusculawines.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.nondum.es": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.pagocasabran.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.morlanda.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.parentegarcia.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lusco.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.pazosdelrey.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.matarredonda.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.teardosdodi.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.tierradefrontos.com": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "http://www.palaciodebornos.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.suertesdelmarques.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.remelluri.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.txakolielkano.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.senoriodeurarte.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.viaarxenta.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinalaguardia.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vinos-menchero.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.gabardawines.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.valdaya.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://wwwbodegasluismarin.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.viñaargomaniz.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://adegasdorexurdir.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://altolandon.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://adega-o-cotarelo.negocio.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.vega-sicilia.com": {
+  "status": "fel",
+  "fel": "HTTP 520"
+ },
+ "http://www.vinaromana.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegabinibona.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegaelfabulista.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bizkaikotxakolina.eus/bodegas/bodega-abio/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://bernardoharapa.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegasalanterra.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://bodegasduraton.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://bodegamatarromera.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegasmarcos.com/nuestra-bodega": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bodegacooperativacigales.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://bodegassierra.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bodegasvaloria.wpengine.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://canfeixes.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://bodegasbentayga.com/wp/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cavapererius.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegas-osborne.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://cellermasdesantiscle.cat": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://bohedal.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://cohombrillo424.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cooperativadesotes.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://fernandezdearcaya.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://https:wwwelmasferrer.com/": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "https://galeriadeljerez.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://isla.wine": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://canleandro.com/es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://laalcublana.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://rincondelguiniguada.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://jumilla.fm.wine/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://presasocampo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://terravinyada.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://umesufantres.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://stratvs.com/": {
+  "status": "ok",
+  "ord": 1391,
+  "provning": "visitas guiadas",
+  "utdrag": "disfruta las experiencias enogastronomicas con nuestras visitas guiadas diarias de aproximadamente una hora de duracion, donde expl",
+  "bokning": "reserva"
+ },
+ "https://vilacorona.cat": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.bodegasayagar.es": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://vinosbelmontedetajo.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinosdelapoveda.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lagardecandes.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bodegasinsularestenerife.es": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.alvarodomecq.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://web.melendres.net": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.atavuspriorat.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.bodegasrivero.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.ametller.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ojuelwine.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vinicolatomelloso.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bjn1963.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegamambrilla.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bodegamil300.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.baronia-m.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegaelangosto.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegabernal.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegaobalo.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.jorge-ordonez.es": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.bodegasbreton.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegaribas.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegascrisve.com/base.html": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bodegasalconde.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasgalmesiferrer.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegaselgato.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.fontalbacapote.es/": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.bodegasjuanpinero.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasmiguelguerra.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasfrontaura.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bodegashydria.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasolcaviana.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasportalesperez.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasnodus.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasonmayol.es": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.bodegasprotos.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bodegasprotos.com/es/vino_category/cigales/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bodegasrasohuete.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasprimitivocollantes.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.quintalasvelas.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.bodegassantiagoapostol.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegaspeique.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasvaldequiruoga.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.adegalecrin.com/": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "https://www.callluisot.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasramonbilbao.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.txakolitxabarri.com": {
+  "status": "fel",
+  "fel": "ReadTimeout"
+ },
+ "https://www.bodegasrikoxalo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.castellmiquel.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bonjorne.es": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cavasimodepalau.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.bodegasvalbusenda.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasvegamenacho.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.cellerbalaguercabre.blogspot.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.canfumat.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.capandritxol.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cellerescodapalleja.blogspot.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cavavarias.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.vinosdelbierzo.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.cellerarchepages.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cellersunio.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.cooperativagarriguella.com www.cellergerisena.com": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "https://www.cellerpardas.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cellercastellet.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.debrujasyvino.blogspot.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cellercecilio.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.destiladoresybodegueros.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.cellerespolla.cat": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.closbarenys.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.dominiodeatauta.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.escuadrabodega.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bodegasanmartin.com/es/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.covijerez.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.estevezbodegas.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.genesi.cat": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.espluga.altanet.org/turisme/celler.php": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.giolporrera.cat/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bodegaignacioromero.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.heredad-pallares.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.dominiodelaguila.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://bodegastrus.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.grupoestevez.es/instalaciones.cfm": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.heredad-larreina.com/es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.lanzarote-natural.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.latevacooperativa.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.karretania.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.manchonmieres.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fincaconstancia.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.luculo.es/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.larioja.org/agricultura/es/vinedo-vino-rioja/bodega-grajera": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://cellersanmarti.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.mont-reaga.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.merumpriorati.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.molidenblanc.com": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "https://www.hidalgo.com/instalaciones.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.miqueloliver.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.grupoadolfo.com/cigarral/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.olivardots.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.oliverconti.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.qubel.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.señoriodemonterruiz.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.orotbodega.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.raventos-rosell.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tiendabodegasdiaz.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.tagonius.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.shaya.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pagosdefamilia.es/html_es/home.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.tierradecubas.es/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.tomelloso.es/negocios/www.osborne.es": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.sonramon.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vidauba.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://valserrano.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.urium.es/en/index.cfm": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.torello.es": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinos-saac.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://vegaspinola.delanzarote.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.turismepriorat.org/ca/que-fer/ruta-dels-cellers/celler-cubells-i-cubells": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.fincavalldosera.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.ventalavega.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinanora.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.xn--bodegalamontaa-2nb.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.vinyataujana.es": {
   "status": "fel",
@@ -12102,49 +12130,27 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.xn--bodegalamontaa-2nb.com/": {
+ "https://www.vinosiberian.com/es/": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.vinasmurillo.es": {
-  "status": "ok",
-  "ord": 181
+  "fel": "HTTP 404"
  },
  "https://www.vinadogrobe.com": {
   "status": "fel",
   "fel": "HTTP 500"
  },
- "https://www.bodegasaster.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.vinyesdelsaspres.cat": {
-  "status": "ok",
-  "ord": 189,
-  "provning": "enoturisme",
-  "utdrag": "la manera de fer reportatges enoturisme visiteu-nos!!! bo",
-  "provningssida": "https://www.vinyesdelsaspres.cat/ca/visiteunos.html"
- },
  "https://www.vinosferrer.com/en/contact-us/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.songrau.com": {
-  "status": "ok",
-  "ord": 49
+ "https://www.navarrolopez.com/compania.php": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
- "https://www.cavaberdie.com": {
+ "https://www.bodegasaster.com": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "https://www.vinostomillar.com": {
-  "status": "ok",
-  "ord": 1196,
-  "provning": "enoturismo",
-  "utdrag": "lmazara nuestros aceites la almazara olivares enoturismo cultura certamen cultural bases del concurso prem",
-  "provningssida": "https://vinostomillar.es/enoturismo-2/"
- },
- "https://www.cavesartium.com/": {
+ "https://www.cavaberdie.com": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
@@ -12152,16 +12158,13 @@
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "https://www.lajablanca.es/": {
+ "https://www.cavesartium.com/": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "https://www.vinyajanine.com": {
-  "status": "ok",
-  "ord": 452,
-  "provning": "enoturisme",
-  "utdrag": "navigation home qui som els vins enoturisme agrobotiga noticies contacte ca es en",
-  "provningssida": "https://www.vinyajanine.com/enoturisme/"
+ "https://www.lajablanca.es/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  },
  "https://www.sonpuig.com": {
   "status": "fel",

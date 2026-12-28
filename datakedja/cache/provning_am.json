@@ -70,6 +70,10 @@
   "status": "fel",
   "fel": "SSLError"
  },
+ "https://www.proshyan.am": {
+  "status": "ok",
+  "ord": 172
+ },
  "https://www.ijevangroup.am/": {
   "status": "fel",
   "fel": "HTTP 403"

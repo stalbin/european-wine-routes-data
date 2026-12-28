@@ -566,11 +566,11 @@
   "provningssida": "https://woywoda.ro/degustare-si-cazare/",
   "bokning": "rezerv"
  },
- "https://www.viileculpiului.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
+ "https://www.vvm.ro/": {
+  "status": "ok",
+  "ord": 640
  },
- "https://www.lebada-neagra.com/": {
+ "https://www.hotel-hostel-aiud.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -578,7 +578,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.hotel-hostel-aiud.com/": {
+ "https://www.lebada-neagra.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.viileculpiului.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domeniulvladoi.ro/": {
+  "status": "fel",
+  "fel": "HTTP 522"
+ },
+ "https://www.domeniilesera.ro/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -590,29 +602,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domeniilesera.ro/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.cramavravara.ro/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domeniulvladoi.ro/": {
-  "status": "fel",
-  "fel": "HTTP 522"
- },
  "https://www.dorvena.ro/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.dealuldorului.ro/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "https://www.transylvaniavinum.com/": {
   "status": "fel",
   "fel": "SSLError"
+ },
+ "https://www.dealuldorului.ro/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.maximarc.ro/": {
   "status": "fel",
@@ -621,9 +625,5 @@
  "https://www.cramabasilescu.ro/": {
   "status": "fel",
   "fel": "HTTP 500"
- },
- "https://www.vvm.ro/": {
-  "status": "ok",
-  "ord": 640
  }
 }

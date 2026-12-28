@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:12:02Z",
-    "timestamp_areas_base": "2026-12-24T06:28:28Z",
+    "timestamp_osm_base": "2026-12-28T09:53:05Z",
+    "timestamp_areas_base": "2026-12-28T08:20:57Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6612,11 +6612,6 @@
   "lat": 49.7948437,
   "lon": 6.8244358,
   "tags": {
-    "addr:city": "Mehring",
-    "addr:country": "DE",
-    "addr:housenumber": "26",
-    "addr:postcode": "54346",
-    "addr:street": "Medardusstraße",
     "check_date": "2025-08-18",
     "contact:website": "http://www.weingut-heimfarth.de/",
     "craft": "winery",
@@ -23594,14 +23589,9 @@
 {
   "type": "node",
   "id": 6912087855,
-  "lat": 49.7962668,
-  "lon": 6.8245191,
+  "lat": 49.7962503,
+  "lon": 6.8244654,
   "tags": {
-    "addr:city": "Mehring",
-    "addr:country": "DE",
-    "addr:housenumber": "7a",
-    "addr:postcode": "54346",
-    "addr:street": "Kirchstraße",
     "check_date": "2025-08-21",
     "craft": "winery",
     "name": "Weingut Walter Hackenbruch",
@@ -35147,7 +35137,7 @@
     "payment:cash": "yes",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
-    "phone": "036427 149773",
+    "phone": "+49 36427 149773",
     "website": "https://www.wolfram-proppe.de",
     "wheelchair": "limited"
   }
@@ -49358,7 +49348,7 @@
     "addr:postcode": "97346",
     "addr:street": "Marktplatz",
     "building": "yes",
-    "check_date": "2023-09-29",
+    "check_date": "2026-12-25",
     "craft": "winery",
     "name": "Weingut Johann Ruck"
   }
@@ -53024,18 +53014,6 @@
     "operator": "WeinGut Wümme GbR",
     "phone": "+494269105510",
     "website": "https://weingutwuemme.jimdofree.com/"
-  }
-},
-{
-  "type": "way",
-  "id": 1499924802,
-  "center": {
-    "lat": 49.7530528,
-    "lon": 8.1157570
-  },
-  "tags": {
-    "building": "yes",
-    "craft": "winery"
   }
 },
 {

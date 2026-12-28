@@ -1108,7 +1108,19 @@
   "status": "ok",
   "ord": 470
  },
- "http://www.karlovcek.com": {
+ "https://www.pullus.si/": {
+  "status": "ok",
+  "ord": 2404
+ },
+ "http://www.nafa.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kmetija-radikon.si": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.soncniskol.si": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -1116,19 +1128,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.karlovcek.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.nakoncuvasi.si/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
  "https://www.sirkwine.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.nafa.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.doraerzelj.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.kmetija-radikon.si": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -1136,37 +1144,29 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.doraerzelj.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "http://www.bregovi.si": {
   "status": "fel",
   "fel": "HTTP 403"
- },
- "https://www.nakoncuvasi.si/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.soncniskol.si": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.anima-wine.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.rozengrunt.si/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.vino-sibav.si": {
+ "http://www.anima-wine.com": {
   "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.pullus.si/": {
-  "status": "ok",
-  "ord": 2404
+  "fel": "HTTP 404"
  },
  "https://vina-kerin.si/": {
   "status": "fel",
   "fel": "TooManyRedirects"
+ },
+ "https://www.vino-sibav.si": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://malecnik.si/vinarstvo-in-vinotoc-mak/": {
   "status": "fel",

@@ -2304,21 +2304,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.vinhosnorte.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://Www.enoturismojcostavargas.pt": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://adegapontedabarca.pt": {
+ "http://www.vinhosnorte.pt": {
   "status": "fel",
-  "fel": "HTTP 409"
+  "fel": "ConnectionError"
  },
  "https://www.adegafundao.com/": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://adegapontedabarca.pt": {
+  "status": "fel",
+  "fel": "HTTP 409"
  },
  "https://quintasjose.com/": {
   "status": "fel",
@@ -2332,33 +2332,25 @@
   "status": "fel",
   "fel": "HTTP 503"
  },
- "https://cooperativabeiraserra.pt/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.arvad.pt": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.acr.com.pt": {
+ "https://cooperativabeiraserra.pt/": {
   "status": "fel",
   "fel": "SSLError"
- },
- "https://www.diascardosovinhos.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://portoaugustos.pt/site/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.brejinhodacosta.pt": {
+ "https://www.diascardosovinhos.com/": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "ConnectionError"
  },
- "https://www.cavesaodomingos.com": {
+ "https://www.acr.com.pt": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "SSLError"
  },
  "https://www.encostasdeestremoz.com": {
   "status": "fel",
@@ -2368,6 +2360,10 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.brejinhodacosta.pt": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
  "http://www.quintadogradil.pt/": {
   "status": "fel",
   "fel": "HTTP 403"
@@ -2376,51 +2372,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.cavecentraldabairrada.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.herdadedasbarras.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.herdadedopapaleite.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.herdadefontesparedes.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://ucbwines.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.gloriareynolds.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.negreirostinto.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://solardasboucas.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.logowines.pt": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.priorlucas.pt": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.quintadapigarca.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.herdadedoescrivao.com": {
+ "https://www.cavecentraldabairrada.com": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -2428,11 +2384,51 @@
   "status": "fel",
   "fel": "SSLError"
  },
+ "https://www.herdadefontesparedes.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.herdadedopapaleite.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.gloriareynolds.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.logowines.pt": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.negreirostinto.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.priorlucas.pt": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
  "https://www.lavradoresdefeitoria.pt/pt/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
+ "https://ucbwines.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.herdadedoescrivao.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.cavesaodomingos.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
  "https://www.fitapreta.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.quintadapigarca.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -2440,17 +2436,17 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.cvrdao.pt/solar.asp": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.quinta-ermeiro.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.adegacastelorodrigo.pt/": {
   "status": "fel",
   "fel": "HTTP 403"
+ },
+ "http://solardasboucas.com": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.cvrdao.pt/solar.asp": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "https://www.quintadorol.com": {
   "status": "fel",
@@ -2460,7 +2456,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.ribafreixo.com": {
+ "https://www.quinta-ermeiro.com": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -2472,6 +2468,10 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
+ "https://www.ribafreixo.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.quintadamares.pt": {
   "status": "fel",
   "fel": "HTTP 403"
@@ -2480,21 +2480,21 @@
   "status": "fel",
   "fel": "HTTP 500"
  },
- "https://casadecello.pt/pt/": {
+ "https://www.quintasdemelgaco.pt/PT/welcome/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.quintasdemelgaco.pt/PT/welcome/": {
+ "https://www.quintadecasaldronho.com/pt/Homepage.aspx": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://casadecello.pt/pt/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
  "https://www.terrasdealter.pt": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "https://www.quintadecasaldronho.com/pt/Homepage.aspx": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://monteirinhos.pt/": {
   "status": "fel",

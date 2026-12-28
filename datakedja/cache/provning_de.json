@@ -19611,105 +19611,9 @@
   "utdrag": "die geschichte das anwesen events open menu weinprobe eventkalender galerie shop ferienwohnung kont",
   "provningssida": "https://weingut-treis.de/weinprobe/"
  },
- "http://http//:www.weingut-boch.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://weingut-marienheim.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://aufderhub.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://schneiders-moritz.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www-mueller-catoir.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://jeanette-eger.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://weingut-haigis.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.annenhof-trier.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://ww.weingut-moebus.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://weingut-meurer.de/home.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://weingut-brauer.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.besenkeller-röck.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://home.arcor.de/werner1hill/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.brockmueller-stein.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.andresundmugler.de": {
   "status": "ok",
   "ord": 1392
- },
- "http://weingut-grotz.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://weingut-marte.de/57/impressum": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.churtrierischer-weinhof.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bernard-massard.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.domus-vini.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.edmund-loewen.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.ao-weine.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.apfelbacher-wein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.ernst-landsmann.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.aries-weingut.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://weingut.gasthaus-stahl.de/": {
   "status": "ok",
@@ -19718,58 +19622,14 @@
   "utdrag": "erwesel · mittelrhein menu offnen weine weingut weinprobe mittelrhein riesling charta kontakt gasthaus stahl ↗",
   "provningssida": "https://weingut.gasthaus-stahl.de/weinprobe/"
  },
- "http://www.conrad-sausenheim.de": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.braun-mosel.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.ferienhaus-am-steingebiss.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.elke-theo-orthmann.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.erbes-henn.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.feller-porten.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.eckes-wein.de": {
   "status": "ok",
   "ord": 333
- },
- "http://www.ferienwohnung-hoehnen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.florian-thiel.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.esseln.de/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.hehner-kiltz.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.benjamin-beth.de": {
   "status": "ok",
   "ord": 652,
   "vinstuga": "straußwirtschaft"
- },
- "http://www.ferienweingut-becker.de/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.beim-weinbauer.de/": {
   "status": "ok",
@@ -19780,25 +19640,9 @@
   "bokning": "buchen",
   "pris": "weingut/terrasse, weinhotel sonnenschein in ernst preis: 13 €"
  },
- "http://www.heinrich-busch.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.hammel-wein.de": {
   "status": "ok",
   "ord": 83
- },
- "http://www.horheimer-weingaertner.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.hofgut-eichen.de/WordPress/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.heymann-loewenstein.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.das-weingut.com/": {
   "status": "ok",
@@ -19808,29 +19652,9 @@
   "provningssida": "https://www.das-weingut.com/vinothek.html",
   "bokning": "anmeldung"
  },
- "http://www.karl-essig.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.christiani-ostermann.de/": {
   "status": "ok",
   "ord": 233
- },
- "http://www.ferienweingut-ketter.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.im-alten-keller.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.kees-kieren.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.loosen-weine.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.burggarten.de/": {
   "status": "ok",
@@ -19838,93 +19662,13 @@
   "provning": "weinprobe",
   "utdrag": "n , einer netten unterhaltung oder auch einer interessanten weinprobe. aus der vogelperspektive einen gan"
  },
- "http://www.lunkenheimer-lager.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.kraemer-lorscheider.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.markus-burg.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.ferienweingut-scholtes.de/": {
   "status": "ok",
   "ord": 80
  },
- "http://www.mfg-wein.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.monzeler-kaetzchen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.meyer-weingut.de": {
-  "status": "fel",
-  "fel": "HTTP 400"
- },
- "http://www.mathildenhof-winnenden.de/": {
-  "status": "fel",
-  "fel": "HTTP 423"
- },
- "http://www.petershof-kenn.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.oekoweingut-geier.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.pfarrgut-deidesheim.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.hick-estelmann.de": {
   "status": "ok",
   "ord": 573
- },
- "http://www.porten-leiwen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.pfeiffer-weine.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.raubritter-vom-wiesental.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.reis-kroth.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.rhein-pfalz-wein.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.schlicksrestaurant.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.markelsheimer-wein.de": {
-  "status": "fel",
-  "fel": "HTTP 400"
- },
- "http://www.schlossgut-istein.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.schmittgraf.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.roessler-schneider.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.butzenwein.de/": {
   "status": "ok",
@@ -19933,14 +19677,6 @@
  "http://www.kastanienhof-esseln.com/": {
   "status": "ok",
   "ord": 373
- },
- "http://www.thomas-weingut.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.proffert.de": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "http://www.ferienweingut-steuer.de/": {
   "status": "ok",
@@ -19961,40 +19697,12 @@
   "provningssida": "https://www.roth-weingut.de/kontakt",
   "bokning": "anmeldung"
  },
- "http://www.grundhof-meckenheim.de/index.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.wein-wsd.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weinbau-escher.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weinbauernhaus.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weinbaulex.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.kalkwein.com": {
   "status": "ok",
   "ord": 282,
   "provning": "vinothek",
   "utdrag": "um | angaben gemaß § 5 tmg offnungszeiten vinothek/weinverkauf montag – donnerstag | nach vereinbar",
   "bokning": "nach vereinbarung"
- },
- "http://www.weingalerie-weikersheim.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-abels.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.kronenbergerhof.de/": {
   "status": "ok",
@@ -20008,29 +19716,9 @@
   "provning": "weinprobe",
   "utdrag": "rabener lagen wurzgarten und krauterhaus. machen sie eine weinprobe in unserem jahrhunderte alten gewolbekeller und erleben sie"
  },
- "http://www.weingut-ambré.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.stiftshof.com/": {
   "status": "ok",
   "ord": 39
- },
- "http://www.weingut-becker-ortenberg.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-bertel.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-brunken.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-bunk-hirschmann.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.strub-wein.de/": {
   "status": "ok",
@@ -20039,34 +19727,6 @@
   "utdrag": "verkehrsverein ladt bereits am donnerstag zur interessanten weinprobe in den park, gefolgt von weiteren zwei konzertabenden jewei",
   "bokning": "reservier",
   "vinstuga": "straußwirtschaft"
- },
- "http://www.weingut-carlshof.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-cornelius.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-as.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weingut-eberle.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-bautz.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.weingut-condne.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weingut-ewald-schuetz.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://ferienweingut-andries.de": {
   "status": "ok",
@@ -20083,34 +19743,6 @@
   "bokning": "buchung",
   "vinstuga": "straußwirtschaft"
  },
- "http://www.weingut-gaestehaus-thiesen.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weinfelderhof.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weingut-emmerich-koebernik.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-gemuenden.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-falkenburg.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-dick-kaub.de/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://www.weingut-gross": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-gerber-erben.de/": {
   "status": "ok",
   "ord": 38
@@ -20119,30 +19751,6 @@
   "status": "ok",
   "ord": 364,
   "vinstuga": "straußwirtschaft"
- },
- "http://www.weingut-goedert.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weingut-heinz-jakoby.de/index.html": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-haraldschaeffer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-hilsamer.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-hagmaier.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-junk-hoffmann.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.trossen-weine.de/": {
   "status": "ok",
@@ -20153,58 +19761,14 @@
   "pris": "esichtigung • hunde sind herzlich willkommen! • kosten: €30,00 pro person, ca. 2 s",
   "vinstuga": "straußwirtschaft"
  },
- "http://www.weingut-karl-mueller.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-gieg.de": {
-  "status": "fel",
-  "fel": "HTTP 502"
- },
  "http://www.wein-thul.de/": {
   "status": "ok",
   "ord": 320,
   "vinstuga": "straußwirtschaft"
  },
- "http://www.weingut-juttafassian.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weingut-kremer-herres.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-jaeger.homepage.t-online.de/": {
-  "status": "fel",
-  "fel": "HTTP 423"
- },
- "http://www.weingut-immich-herberts.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weingut-mhaubst.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-moselurlaub-keifer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-mueller-mueden.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-friderichs.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.schneiders-josefshof.de/": {
   "status": "ok",
   "ord": 736
- },
- "http://www.weingut-ockenfels.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.thanisch.de/": {
   "status": "ok",
@@ -20217,14 +19781,6 @@
   "status": "ok",
   "ord": 64
  },
- "http://www.weingut-norbert-michel.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-rapp.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingut-klemens-weber.de/": {
   "status": "ok",
   "ord": 1606,
@@ -20232,69 +19788,13 @@
   "utdrag": "weine zu probieren, ist ein besuch in unserem weingut zur weinprobe . auf unserem weingut ist stets viel betrieb – da",
   "vinstuga": "straußwirtschaft"
  },
- "http://www.weingut-rosenberger.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-rudi-blesius.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-rohles.de": {
   "status": "ok",
   "ord": 161
  },
- "http://www.weingut-scheuer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-russbach.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.weingut-peter-wolf.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.weingut-schlarb.de/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
- "http://www.weingut-schneiders-frey.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-schoenbeck.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-lorscheider.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-pfaff.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.weingut-hensler.de": {
   "status": "ok",
   "ord": 300
- },
- "http://www.weingut-schommer.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-thomas-rickes.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-thön.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-sommer-haberschlacht.de": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "http://www.walz-wein.de/": {
   "status": "ok",
@@ -20303,65 +19803,13 @@
   "utdrag": "wir regelmaßig tur und hof fur unsere gaste. als wir unsere vinothek geschaffen haben, kam die terrasse direkt unter der alten l",
   "provningssida": "https://www.walz-wein.de/vinothek/"
  },
- "http://www.weingut-weyand.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-schmachtenberger.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-giessen.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weinguthulbert.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingutkraft.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingutmann.info/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingut-wieder.de/": {
-  "status": "fel",
-  "fel": "HTTP 401"
- },
  "http://www.weingutport.de": {
   "status": "ok",
   "ord": 8
  },
- "http://www.weingutludwigwagnerundsohn.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "http://www.weingut-rieth.de/": {
   "status": "ok",
   "ord": 461
- },
- "http://www.vinoforum-ernst.de/index.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.weingut-schwaab-dietz.de/": {
-  "status": "fel",
-  "fel": "inte html"
- },
- "http://www.weingutschuster.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.weinhaus-neumuehle.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.weingutzoeller.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.weingut-sebastiani.de/": {
   "status": "ok",
@@ -20381,18 +19829,6 @@
   "provning": "verkostungen",
   "utdrag": "weinkritiken wir nehmen regelmaßig an verkostungen der großen weinfuhrer teil. dies sind unsere ergebnisse."
  },
- "http://www.weinhaus-schneiders.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://wein-andreashof.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.winzerhof-eberle.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingutberweiler.de/": {
   "status": "ok",
   "ord": 472,
@@ -20406,14 +19842,6 @@
   "provningssida": "https://www.weingut-meierer.de/weinprobe-vereinbaren/",
   "bokning": "booking"
  },
- "http://www.xn--naheweingut-schfer-ztb.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.xn--weingut-herbert-lwen-kbc.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.weingut-treis.de/": {
   "status": "ok",
   "ord": 791,
@@ -20421,51 +19849,19 @@
   "utdrag": "die geschichte das anwesen events open menu weinprobe eventkalender galerie shop ferienwohnung kont",
   "provningssida": "https://weingut-treis.de/weinprobe/"
  },
- "http://www.wohlfuehlweine.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://HTTPS://www.weingut-weiberle.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://zellmosel24.de/shop/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingutmoessner.de/": {
   "status": "ok",
   "ord": 677,
   "provning": "probierstube",
   "utdrag": "r da und bedienen sie gerne. wir haben eine gemutliche probierstube, in der bis zu 45 personen platz finden. zu angemeldeten we"
  },
- "http://www.wgwalporzheim.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weinsimon.de": {
   "status": "ok",
   "ord": 475
  },
- "http://www.weinhaus-schild.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://baerenhof.de/": {
   "status": "ok",
   "ord": 60
- },
- "http://www.weingut-albert-welter.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://http://www.abtei-st-hildegard.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://https.//knabweingut.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.weingut-konrathgassen.com": {
   "status": "ok",
@@ -20483,18 +19879,6 @@
   "provningssida": "https://gerharz-weinerlebnis.de/products/geschenkkarte-weinprobe-nach-wahl",
   "pris": "lier“ oder „von furztrocken bis drecksack“ fur eine person. 50 € passen fur das pake"
  },
- "https://karthaeuserhof.net/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://larsgoergenweine.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://kuhnwein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.wonnegauer-hof.de/": {
   "status": "ok",
   "ord": 390
@@ -20502,18 +19886,6 @@
  "https://chwbernhard.de/": {
   "status": "ok",
   "ord": 157
- },
- "https://nagel-weingut.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://schlosskeller-zell.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://intergram.de/weingutpau_bioweingutmaya.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://christmannfaller.de/": {
   "status": "ok",
@@ -20524,14 +19896,6 @@
   "status": "ok",
   "ord": 1211
  },
- "https://wein-weissbach.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://margarethenhof-forst.de/f.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.weingut-weilbaecher.de/": {
   "status": "ok",
   "ord": 496,
@@ -20539,18 +19903,6 @@
   "utdrag": "gutsausschank erweitern getrankekarte speisekarte weinproben feiern im klosterhof weinpreisliste die weine erw",
   "provningssida": "https://gutsausschank-klosterhof.de/weinproben/",
   "vinstuga": "gutsausschank"
- },
- "https://segtour-ortenau.de/wein.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://weingut-frederik-janus.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://weingut-heidrich.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://der-wein-engel.de/": {
   "status": "ok",
@@ -20597,10 +19949,6 @@
   "provning": "weinprobe",
   "utdrag": "ede ubernachtung enthalt ein genusspaket mit allabendlicher weinprobe, einer flasche secco, wein und wasser sowie ein abwechslung"
  },
- "https://weingutmichaelklein.wordpress.com/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
  "https://weingut-plag.de/": {
   "status": "ok",
   "ord": 275,
@@ -20634,34 +19982,10 @@
   "utdrag": "shop produkte zahlungsarten versandarten weinprobe „on tour“ buchungsanfrage unser weingut uber",
   "bokning": "buchung"
  },
- "http://www.weingut-feiten.de": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://wp.weingut-drhermann.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.Magdalenenhof-Bluemel.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.albigeindorfmachtwein.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://weingut-stuebinger.de/": {
   "status": "ok",
   "ord": 300,
   "vinstuga": "strausswirtschaft"
- },
- "https://www.ae-wein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.artur-steinmann.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://weingut-philipp.de": {
   "status": "ok",
@@ -20669,65 +19993,9 @@
   "provning": "weinproben",
   "utdrag": "einzigartige atmosphare fur besondere anlasse schaffen. ob weinproben, hochzeiten oder firmenevents – bei uns finden sie die perf"
  },
- "https://www.balzhaeuser.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://friedelrussler.de": {
   "status": "ok",
   "ord": 494
- },
- "https://www.baldeles-weinstube.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.banzhaf-7eich.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bernkastel.de/gastro/weingut-franz-friedrich-kern/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.bonnheimerhof.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.bollig-weingut.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://www.burg-windeck.de/Anbau_D.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.ehses-weine.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.dhomwein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.weinmanufaktur-moebus.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://weinvon3.de/weine": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.es-hexehaeusi.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.ferienweingut-roemerhof.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.elkemuckenfuss.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://weingut-knell.de": {
   "status": "ok",
@@ -20735,10 +20003,6 @@
   "provning": "weinprobe",
   "utdrag": "menu weingut knell wein weinshop weinprobe auslieferungsfahrten preisliste preisliste zum ausdru",
   "provningssida": "https://weingut-knell.de/weinprobe/"
- },
- "https://www.franzdahm.de/de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.bioweingut-pazen.de": {
   "status": "ok",
@@ -20748,81 +20012,13 @@
   "provningssida": "https://www.bioweingut-pazen.de/wp-content/uploads/2020/07/weinprobe_hof_2.jpg",
   "bokning": "nach vereinbarung"
  },
- "https://www.fritzweine.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.gaestehaus-mosella.de/wein": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.ahlwein.de/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.haeckerstubelutz.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.gehlen-cornelius.de/de/weingut.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.clemens-busch.de": {
   "status": "ok",
   "ord": 673
  },
- "https://www.hesselborner-muehle.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.hohenloher-scheune.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.guterweinrockt.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.dieweinwerkstatt-stephanpfistner.de/%C3%BCber-die-weinwerkstatt/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.immerheiser-wein.de/2.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.jungwinzer-nextgeneration.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.kapellenhof-selzen.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.koenigschaffhauser-wein.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.kalkboedele.eu/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.kanzem.de/buch-und-wein": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.langguth.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.hofbrennerei-steinmann.de/": {
   "status": "ok",
   "ord": 177
- },
- "https://www.hallgartener-wein.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://weingut-seibel.de/": {
   "status": "ok",
@@ -20830,32 +20026,12 @@
   "provning": "weinprobe",
   "utdrag": "h unsere weinberge bieten wir ihnen einen sektempfang, eine weinprobe und ein winzervesper. wahrend der fahrt erfahren sie wisse"
  },
- "https://www.königsrain.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.mohr-weingut.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.johanneshof-becker.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.goering-wein.de": {
   "status": "ok",
   "ord": 257,
   "provning": "verkostung",
   "utdrag": "uns auch uns nach vorheriger anmeldung besuchen zu einer verkostung – wir freuen uns auf ihren besuch! aktuelle termine:",
   "bokning": "anmeldung"
- },
- "https://www.obstweingut-knoerzer.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.oekonomierat-rebholz.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.goebel-schleyer.com": {
   "status": "ok",
@@ -20866,26 +20042,6 @@
   "bokning": "buchen",
   "pris": "nderen perspektive. jeden freitag von 14:00 bis 16:30 uhr · 24 € pro person weinprob"
  },
- "https://www.pfaffmann-wein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.rogenwieser.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.pfalz.de/de/winzer/weingut-eger": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.pfalz.de/de/winzer/wein-und-sektgut-horst-u-uwe-acuntius-sohn": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.pfalz.de/de/winzer/weingut-wolfgang-fischer": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://weinhof-mayer.de": {
   "status": "ok",
   "ord": 326,
@@ -20895,109 +20051,13 @@
   "bokning": "nach vereinbarung",
   "pris": "uchbar ab 6 peronen ca. 2,5 stunden 15 € pro person"
  },
- "https://www.roemerhof-weingut.de/home/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.schloss-proschwitz.de/vinothek/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.schloss-reinhartshausen.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.schmittweine.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.schauf-katharinenhof.de/": {
   "status": "ok",
   "ord": 277
  },
- "https://www.schweppenheiser.de/uebersicht.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.rotkaeppchen.de/sektkellerei/uebersicht/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.shop.sigloch.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.steffens-kess.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.lebenshilfe-weinbau.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://weingut-scherr.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.thiesen-eller.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.smw-trier.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.wg-mundingen.de": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://www.vineamea.org": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.thomaslorch.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.turmglueck.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.vinnicombe.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.saechsische-vinothek.de/wettiner-weinlaedchen/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.wein-rothe.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.agritiushof.de/": {
   "status": "ok",
   "ord": 560
- },
- "https://www.wein-meier.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weinbau-scharfbillig.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.winzerhof-wambsganss.de/index.html": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://www.vinolismus.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
  },
  "https://www.trossen.wine": {
   "status": "ok",
@@ -21012,63 +20072,11 @@
   "status": "ok",
   "ord": 247
  },
- "https://www.weingaertner-esslingen.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.schoenborn.de/100.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-antweiler.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.zeller-abtsberg.de": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://www.losen-bockstanz.de": {
   "status": "ok",
   "ord": 655,
   "provning": "weinprobe",
   "utdrag": "te: preisliste@losen-bockstanz.de oder besuchen sie uns. weinprobe bzw. weinverkauf wahrend unserer offnungszeiten: mo – fr"
- },
- "https://www.weingut-bierle.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-alexanderlaible.de/startseite/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
- "https://www.weingut-adolf-schreiner.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-antony.de/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://www.weingut-boehm.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-bischofsmuehle.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-bodenheim.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.waldlaubersheim.de/winzer_burckhardt_w.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-eberhard.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-dietmar-ott.de": {
   "status": "ok",
@@ -21076,55 +20084,11 @@
   "provning": "weinprobe",
   "utdrag": "sonliche kontakt zu unseren gasten und kunden. ob bei einer weinprobe, einer weinwanderung, einer veranstaltung oder direkt in un"
  },
- "https://www.weingut-eimernann.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-fleckenstein.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-eser.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-friedhelm-lenz.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-bobbe.de/": {
-  "status": "fel",
-  "fel": "HTTP 502"
- },
- "https://www.weingut-gerhard-karle.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-haessler.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.weingut-doerrschuck.de/": {
   "status": "ok",
   "ord": 252,
   "provning": "weinprobe",
   "utdrag": "2024: 3x gold und 6x silber __________ online weinprobe uber videokonferenz. mehr infos hier >> unser wein"
- },
- "https://www.weingut-hoch.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-hummel.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-hauck.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-juergen-bernhard.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://www.wein-permesang.de/": {
   "status": "ok",
@@ -21135,10 +20099,6 @@
   "bokning": "buchung",
   "vinstuga": "straußwirtschaft"
  },
- "https://www.weingut-ehrhart.de/go.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.weingut-born.de/": {
   "status": "ok",
   "ord": 995,
@@ -21147,10 +20107,6 @@
   "pris": "erstubchen “ bietet platz fur 10 personen und kann man fur 100€ mieten. wir stellen",
   "bokning": "nach vereinbarung",
   "vinstuga": "straußwirtschaften"
- },
- "https://www.weingut-horst-eberle.eu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.weingut-kahl.de/": {
   "status": "ok",
@@ -21173,14 +20129,6 @@
   "status": "ok",
   "ord": 161
  },
- "https://www.weingut-keber.de/i": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-kirsch.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.lauermannundweyer.de": {
   "status": "ok",
   "ord": 313
@@ -21188,10 +20136,6 @@
  "https://www.weingut-emrich.de": {
   "status": "ok",
   "ord": 771
- },
- "https://www.weingut-kohlheyer.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-ackermann.de/": {
   "status": "ok",
@@ -21201,31 +20145,11 @@
   "pris": "raum bietet platz fur bis zu 25 personen. fur nur 15 € pro person und mit",
   "bokning": "reservation"
  },
- "https://www.weingut-junker.de/cms/cms/front_content.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-leber.de/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-kreutz.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.kruppenbacher.de": {
   "status": "ok",
   "ord": 2269,
   "provning": "weinprobe",
   "utdrag": "zum inhalt springen shop now & next events weinprobe & rundfahrt mobile weinbar weingut team n"
- },
- "https://www.weingut-niessner.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-laubenstein.de/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-karlsmuehle.de": {
   "status": "ok",
@@ -21234,29 +20158,9 @@
   "utdrag": "u den qualitatsbestimmenden merkmalen . mehr lesen weinprobe wenn sie lust auf unseren wein bekommen haben, konnen sie d",
   "provningssida": "https://www.weingut-karlsmuehle.de/weinproben"
  },
- "https://www.weingut-reinhold-riske.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-luy.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.weingut-k46.de": {
   "status": "ok",
   "ord": 273
- },
- "https://www.weingut-egert.de/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.weingut-nonnenmacher.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weingut-rheingrafenhof.de": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.weingut-kroll.com/": {
   "status": "ok",
@@ -21266,111 +20170,15 @@
   "status": "ok",
   "ord": 119
  },
- "https://www.weingut-kublin.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.weingut-pelzer.de/index.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-scherr.de": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.weingut-schwoerer.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-struppler.com": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-steuer.de/index.php/weingut": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-thielen-nilles.de/index.htm": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-wasem.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-bastian.de/": {
   "status": "ok",
   "ord": 445,
   "provning": "weinprobe",
   "utdrag": "ur dich da! online weinprobe nie mehr schlechten wein im glas! ihr weg"
  },
- "https://www.weingutsonnenhof.de": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingut-wild.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weinhaus-krause.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingutprana.de/weingut": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.weingutgruen.de": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.weinhuette-roehrborn.de/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weinstube-alt-freinsheim.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weinhaus-boelinger.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.weingut-bott.de/": {
   "status": "ok",
   "ord": 543
- },
- "https://www.wiedemann-wein.de": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.weinwerk-stepp.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.weingut-seitz-schreiner.de": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.zangwein.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.winzerhof-krauss-abtswind.de/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.winzerfamilie-flick.de": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.wp.weingut-minges.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.zellerland.de/gastro/viezgut-joachim-meyer": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.weingut-loesch.de": {
   "status": "ok",
@@ -21406,10 +20214,6 @@
   "status": "ok",
   "ord": 319
  },
- "https://www.schweizer-hof-partenheim.de/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "https://zaisserei-weingut.de/": {
   "status": "ok",
   "ord": 137
@@ -21417,10 +20221,6 @@
  "https://www.weingut-roell.de": {
   "status": "ok",
   "ord": 30
- },
- "https://www.weingut-scheuring.de": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "https://www.weingut-naegle.de/": {
   "status": "ok",
@@ -21447,8 +20247,1212 @@
   "status": "ok",
   "ord": 2057
  },
- "https://www.weinpause.de": {
+ "http://http//:www.weingut-boch.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-marienheim.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.annenhof-trier.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://schneiders-moritz.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://aufderhub.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-haigis.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://jeanette-eger.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www-mueller-catoir.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://ww.weingut-moebus.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.besenkeller-röck.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.churtrierischer-weinhof.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.brockmueller-stein.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-meurer.de/home.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://weingut-brauer.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.edmund-loewen.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-marte.de/57/impressum": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://home.arcor.de/werner1hill/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ernst-landsmann.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://weingut-grotz.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.domus-vini.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.ferienwohnung-hoehnen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.feller-porten.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.bernard-massard.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.florian-thiel.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hehner-kiltz.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.apfelbacher-wein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ao-weine.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.hofgut-eichen.de/WordPress/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.elke-theo-orthmann.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.erbes-henn.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.horheimer-weingaertner.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.conrad-sausenheim.de": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.ferienhaus-am-steingebiss.de": {
+  "status": "ok",
+  "ord": 0
+ },
+ "http://www.braun-mosel.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.karl-essig.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.esseln.de/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.loosen-weine.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.aries-weingut.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.markus-burg.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heinrich-busch.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.petershof-kenn.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.monzeler-kaetzchen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.mfg-wein.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.oekoweingut-geier.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kees-kieren.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.porten-leiwen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kraemer-lorscheider.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.pfarrgut-deidesheim.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lunkenheimer-lager.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.im-alten-keller.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.pfeiffer-weine.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.raubritter-vom-wiesental.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schlicksrestaurant.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.meyer-weingut.de": {
+  "status": "fel",
+  "fel": "HTTP 400"
+ },
+ "http://www.rhein-pfalz-wein.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wein-wsd.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.reis-kroth.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.thomas-weingut.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.heymann-loewenstein.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.mathildenhof-winnenden.de/": {
+  "status": "fel",
+  "fel": "HTTP 423"
+ },
+ "http://www.weinbau-escher.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-abels.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbaulex.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weinbauernhaus.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingalerie-weikersheim.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-becker-ortenberg.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-ambré.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schlossgut-istein.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-brunken.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-bertel.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-bunk-hirschmann.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.schmittgraf.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.roessler-schneider.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-eberle.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-carlshof.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.markelsheimer-wein.de": {
+  "status": "fel",
+  "fel": "HTTP 400"
+ },
+ "http://www.weingut-cornelius.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ferienweingut-ketter.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-ewald-schuetz.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-condne.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-gaestehaus-thiesen.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-gemuenden.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-as.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.proffert.de": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.weingut-gross": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-bautz.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.grundhof-meckenheim.de/index.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-goedert.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-dick-kaub.de/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.weinfelderhof.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-heinz-jakoby.de/index.html": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-haraldschaeffer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-hilsamer.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-junk-hoffmann.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-hagmaier.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-emmerich-koebernik.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-kremer-herres.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-karl-mueller.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-mhaubst.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-mueller-mueden.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-moselurlaub-keifer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-ockenfels.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-juttafassian.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-norbert-michel.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-rosenberger.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-rudi-blesius.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-jaeger.homepage.t-online.de/": {
+  "status": "fel",
+  "fel": "HTTP 423"
+ },
+ "http://www.weingut-rapp.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-scheuer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-russbach.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weingut-schneiders-frey.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-immich-herberts.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-gieg.de": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "http://www.weingut-schlarb.de/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "http://www.weingut-schoenbeck.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-lorscheider.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-thomas-rickes.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-thön.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-pfaff.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.weingut-friderichs.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-weyand.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutkraft.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutmann.info/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-peter-wolf.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.weinguthulbert.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-sommer-haberschlacht.de": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.weinhaus-neumuehle.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-schmachtenberger.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-schommer.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingutschuster.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.vinoforum-ernst.de/index.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-wieder.de/": {
+  "status": "fel",
+  "fel": "HTTP 401"
+ },
+ "http://www.wgwalporzheim.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutludwigwagnerundsohn.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.winzerhof-eberle.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingutzoeller.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.xn--weingut-herbert-lwen-kbc.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.xn--naheweingut-schfer-ztb.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://HTTPS://www.weingut-weiberle.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://http://www.abtei-st-hildegard.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://https.//knabweingut.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-schwaab-dietz.de/": {
+  "status": "fel",
+  "fel": "inte html"
+ },
+ "http://www.weinhaus-schneiders.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://karthaeuserhof.net/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-giessen.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://larsgoergenweine.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wohlfuehlweine.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://schlosskeller-zell.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://kuhnwein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://zellmosel24.de/shop/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://wein-weissbach.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://nagel-weingut.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://weingut-frederik-janus.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://intergram.de/weingutpau_bioweingutmaya.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://weingutmichaelklein.wordpress.com/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "https://wp.weingut-drhermann.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://weingut-heidrich.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://segtour-ortenau.de/wein.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.Magdalenenhof-Bluemel.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://weingut-scherr.de": {
+  "status": "ok",
+  "ord": 470,
+  "provning": "kellerfuhrung",
+  "utdrag": "leben sie vor ort, wie unsere weine entstehen. ob bei einer kellerfuhrung, einer weinwanderung mit picknick oder bei einem spontanen"
+ },
+ "https://www.albigeindorfmachtwein.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.ae-wein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinhaus-schild.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.balzhaeuser.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://margarethenhof-forst.de/f.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.artur-steinmann.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.baldeles-weinstube.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.banzhaf-7eich.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bonnheimerhof.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.bernkastel.de/gastro/weingut-franz-friedrich-kern/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.ahlwein.de/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.burg-windeck.de/Anbau_D.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.ehses-weine.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.bollig-weingut.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://weinvon3.de/weine": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.dhomwein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.es-hexehaeusi.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.ferienweingut-roemerhof.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.elkemuckenfuss.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.haeckerstubelutz.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.fritzweine.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.franzdahm.de/de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.gehlen-cornelius.de/de/weingut.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.gaestehaus-mosella.de/wein": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.hesselborner-muehle.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.guterweinrockt.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.hohenloher-scheune.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weingut-albert-welter.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.jungwinzer-nextgeneration.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.dieweinwerkstatt-stephanpfistner.de/%C3%BCber-die-weinwerkstatt/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.immerheiser-wein.de/2.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.langguth.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kalkboedele.eu/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.koenigschaffhauser-wein.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.kanzem.de/buch-und-wein": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.königsrain.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.hallgartener-wein.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.kapellenhof-selzen.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.mohr-weingut.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.obstweingut-knoerzer.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.oekonomierat-rebholz.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.johanneshof-becker.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.pfaffmann-wein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pfalz.de/de/winzer/weingut-eger": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.rogenwieser.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.pfalz.de/de/winzer/wein-und-sektgut-horst-u-uwe-acuntius-sohn": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.pfalz.de/de/winzer/weingut-wolfgang-fischer": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://wein-andreashof.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.schloss-reinhartshausen.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.schweizer-hof-partenheim.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.schloss-proschwitz.de/vinothek/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.roemerhof-weingut.de/home/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.schmittweine.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.schweppenheiser.de/uebersicht.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.shop.sigloch.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.rotkaeppchen.de/sektkellerei/uebersicht/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.steffens-kess.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.ferienweingut-becker.de/index.html": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.thiesen-eller.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vineamea.org": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.thomaslorch.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.smw-trier.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.vinnicombe.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.turmglueck.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.lebenshilfe-weinbau.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.wein-meier.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.wein-rothe.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinbau-scharfbillig.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-adolf-schreiner.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingaertner-esslingen.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-antweiler.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-bierle.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-antony.de/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.saechsische-vinothek.de/wettiner-weinlaedchen/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-alexanderlaible.de/startseite/": {
+  "status": "fel",
+  "fel": "HTTP 410"
+ },
+ "https://www.vinolismus.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.weingut-bischofsmuehle.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-boehm.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-eberhard.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-eimernann.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.schoenborn.de/100.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-bodenheim.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.weinmanufaktur-moebus.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-hoch.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-fleckenstein.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-horst-eberle.eu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.weingut-feiten.de": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.waldlaubersheim.de/winzer_burckhardt_w.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.weingut-falkenburg.de/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.weingut-eser.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-friedhelm-lenz.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-juergen-bernhard.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-haessler.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-hummel.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-gerhard-karle.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-hauck.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-kohlheyer.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-leber.de/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-kirsch.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-niessner.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-kreutz.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-keber.de/i": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-laubenstein.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-reinhold-riske.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-nonnenmacher.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingut-rheingrafenhof.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-luy.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-pelzer.de/index.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-bobbe.de/": {
+  "status": "fel",
+  "fel": "HTTP 502"
+ },
+ "https://www.weingut-kublin.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.weingut-schwoerer.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-struppler.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-steuer.de/index.php/weingut": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingutsonnenhof.de": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-wasem.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-thielen-nilles.de/index.htm": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weinhuette-roehrborn.de/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weingutprana.de/weingut": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-junker.de/cms/cms/front_content.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-wild.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinstube-alt-freinsheim.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinhaus-boelinger.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weinhaus-krause.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-seitz-schreiner.de": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.wiedemann-wein.de": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.weinwerk-stepp.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.weingut-ehrhart.de/go.php": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingutgruen.de": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.zangwein.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerhof-krauss-abtswind.de/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.wp.weingut-minges.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.winzerfamilie-flick.de": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.zellerland.de/gastro/viezgut-joachim-meyer": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.weingut-scherr.de": {
+  "status": "ok",
+  "ord": 470,
+  "provning": "kellerfuhrung",
+  "utdrag": "leben sie vor ort, wie unsere weine entstehen. ob bei einer kellerfuhrung, einer weinwanderung mit picknick oder bei einem spontanen"
+ },
+ "http://www.wg-mundingen.de": {
   "status": "fel",
   "fel": "ReadTimeout"
+ },
+ "https://www.weingut-egert.de/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.winzerhof-wambsganss.de/index.html": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.zeller-abtsberg.de": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.weinpause.de": {
+  "status": "ok",
+  "ord": 104
+ },
+ "https://www.weingut-scheuring.de": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
  }
 }

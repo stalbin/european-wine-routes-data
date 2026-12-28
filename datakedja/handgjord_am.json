@@ -240,7 +240,10 @@
   "kallor": [
    "https://hyurservice.com/en/attractions-activities-armenia/arpa-parnas-wine-factory"
   ],
-  "anmarkning": "Vid Arpafloden; restaurang; öppet mån-sön 10:30-18:00; förbokning"
+  "anmarkning": "Vid Arpafloden; restaurang; öppet mån-sön 10:30-18:00; förbokning",
+  "lat": 39.732034,
+  "lon": 45.205332,
+  "lage": "namn"
  },
  {
   "namn": "Arpi Wine Factory",

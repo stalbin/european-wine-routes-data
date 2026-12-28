@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:09:03Z",
-    "timestamp_areas_base": "2026-12-24T00:56:35Z",
+    "timestamp_osm_base": "2026-12-28T09:51:06Z",
+    "timestamp_areas_base": "2026-12-28T08:20:57Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -335,7 +335,7 @@
     "contact:email": "info@feromonto.be",
     "craft": "winery",
     "name": "Wijndomein Feromonto",
-    "phone": "+32(0)473 63 46 48",
+    "phone": "+32 473 63 46 48",
     "website": "https://www.feromonto.be/"
   }
 },

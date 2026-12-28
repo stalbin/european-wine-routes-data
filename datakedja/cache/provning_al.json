@@ -11,11 +11,11 @@
   "status": "ok",
   "ord": 651
  },
- "http://www.kokomani-winery.com/winery/": {
+ "http://wineroad.al/?page_id=527": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://wineroad.al/?page_id=527": {
+ "http://www.kokomani-winery.com/winery/": {
   "status": "fel",
   "fel": "ConnectionError"
  },

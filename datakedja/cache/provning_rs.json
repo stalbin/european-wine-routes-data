@@ -214,6 +214,10 @@
   "status": "ok",
   "ord": 304
  },
+ "https://vinarijamagaza.com/": {
+  "status": "ok",
+  "ord": 298
+ },
  "https://www.vimmid.com/": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -222,19 +226,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.krstacica.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.podrum-acanski.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.vinarijakis.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.vinarijakm.rs/": {
+ "https://www.krstacica.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -242,21 +238,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.vinarijakm.rs/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vinarijakis.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
  "https://www.belobrdo.com/": {
   "status": "fel",
   "fel": "HTTP 401"
  },
- "https://www.vinogradiurosevic.rs/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "https://www.vinarijabrindza.com/": {
   "status": "fel",
   "fel": "HTTP 403"
- },
- "https://vinarijamagaza.com/": {
-  "status": "ok",
-  "ord": 298
  },
  "https://www.dvasunca.com/": {
   "status": "fel",
@@ -267,6 +263,10 @@
   "fel": "ReadTimeout"
  },
  "https://www.vindulo.com/home.html/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.vinogradiurosevic.rs/": {
   "status": "fel",
   "fel": "ConnectTimeout"
  }

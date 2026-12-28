@@ -824,6 +824,22 @@
   "status": "ok",
   "ord": 40
  },
+ "http://www.vinhor.sk": {
+  "status": "ok",
+  "ord": 479
+ },
+ "http://www.vinarstvobartos.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.otcoviaadcery.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vavrinskybrehler.sk": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://vinumaureum.sk/": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -832,19 +848,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://vinarstvokamenica.eu/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.sidereo.sk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vavrinskybrehler.sk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinarstvocavojsky.sk": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinarstvobartos.sk": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -852,11 +860,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://vinarstvokamenica.eu/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinopegas.sk": {
+ "http://www.vinarstvocavojsky.sk": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -864,17 +868,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.otcoviaadcery.sk": {
+ "http://www.vinopegas.sk": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "https://www.plodoovoc-contexo.sk/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.vino-tokaj.sk/sk/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.stiglic.sk": {
   "status": "fel",
@@ -884,11 +880,11 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.vinokukumberg.sk": {
+ "https://www.vino-tokaj.sk/sk/": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "SSLError"
  },
- "http://www.hospodarovvyber.sk": {
+ "http://www.vinokukumberg.sk": {
   "status": "fel",
   "fel": "HTTP 403"
  },
@@ -896,13 +892,17 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "http://www.dobrypocit.sk": {
+ "https://www.plodoovoc-contexo.sk/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.hospodarovvyber.sk": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "https://vinohradnik.sk/wordpress/?page_id=326": {
+ "http://www.dobrypocit.sk": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "HTTP 403"
  },
  "http://www.vinkor.sk": {
   "status": "fel",
@@ -912,25 +912,25 @@
   "status": "fel",
   "fel": "HTTP 503"
  },
+ "https://vinohradnik.sk/wordpress/?page_id=326": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
  "http://www.vinokanich.sk": {
   "status": "fel",
   "fel": "HTTP 401"
  },
- "https://www.vinomatysak.sk/o-nas/matysak-shop/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vitis.sk/uvodna-stranka/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.vinomatysak.sk/o-nas/matysak-shop/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
  "https://www.vinoodfrancuza.sk/sk/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "http://www.vinhor.sk": {
-  "status": "ok",
-  "ord": 479
  },
  "http://www.svosmo.sk": {
   "status": "fel",

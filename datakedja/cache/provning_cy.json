@@ -257,6 +257,10 @@
   "bokning": "reservation",
   "pris": "servation. wine tasting options wine tasting for 2 wines – € 5 per person wine tas"
  },
+ "https://www.etkowines.com": {
+  "status": "ok",
+  "ord": 15294
+ },
  "https://www.nikolettino.com": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -277,20 +281,16 @@
   "status": "fel",
   "fel": "HTTP 525"
  },
- "https://oenouyi.wine": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://makkaswinery.com.cy": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://keo.com.cy": {
+ "https://oenouyi.wine": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.etkowines.com": {
-  "status": "ok",
-  "ord": 15294
+ "https://keo.com.cy": {
+  "status": "fel",
+  "fel": "SSLError"
  }
 }

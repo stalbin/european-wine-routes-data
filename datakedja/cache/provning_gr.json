@@ -1020,11 +1020,11 @@
   "status": "ok",
   "ord": 415
  },
- "http://www.zeyki.gr/": {
+ "http://www.ktimamilea.gr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.ktimamilea.gr": {
+ "https://douroswinery.gr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -1032,19 +1032,15 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "https://douroswinery.gr/": {
+ "http://www.zeyki.gr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.tsantali.com/": {
+ "https://kiryianni.gr/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.portocarraswines.gr/": {
-  "status": "fel",
-  "fel": "HTTP 401"
- },
- "https://kiryianni.gr/": {
+ "https://www.tsantali.com/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
@@ -1052,29 +1048,33 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://oenop.gr/": {
+ "http://www.portocarraswines.gr/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 401"
  },
  "https://www.t-oinos.gr/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://etaireia.aua.gr": {
+ "https://oenop.gr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "SSLError"
  },
  "https://www.sabanis.gr/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.meteorowinery.gr": {
+ "https://etaireia.aua.gr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "https://www.tetramythoswines.com/en/": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://www.meteorowinery.gr": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.allagiannis.gr": {
   "status": "fel",

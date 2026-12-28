@@ -32823,6 +32823,310 @@
   "utdrag": "tenu menu accueil le domaine la vigne nos vins le caveau contact navigation a bascule le domaine une histoir",
   "provningssida": "https://www.domaine-vocoret.com/le-caveau/"
  },
+ "http://lepassaintmartin.fr": {
+  "status": "ok",
+  "ord": 215
+ },
+ "http://www.champagne-ab.com/": {
+  "status": "ok",
+  "ord": 285,
+  "provning": "oenotourisme",
+  "utdrag": "re 2009 brut notre maison notre savoir-faire nos actualites oenotourisme boutique contact more... use tab to navigate through the me",
+  "provningssida": "https://www.champagne-ab.com/oenotourisme"
+ },
+ "http://www.champagne-andre-tixier.fr/": {
+  "status": "ok",
+  "ord": 1139,
+  "provning": "visites de caves",
+  "utdrag": "les grandes avenues remoises : ils se decouvrent au fil des visites de caves, des salons et des recommandations. ces exploitations tra",
+  "provningssida": "https://www.champagne-andre-tixier.fr/visiter-cave-champagne-fauteuil-roulant-accessibilite-conseils.html",
+  "bokning": "reserver"
+ },
+ "http://www.champagne-bliard-moriset.fr/": {
+  "status": "ok",
+  "ord": 708
+ },
+ "http://www.champagne-delagarde-delozanne.fr/": {
+  "status": "ok",
+  "ord": 310
+ },
+ "http://www.champagne-domimoreau.com/": {
+  "status": "ok",
+  "ord": 267
+ },
+ "http://www.champagne-jacquart.com/": {
+  "status": "ok",
+  "ord": 1265
+ },
+ "http://www.champagnebenoitcocteaux.com/": {
+  "status": "andras"
+ },
+ "http://www.champagne-delaunois-chanez.fr/": {
+  "status": "ok",
+  "ord": 363,
+  "provning": "oenotourisme",
+  "utdrag": "ncs la maison oenotourisme demande de devis",
+  "provningssida": "https://champagne-delaunois-chanez.fr/oenotourisme"
+ },
+ "http://www.champagnebhennequin.com/": {
+  "status": "ok",
+  "ord": 188
+ },
+ "http://www.chateaudenages.com/fr": {
+  "status": "ok",
+  "ord": 313
+ },
+ "http://www.domainebohn.com/": {
+  "status": "ok",
+  "ord": 63
+ },
+ "http://www.domainegrisard.fr/": {
+  "status": "ok",
+  "ord": 781,
+  "provning": "caveau",
+  "utdrag": "us vous ferons decouvrir le charme de nos vins dans notre caveau. vous serez surpris par la diversite et la rarete de nos vi",
+  "provningssida": "https://domainegrisard.fr/vins-et-degustations/"
+ },
+ "http://www.domaine-wassler.fr/": {
+  "status": "ok",
+  "ord": 298
+ },
+ "http://www.fahrer-fils.com/": {
+  "status": "ok",
+  "ord": 771,
+  "provning": "oenotourisme",
+  "utdrag": "ace vignoble d’alsace nos vins chambres d’hotes oenotourisme visites du domaine evenements bons cadeaux",
+  "provningssida": "https://www.fahrer-fils.com/visites-de-cave-sur-la-route-du-vin-alsace/"
+ },
+ "http://www.joseph-burrier.com/visites-et-degustations": {
+  "status": "ok",
+  "ord": 381,
+  "provning": "oenotourisme",
+  "utdrag": "ir-faire domaines viticoles nos vins nos vins dans le monde oenotourisme actu video fr en menu contact histoire savoir-faire domaine",
+  "provningssida": "https://www.joseph-burrier.com/oenotourisme",
+  "bokning": "sur rendez-vous"
+ },
+ "http://www.jfquenard.com/": {
+  "status": "ok",
+  "ord": 311,
+  "provning": "caveau",
+  "utdrag": "tion du lundi au samedi sur rendez-vous 04 79 28 08 29 le caveau de degustation sera ferme du 22/12/26 au 04/01/27",
+  "provningssida": "https://www.jfquenard.com/le-domaine-caveau-de-la-tour-villard/",
+  "bokning": "sur rendez-vous"
+ },
+ "http://www.stephane-tissot.com/": {
+  "status": "ok",
+  "ord": 305
+ },
+ "http://www.les-bertrand.com/": {
+  "status": "ok",
+  "ord": 433
+ },
+ "http://www.pouilly-fume.com/": {
+  "status": "ok",
+  "ord": 196,
+  "provningssida": "https://www.pouilly-fume.com/la-tour/oenotourisme/",
+  "provning": "degustation",
+  "utdrag": "graphie immersive et pedagogique, sa cave aux aromes© et la degustation de sirops en fin de visite presentent de facon ludique et s"
+ },
+ "http://www.vin-platz.com/": {
+  "status": "ok",
+  "ord": 506
+ },
+ "http://www.vincentdastree.com/": {
+  "status": "ok",
+  "ord": 267
+ },
+ "http://www.heywang-vins.fr/": {
+  "status": "ok",
+  "ord": 349,
+  "provning": "caveau",
+  "utdrag": "nous vous accueillons dans notre caveau : du lundi au vendredi : 10h-12h et 14h-19h le",
+  "provningssida": "https://www.heywang-vins.fr/oenotourisme/",
+  "bokning": "sur rdv"
+ },
+ "http://www.vins-fritsch.com/": {
+  "status": "ok",
+  "ord": 557
+ },
+ "http://www.vinscharlesbaur.fr/": {
+  "status": "ok",
+  "ord": 471,
+  "provning": "caveau",
+  "utdrag": "nt a eguisheim | domaine familial | degustation possible au caveau"
+ },
+ "http://www.vins-geiger-koenig.com/": {
+  "status": "ok",
+  "ord": 612
+ },
+ "http://www.vins-alsace-meyer.fr/": {
+  "status": "ok",
+  "ord": 659,
+  "provning": "caveau",
+  "utdrag": "pour venir faire une degustation et acheter des vins au caveau, merci de prendre de rendez-vous aupres de martine muller a"
+ },
+ "https://cave-prevost.com/": {
+  "status": "ok",
+  "ord": 1140,
+  "provning": "caveau",
+  "utdrag": "ponible au printemps 2027. nous vous accueillons dans notre caveau de degustation du lundi au jeudi de 8h a 12h et de 14h a 18"
+ },
+ "http://www.myrtilles-cambo.com/": {
+  "status": "ok",
+  "ord": 311
+ },
+ "https://champagne-massin.com/": {
+  "status": "ok",
+  "ord": 258
+ },
+ "http://www.vins-stoeffler.com/": {
+  "status": "ok",
+  "ord": 1145
+ },
+ "http://www.vinsalsace-lutz.fr/": {
+  "status": "ok",
+  "ord": 576,
+  "provning": "caveau",
+  "utdrag": "degustation nous vous accueillons au caveau pour une degustation gratuite, accueil de groupes possible.",
+  "bokning": "sur rendez-vous"
+ },
+ "http://www.vins-julg.fr/": {
+  "status": "ok",
+  "ord": 707
+ },
+ "http://www.vins-heyberger.fr/": {
+  "status": "ok",
+  "ord": 580,
+  "provning": "caveau",
+  "utdrag": "contact horaires caveau : du lundi au vendredi : 8h00-11h30 et 13h30-17h00",
+  "bokning": "sur rdv"
+ },
+ "https://chateaumagondeau.com/": {
+  "status": "ok",
+  "ord": 259
+ },
+ "https://cognac-pasquet.com": {
+  "status": "ok",
+  "ord": 343
+ },
+ "https://champagne-camille-marcel.fr/": {
+  "status": "ok",
+  "ord": 380
+ },
+ "https://chateaubellini.com/": {
+  "status": "ok",
+  "ord": 346,
+  "provning": "caveau",
+  "utdrag": "le caveau le plaisir, la detente et la decouverte"
+ },
+ "https://fermedelafitte.com/": {
+  "status": "ok",
+  "ord": 370
+ },
+ "https://www.antoineetlaurarobin.com/": {
+  "status": "ok",
+  "ord": 521,
+  "provningssida": "https://www.antoineetlaurarobin.com/degustations",
+  "provning": "degustations",
+  "utdrag": "degustations le domaine nos vins degustations photos contact avis degust"
+ },
+ "https://maylandie.fr/": {
+  "status": "ok",
+  "ord": 792
+ },
+ "https://prieuredeviverie.fr/site-oenotouristique/": {
+  "status": "ok",
+  "ord": 240,
+  "provning": "caveau",
+  "utdrag": " prieuredeviverie@orange.fr  caveau de degustation de 9 h 00 a 11 h 30 et de 13 h 30 a 17 h",
+  "provningssida": "https://prieuredeviverie.fr/reservation-2-2/",
+  "bokning": "sur rendez-vous"
+ },
+ "https://www.chateau-tayac.fr/": {
+  "status": "ok",
+  "ord": 591
+ },
+ "https://www.chateauducros.com/": {
+  "status": "ok",
+  "ord": 155,
+  "provning": "oenotourisme",
+  "utdrag": "vin de loupiac oenotourisme bordeaux - chateau du cros",
+  "provningssida": "https://www.chateauducros.com/oenotourisme/",
+  "bokning": "reserver"
+ },
+ "https://www.chateau-lastours.fr/": {
+  "status": "ok",
+  "ord": 16
+ },
+ "https://www.chateaudelahautecassagne.fr": {
+  "status": "ok",
+  "ord": 286
+ },
+ "https://www.culturemarine.fr/": {
+  "status": "ok",
+  "ord": 892,
+  "provningssida": "https://culturemarine.fr/restaurant-degustation-fruits-de-mer-vendres/",
+  "provning": "degustation",
+  "utdrag": "degustation de fruits de mer et poissons a vendres"
+ },
+ "https://www.domaine-ponroy.com/": {
+  "status": "ok",
+  "ord": 1023,
+  "provning": "degustation",
+  "utdrag": "toute la france vente au chai de reuilly degustation sur rendez-vous, degustation de vin blanc de reui",
+  "bokning": "sur rendez-vous"
+ },
+ "https://www.fouassier.fr/": {
+  "status": "ok",
+  "ord": 1251,
+  "provning": "caveau",
+  "utdrag": "nos vins en participant a une degustation au sein de notre caveau. savourez nos vins d’exception de terre"
+ },
+ "https://www.lechateaubaret.com/fr/contactchateau-baret": {
+  "status": "ok",
+  "ord": 347
+ },
+ "https://www.leniddestourterelles.fr/": {
+  "status": "ok",
+  "ord": 443
+ },
+ "https://www.lavillaudiere18.fr/": {
+  "status": "ok",
+  "ord": 2124,
+  "provning": "caveau",
+  "utdrag": "avis actualites contact caveau sancerre 513 avenue de verdun 18300 sancerre 02 4",
+  "provningssida": "https://www.lavillaudiere18.fr/visite.html",
+  "pris": "le cher (18) visite decouverte tarif : 18 € / personne et gratu",
+  "bokning": "sur rdv"
+ },
+ "https://www.nicolas-gaudry.fr/": {
+  "status": "ok",
+  "ord": 612,
+  "provning": "degustation sur",
+  "utdrag": "vente directe aux particuliers visite & degustation sur rendez-vous presentation en francais et anglais",
+  "bokning": "sur rendez-vous"
+ },
+ "https://www.nouslesvigneronsdebuzet.fr/": {
+  "status": "ok",
+  "ord": 556,
+  "provning": "oenotourisme",
+  "utdrag": "oenotourisme",
+  "provningssida": "https://www.nouslesvigneronsdebuzet.fr/boutique/?q=Cat%C3%A9gories-Oenotourisme"
+ },
+ "https://www.sarltreuillet.fr/": {
+  "status": "ok",
+  "ord": 1176,
+  "provning": "visite et degustation",
+  "utdrag": "ier de vigneron. contactez-nous visite et degustation de vins au domaine le domaine treuillet vous accu",
+  "bokning": "reservation"
+ },
+ "https://www.routedesvinsdeprovence.com/domaines/la-guilde-des-vignerons": {
+  "status": "ok",
+  "ord": 429,
+  "provningssida": "https://www.routedesvinsdusud.com/s-initier-a-la-degustation-et-savourer/",
+  "provning": "degustation",
+  "utdrag": "accueil s’initier a la degustation et savourer s’initier a la degustation et sav"
+ },
  "http:// www.closlucciardi.com": {
   "status": "fel",
   "fel": "InvalidURL"
@@ -32830,10 +33134,6 @@
  "http://.osteria-di-l-orta.com": {
   "status": "fel",
   "fel": "InvalidURL"
- },
- "http://beaujolais-les-roches-bleues.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://capuano-ferreri.com/": {
   "status": "fel",
@@ -32843,15 +33143,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://cellier-sainte-baume.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://chateauhautsaintclair.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://costecaserone.com": {
+ "http://beaujolais-les-roches-bleues.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -32859,13 +33155,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://clos-guirouilh.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "http://chateau-de-bonrecueil-cave-sainte-catherine.business.site/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://clos-guirouilh.business.site/": {
+ "http://costecaserone.com": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectionError"
+ },
+ "http://cellier-sainte-baume.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://domaine-de-rotisson.com/": {
   "status": "fel",
@@ -32883,11 +33187,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://domainedelahargue.com/": {
+ "http://domaine.villadondona.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://domaine.villadondona.com": {
+ "http://domainedelahargue.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -32895,47 +33199,67 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://champagnegremillet.fr/": {
+ "http://domaine.info/": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://domaine-arbousier.fr/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://https://www.vignobles-boudat-cigana.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 503"
  },
  "http://deneufbourg.on-web.fr/": {
   "status": "fel",
   "fel": "HTTP 502"
  },
- "http://anticaille.com/": {
+ "http://https://www.vignobles-boudat-cigana.com": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
- "http://domaine.info/": {
+ "http://champagnegremillet.fr/": {
   "status": "fel",
-  "fel": "HTTP 503"
+  "fel": "ConnectionError"
  },
  "http://coperet-roche-guillon-fleurie.com/": {
   "status": "fel",
   "fel": "HTTP 500"
  },
- "http://closleopold.fr/": {
+ "http://anticaille.com/": {
   "status": "fel",
   "fel": "SSLError"
+ },
+ "http://masson-producteurs.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://domaine-arbousier.fr/": {
+  "status": "fel",
+  "fel": "HTTP 500"
  },
  "http://muscadet-haut-planty.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://jeremie-huchet-vigneron.fr": {
+ "http://domvivier.fr/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://masson-producteurs.jimdo.com/": {
+ "http://buffavent.com/": {
+  "status": "ok",
+  "ord": 1370,
+  "provning": "caveau",
+  "utdrag": "la vigne et du vin au cours d'une visite-degustation au caveau, en toute convivialite et decontraction. ancienne maison f",
+  "bokning": "sur rendez-vous",
+  "pris": "acter pour verifier nos disponibilites. prix par personne : 40,00 € (vin du domaine inc"
+ },
+ "http://tarra di l&#039;apa": {
+  "status": "fel",
+  "fel": "InvalidURL"
+ },
+ "http://gigondas-wines.fr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://closleopold.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://coquithau.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -32943,13 +33267,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://tarra di l&#039;apa": {
+ "http://www. domainedebenevent.com": {
   "status": "fel",
   "fel": "InvalidURL"
  },
- "http://fonscolombe.fr/": {
+ "http://jeremie-huchet-vigneron.fr": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "HTTP 404"
+ },
+ "http://www.alisorossi.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://perso.orange.fr/a.peytel": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://patrimoine-culturel.caves-cooperatives.fr/cave-distillerie/cooperative-vinicole-de-marguerittes": {
   "status": "fel",
@@ -32959,19 +33291,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://gigondas-wines.fr/": {
+ "http://www.amethyste-fruits.com/boutique-earl-amethyste": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectionError"
  },
- "http://www. domainedebenevent.com": {
+ "http://champagne-philippemoutardier.com/": {
   "status": "fel",
-  "fel": "InvalidURL"
+  "fel": "HTTP 500"
  },
- "http://domvivier.fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.alisorossi.com": {
+ "http://ww.louis-dousset.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -32979,15 +33307,7 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.amethyste-fruits.com/boutique-earl-amethyste": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://oree-du-bois.fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://ww.louis-dousset.com/": {
+ "http://www.barbebelle.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -32995,19 +33315,15 @@
   "status": "fel",
   "fel": "HTTP 409"
  },
- "http://coquithau.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://perso.orange.fr/a.peytel": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.barbebelle.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.beaujolais-charmet.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://oree-du-bois.fr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.bastidedugamay.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33015,11 +33331,23 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.bastidedugamay.fr/": {
+ "http://fonscolombe.fr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.beaujolais-trichard.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.beaujolais-trichard.fr": {
+ "http://www.bourgogne-naddef.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://www.bonfilswines.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.camellu.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33027,23 +33355,7 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.bonfilswines.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "http://domaine-lumpp.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://lepassaintmartin.fr": {
-  "status": "ok",
-  "ord": 215
- },
- "http://www.billaud-simon.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.camellu.com": {
+ "http://www.bruno-clair.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33055,7 +33367,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.bourgogne-naddef.com/": {
+ "http://www.billaud-simon.com/": {
   "status": "fel",
   "fel": "HTTP 503"
  },
@@ -33067,35 +33379,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.bruno-clair.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.cavecostebelle.fr/accueil.html": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://domaine-lumpp.fr/": {
+  "status": "fel",
+  "fel": "HTTP 503"
  },
  "http://www.caves-michel-jacquier.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://domaine-les-ondines.net/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavemavi.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://champagne-philippemoutardier.com/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.chablis-lavantureux.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavederedessan.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33103,34 +33399,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-ab.com/": {
-  "status": "ok",
-  "ord": 285,
-  "provning": "oenotourisme",
-  "utdrag": "re 2009 brut notre maison notre savoir-faire nos actualites oenotourisme boutique contact more... use tab to navigate through the me",
-  "provningssida": "https://www.champagne-ab.com/oenotourisme"
+ "http://www.cavemavi.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.champagne-chaure.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-andre-tixier.fr/": {
-  "status": "ok",
-  "ord": 1139,
-  "provning": "visites de caves",
-  "utdrag": "les grandes avenues remoises : ils se decouvrent au fil des visites de caves, des salons et des recommandations. ces exploitations tra",
-  "provningssida": "https://www.champagne-andre-tixier.fr/visiter-cave-champagne-fauteuil-roulant-accessibilite-conseils.html",
-  "bokning": "reserver"
+ "http://www.cavederedessan.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.caillivet.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.champagne-bliard-moriset.fr/": {
-  "status": "ok",
-  "ord": 708
- },
- "http://www.champagne-adcoutelas.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -33138,37 +33419,25 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.champagne-delagarde-delozanne.fr/": {
-  "status": "ok",
-  "ord": 310
- },
  "http://www.champagne-dethune.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-duvat.com/": {
+ "http://domaine-les-ondines.net/": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "http://vignobleguillaume.isasite.net/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "http://www.cebene.com/home.html": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.beaujolaisdupeuble.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.champagne-domimoreau.com/": {
-  "status": "ok",
-  "ord": 267
- },
- "http://www.champagne-hugues-godme.fr/": {
+ "http://www.champagne-duvat.com/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.champagne-adcoutelas.com/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "http://www.champagne-jeremy-breton.com/": {
   "status": "fel",
@@ -33178,25 +33447,29 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.cavavin.fr/": {
+  "status": "ok",
+  "ord": 898
+ },
  "http://www.champagne-marguet.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-jacquart.com/": {
-  "status": "ok",
-  "ord": 1265
+ "http://www.beaujolaisdupeuble.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.champagne-hugues-godme.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.champagne-neret-vely.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-person.fr/": {
+ "http://www.champagne-quatresols-gauthier.com/la_maison.php": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.champagne-minardetfilles.com/": {
-  "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
  },
  "http://www.champagne-rene-fresne.com/": {
   "status": "fel",
@@ -33206,13 +33479,17 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-quatresols-gauthier.com/la_maison.php": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.champagne-sebille.com/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.champagne-minardetfilles.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.champagne-person.fr/": {
+  "status": "ok",
+  "ord": 1015
  },
  "http://www.champagne-vauversin.com/": {
   "status": "fel",
@@ -33222,28 +33499,25 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-simon-legrand.fr/": {
+ "http://vignobleguillaume.isasite.net/": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "TooManyRedirects"
  },
- "http://www.champagnebenoitcocteaux.com/": {
-  "status": "andras"
- },
- "http://www.champagnearnaudbaudette.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.champagnebougymoriset.fr/": {
+ "http://www.champagnechristophecrochet.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagnechristophecrochet.com/": {
+ "http://www.champagnebougymoriset.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.champagneericlemaire.com/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.champagne-simon-legrand.fr/": {
+  "status": "fel",
+  "fel": "HTTP 500"
  },
  "http://www.champagneetiennechere.com/": {
   "status": "fel",
@@ -33253,24 +33527,13 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-dauby.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.champagnepoirot.jimdo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.champagnevalleesellier.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-delaunois-chanez.fr/": {
-  "status": "ok",
-  "ord": 363,
-  "provning": "oenotourisme",
-  "utdrag": "ncs la maison oenotourisme demande de devis",
-  "provningssida": "https://champagne-delaunois-chanez.fr/oenotourisme"
+ "http://www.champagnepoirot.jimdo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "http://www.chateau-carteau.com": {
   "status": "fel",
@@ -33288,9 +33551,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateau-giscours.fr/": {
+ "http://www.champagnearnaudbaudette.fr/": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "HTTP 503"
  },
  "http://www.chateau-guadet-saintemilion.com": {
   "status": "fel",
@@ -33304,37 +33567,33 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagnelejeunedirvang.com/": {
+ "http://www.chateau-giscours.fr/": {
   "status": "fel",
-  "fel": "TooManyRedirects"
+  "fel": "HTTP 403"
  },
  "http://www.chateau-sigalas-rabaud.com/": {
   "status": "fel",
   "fel": "HTTP 503"
  },
- "http://buffavent.com/": {
+ "http://champagne.biologique.pagesperso-orange.fr/": {
   "status": "fel",
-  "fel": "ReadTimeout"
+  "fel": "ConnectionError"
  },
  "http://www.chateaudegrandmont.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://champagne.biologique.pagesperso-orange.fr/": {
+ "http://www.chateaudebellevue.fr": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.champagnebhennequin.com/": {
-  "status": "ok",
-  "ord": 188
+  "fel": "SSLError"
  },
  "http://www.chateaudeslaunes.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateaudenages.com/fr": {
+ "http://www.champagne-dauby.fr/": {
   "status": "ok",
-  "ord": 313
+  "ord": 1852
  },
  "http://www.chateaudeverargues.com": {
   "status": "fel",
@@ -33352,23 +33611,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateaujany.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.chateaulavanau.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.chateaulesfarciesdupech.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.chateaudelagaliniere.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.chateauletemple.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33376,9 +33619,17 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateaudebellevue.fr": {
+ "http://www.chateaujany.com/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
+ },
+ "http://www.chateaulesfarciesdupech.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chateauletemple.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.chateaupascot.com": {
   "status": "fel",
@@ -33388,21 +33639,29 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.chateau-barbeiranne.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.chateaupesseguiere.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.chateausaintourens.com": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.champagnelejeunedirvang.com/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
  },
  "http://www.chateausabatey.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateautourduroc.fr/": {
+ "http://www.chateaudelagaliniere.com/": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.chateaupesseguiere.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 503"
  },
  "http://www.chateauvolterra.com": {
   "status": "fel",
@@ -33412,7 +33671,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateau-barbeiranne.com": {
+ "http://www.chateautourduroc.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chateaurousseau.com": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -33420,15 +33683,15 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.chateaurousseau.com": {
+ "http://www.amiraultjm.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.clos-des-roses.com/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
  "http://www.clos-teddi.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.closdehautecombe.fr/index.htm": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33440,7 +33703,7 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.amiraultjm.fr": {
+ "http://www.closdehautecombe.fr/index.htm": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33448,39 +33711,27 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.christophe.patrice.fr/": {
+ "http://www.cooperative-vinification.fr/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
  "http://www.coeurdeloiredomaine.com": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.cooperative-vinification.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.clos-des-roses.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.cyrot-pommard.com/": {
-  "status": "fel",
-  "fel": "HTTP 523"
- },
  "http://www.cotes-des-oliviers.fr/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "http://www.domaindescoqueries.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.croixsaintjulien.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaine-belle-rive.com": {
+ "http://www.cyrot-pommard.com/": {
+  "status": "fel",
+  "fel": "HTTP 523"
+ },
+ "http://www.domaindescoqueries.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33488,17 +33739,25 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaine-charrier-carbonnieucarbonnieu.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.domaine-coll-de-rousse.fr/": {
+ "http://www.domaine-belle-rive.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.closdesgarands.fr": {
   "status": "fel",
   "fel": "SSLError"
+ },
+ "http://www.domaine-charrier-carbonnieucarbonnieu.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domaine-alain-vignot.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.domaine-coll-de-rousse.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.domaine-de-la-noiseraie.com": {
   "status": "fel",
@@ -33516,18 +33775,6 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaine-alain-vignot.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.domaine-etxegaraya.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.domaine-figarella.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domaine-du-verger.com": {
   "status": "fel",
   "fel": "HTTP 404"
@@ -33536,25 +33783,33 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
+ "http://www.domaine-figarella.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domaine-etxegaraya.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.domaine-girardiere.fr/": {
   "status": "fel",
   "fel": "HTTP 520"
- },
- "http://www.domaine-guirardel.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.domaine-foussenq.fr": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.domaine-morion.fr": {
+ "http://www.domaine-guirardel.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaine-lafage.com/": {
+ "http://www.coterotie-andrefrancois.com/": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "TooManyRedirects"
+ },
+ "http://www.domaine-morion.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.domaine-mortet.fr": {
   "status": "fel",
@@ -33563,6 +33818,14 @@
  "http://www.domaine-gonon.com/": {
   "status": "fel",
   "fel": "SSLError"
+ },
+ "http://www.champagne-delahaie.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domaine-lafage.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
  },
  "http://www.domaine-scduvernay.com": {
   "status": "fel",
@@ -33584,17 +33847,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domainebereziat.fr/": {
+ "http://www.domainebonnefond.com/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "http://www.coterotie-andrefrancois.com/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
- "http://www.domainebohn.com/": {
-  "status": "ok",
-  "ord": 63
  },
  "http://www.domainedechasselvins.com": {
   "status": "fel",
@@ -33604,7 +33859,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domainebonnefond.com/": {
+ "http://www.domainebereziat.fr/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -33624,10 +33879,6 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaineclementg.sitew.com/": {
-  "status": "fel",
-  "fel": "HTTP 410"
- },
  "http://www.domainedesaverlys.com": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -33636,9 +33887,13 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.domainedelucena.fr/accueil": {
+ "http://irouleguy.net/domaine-mourguy/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ReadTimeout"
+ },
+ "http://www.domaineclementg.sitew.com/": {
+  "status": "fel",
+  "fel": "HTTP 410"
  },
  "http://www.domainedesgandelins.fr/": {
   "status": "fel",
@@ -33648,17 +33903,13 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.domainedesfontaines.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domainedubane.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.champagne-delahaie.com/": {
+ "http://www.bachelet-ramonet.fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "ConnectTimeout"
  },
  "http://www.domainedugrosbost.fr": {
   "status": "fel",
@@ -33668,17 +33919,17 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domainegraindefanny.com/": {
+ "http://www.domainedelucena.fr/accueil": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.domainedesfontaines.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domainedemayat.fr/": {
+ "http://www.domainegraindefanny.com/": {
   "status": "fel",
-  "fel": "TooManyRedirects"
- },
- "http://irouleguy.net/domaine-mourguy/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
+  "fel": "ConnectionError"
  },
  "http://www.domainehirsch.fr/": {
   "status": "fel",
@@ -33688,46 +33939,39 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaineloizeauclain.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domainemarcais.com ": {
   "status": "fel",
   "fel": "InvalidURL"
  },
- "http://www.domainedesperelles.com": {
+ "http://www.domaineloizeauclain.com": {
   "status": "fel",
-  "fel": "TooManyRedirects"
+  "fel": "ConnectionError"
  },
- "http://www.bachelet-ramonet.fr/": {
+ "http://www.ateliernysa.com/": {
   "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "http://www.domainedugranitdore.com/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
- "http://www.domaineseguin.com/": {
-  "status": "fel",
-  "fel": "HTTP 520"
- },
- "http://www.domainegrisard.fr/": {
-  "status": "ok",
-  "ord": 781,
-  "provning": "caveau",
-  "utdrag": "us vous ferons decouvrir le charme de nos vins dans notre caveau. vous serez surpris par la diversite et la rarete de nos vi",
-  "provningssida": "https://domainegrisard.fr/vins-et-degustations/"
+  "fel": "ReadTimeout"
  },
  "http://www.domainesanac.com/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
+ "http://www.domaineseguin.com/": {
+  "status": "fel",
+  "fel": "HTTP 520"
+ },
+ "http://www.champagne-demillydebaere.fr/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "http://www.domaineogereau.com": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
  "http://www.espace-vin.com/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.ateliernysa.com/": {
+ "http://www.champagne-fredestel.fr/": {
   "status": "fel",
   "fel": "ReadTimeout"
  },
@@ -33735,19 +33979,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domaineogereau.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "http://www.famillejeune.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.domainehautecondamine.fr/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
- "http://www.famillebrechet.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33755,92 +33987,85 @@
   "status": "fel",
   "fel": "HTTP 410"
  },
- "http://www.font-vidal.com/": {
+ "http://www.famillebrechet.fr": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "ConnectionError"
  },
- "http://www.domaine-wassler.fr/": {
-  "status": "ok",
-  "ord": 298
- },
- "http://www.fussiacus.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.champagne-demillydebaere.fr/": {
+ "http://www.champagne-leglantier.fr/": {
   "status": "fel",
   "fel": "ConnectTimeout"
- },
- "http://www.giteziegler.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.fahrer-fils.com/": {
-  "status": "ok",
-  "ord": 771,
-  "provning": "oenotourisme",
-  "utdrag": "ace vignoble d’alsace nos vins chambres d’hotes oenotourisme visites du domaine evenements bons cadeaux",
-  "provningssida": "https://www.fahrer-fils.com/visites-de-cave-sur-la-route-du-vin-alsace/"
- },
- "http://www.ginestet.fr": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.fresneau.fr/ ": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.grandgallius.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.champagne-fredestel.fr/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "http://www.grandsfers.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.geniest-chateauneuf.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.hortgrand.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.henrimagnien.com/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://www.hameauduboeuf.com": {
-  "status": "fel",
-  "fel": "HTTP 409"
- },
- "http://www.jasnieres-boulay.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.i-canut.com/assos-184-billet-18349.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.domainetroisterres.com/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "http://www.champagne-goulard.fr/": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "http://www.joelmartinetfils.com/": {
+ "http://www.domainedemayat.fr/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.font-vidal.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "http://www.fussiacus.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.giteziegler.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.ginestet.fr": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.champagne-leglantier.fr/": {
+ "http://www.geniest-chateauneuf.fr/": {
   "status": "fel",
-  "fel": "ConnectTimeout"
+  "fel": "HTTP 503"
+ },
+ "http://www.fresneau.fr/ ": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.domainedesperelles.com": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.grandgallius.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.grandsfers.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hortgrand.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.hameauduboeuf.com": {
+  "status": "fel",
+  "fel": "HTTP 409"
+ },
+ "http://www.henrimagnien.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.jasnieres-boulay.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.domainehautecondamine.fr/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.domainedugranitdore.com/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
+ },
+ "http://www.joelmartinetfils.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "http://www.kumpfetmeyer.fr/": {
   "status": "fel",
@@ -33854,25 +34079,21 @@
   "status": "fel",
   "fel": "HTTP 503"
  },
+ "http://www.i-canut.com/assos-184-billet-18349.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "http://www.lacroixsaintroch.com": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "http://www.jasdesclans.fr": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.jonqueresdoriola.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "http://www.joseph-burrier.com/visites-et-degustations": {
-  "status": "ok",
-  "ord": 381,
-  "provning": "oenotourisme",
-  "utdrag": "ir-faire domaines viticoles nos vins nos vins dans le monde oenotourisme actu video fr en menu contact histoire savoir-faire domaine",
-  "provningssida": "https://www.joseph-burrier.com/oenotourisme",
-  "bokning": "sur rendez-vous"
+ "http://www.jasdesclans.fr": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "http://www.le-mas-de-la-meillade.fr/": {
   "status": "fel",
@@ -33882,33 +34103,25 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.leclosduboismenard.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.grandebastide.fr/francais.html": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "http://www.lepitre1905.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "http://www.laruchevitrollesvillage.sitew.fr/Contact_Fiches_pratiques_Info_legale.E.htm": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.lescelliersdonairac.com/": {
+ "http://www.leclosduboismenard.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.jfquenard.com/": {
-  "status": "ok",
-  "ord": 311,
-  "provning": "caveau",
-  "utdrag": "tion du lundi au samedi sur rendez-vous 04 79 28 08 29 le caveau de degustation sera ferme du 22/12/26 au 04/01/27",
-  "provningssida": "https://www.jfquenard.com/le-domaine-caveau-de-la-tour-villard/",
-  "bokning": "sur rendez-vous"
+ "http://www.lepitre1905.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.lescelliersdonairac.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.lestauredes.fr": {
   "status": "fel",
@@ -33922,13 +34135,13 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.leclosvoyen.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "http://www.maison-eppele.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.domainetroisterres.com/": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
  },
  "http://www.mascarlot.com": {
   "status": "fel",
@@ -33938,11 +34151,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.masdaurel.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.masdestelle.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.masdaurel.fr/": {
+ "http://www.mioula.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -33950,37 +34167,29 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.mioula.com/": {
+ "http://www.jasnieres.fr/viticulteur_rimbault.htm": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.morgon.fr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "HTTP 404"
  },
  "http://www.morille-luneau.com ": {
   "status": "fel",
   "fel": "InvalidURL"
  },
- "http://www.jasnieres.fr/viticulteur_rimbault.htm": {
+ "http://www.leclosvoyen.com/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "SSLError"
  },
- "http://www.ladozonnerie.fr/le-domaine/": {
+ "http://www.chateaucastigno.com/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectTimeout"
  },
- "http://www.moncets.com": {
+ "http://www.morgon.fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 403"
  },
  "http://www.olympiquemontmorot.com/vinboudet.htm": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "http://www.lacaveduchataignier.fr": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "http://www.orgambide.com": {
   "status": "fel",
@@ -33998,9 +34207,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.mouriesse-vinum.com/": {
+ "http://www.patrick-raffaitin.fr": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
  },
  "http://www.puffeney.fr/": {
   "status": "fel",
@@ -34010,25 +34219,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.lamaisondesvinsduveron.com/": {
+ "http://www.moncets.com": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "ConnectionError"
  },
- "http://www.patrick-raffaitin.fr": {
+ "http://www.ladozonnerie.fr/le-domaine/": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://www.mouriesse-vinum.com/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "http://www.olivier-pezenneau.com/index.html": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "http://www.serredesvignes.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.stephane-tissot.com/": {
-  "status": "ok",
-  "ord": 305
  },
  "http://www.troischenes.com": {
   "status": "fel",
@@ -34042,35 +34247,31 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.lamaisondesvinsduveron.com/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
  "http://www.vignobles-bulliat.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.les-bertrand.com/": {
-  "status": "ok",
-  "ord": 433
+ "http://www.lacaveduchataignier.fr": {
+  "status": "fel",
+  "fel": "TooManyRedirects"
  },
  "http://www.vignobles-fagot.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.serredesvignes.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
  "http://www.vignobles-mehaye.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.vignobles-guignard.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.rouge-bleu.com/vins/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vin-domainedelapunta.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vin-fuchs.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34078,18 +34279,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.pouilly-fume.com/": {
-  "status": "ok",
-  "ord": 196,
-  "provningssida": "https://www.pouilly-fume.com/la-tour/oenotourisme/",
-  "provning": "degustation",
-  "utdrag": "graphie immersive et pedagogique, sa cave aux aromes© et la degustation de sirops en fin de visite presentent de facon ludique et s"
- },
- "http://www.vin-de-bellet.com/cgi-bin/fogolar.cgi": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.vins-alsace-stoeffler.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vin-fuchs.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vins-pchevrier.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vins-jean-boesch.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34097,27 +34299,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chateaucastigno.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "http://www.vin-platz.com/": {
-  "status": "ok",
-  "ord": 506
- },
- "http://www.vincentdastree.com/": {
-  "status": "ok",
-  "ord": 267
- },
- "http://www.heywang-vins.fr/": {
-  "status": "ok",
-  "ord": 349,
-  "provning": "caveau",
-  "utdrag": "nous vous accueillons dans notre caveau : du lundi au vendredi : 10h-12h et 14h-19h le",
-  "provningssida": "https://www.heywang-vins.fr/oenotourisme/",
-  "bokning": "sur rdv"
- },
- "http://www.vins-jean-boesch.fr/": {
+ "http://www.vins-teissedre.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34125,35 +34307,7 @@
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "http://www.vins-pchevrier.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vins-teissedre.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.domaine-de-beaurepaire.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
  "http://www.vinsalsacealainklingenfus.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vins-fritsch.com/": {
-  "status": "ok",
-  "ord": 557
- },
- "http://www.vinscoeurdeloire.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vinsduparadis.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.viticulteur-martignebriand.fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34173,43 +34327,43 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://alexisdebenoist.fr/": {
+ "http://www.vignobles-guignard.com/": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "HTTP 404"
  },
  "https://belargus-fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.vinscharlesbaur.fr/": {
-  "status": "ok",
-  "ord": 471,
-  "provning": "caveau",
-  "utdrag": "nt a eguisheim | domaine familial | degustation possible au caveau"
- },
- "http://www.vins-geiger-koenig.com/": {
-  "status": "ok",
-  "ord": 612
- },
- "https://bersan.fr/": {
+ "http://www.vinsduparadis.com/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
- "http://www.vins-alsace-meyer.fr/": {
-  "status": "ok",
-  "ord": 659,
-  "provning": "caveau",
-  "utdrag": "pour venir faire une degustation et acheter des vins au caveau, merci de prendre de rendez-vous aupres de martine muller a"
+ "http://www.vinscoeurdeloire.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.viticulteur-martignebriand.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vin-de-bellet.com/cgi-bin/fogolar.cgi": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.christophe.patrice.fr/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  },
  "https://book.montpellier-tourisme.fr/fr/voir-faire/2673989/ch%C3%A2teau-capion-vins-et-d%C3%A9gustation-%C3%A0-laveugle/afficher-les-details?sorting=st%3Drnd%3Bso%3Da&search=e%3D99991231&filter=c%3D32329%2C34830%2C32326%2C32321%2C48846%2C34833": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.ferrussac.fr/#vente": {
+ "https://alexisdebenoist.fr/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 403"
  },
- "https://boutique-chateau-la-coste.com/": {
+ "https://bersan.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -34217,17 +34371,25 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://boutique.chablisienne.com/": {
+ "https://caveaudelaboussiniere.com/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
  "https://caveau.cru-regnie.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://caveaudelaboussiniere.com/": {
+ "https://boutique-chateau-la-coste.com/": {
+  "status": "ok",
+  "ord": 656,
+  "provning": "degustations",
+  "utdrag": "ive philosophie du domaine chai jean nouvel visites & degustations chateau la coste e",
+  "provningssida": "https://boutique-chateau-la-coste.com/fr/ateliers-oenologiques/",
+  "bokning": "reservation"
+ },
+ "https://boutique.chablisienne.com/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "SSLError"
  },
  "https://caveaudebacchusearl.site-solocal.com/": {
   "status": "fel",
@@ -34237,31 +34399,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://cavesetdomaines-saintremy.fr/": {
+ "https://chateau-consolant.fr/": {
   "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://cave-prevost.com/": {
-  "status": "ok",
-  "ord": 1140,
-  "provning": "caveau",
-  "utdrag": "ponible au printemps 2027. nous vous accueillons dans notre caveau de degustation du lundi au jeudi de 8h a 12h et de 14h a 18"
- },
- "http://www.myrtilles-cambo.com/": {
-  "status": "ok",
-  "ord": 311
+  "fel": "ConnectionError"
  },
  "https://champagnephilippemallet.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://champagne-massin.com/": {
-  "status": "ok",
-  "ord": 258
- },
- "https://chateau-consolant.fr/": {
+ "https://cavesetdomaines-saintremy.fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 403"
+ },
+ "https://chateaudebellevue.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://chateau-haut-beynat.com/": {
   "status": "fel",
@@ -34271,61 +34423,35 @@
   "status": "fel",
   "fel": "HTTP 401"
  },
- "http://www.vins-stoeffler.com/": {
-  "status": "ok",
-  "ord": 1145
- },
- "http://www.vinsalsace-lutz.fr/": {
-  "status": "ok",
-  "ord": 576,
-  "provning": "caveau",
-  "utdrag": "degustation nous vous accueillons au caveau pour une degustation gratuite, accueil de groupes possible.",
-  "bokning": "sur rendez-vous"
- },
- "http://www.vins-julg.fr/": {
-  "status": "ok",
-  "ord": 707
- },
  "https://bunan.com/contactez-nous/": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://www.ferrussac.fr/#vente": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://chateaudegaure.fr": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://chateaudebellevue.fr/": {
+ "https://domaine nicolai": {
   "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.vins-heyberger.fr/": {
-  "status": "ok",
-  "ord": 580,
-  "provning": "caveau",
-  "utdrag": "contact horaires caveau : du lundi au vendredi : 8h00-11h30 et 13h30-17h00",
-  "bokning": "sur rdv"
+  "fel": "InvalidURL"
  },
  "https://chateaufabrecordon.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://domaine nicolai": {
-  "status": "fel",
-  "fel": "InvalidURL"
- },
- "http://www.reynardiere.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://domaine-bisconte.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://champagne-hubert-thiebault.fr": {
-  "status": "fel",
-  "fel": "ConnectionError"
+ "https://cherbourg.cavavin.co": {
+  "status": "ok",
+  "ord": 871
  },
  "https://domaine-bousquet.business.site": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.rouge-bleu.com/vins/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -34333,49 +34459,53 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://chateaudubrel.wifeo.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://domaine-de-grand-homme.business.site/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
+ "https://domaine-bisconte.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://desertaux-ferrand.com/|": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://chateaudubrel.wifeo.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.domaine-de-beaurepaire.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://domaine-perrette.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://domaine-la-tuilerie-la-breille.fr/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://domaine-digioia-royer.fr/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://domaine-delmas.com": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://domaine.de.canimals.free.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://domaine-lacour.fr/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
  "https://domaine-carrette.fr/": {
   "status": "fel",
   "fel": "SSLError"
- },
- "https://champagnederouillat.fr/fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://domainedecampet-vin-floc-armagnac.over-blog.com": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://domaine-delmas.com": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://domaine-perrette.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://domaine-digioia-royer.fr/": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://chateaumagondeau.com/": {
-  "status": "ok",
-  "ord": 259
- },
- "https://domaine-la-tuilerie-la-breille.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://christophegaudron-vouvray.fr/": {
   "status": "fel",
@@ -34385,19 +34515,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://cognac-pasquet.com": {
-  "status": "ok",
-  "ord": 343
- },
- "https://domaineasclots.fr/": {
+ "https://domainedehuille.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://champagne-camille-marcel.fr/": {
-  "status": "ok",
-  "ord": 380
- },
- "https://domainedehuille.com/": {
+ "https://domaineasclots.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34409,27 +34531,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://chateaubellini.com/": {
-  "status": "ok",
-  "ord": 346,
-  "provning": "caveau",
-  "utdrag": "le caveau le plaisir, la detente et la decouverte"
- },
  "https://domainedesrouillats.com/": {
   "status": "fel",
   "fel": "HTTP 429"
- },
- "https://domainelabellehistoire.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://domaine.de.canimals.free.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://domainemasnuy.net/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://domaine.patrick.chez-alice.fr/": {
   "status": "fel",
@@ -34439,23 +34543,39 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
+ "https://domainedelabaniere.free.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://champagne-hubert-thiebault.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://domainemasnuy.net/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://domainelabellehistoire.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "https://domainedecause.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://domainespierretourre.fr/collections/scea-tourre-delmas": {
+ "https://domaine-hubert.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://domainenaudet.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://champagnederouillat.fr/fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "https://domainelesremparts.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://domaine-lacour.fr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://domainenaudet.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34467,13 +34587,17 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://domainedelabaniere.free.fr/": {
+ "https://domainespierretourre.fr/collections/scea-tourre-delmas": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://dominique-roger.fr": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://domainelesbruyeres.fr/": {
   "status": "fel",
   "fel": "SSLError"
- },
- "https://grandribe.com/fr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
  },
  "https://hhttps://domaine-la-charpenterie.fr": {
   "status": "fel",
@@ -34487,17 +34611,17 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://dominique-roger.fr": {
+ "https://grandribe.com/fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 403"
+ },
+ "https://domaine-st-antoine.com/vin/assortiment": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "https://la-mouleyre.tumblr.com/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "https://domainelesbruyeres.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://la-ronde-des-vins.business.site/": {
   "status": "fel",
@@ -34511,41 +34635,39 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://laroulerie.com/": {
-  "status": "fel",
-  "fel": "HTTP 520"
- },
  "https://lesamisduchaidebreteuil.e-monsite.com/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.epl.agropolis.fr/": {
+ "https://fougeraydebeauclair.com/": {
   "status": "fel",
-  "fel": "ConnectTimeout"
+  "fel": "HTTP 403"
  },
- "https://domaine-st-antoine.com/vin/assortiment": {
+ "https://laroulerie.com/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "HTTP 520"
  },
- "https://langlois-chateau.fr": {
-  "status": "fel",
-  "fel": "SSLError"
+ "https://gramat.cavavin.co": {
+  "status": "ok",
+  "ord": 594,
+  "provning": "degustations",
+  "utdrag": "r authentiques. profitez de nos nombreux services : soirees degustations, livraisons, bouteilles au frais et programme de fidelite."
  },
  "https://lesvigneronsdesaintjeandeserres.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://langlois-chateau.fr": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://domainedecampet-vin-floc-armagnac.over-blog.com": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
  "https://lesbergeriessarl.site-solocal.com/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "https://lescavesdescollines.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://fermedelafitte.com/": {
-  "status": "ok",
-  "ord": 370
  },
  "https://domainenais.fr/collections": {
   "status": "fel",
@@ -34559,6 +34681,18 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
+ "https://lescavesdescollines.fr/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://reignac.com/": {
+  "status": "fel",
+  "fel": "HTTP 429"
+ },
+ "https://sauvy.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "https://montpeyroux.org/": {
   "status": "fel",
   "fel": "HTTP 503"
@@ -34567,17 +34701,9 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://domaine-hubert.com/": {
+ "https://lespritdesvins.com/": {
   "status": "fel",
   "fel": "HTTP 503"
- },
- "https://sauvy.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://reignac.com/": {
-  "status": "fel",
-  "fel": "HTTP 429"
  },
  "https://valton-freres-vignoble.fr": {
   "status": "fel",
@@ -34587,37 +34713,29 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://vignoble-saint-roch.business.site/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "https://vigneronsprovenceverte.fr/": {
   "status": "fel",
   "fel": "HTTP 403"
- },
- "https://vignerons-roaix-seguret.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.grandsdevers.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
- },
- "https://luchey-halde.com/fr/chateau-pessac-leognan/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://iuvv.u-bourgogne.fr/domaine-de-luniversite.html": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://vignoblemulonniere.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://vignoble-saint-roch.business.site/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://vignoble-epiard.viti.pro/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "https://vignerons-roaix-seguret.fr/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://luchey-halde.com/fr/chateau-pessac-leognan/": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "https://wineofhearts.com/clos-centeilles-languedoc/": {
   "status": "fel",
@@ -34627,10 +34745,6 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "https://lespritdesvins.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://www.antoineetlaurentrobin.com/": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -34639,12 +34753,13 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.antoineetlaurarobin.com/": {
-  "status": "ok",
-  "ord": 521,
-  "provningssida": "https://www.antoineetlaurarobin.com/degustations",
-  "provning": "degustations",
-  "utdrag": "degustations le domaine nos vins degustations photos contact avis degust"
+ "https://iuvv.u-bourgogne.fr/domaine-de-luniversite.html": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.reynardiere.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.albert-sounit.fr/": {
   "status": "fel",
@@ -34654,21 +34769,17 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.bachey-legros.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.beaujolais-garlon.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.bachey-legros.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.balland-chapuis.com/": {
   "status": "fel",
   "fel": "HTTP 403"
- },
- "https://www.blanck.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
  },
  "https://vin-rousset.fr/": {
   "status": "fel",
@@ -34678,23 +34789,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://maylandie.fr/": {
-  "status": "ok",
-  "ord": 792
+ "https://www.blanck.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
  },
  "https://www.caveaudumuscadet.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.bouhelier.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.lespiochs.fr": {
+ "http://www.epl.agropolis.fr/": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "https://www.cellierdupic.fr": {
+ "https://www.bouhelier.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -34702,23 +34809,31 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.bailly-lapierre.fr/|": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.cellierdeschartreux.fr/fr/cellier-des-chartreux": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.chambres-hotes.fr/chambres-hotes_chambres-d-hotes-francois-bleger_saint-hippolyte_h5911_de.htm": {
+ "https://www.cellierdupic.fr": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "SSLError"
  },
  "https://www.chablis-michaut.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.chambres-hotes.fr/chambres-hotes_chambres-d-hotes-francois-bleger_saint-hippolyte_h5911_de.htm": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.bailly-lapierre.fr/|": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "https://www.chablis-geoffroy.com/|": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.chablis.fr/visitez/les-maisons-et-domaines/les-maisons-et-domaines/domaine-des-geneves-fleys-89800,1264,6946.html?&args": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -34726,9 +34841,9 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.chablis.fr/visitez/les-maisons-et-domaines/les-maisons-et-domaines/domaine-des-geneves-fleys-89800,1264,6946.html?&args": {
+ "http://www.grandsdevers.com/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectTimeout"
  },
  "https://www.chapon-fin.com/fr/node/278": {
   "status": "fel",
@@ -34738,41 +34853,40 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.chastel-sauzet.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.chateau-pontet-bel-air.com/": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "https://www.chateau-realdor.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.champagnelemesnil.com/fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.cantemerle.com/fr": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.chateau-saint-hilaire.fr/": {
+ "https://www.chateau-realdor.fr/": {
   "status": "fel",
-  "fel": "HTTP 503"
+  "fel": "ConnectionError"
+ },
+ "https://www.chastel-sauzet.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.chateau-vieuxparc.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.tourisme-aquitaine.fr/noesit/!/fr/fr-sites-de-degustations/gironde/bassens/fiche/chateau-muscadet-14136/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
+ "https://www.chateau-lebouis.com/": {
+  "status": "ok",
+  "ord": 1500,
+  "provning": "caveau",
+  "utdrag": "aller au contenu sejourner œnotourisme caveau de degustation ateliers d’assemblage decouvrez votre style",
+  "provningssida": "https://www.chateau-lebouis.com/oenotourisme/"
  },
  "https://www.chateauclarens.com/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "https://www.chateau-saint-hilaire.fr/": {
+  "status": "fel",
+  "fel": "HTTP 503"
  },
  "https://www.chateaudecouffoulens.com/": {
   "status": "fel",
@@ -34782,37 +34896,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.chateaubastorlamontagne.fr/": {
+ "https://www.champagnelemesnil.com/fr/": {
   "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://www.chateaudemillet.com": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://prieuredeviverie.fr/site-oenotouristique/": {
-  "status": "ok",
-  "ord": 240,
-  "provning": "caveau",
-  "utdrag": " prieuredeviverie@orange.fr  caveau de degustation de 9 h 00 a 11 h 30 et de 13 h 30 a 17 h",
-  "provningssida": "https://prieuredeviverie.fr/reservation-2-2/",
-  "bokning": "sur rendez-vous"
+  "fel": "HTTP 404"
  },
  "https://www.chateauducarruge.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.chateau-tayac.fr/": {
-  "status": "ok",
-  "ord": 591
- },
- "https://www.champagnedecazanove.com/fr/index.php": {
+ "https://www.chateaudemillet.com": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "HTTP 503"
  },
- "https://www.chateau-renon.fr": {
+ "https://www.chateaubastorlamontagne.fr/": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "HTTP 503"
  },
  "https://www.chateaugaby.fr/fr/accueil": {
   "status": "fel",
@@ -34830,41 +34928,37 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.chateaulesbouysses.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.chateaulemaineperin.fr/": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "http://www.lespiochs.fr": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
  },
  "https://www.clos-laplume.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.chateauducros.com/": {
-  "status": "ok",
-  "ord": 155,
-  "provning": "oenotourisme",
-  "utdrag": "vin de loupiac oenotourisme bordeaux - chateau du cros",
-  "provningssida": "https://www.chateauducros.com/oenotourisme/",
-  "bokning": "reserver"
- },
- "https://www.de-mour.com/fr/chateau-haut-breton-larigaudiere.aspx": {
+ "https://www.chateaulesbouysses.com/": {
   "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.dallaines.com/": {
-  "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
  "https://www.domaine-benguerats.com/fr": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.chateau-lastours.fr/": {
-  "status": "ok",
-  "ord": 16
+ "https://www.dallaines.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.chateau-renon.fr": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.de-mour.com/fr/chateau-haut-breton-larigaudiere.aspx": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.domaine-belland-roger.fr/": {
   "status": "fel",
@@ -34874,37 +34968,33 @@
   "status": "fel",
   "fel": "SSLError"
  },
+ "https://www.domaine-cauvard.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.domaine-bonzoms.fr/wp-content/uploads/2025/01/bon_de_commande_particuliers_livraison_transporteur_2025.pdf": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.domaine-cauvard.fr/": {
+ "https://www.champagnedecazanove.com/fr/index.php": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
  },
  "https://www.domaine-challias.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.chateau-maison-castela.fr/": {
+ "https://www.domaine-chamilly.com/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 500"
  },
  "https://www.domaine-chicotot.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.chateaudelahautecassagne.fr": {
-  "status": "ok",
-  "ord": 286
- },
- "https://www.domaine-cordonnier.com/": {
+ "http://www.tourisme-aquitaine.fr/noesit/!/fr/fr-sites-de-degustations/gironde/bassens/fiche/chateau-muscadet-14136/": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.domaine-clavelin.com/": {
-  "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectTimeout"
  },
  "https://www.domaine-cruchandeau.com": {
   "status": "fel",
@@ -34914,7 +35004,19 @@
   "status": "fel",
   "fel": "SSLError"
  },
+ "https://www.domaine-clavelin.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domaine-de-la-caillabere.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "https://www.domaine-de-cantarelle.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domaine-cordonnier.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34922,7 +35024,7 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.domaine-de-la-caillabere.com/": {
+ "https://domaine-plateau-du-cascal-vins-natures.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -34934,11 +35036,11 @@
   "status": "fel",
   "fel": "HTTP 500"
  },
- "https://www.domaine-de-calet.fr/": {
+ "https://www.domaine-denizot.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.domaine-denizot.com/": {
+ "https://www.domaine-de-calet.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -34946,106 +35048,83 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domaine-fondcroze.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.domaine-faury.fr": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.domaine-joncy.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domaine-hautmarin.com/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "https://www.culturemarine.fr/": {
-  "status": "ok",
-  "ord": 892,
-  "provningssida": "https://culturemarine.fr/restaurant-degustation-fruits-de-mer-vendres/",
-  "provning": "degustation",
-  "utdrag": "degustation de fruits de mer et poissons a vendres"
- },
- "https://domaine-plateau-du-cascal-vins-natures.com": {
+ "https://www.domaine-fondcroze.com": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "https://www.domaine-le-bercail.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.domaine-des-tournels.com/fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.domaine-maubernard.com/": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "https://www.domaine-ognoas.com/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
+ "https://www.domaine-hautmarin.com/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "https://www.domaine-le-bercail.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.domaine-pignier.com": {
   "status": "fel",
   "fel": "HTTP 403"
+ },
+ "https://www.domaine-faury.fr": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.domaine-toussaint.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domaine-patience.com": {
+ "https://www.domaine-des-tournels.com/fr/": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
  },
  "https://www.domainearpaillan.com/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
+ "https://www.domaine-patience.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domaine-maubernard.com/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "https://www.domaine-petitot.com/": {
   "status": "fel",
   "fel": "HTTP 500"
- },
- "https://www.domaine-vaquer.com/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.domainebuissonnade.wixsite.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.domaine-valcolombe.com": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.domainedelantenet.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domaine-rigot.fr/": {
+ "https://www.domaine-vaquer.com/": {
   "status": "fel",
   "fel": "SSLError"
- },
- "https://www.domainebersan.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.domainedorianevidal.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.domainedubasqueyssac.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.domainebillonchristophe.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domainedemarie.com/": {
+ "https://www.domainebersan.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domainedubasqueyssac.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domainedorianevidal.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -35053,12 +35132,17 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "https://www.domaine-ponroy.com/": {
-  "status": "ok",
-  "ord": 1023,
-  "provning": "degustation",
-  "utdrag": "toute la france vente au chai de reuilly degustation sur rendez-vous, degustation de vin blanc de reui",
-  "bokning": "sur rendez-vous"
+ "https://www.domaine-rigot.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domainedemonterrain.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domainedemarie.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.domainedunoble.com": {
   "status": "fel",
@@ -35068,15 +35152,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domainedemonterrain.com/": {
+ "https://www.domaine-valcolombe.com": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 403"
  },
  "https://www.domainegilphine.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domaineellevin.com/": {
+ "https://www.domainejouanin.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -35084,33 +35168,41 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.domainelaconsonniere.fr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.domainejouanin.fr/": {
+ "https://www.domaineellevin.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domainedumasneuf.com/": {
+ "https://www.domainelaconsonniere.fr/": {
   "status": "fel",
-  "fel": "HTTP 503"
+  "fel": "HTTP 403"
  },
  "https://www.domainefionaleroy.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.domainemylenebru.fr/": {
+ "https://www.domainedumasneuf.com/": {
   "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.domainemichelclesse.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 503"
  },
  "https://www.domainepejusclat.com/": {
   "status": "fel",
   "fel": "HTTP 404"
+ },
+ "https://www.domainemylenebru.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domainefichet.fr/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "https://www.domainemicheldelorme.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.domainemichelclesse.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.domainelaurentjeanniard.fr/": {
   "status": "fel",
@@ -35120,19 +35212,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domainefichet.fr/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "https://www.domaineremy.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "https://www.domaineverenawyss.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.domainemicheldelorme.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -35140,15 +35220,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.domaineremy.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "https://www.edre.fr/#": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.domainesophiejoigneaux.sitew.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.domainereverchonvinjura.com": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -35156,7 +35232,11 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.famille-jouffreau.com/": {
+ "https://www.domainereverchonvinjura.com": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domainesophiejoigneaux.sitew.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -35164,15 +35244,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domaine-chamilly.com/": {
+ "https://dulac-seraphon.fr/": {
   "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.fouassier.fr/": {
-  "status": "ok",
-  "ord": 1251,
-  "provning": "caveau",
-  "utdrag": "nos vins en participant a une degustation au sein de notre caveau. savourez nos vins d’exception de terre"
+  "fel": "ConnectionError"
  },
  "https://www.jeannin-naltet.fr/": {
   "status": "fel",
@@ -35182,21 +35256,21 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
+ "https://gadet-terrefort.com/": {
+  "status": "fel",
+  "fel": "ConnectTimeout"
+ },
+ "https://www.famille-jouffreau.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.lacavedubroc.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://dulac-seraphon.fr/": {
+ "https://www.fruits-du-barry.fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://fougeraydebeauclair.com/": {
-  "status": "fel",
-  "fel": "ReadTimeout"
- },
- "https://gadet-terrefort.com/": {
-  "status": "fel",
-  "fel": "ConnectTimeout"
+  "fel": "SSLError"
  },
  "https://www.balaussan.fr/": {
   "status": "fel",
@@ -35206,19 +35280,7 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.lamypillot.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.domainehuguenot.com/ElementsRubrique.aspx?SITE=SHUGUEN&RUB=1038&MP_SS_RUB=ELEM&MP_ELT=FICHE&PAGE=1&Lang=FR": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.langlois-chateau.fr/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.fruits-du-barry.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -35230,53 +35292,53 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.lavauguyot.com": {
+ "https://www.lamypillot.fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "SSLError"
  },
  "https://www.lacvi.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.lechateaubaret.com/fr/contactchateau-baret": {
-  "status": "ok",
-  "ord": 347
- },
- "https://www.lavrilleetlepapillon.fr/": {
+ "https://www.lavauguyot.com": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
  "https://magalanne.com/": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "https://www.leguishu.fr/": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
  "https://mas-rous.com/": {
   "status": "fel",
   "fel": "ConnectTimeout"
+ },
+ "https://www.lavrilleetlepapillon.fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.leguishu.fr/": {
+  "status": "fel",
+  "fel": "HTTP 503"
  },
  "https://www.les.petioles.chablis.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.leniddestourterelles.fr/": {
-  "status": "ok",
-  "ord": 443
+ "https://www.lesgrandscrays.fr/": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.lesgrappes.com/vignerons/u/antoine-et-vincent-dupuy": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "https://www.lesvignoblesdelorgues.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.lesgrandscrays.fr/": {
+ "https://www.lesgrandscrusblancs.com/": {
   "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.lesvinslafon.fr": {
-  "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "SSLError"
  },
  "https://www.les-carmes-haut-brion.com/": {
   "status": "fel",
@@ -35286,17 +35348,17 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.lesgrandscrusblancs.com/": {
+ "https://www.lesvinslafon.fr": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 403"
  },
  "https://www.maisonpascalrobin.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.lesgrappes.com/vignerons/u/antoine-et-vincent-dupuy": {
+ "https://vilavoltaire.lesgrappes.com/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectTimeout"
  },
  "https://www.lesvignoblesgueissard.com/": {
   "status": "fel",
@@ -35306,44 +35368,31 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.lavillaudiere18.fr/": {
-  "status": "ok",
-  "ord": 2124,
-  "provning": "caveau",
-  "utdrag": "avis actualites contact caveau sancerre 513 avenue de verdun 18300 sancerre 02 4",
-  "provningssida": "https://www.lavillaudiere18.fr/visite.html",
-  "pris": "le cher (18) visite decouverte tarif : 18 € / personne et gratu",
-  "bokning": "sur rdv"
+ "https://www.lesmaitresvignerons.com/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.maisonpascalclement.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.lesmaitresvignerons.com/": {
+ "https://www.les-crus-faugeres.fr/": {
   "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.mauriet.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 500"
  },
  "https://www.michelmoreau.org/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "https://www.les-crus-faugeres.fr/": {
+ "https://www.mauriet.fr/": {
   "status": "fel",
-  "fel": "HTTP 500"
+  "fel": "ConnectionError"
  },
  "https://www.marcolivierbertrand.fr/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.mas-mouries.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.manoirducapucin.com/boutique/": {
+ "https://www.domainehuguenot.com/ElementsRubrique.aspx?SITE=SHUGUEN&RUB=1038&MP_SS_RUB=ELEM&MP_ELT=FICHE&PAGE=1&Lang=FR": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -35351,32 +35400,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.marcy-sur-anse.com/wp/index.php/viticulture/domaine-des-forets/": {
+ "https://www.manoirducapucin.com/boutique/": {
   "status": "fel",
-  "fel": "HTTP 500"
- },
- "https://www.moulin-de-corneil.com/": {
-  "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
  },
  "https://www.perrousset.fr/": {
   "status": "fel",
   "fel": "HTTP 429"
  },
- "https://vilavoltaire.lesgrappes.com/": {
+ "https://www.moulin-de-corneil.com/": {
   "status": "fel",
-  "fel": "ConnectTimeout"
+  "fel": "SSLError"
  },
- "https://www.pech-revel.com/new/index.php": {
+ "https://www.marcy-sur-anse.com/wp/index.php/viticulture/domaine-des-forets/": {
   "status": "fel",
   "fel": "HTTP 500"
- },
- "https://www.nicolas-gaudry.fr/": {
-  "status": "ok",
-  "ord": 612,
-  "provning": "degustation sur",
-  "utdrag": "vente directe aux particuliers visite & degustation sur rendez-vous presentation en francais et anglais",
-  "bokning": "sur rendez-vous"
  },
  "https://www.pourdebon.com/domaine-les-conques-souliere-s789": {
   "status": "fel",
@@ -35386,11 +35424,27 @@
   "status": "fel",
   "fel": "SSLError"
  },
+ "https://www.chateau-maison-castela.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "https://www.restaurant-le-lagon-bleu-latilly.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.pech-revel.com/new/index.php": {
+  "status": "fel",
+  "fel": "HTTP 500"
+ },
+ "https://www.pouillyfuisse-delorme.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.pouyaudeboisset.fr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.sancerre-patrick-dezat.fr/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -35398,11 +35452,19 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.pouillyfuisse-delorme.com/": {
+ "https://www.scarmandre.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.rousseau-freres.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.rousseau-freres.com/": {
+ "https://www.soufrandise.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.sainson-rossignol.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
@@ -35410,43 +35472,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.sancerre-patrick-dezat.fr/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.sainson-rossignol.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.scarmandre.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.soufrandise.com/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.nouslesvigneronsdebuzet.fr/": {
-  "status": "ok",
-  "ord": 556,
-  "provning": "oenotourisme",
-  "utdrag": "oenotourisme",
-  "provningssida": "https://www.nouslesvigneronsdebuzet.fr/boutique/?q=Cat%C3%A9gories-Oenotourisme"
- },
  "https://www.sarry.org": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "https://www.sarltreuillet.fr/": {
-  "status": "ok",
-  "ord": 1176,
-  "provning": "visite et degustation",
-  "utdrag": "ier de vigneron. contactez-nous visite et degustation de vins au domaine le domaine treuillet vous accu",
-  "bokning": "reservation"
- },
- "https://www.harmand-geoffroy.com/": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
  },
  "https://www.serrals.com": {
   "status": "fel",
@@ -35456,9 +35484,17 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.terrasafran.com/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
  "https://www.vente-de-vin-64.com/": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "https://www.thibaultligerbelair.com/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.vergersbonpas.com/": {
   "status": "fel",
@@ -35468,23 +35504,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "https://www.mip-provence.com/fr": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "https://www.vignerons-des-cruzieres.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.thibaultligerbelair.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://www.terrasafran.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.taittinger.com/visites": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.mip-provence.com/fr": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -35496,11 +35524,11 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.vin-domaine-lansac-tarascon.fr/": {
+ "https://www.vinbio19.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.vinbio19.fr/": {
+ "https://www.vin-domaine-lansac-tarascon.fr/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -35508,50 +35536,47 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.vignobles-thevenet.com/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://www.routedesvinsdeprovence.com/domaines/domaine-des-aumedes/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.vins-breban.com/": {
+ "https://www.pierrebrisset.com/boncommande/": {
   "status": "fel",
-  "fel": "HTTP 403"
+  "fel": "HTTP 404"
  },
  "https://www.vincent-royet.com/": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "https://www.vins-et-tartines.com/fr/": {
+ "https://www.vignobles-thevenet.com/": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.routedesvinsdeprovence.com/domaines/la-guilde-des-vignerons": {
-  "status": "ok",
-  "ord": 429,
-  "provningssida": "https://www.routedesvinsdusud.com/s-initier-a-la-degustation-et-savourer/",
-  "provning": "degustation",
-  "utdrag": "accueil s’initier a la degustation et savourer s’initier a la degustation et sav"
+ "https://www.vins-breban.com/": {
+  "status": "fel",
+  "fel": "HTTP 403"
  },
  "https://www.vincentdampt.com/": {
   "status": "fel",
   "fel": "SSLError"
+ },
+ "https://www.vins-et-tartines.com/fr/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://www.domaine-chantelle.fr/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vins-gerbet.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "https://www.vins-vacy.com/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
  "https://www.vinschateaubelvize.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.pierrebrisset.com/boncommande/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.vins-gerbet.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -35562,10 +35587,6 @@
  "https://www.vinslapalus.com/": {
   "status": "fel",
   "fel": "HTTP 403"
- },
- "https://www.domaine-chantelle.fr/": {
-  "status": "fel",
-  "fel": "ConnectionError"
  },
  "https://www.closdelelu.com/": {
   "status": "fel",
@@ -35579,9 +35600,9 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.vins-du-beaujolais.com/domaine/domaine-ouilly/": {
+ "https://www.mas-conscience.com/": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ReadTimeout"
  },
  "https://www.epl.nimes.educagri.fr/le-domaine/": {
   "status": "fel",
@@ -35591,13 +35612,21 @@
   "status": "fel",
   "fel": "ConnectTimeout"
  },
+ "https://www.harmand-geoffroy.com/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.vins-du-beaujolais.com/domaine/domaine-ouilly/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "https://www.la-cave-du-vigneron-toulon.fr/": {
   "status": "fel",
   "fel": "ConnectTimeout"
  },
- "https://www.mas-conscience.com/": {
+ "https://www.mas-mouries.com/": {
   "status": "fel",
-  "fel": "ReadTimeout"
+  "fel": "ConnectTimeout"
  },
  "https://www.tursan.fr/store/messange": {
   "status": "fel",

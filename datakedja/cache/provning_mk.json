@@ -72,7 +72,7 @@
   "fel": "SSLError"
  },
  "https://www.stobiwinery.mk": {
-  "status": "fel",
-  "fel": "SSLError"
+  "status": "ok",
+  "ord": 446
  }
 }

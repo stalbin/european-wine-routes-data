@@ -517,11 +517,15 @@
   "status": "ok",
   "ord": 322
  },
- "http://http//:www.terresduval.be": {
+ "http://www.schorpion.com": {
+  "status": "ok",
+  "ord": 116
+ },
+ "http://%20https://www.sarments.be/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://%20https://www.sarments.be/": {
+ "http://http//:www.terresduval.be": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -529,11 +533,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://ww.cuveedesboscailles.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.closdupontois.be": {
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.covae.be": {
+ "https://www.domainedebiamont.be/": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://domainedelabouhouille.be": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -541,11 +553,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.closdargenteuil.be": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://domainedelabouhouille.be": {
+ "http://www.covae.be": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -553,11 +561,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.domainedebiamont.be/": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://ww.cuveedesboscailles.com": {
+ "https://www.closdargenteuil.be": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -565,25 +569,21 @@
   "status": "fel",
   "fel": "HTTP 503"
  },
- "https://www.domainedemellemont.be": {
+ "https://www.vignobledestempliers.be/vignobledestempliers.be": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "HTTP 404"
  },
  "https://www.koudekot.be": {
   "status": "fel",
   "fel": "SSLError"
  },
- "https://www.vignobledestempliers.be/vignobledestempliers.be": {
+ "https://www.domainedemellemont.be": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "SSLError"
  },
  "http://www.leclosdugermi.be": {
   "status": "fel",
   "fel": "SSLError"
- },
- "http://www.schorpion.com": {
-  "status": "ok",
-  "ord": 116
  },
  "http://vivardent.be/vitioenotech/": {
   "status": "fel",

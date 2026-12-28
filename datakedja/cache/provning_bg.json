@@ -132,7 +132,11 @@
   "provning": "wine tasting",
   "utdrag": "wine tasting - daniels plain"
  },
- "http://www.dosalamos.net/index.php": {
+ "https://www.borovitzawinery.com/": {
+  "status": "ok",
+  "ord": 335
+ },
+ "https://villavranya.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -140,7 +144,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://villavranya.com/": {
+ "http://www.dosalamos.net/index.php": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -155,9 +159,5 @@
  "https://www.orbelus.bg/en/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "https://www.borovitzawinery.com/": {
-  "status": "ok",
-  "ord": 335
  }
 }

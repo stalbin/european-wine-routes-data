@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:01:57Z",
-    "timestamp_areas_base": "2026-12-24T00:56:35Z",
+    "timestamp_osm_base": "2026-12-28T09:49:04Z",
+    "timestamp_areas_base": "2026-12-28T06:09:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -5513,7 +5513,6 @@
     "addr:housenumber": "16",
     "addr:postcode": "3550",
     "addr:street": "Schloss Straße",
-    "craft": "winery",
     "name": "Weingut Schloss Gobelsburg",
     "phone": "+43 2734 2422",
     "shop": "wine",
@@ -7260,15 +7259,22 @@
   "lat": 48.4736329,
   "lon": 15.7356478,
   "tags": {
+    "addr:city": "Straß im Straßertale",
+    "addr:country": "AT",
     "addr:housenumber": "16",
-    "addr:place": "Strass",
     "addr:postcode": "3491",
     "addr:street": "Marktplatz",
+    "at_bev:addr_date": "2021-10-01",
     "craft": "winery",
+    "heritage": "2",
+    "heritage:operator": "bda",
     "name": "Weingut Huber",
+    "old_name": "Springermühle",
     "operator": "Armin Huber",
     "phone": "+4327352303",
-    "website": "https://www.huberwein.at/"
+    "ref:at:bda": "46692",
+    "website": "https://www.huberwein.at/",
+    "wikidata": "Q38015428"
   }
 },
 {
@@ -11946,6 +11952,30 @@
 },
 {
   "type": "way",
+  "id": 499336720,
+  "center": {
+    "lat": 48.5131025,
+    "lon": 15.6260888
+  },
+  "tags": {
+    "addr:city": "Schiltern",
+    "addr:country": "AT",
+    "addr:housenumber": "22",
+    "addr:postcode": "3553",
+    "addr:street": "Kellergasse",
+    "amenity": "restaurant",
+    "at_bev:addr_date": "2020-04-01",
+    "building": "yes",
+    "craft": "winery",
+    "cuisine": "heuriger",
+    "email": "steinschaden-stifter@gmx.at",
+    "name": "Weinbau und Heurigenlokal Steinschaden-Stifter",
+    "phone": "+43 664 3819033",
+    "website": "https://www.steinschaden-stifter.at/"
+  }
+},
+{
+  "type": "way",
   "id": 500628922,
   "center": {
     "lat": 47.9035852,
@@ -12026,28 +12056,6 @@
     "check_date": "2026-03-29",
     "craft": "winery",
     "name": "Weingut WERNER ACHS"
-  }
-},
-{
-  "type": "way",
-  "id": 517069648,
-  "center": {
-    "lat": 48.5132094,
-    "lon": 15.6262339
-  },
-  "tags": {
-    "addr:city": "Schiltern",
-    "addr:country": "AT",
-    "addr:housenumber": "4",
-    "addr:postcode": "3553",
-    "addr:street": "Kellergasse",
-    "building": "yes",
-    "craft": "winery",
-    "email": "steinschaden-stifter@gmx.at",
-    "name": "Weinbau und Heurigenlokal Steinschaden-Stifter",
-    "opening_hours": "Sep 8-Sep 17,Nov 3-Nov 13 Fr,Sa 17:00+, Su 16:00+",
-    "phone": "+43 664 3819033",
-    "website": "https://www.steinschaden-stifter.at/"
   }
 },
 {
@@ -13669,6 +13677,19 @@
   "tags": {
     "building": "yes",
     "craft": "winery"
+  }
+},
+{
+  "type": "way",
+  "id": 1597867021,
+  "center": {
+    "lat": 48.4619459,
+    "lon": 15.6952983
+  },
+  "tags": {
+    "craft": "winery",
+    "landuse": "industrial",
+    "name": "Weingut Schloss Gobelsburg"
   }
 },
 {

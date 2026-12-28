@@ -227,10 +227,6 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.legill.lu": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
  "https://www.bernard-massard.lu": {
   "status": "fel",
   "fel": "HTTP 403"
@@ -238,5 +234,9 @@
  "https://www.bernard-massard.lu/": {
   "status": "fel",
   "fel": "HTTP 403"
+ },
+ "http://www.legill.lu": {
+  "status": "ok",
+  "ord": 275
  }
 }

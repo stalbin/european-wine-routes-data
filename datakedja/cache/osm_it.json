@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:22:09Z",
-    "timestamp_areas_base": "2026-12-24T06:28:28Z",
+    "timestamp_osm_base": "2026-12-28T09:57:20Z",
+    "timestamp_areas_base": "2026-12-28T09:38:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -8193,15 +8193,6 @@
 },
 {
   "type": "node",
-  "id": 10106741370,
-  "lat": 40.3989092,
-  "lon": 17.6363802,
-  "tags": {
-    "craft": "winery"
-  }
-},
-{
-  "type": "node",
   "id": 10140018017,
   "lat": 43.6293496,
   "lon": 11.2277286,
@@ -9770,26 +9761,6 @@
     "craft": "winery",
     "name": "Cantina Sociale La Vite",
     "website": "https://www.cantinelavite.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 11750739404,
-  "lat": 44.6821682,
-  "lon": 7.8937771,
-  "tags": {
-    "addr:city": "Bra",
-    "addr:housenumber": "13",
-    "addr:postcode": "12042",
-    "addr:street": "Piazza Vittorio Emanuele II",
-    "check_date": "2026-05-11",
-    "contact:phone": "+39 0172 458418",
-    "craft": "winery",
-    "level": "-1",
-    "name": "Banca del Vino",
-    "opening_hours": "Mo-Sa 10:00-19:00",
-    "website": "https://bancadelvino.it",
-    "wheelchair": "yes"
   }
 },
 {
@@ -15692,6 +15663,16 @@
   }
 },
 {
+  "type": "node",
+  "id": 14520982407,
+  "lat": 45.5701393,
+  "lon": 12.1121747,
+  "tags": {
+    "craft": "winery",
+    "name": "La cantina da Michele"
+  }
+},
+{
   "type": "way",
   "id": 30691638,
   "center": {
@@ -21013,6 +20994,20 @@
     "craft": "winery",
     "name": "Tenuta Migliavacca",
     "operator": "Francesco Brezza"
+  }
+},
+{
+  "type": "way",
+  "id": 581330423,
+  "center": {
+    "lat": 40.6660847,
+    "lon": 8.3207166
+  },
+  "tags": {
+    "craft": "winery",
+    "drink:wine": "yes",
+    "name": "Tenute Delogu",
+    "shop": "wine"
   }
 },
 {

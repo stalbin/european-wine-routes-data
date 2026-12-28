@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:20:05Z",
-    "timestamp_areas_base": "2026-12-24T06:34:49Z",
+    "timestamp_osm_base": "2026-12-28T09:56:16Z",
+    "timestamp_areas_base": "2026-12-28T06:09:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2233,19 +2233,6 @@
   "tags": {
     "amenity": "pub",
     "name": "Fekete pince",
-    "tourism": "wine_cellar"
-  }
-},
-{
-  "type": "node",
-  "id": 5924566625,
-  "lat": 47.1396579,
-  "lon": 17.3806259,
-  "tags": {
-    "amenity": "pub",
-    "check_date": "2025-02-07",
-    "contact:phone": "+36 20 479 7675",
-    "name": "Varsádi Borászat",
     "tourism": "wine_cellar"
   }
 },
@@ -4612,7 +4599,8 @@
     "contact:email": "haibachpince@gmail.com",
     "contact:phone": "+36 30 250 0958",
     "contact:website": "https://haibachpince.hu/",
-    "craft": "winery"
+    "craft": "winery",
+    "start_date": "1991"
   }
 },
 {

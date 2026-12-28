@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-24T08:14:01Z",
-    "timestamp_areas_base": "2026-12-24T06:28:28Z",
+    "timestamp_osm_base": "2026-12-28T09:54:08Z",
+    "timestamp_areas_base": "2026-12-28T06:09:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1718,8 +1718,8 @@
 {
   "type": "node",
   "id": 6314867631,
-  "lat": 43.2796597,
-  "lon": -8.2097491,
+  "lat": 43.2796555,
+  "lon": -8.2097204,
   "tags": {
     "craft": "winery",
     "name": "Viñoteca Versalles"
@@ -8315,6 +8315,7 @@
     "addr:postcode": "11500",
     "addr:street": "Calle Los Moros",
     "building": "warehouse",
+    "check_date": "2026-12-26",
     "craft": "winery",
     "email": "visitas.bodegas@osborne.es",
     "name": "Bodegas Osborne",

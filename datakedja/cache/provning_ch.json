@@ -7542,15 +7542,33 @@
   "status": "ok",
   "ord": 169
  },
+ "http://www.brocardvins.ch": {
+  "status": "ok",
+  "ord": 236
+ },
+ "http://www.ville-fribourg.ch": {
+  "status": "ok",
+  "ord": 970
+ },
+ "https://bolle.ch/collections/domaines-chateaux-domaine-du-plessis": {
+  "status": "ok",
+  "ord": 899
+ },
+ "https://www.angelrath.ch": {
+  "status": "ok",
+  "ord": 606
+ },
+ "https://www.petite-arvine.com": {
+  "status": "ok",
+  "ord": 481,
+  "provning": "degustation",
+  "utdrag": "decouvrez le film de nos vendanges 2017 ! degustation un grand merci pour cette magnifique edition de"
+ },
+ "https://www.tsallin.ch/": {
+  "status": "ok",
+  "ord": 110
+ },
  "http://ortellimauro.com": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bovard-vin.ch/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.bazzocco-weine.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7558,11 +7576,19 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cantinadelportico.com": {
+ "http://www.bazzocco-weine.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://cavedebretton.ch/index.php?lang=fr": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.abc-vinsguillard.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.antoineroduitvins.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7574,15 +7600,23 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.antoineroduitvins.ch": {
+ "http://www.bovard-vin.ch/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://cavedebretton.ch/index.php?lang=fr": {
+ "http://www.cantinadelportico.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.cantina-manidifata.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cave-bbn.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.cantinacarra.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7598,11 +7632,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.aucret.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cantinacarra.ch": {
+ "http://www.cave-la-bachole.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7614,11 +7644,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavedelacapite.com": {
+ "http://www.aucret.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cave-la-bachole.ch": {
+ "http://www.cavedelacapite.com": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7626,23 +7656,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cave-bbn.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.cavedanielnanchen.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.caveducourset.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://premenconne.ch/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "http://www.cavedupoteu.ch": {
+ "http://www.caveburgat.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7650,11 +7664,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.caveburgat.ch": {
+ "http://www.cavedesbains.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavedesbains.ch": {
+ "http://www.cavedanielnanchen.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7662,11 +7676,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavelagrotte.ch": {
+ "http://premenconne.ch/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.caveducourset.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavelescala.ch": {
+ "http://www.cavedupoteu.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7674,15 +7692,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chappuis-fils-vins.com": {
+ "http://www.cavelamarive.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavemontparnasse.ch": {
+ "http://www.cavelagrotte.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavelescolantzes.ch": {
+ "http://www.cave.pully.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7690,11 +7708,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cavelamarive.ch": {
+ "http://www.cavelescala.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chaellerboge.ch": {
+ "http://www.cavelescolantzes.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7702,7 +7720,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.christinat-vin.ch/": {
+ "http://www.cavemontparnasse.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chappuis-fils-vins.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.chaellerboge.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7710,7 +7736,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.culturaz.ch": {
+ "http://www.christinat-vin.ch/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7718,7 +7744,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.cave.pully.ch": {
+ "http://www.culturaz.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7734,10 +7760,6 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domainedelatour.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.domainegirardet.ch": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -7746,25 +7768,25 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.domainedelatour.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.favez-vins.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.cave-st-michel.ch": {
   "status": "fel",
   "fel": "HTTP 503"
  },
- "http://www.favez-vins.com": {
+ "http://www.escalierdeladame.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.ferme-des-grands-bois.ch": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "http://www.escalierdeladame.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.brocardvins.ch": {
-  "status": "ok",
-  "ord": 236
  },
  "http://www.floresie.ch": {
   "status": "fel",
@@ -7782,13 +7804,13 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.chezsimon.ch": {
+ "http://www.daescher-wein.ch": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "HTTP 503"
  },
- "http://www.crettenand.com": {
+ "http://www.fischbacher-weine.ch": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 503"
  },
  "http://www.haefliger-weine.ch": {
   "status": "fel",
@@ -7798,23 +7820,19 @@
   "status": "fel",
   "fel": "HTTP 403"
  },
- "http://www.daescher-wein.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.fischbacher-weine.ch": {
-  "status": "fel",
-  "fel": "HTTP 503"
- },
- "http://www.huberberlger.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.hostettlervini.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.kaempfer-weine.ch": {
+ "http://www.chezsimon.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "http://www.crettenand.com": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.huberberlger.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7822,7 +7840,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.grafeguet.com": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "http://www.juilland-vins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.kaempfer-weine.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7838,10 +7864,6 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.grafeguet.com": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.landsknechtweine.ch": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -7850,11 +7872,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.lesmarchandes.ch": {
+ "http://www.lechenevier.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.lechenevier.ch": {
+ "http://www.lesmarchandes.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7862,19 +7884,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.caves-du-chateau-sa.ch": {
+ "http://www.domainechappuis.ch/fr/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 404"
  },
- "http://www.cantina-ghidossi.ch": {
+ "http://www.mezzana.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.mhduboux.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.mezzana.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7886,9 +7904,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.güttis.ch": {
+ "http://www.cantina-ghidossi.ch": {
   "status": "fel",
-  "fel": "SSLError"
+  "fel": "ConnectionError"
  },
  "http://www.oensigerwy.ch": {
   "status": "fel",
@@ -7898,19 +7916,19 @@
   "status": "fel",
   "fel": "HTTP 500"
  },
- "http://www.petittruet.ch/": {
+ "http://www.güttis.ch": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "SSLError"
  },
  "http://www.pmgvins.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.domainechappuis.ch/fr/": {
+ "http://www.caves-du-chateau-sa.ch": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectionError"
  },
- "http://www.Bernardcavevins.ch": {
+ "http://www.petittruet.ch/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7922,6 +7940,14 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.mcculloch-wines.ch": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.post-volken.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "http://www.roman-weine.com": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -7930,10 +7956,6 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.post-volken.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "http://www.sainte-anne.ch": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -7941,10 +7963,6 @@
  "http://www.sangbarbare.ch/": {
   "status": "fel",
   "fel": "HTTP 403"
- },
- "http://www.mcculloch-wines.ch": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "http://www.sans-terre.ch": {
   "status": "fel",
@@ -7958,13 +7976,21 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.stampbacher.ch": {
+ "http://www.Bernardcavevins.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.raeblus-weine.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.schlipfer.ch": {
   "status": "fel",
   "fel": "HTTP 500"
+ },
+ "http://www.stampbacher.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
  },
  "http://www.stoffelwein.ch": {
   "status": "fel",
@@ -7974,11 +8000,15 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.schenkwein.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
  "http://www.tonilenggenhager.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.raeblus-weine.ch": {
+ "http://www.tourcarree.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -7990,13 +8020,9 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.tourcarree.ch": {
+ "http://www.hofaengelberg.ch": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "http://www.schenkwein.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
  },
  "http://www.urbanthuering.ch": {
   "status": "fel",
@@ -8010,27 +8036,11 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.staatskellerei.ch": {
-  "status": "fel",
-  "fel": "HTTP 500"
- },
  "http://www.vinothek-aarau.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "http://www.vins-amiguet.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.valloton.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.vins-dupuis.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.hofaengelberg.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -8042,25 +8052,33 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.vins-dupuis.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.valloton.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.weinbau-bachmann.ch": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.staatskellerei.ch": {
+  "status": "fel",
+  "fel": "HTTP 500"
  },
  "http://www.weinbau-barmet.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.ville-fribourg.ch": {
-  "status": "ok",
-  "ord": 970
- },
- "http://www.trotten-hof.ch": {
-  "status": "fel",
-  "fel": "HTTP 400"
- },
  "http://www.weingut.fibl.org": {
   "status": "fel",
   "fel": "ConnectionError"
+ },
+ "http://www.perrotwein.ch": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "http://www.weingut-sennhof.ch": {
   "status": "fel",
@@ -8074,19 +8092,23 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.weinbau-schnorf.ch": {
+ "http://www.trotten-hof.ch": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 400"
  },
  "http://www.weinut-lattenberg.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.vuignier-vins.ch": {
+ "http://www.welti-weine.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.welti-weine.ch": {
+ "http://www.weinbau-schnorf.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.vuignier-vins.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -8098,37 +8120,29 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://bolle.ch/collections/domaines-chateaux-domaine-du-plessis": {
-  "status": "ok",
-  "ord": 899
- },
- "https://cantinaallamaggia.ch": {
+ "https://cave-de-moncevron.business.site/": {
   "status": "fel",
-  "fel": "HTTP 526"
- },
- "http://www.minare.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 404"
  },
  "https://cave.kal&#233;idoscope.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://cave-de-moncevron.business.site/": {
+ "https://cantinaallamaggia.ch": {
+  "status": "fel",
+  "fel": "HTTP 526"
+ },
+ "https://cavelavignolle.business.site/": {
   "status": "fel",
   "fel": "HTTP 404"
- },
- "https://cantinestuckyhuegin.ch": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://clostsampehro.com/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://cavelavignolle.business.site/": {
+ "https://cantinestuckyhuegin.ch": {
   "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "SSLError"
  },
  "https://domaine-julien-guillon.business.site/": {
   "status": "fel",
@@ -8142,6 +8156,10 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
+ "http://www.minare.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "https://les-portes-rouges-isoz-fils-sarl.business.site/": {
   "status": "fel",
   "fel": "HTTP 404"
@@ -8150,15 +8168,11 @@
   "status": "fel",
   "fel": "SSLError"
  },
- "https://mm-bioweine.ch/": {
+ "https://orcyre.ch/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://larix.shop": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "https://orcyre.ch/": {
+ "https://mm-bioweine.ch/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -8166,29 +8180,25 @@
   "status": "fel",
   "fel": "HTTP 503"
  },
- "http://www.perrotwein.ch": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://vecchiamasseria.ch": {
   "status": "fel",
   "fel": "HTTP 503"
+ },
+ "https://larix.shop": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.badenerstadtwein.ch/spitaltrotte/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.angelrath.ch": {
-  "status": "ok",
-  "ord": 606
- },
- "http://www.schlossbiberstein.ch": {
-  "status": "fel",
-  "fel": "TooManyRedirects"
- },
  "https://www.cave-des-oulaines.ch": {
   "status": "fel",
   "fel": "HTTP 503"
+ },
+ "https://www.caveau-villette.ch": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "https://www.avc-vins.ch": {
   "status": "fel",
@@ -8198,29 +8208,21 @@
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.caveau-villette.ch": {
+ "https://www.caveduvieuxpressoir-reuse-riddes.ch/": {
   "status": "fel",
-  "fel": "SSLError"
- },
- "https://vins-duruz.ch/wp/": {
-  "status": "fel",
-  "fel": "HTTP 404"
+  "fel": "ConnectionError"
  },
  "https://www.cavebeltrami.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.caveduvieuxpressoir-reuse-riddes.ch/": {
+ "http://www.dielenberger.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "https://www.cavelescombes.ch/": {
   "status": "fel",
   "fel": "ConnectionError"
- },
- "https://www.lampert-weine.ch/": {
-  "status": "fel",
-  "fel": "SSLError"
  },
  "https://www.domainestoky.ch/la-goutte-de-lamiti": {
   "status": "fel",
@@ -8234,31 +8236,33 @@
   "status": "fel",
   "fel": "SSLError"
  },
+ "https://www.lampert-weine.ch/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "https://vins-duruz.ch/wp/": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://castellodicantone.ch/": {
+  "status": "fel",
+  "fel": "HTTP 503"
+ },
+ "http://cave-hubert-germanier.ch/espace-degustation/": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
  "http://www.weinundwort.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.c-d-c.ch": {
   "status": "fel",
   "fel": "ConnectionError"
  },
  "https://www.lesignolet.ch/": {
   "status": "fel",
   "fel": "SSLError"
- },
- "https://www.lutry.ch/vivre-a-lutry/espaces-publics-et-infrastructures/vignes-et-forets/domaine-viticole-de-la-commune/": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://www.provino.ch/mandry": {
-  "status": "fel",
-  "fel": "HTTP 403"
- },
- "http://cave-hubert-germanier.ch/espace-degustation/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.petite-arvine.com": {
-  "status": "ok",
-  "ord": 481,
-  "provning": "degustation",
-  "utdrag": "decouvrez le film de nos vendanges 2017 ! degustation un grand merci pour cette magnifique edition de"
  },
  "https://www.sydupraz.ch": {
   "status": "fel",
@@ -8268,19 +8272,19 @@
   "status": "fel",
   "fel": "HTTP 500"
  },
- "https://www.pierre-latine.com/fr": {
+ "http://www.schlossbiberstein.ch": {
   "status": "fel",
-  "fel": "HTTP 404"
- },
- "https://castellodicantone.ch/": {
-  "status": "fel",
-  "fel": "HTTP 503"
+  "fel": "TooManyRedirects"
  },
  "https://www.tiersbierweine.ch/index.htm": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "https://www.veillon-au-cloitre.ch/fr/fr-home/": {
+ "https://www.pierre-latine.com/fr": {
+  "status": "fel",
+  "fel": "HTTP 404"
+ },
+ "https://www.lutry.ch/vivre-a-lutry/espaces-publics-et-infrastructures/vignes-et-forets/domaine-viticole-de-la-commune/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -8288,27 +8292,15 @@
   "status": "fel",
   "fel": "HTTP 429"
  },
- "https://www.vd.ch/dfa/dgav/magaza-vin": {
-  "status": "fel",
-  "fel": "HTTP 404"
- },
  "https://www.yvesportavin.ch/": {
   "status": "fel",
   "fel": "HTTP 404"
  },
- "http://www.dielenberger.ch": {
+ "https://www.veillon-au-cloitre.ch/fr/fr-home/": {
   "status": "fel",
-  "fel": "ConnectionError"
+  "fel": "HTTP 404"
  },
- "http://www.c-d-c.ch": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "https://www.tsallin.ch/": {
-  "status": "ok",
-  "ord": 110
- },
- "https://www.vinsverex.ch/fr/": {
+ "https://www.vd.ch/dfa/dgav/magaza-vin": {
   "status": "fel",
   "fel": "HTTP 404"
  },
@@ -8319,6 +8311,10 @@
  "http://www.colledavra.ch": {
   "status": "fel",
   "fel": "ConnectTimeout"
+ },
+ "https://www.vinsverex.ch/fr/": {
+  "status": "fel",
+  "fel": "HTTP 404"
  },
  "http://www.freiweine.ch": {
   "status": "fel",
@@ -8337,6 +8333,10 @@
   "fel": "ConnectTimeout"
  },
  "https://www.lafermeenchantee.ch": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "https://www.provino.ch/mandry": {
   "status": "fel",
   "fel": "ConnectionError"
  },

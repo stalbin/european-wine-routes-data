@@ -566,10 +566,6 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "https://www.winnicamilena.pl/": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
  "http://www.winnicawiarus.pl/": {
   "status": "fel",
   "fel": "ConnectionError"
@@ -578,7 +574,7 @@
   "status": "fel",
   "fel": "ConnectionError"
  },
- "http://www.winnicamotanka.pl": {
+ "https://www.winnicamilena.pl/": {
   "status": "fel",
   "fel": "ConnectionError"
  },
@@ -589,5 +585,9 @@
  "http://www.ekoagro.pl": {
   "status": "fel",
   "fel": "HTTP 500"
+ },
+ "http://www.winnicamotanka.pl": {
+  "status": "fel",
+  "fel": "ConnectionError"
  }
 }

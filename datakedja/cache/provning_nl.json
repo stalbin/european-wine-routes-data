@@ -484,22 +484,6 @@
   "provningssida": "https://wijngaardtelgt.nl/wijnproeverij/",
   "pris": "hun gevoel ook meedoen. duur: ongeveer 2,5 uur. prijs: € 14,00 per persoon vanaf 1"
  },
- "https://wijnhoevemiddeldorp.nl": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.wijngaardhesselink.nl/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
- "http://www.nederlandswijnbouwcentrum.nl": {
-  "status": "fel",
-  "fel": "ConnectionError"
- },
- "http://www.wijnhoevekunneman.nl/": {
-  "status": "fel",
-  "fel": "SSLError"
- },
  "https://hofvanbaarle.nl/": {
   "status": "ok",
   "ord": 276,
@@ -511,6 +495,22 @@
   "ord": 1696,
   "provning": "wijnproeverijen",
   "utdrag": "agenda vanaf november: winter op de wijngaard wijnproeverijen kun je nog tot en met oktober boeken. in de winter organise"
+ },
+ "https://wijnhoevemiddeldorp.nl": {
+  "status": "fel",
+  "fel": "ConnectionError"
+ },
+ "http://www.wijngaardhesselink.nl/": {
+  "status": "fel",
+  "fel": "SSLError"
+ },
+ "http://www.nederlandswijnbouwcentrum.nl": {
+  "status": "fel",
+  "fel": "HTTP 403"
+ },
+ "http://www.wijnhoevekunneman.nl/": {
+  "status": "fel",
+  "fel": "SSLError"
  },
  "http://www.wijndomeindeplanck.nl": {
   "status": "fel",
